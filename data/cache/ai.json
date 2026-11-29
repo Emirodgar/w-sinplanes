@@ -59675,5 +59675,826 @@
    "cultura"
   ],
   "a_cubierto": true
+ },
+ "c8323e706c": {
+  "id": "3c033d0c37",
+  "es": {
+   "titulo": "Luz de Navidad: Concierto de Dúo Passione",
+   "resumen": "Disfruta de un concierto familiar con el Dúo Passione (flauta y viola). Escucharás grandes obras clásicas, piezas sacras y villancicos tradicionales en un ambiente elegante."
+  },
+  "en": {
+   "titulo": "Christmas Light: Dúo Passione Concert",
+   "resumen": "Enjoy a family concert with Dúo Passione (flute and viola). You'll hear great classical works, sacred pieces, and traditional carols in an elegant atmosphere."
+  },
+  "temas": [
+   "musica",
+   "navidad",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "da78acf591": {
+  "id": "35d5afcad3",
+  "es": {
+   "titulo": "Madrid, Musa de las Letras",
+   "resumen": "Explora la conexión entre Madrid y la literatura en este evento cultural. Un encuentro para amantes de las letras en la Biblioteca Pública Municipal Ana María Matute."
+  },
+  "en": {
+   "titulo": "Madrid, Muse of Letters",
+   "resumen": "Explore the connection between Madrid and literature at this cultural event. A gathering for literature lovers at the Ana María Matute Municipal Public Library."
+  },
+  "temas": [
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": true
+ },
+ "797f4ec92d": {
+  "id": "13fcdef5ae",
+  "es": {
+   "titulo": "Magia versus Ciencia: Espectáculo Interactivo",
+   "resumen": "Un mago y un científico compiten en un espectáculo interactivo para niños a partir de 6 años. Descubre ilusiones y experimentos que combinan magia y ciencia."
+  },
+  "en": {
+   "titulo": "Magic versus Science: Interactive Show",
+   "resumen": "A magician and a scientist compete in an interactive show for children aged 6 and up. Discover illusions and experiments that combine magic and science."
+  },
+  "temas": [
+   "cultura",
+   "ninos",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "edcaf0a358": {
+  "id": "fe6271d061",
+  "es": {
+   "titulo": "Mago Iphonsi en Mercado de Chamartín",
+   "resumen": "Disfruta de un espectáculo de magia con el Mago Iphonsi en el Mercado de Chamartín. Una actuación para amenizar tu visita."
+  },
+  "en": {
+   "titulo": "Magician Iphonsi at Chamartín Market",
+   "resumen": "Enjoy a magic show with Magician Iphonsi at the Chamartín Market. A performance to liven up your visit."
+  },
+  "temas": [
+   "cultura",
+   "ninos"
+  ],
+  "a_cubierto": true
+ },
+ "692312548e": {
+  "id": "be2bcd0648",
+  "es": {
+   "titulo": "Mago Zimwa en Mercado de San Cristóbal",
+   "resumen": "El Mago Zimwa ofrece un espectáculo de magia en el Mercado de San Cristóbal. Una oportunidad para disfrutar de trucos y entretenimiento."
+  },
+  "en": {
+   "titulo": "Magician Zimwa at San Cristóbal Market",
+   "resumen": "Magician Zimwa offers a magic show at the San Cristóbal Market. An opportunity to enjoy tricks and entertainment."
+  },
+  "temas": [
+   "cultura",
+   "ninos"
+  ],
+  "a_cubierto": true
+ },
+ "39cc9cb44f": {
+  "id": "b993be5dbb",
+  "es": {
+   "titulo": "Cine: Mailin + The Spiral en Cineteca Madrid",
+   "resumen": "Proyección de dos cortometrajes: 'The Spiral', una exploración de la ansiedad, y 'Mailin', sobre sanación y justicia. Con la presencia de María Silvia Esteve."
+  },
+  "en": {
+   "titulo": "Film: Mailin + The Spiral at Cineteca Madrid",
+   "resumen": "Screening of two short films: 'The Spiral', an exploration of anxiety, and 'Mailin', about healing and justice. With the presence of María Silvia Esteve."
+  },
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "aa87e93d03": {
+  "id": "cb27c1f4f2",
+  "es": {
+   "titulo": "Mala letra en Matadero Madrid",
+   "resumen": "Un evento cultural en Matadero Madrid. Más detalles sobre 'Mala letra' disponibles en la descripción del evento."
+  },
+  "en": {
+   "titulo": "Mala letra at Matadero Madrid",
+   "resumen": "A cultural event at Matadero Madrid. More details about 'Mala letra' are available in the event description."
+  },
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "e5e77850f2": {
+  "id": "17ab0bb03c",
+  "es": {
+   "titulo": "Mary Superchef en Centro Cultural Carril del Conde",
+   "resumen": "Un evento en el Centro Cultural Carril del Conde. Detalles sobre 'Mary Superchef' a consultar en la programación."
+  },
+  "en": {
+   "titulo": "Mary Superchef at Carril del Conde Cultural Center",
+   "resumen": "An event at the Carril del Conde Cultural Center. Details about 'Mary Superchef' can be found in the program."
+  },
+  "temas": [
+   "cultura",
+   "ninos"
+  ],
+  "a_cubierto": true
+ },
+ "23154770dc": {
+  "id": "60485ef501",
+  "es": {
+   "titulo": "Mesa redonda: 40 años de macroeconomía",
+   "resumen": "Debate sobre la macroeconomía actual y futura con expertos de renombre. Entrada gratuita previa inscripción online."
+  },
+  "en": {
+   "titulo": "Round table: 40 years of macroeconomics",
+   "resumen": "Discussion on current and future macroeconomics with renowned experts. Free entry with prior online registration."
+  },
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "b4502d73ca": {
+  "id": "89a491b278",
+  "es": {
+   "titulo": "Minghun + Posdata: Duelo y memoria",
+   "resumen": "Explora el duelo y la memoria a través del ritual chino del matrimonio póstumo. Una película que aborda el dolor con delicadeza y humor."
+  },
+  "en": {
+   "titulo": "Minghun + Postscript: Grief and memory",
+   "resumen": "Explore grief and memory through the Chinese ritual of posthumous marriage. A film that addresses pain with delicacy and humor."
+  },
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "3a213176de": {
+  "id": "e71e58f66d",
+  "es": {
+   "titulo": "Mucha Mierda: Huelga de actores de 1975",
+   "resumen": "Documental sobre la histórica huelga de actores de 1975 en España. Una reivindicación laboral que se convirtió en desafío político."
+  },
+  "en": {
+   "titulo": "Mucha Mierda: 1975 Actors' Strike",
+   "resumen": "Documentary about the historic 1975 actors' strike in Spain. A labor demand that became a political challenge."
+  },
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "fd12748e31": {
+  "id": "ec2dd6639b",
+  "es": {
+   "titulo": "Mural para la Infancia en Bulevar de Peña Gorbea",
+   "resumen": "Los niños podrán entregar sus cartas a Papá Noel en este evento navideño. Un momento de ilusión y magia en el Jardín del Bulevar de Peña Gorbea."
+  },
+  "en": {
+   "titulo": "Mural for Children at Peña Gorbea Boulevard",
+   "resumen": "Children can deliver their letters to Santa Claus at this Christmas event. A moment of illusion and magic in the Peña Gorbea Boulevard Garden."
+  },
+  "temas": [
+   "ninos",
+   "navidad",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "0246564549": {
+  "id": "6d5a911a06",
+  "es": {
+   "titulo": "Música Coral Iris de Coslada en Parroquia de los Ángeles",
+   "resumen": "Concierto navideño del Coro Femenino Iris con obras corales tradicionales y contemporáneas. Disfruta de la música en la Parroquia de Nuestra Señora de los Ángeles."
+  },
+  "en": {
+   "titulo": "Iris Choir of Coslada in Our Lady of the Angels Parish",
+   "resumen": "Christmas concert by the Iris Women's Choir featuring traditional and contemporary choral works. Enjoy the music at the Church of Our Lady of the Angels."
+  },
+  "temas": [
+   "musica",
+   "navidad",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "9ae177056d": {
+  "id": "710f7e5eed",
+  "es": {
+   "titulo": "A very Gospel Christmas: Madrid Gospel Choir",
+   "resumen": "Experimenta la emoción del gospel con el Madrid Gospel Choir. Un recorrido por diferentes estilos, desde espirituales negros hasta música contemporánea."
+  },
+  "en": {
+   "titulo": "A very Gospel Christmas: Madrid Gospel Choir",
+   "resumen": "Experience the emotion of gospel with the Madrid Gospel Choir. A journey through different styles, from black spirituals to contemporary music."
+  },
+  "temas": [
+   "musica",
+   "navidad",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "11d5e1c68b": {
+  "id": "0e82108150",
+  "es": {
+   "titulo": "Música: Karina en Centro Cultural Eduardo Úrculo",
+   "resumen": "Disfruta de canciones populares españolas y celebra la trayectoria de Karina en este concierto. Una experiencia cultural para todos los públicos."
+  },
+  "en": {
+   "titulo": "Music: Karina at Eduardo Úrculo Cultural Center",
+   "resumen": "Enjoy popular Spanish songs and celebrate Karina's career in this concert. A cultural experience for all audiences."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "c8d68043f2": {
+  "id": "2fc218af3a",
+  "es": {
+   "titulo": "Narración de Cuentos: Noche de Reyes",
+   "resumen": "Sumérgete en la magia de la noche de Reyes con una narración de cuentos infantiles. Un evento para disfrutar en familia en el Centro Cultural Nicolás Salmerón."
+  },
+  "en": {
+   "titulo": "Storytelling: Three Kings' Night",
+   "resumen": "Immerse yourself in the magic of Three Kings' Night with a children's storytelling session. A family event at the Nicolás Salmerón Cultural Center."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "e974a7e101": {
+  "id": "aea7af1678",
+  "es": {
+   "titulo": "Navidad con Arte y Coplas: María Gracia y Ana María Puente",
+   "resumen": "Celebra la Navidad con coplas entrañables. María Gracia y Ana M. Puente 'La Pelirroja' ofrecen un concierto lleno de emoción y tradición."
+  },
+  "en": {
+   "titulo": "Christmas with Art and Coplas: María Gracia and Ana María Puente",
+   "resumen": "Celebrate Christmas with beloved coplas. María Gracia and Ana M. Puente 'La Pelirroja' offer a concert full of emotion and tradition."
+  },
+  "temas": [
+   "musica",
+   "navidad",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "25aceb4f09": {
+  "id": "b52f9639d4",
+  "es": {
+   "titulo": "Navidad con Sones Rocieros en Arganzuela",
+   "resumen": "El Coro Rociero de la Hermandad del Rocío de Madrid te lleva en un recorrido por la Navidad musical andaluza. Disfruta de sones de campanilleros y villancicos."
+  },
+  "en": {
+   "titulo": "Christmas with Rociero Sounds in Arganzuela",
+   "resumen": "The Rociero Choir of the Brotherhood of El Rocío in Madrid takes you on a journey through Andalusian Christmas music. Enjoy campanilleros sounds and carols."
+  },
+  "temas": [
+   "musica",
+   "navidad",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "4c2d717993": {
+  "id": "43f3a8bb1c",
+  "es": {
+   "titulo": "Navidad en Tres Cuerdas: Flamenco y Danza Española",
+   "resumen": "La compañía Encomienda Mayor de Castilla fusiona flamenco y danza española con guitarra, violín y piano. Un espectáculo emotivo para toda la familia."
+  },
+  "en": {
+   "titulo": "Christmas on Three Strings: Flamenco and Spanish Dance",
+   "resumen": "The Encomienda Mayor de Castilla company fuses flamenco and Spanish dance with guitar, violin, and piano. An emotional performance for the whole family."
+  },
+  "temas": [
+   "musica",
+   "cultura",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "af18e09265": {
+  "id": "523c7d2217",
+  "es": {
+   "titulo": "Cine: No hay otra opción (Corea del Sur)",
+   "resumen": "Thriller surcoreano de Park Chan-wook. Un hombre desempleado desarrolla un plan extremo para crear su propio puesto de trabajo. No recomendada para menores de 16 años."
+  },
+  "en": {
+   "titulo": "Film: No other option (South Korea)",
+   "resumen": "South Korean thriller by Park Chan-wook. An unemployed man develops an extreme plan to create his own job. Not recommended for under 16s."
+  },
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "e88e0d9592": {
+  "id": "536c68459c",
+  "es": {
+   "titulo": "Noche de Monólogos en Bulevar de Peña Gorbea",
+   "resumen": "Tres cómicos, Arturo Cejas, Rafa Carmona y Víctor Tablado, ofrecen una noche de humor, improvisación y situaciones disparatadas. ¡Prepárate para reír!"
+  },
+  "en": {
+   "titulo": "Monologue Night at Peña Gorbea Boulevard",
+   "resumen": "Three comedians, Arturo Cejas, Rafa Carmona, and Víctor Tablado, offer a night of humor, improvisation, and absurd situations. Get ready to laugh!"
+  },
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "595f8c56e5": {
+  "id": "3be8154524",
+  "es": {
+   "titulo": "Orquesta Allegro en Centro Cultural la Elipa",
+   "resumen": "Concierto de la Orquesta Allegro en el Centro Cultural la Elipa. Una cita musical para disfrutar de la música en directo."
+  },
+  "en": {
+   "titulo": "Allegro Orchestra at La Elipa Cultural Center",
+   "resumen": "Concert by the Allegro Orchestra at the La Elipa Cultural Center. A musical event to enjoy live music."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "c801925eb2": {
+  "id": "a52d75fc31",
+  "es": {
+   "titulo": "Orquesta de la Red de Escuelas Municipales",
+   "resumen": "Actuación de la 'Orquesta de la Red', compuesta por alumnos de las Escuelas Municipales de Música y Danza de Madrid. Bajo la dirección de Mª Blanca Castillo Sanz."
+  },
+  "en": {
+   "titulo": "Orchestra of the Network of Municipal Schools",
+   "resumen": "Performance by the 'Network Orchestra', composed of students from Madrid's Municipal Schools of Music and Dance. Under the direction of Mª Blanca Castillo Sanz."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "ed5ac24ea8": {
+  "id": "43b8b868cc",
+  "es": {
+   "titulo": "Pasacalles Navideño: El Viaje en Globo",
+   "resumen": "Disfruta de un pasacalles navideño temático 'El Viaje en Globo' en la Calle Doctor Fleming y el Parque San Fernando. Un evento festivo para toda la familia."
+  },
+  "en": {
+   "titulo": "Christmas Parade: The Hot Air Balloon Journey",
+   "resumen": "Enjoy a themed Christmas parade 'The Hot Air Balloon Journey' on Doctor Fleming Street and San Fernando Park. A festive event for the whole family."
+  },
+  "temas": [
+   "fiestas",
+   "navidad",
+   "ninos"
+  ],
+  "a_cubierto": false
+ },
+ "ef8db707ae": {
+  "id": "bf5cf26508",
+  "es": {
+   "titulo": "Pasacalles Navideño: Los Elfos del Bosque",
+   "resumen": "Un pasacalles navideño con 'Los Elfos del Bosque' en la Calle Mauricio Legendre. Sumérgete en la magia de la Navidad con este desfile festivo."
+  },
+  "en": {
+   "titulo": "Christmas Parade: The Forest Elves",
+   "resumen": "A Christmas parade with 'The Forest Elves' on Mauricio Legendre Street. Immerse yourself in the magic of Christmas with this festive procession."
+  },
+  "temas": [
+   "fiestas",
+   "navidad",
+   "ninos"
+  ],
+  "a_cubierto": false
+ },
+ "51dabd855e": {
+  "id": "ffdcf2a9f3",
+  "es": {
+   "titulo": "Pasos perdidos: El pensamiento democrático en el ejército español",
+   "resumen": "Documental que explora la evolución del pensamiento democrático y los derechos civiles en el ejército español de los siglos XIX y XX. Se centra en la Unión Militar Democrática (UMD) y su papel clave para evitar golpes de estado, con testimonios de expertos y material histórico."
+  },
+  "en": {
+   "titulo": "Lost Steps: Democratic Thought in the Spanish Army",
+   "resumen": "A documentary exploring the evolution of democratic thought and civil rights within the Spanish army during the 19th and 20th centuries. It focuses on the Democratic Military Union (UMD) and its crucial role in preventing coups, featuring expert testimonies and historical material."
+  },
+  "temas": [
+   "cultura",
+   "historia"
+  ],
+  "a_cubierto": null
+ },
+ "a961d05dea": {
+  "id": "3bdab39aa7",
+  "es": {
+   "titulo": "Pérdida de equilibrio: Tensiones en una escuela de interpretación",
+   "resumen": "Película ambientada en una escuela de interpretación que examina las tensiones entre vocación, ambición y poder. Plantea cuestiones éticas sobre la autoridad y el coste de la excelencia, abordando el acoso laboral de forma intrigante."
+  },
+  "en": {
+   "titulo": "Loss of Balance: Tensions in an Acting School",
+   "resumen": "A film set in an acting school that examines the tensions between vocation, ambition, and power. It raises ethical questions about authority and the cost of excellence, intriguingly addressing workplace harassment."
+  },
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": null
+ },
+ "39eb19980b": {
+  "id": "c96b7afd3e",
+  "es": {
+   "titulo": "Pianoel: Concierto navideño familiar con Esther Toledano",
+   "resumen": "Esther Toledano ofrece un concierto navideño que combina piano, humor y villancicos populares. Una experiencia musical cercana y participativa, ideal para disfrutar en familia y celebrar la magia de la Navidad."
+  },
+  "en": {
+   "titulo": "Pianoel: Family Christmas Concert with Esther Toledano",
+   "resumen": "Esther Toledano presents a Christmas concert blending piano, humor, and popular carols. It's an intimate and participatory musical experience, perfect for families to enjoy and celebrate the magic of Christmas."
+  },
+  "temas": [
+   "musica",
+   "navidad",
+   "ninos"
+  ],
+  "a_cubierto": null
+ },
+ "4bf6774df6": {
+  "id": "f4f9e48b2c",
+  "es": {
+   "titulo": "Pianoel: Concierto de piano con villancicos",
+   "resumen": "Esther Toledano interpreta villancicos clásicos y populares al piano en este espectáculo familiar. Una actuación de 60 minutos para disfrutar de la música navideña."
+  },
+  "en": {
+   "titulo": "Pianoel: Piano Concert with Christmas Carols",
+   "resumen": "Esther Toledano performs classic and popular Christmas carols on the piano in this family-friendly show. A 60-minute performance to enjoy holiday music."
+  },
+  "temas": [
+   "musica",
+   "navidad"
+  ],
+  "a_cubierto": null
+ },
+ "25e4ba7f6d": {
+  "id": "902789f5ab",
+  "es": {
+   "titulo": "Prerrafaelismos: Itinerarios femeninos en la Fundación MAPFRE",
+   "resumen": "Visita guiada a la exposición 'Prerrafaelismo. Itinerarios femeninos 1850-1914' en la Fundación MAPFRE. Se recupera el papel de las artistas y creadoras en este movimiento y la sociedad victoriana."
+  },
+  "en": {
+   "titulo": "Pre-Raphaelitism: Female Itineraries at Fundación MAPFRE",
+   "resumen": "Guided tour of the exhibition 'Pre-Raphaelitism. Female Itineraries 1850-1914' at Fundación MAPFRE. It recovers the role of female artists and creators in this movement and Victorian society."
+  },
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": null
+ },
+ "3d7940378a": {
+  "id": "b03a6a71eb",
+  "es": {
+   "titulo": "Presentación de libro: Químicos españoles en el siglo XX",
+   "resumen": "Presentación del libro 'Los trabajos y los días de los químicos españoles. Historia de la Química en España en el siglo XX' por su autor, Luis A. Oro. Un recorrido por la historia de la química en España."
+  },
+  "en": {
+   "titulo": "Book Presentation: Spanish Chemists in the 20th Century",
+   "resumen": "Presentation of the book 'The Labors and Days of Spanish Chemists. History of Chemistry in Spain in the 20th Century' by its author, Luis A. Oro. A journey through the history of chemistry in Spain."
+  },
+  "temas": [
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": null
+ },
+ "2060e7be92": {
+  "id": "a3d73786e9",
+  "es": {
+   "titulo": "Proyección: Varanasi, la elegancia del caos",
+   "resumen": "Proyección del documental 'Varanasi, la elegancia del caos' de Alfonso Domingo. Un recorrido por los ritos de vida y muerte en la ciudad sagrada de la India, presentado por su autor."
+  },
+  "en": {
+   "titulo": "Screening: Varanasi, the Elegance of Chaos",
+   "resumen": "Screening of the documentary 'Varanasi, the Elegance of Chaos' by Alfonso Domingo. A journey through the rites of life and death in India's sacred city, presented by its author."
+  },
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": null
+ },
+ "cf9161f724": {
+  "id": "3d8817f9df",
+  "es": {
+   "titulo": "Pulso: Danza española entre el cuerpo y el arco",
+   "resumen": "Espectáculo de danza 'Pulso' de la Compañía Beatriz Balseiro. Un diálogo entre el cuerpo y el arco que recorre la riqueza de la danza española, desde la Escuela Bolera hasta el flamenco."
+  },
+  "en": {
+   "titulo": "Pulse: Spanish Dance between Body and Bow",
+   "resumen": "Dance performance 'Pulse' by Compañía Beatriz Balseiro. A dialogue between the body and the bow exploring the richness of Spanish dance, from Escuela Bolera to flamenco."
+  },
+  "temas": [
+   "cultura",
+   "musica"
+  ],
+  "a_cubierto": null
+ },
+ "68c0ba2baa": {
+  "id": "5971c1fec1",
+  "es": {
+   "titulo": "Recital del Grupo Coral Canticorum en la Biblioteca Pablo Neruda",
+   "resumen": "El Grupo Coral Canticorum ofrece un recital en la Biblioteca Pública Municipal Pablo Neruda. Un evento musical para disfrutar de interpretaciones corales."
+  },
+  "en": {
+   "titulo": "Canticorum Choir Group Recital at Pablo Neruda Library",
+   "resumen": "The Canticorum Choir Group presents a recital at the Pablo Neruda Municipal Public Library. A musical event to enjoy choral performances."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null
+ },
+ "d08513a465": {
+  "id": "c00b9a8154",
+  "es": {
+   "titulo": "Ruta teatralizada: Maestros de la ciencia en la Residencia de Estudiantes",
+   "resumen": "Recorrido teatralizado por la Residencia de Estudiantes y sus alrededores, con personajes como Severo Ochoa. Se explora la historia científica española del siglo XX a través de sus protagonistas."
+  },
+  "en": {
+   "titulo": "Theatrical Route: Masters of Science at the Residencia de Estudiantes",
+   "resumen": "A theatrical tour around the Residencia de Estudiantes and its surroundings, featuring characters like Severo Ochoa. It explores 20th-century Spanish scientific history through its key figures."
+  },
+  "temas": [
+   "cultura",
+   "rutas",
+   "historia"
+  ],
+  "a_cubierto": null
+ },
+ "3416b35e9a": {
+  "id": "226593e3a8",
+  "es": {
+   "titulo": "Ruta teatralizada: Mujeres en la ciencia",
+   "resumen": "Recorrido teatralizado por el IES Ramiro de Maeztu y el Museo Nacional de Ciencias Naturales. Descubre la historia de mujeres científicas que dejaron su legado en estos edificios."
+  },
+  "en": {
+   "titulo": "Theatrical Route: Women in Science",
+   "resumen": "A theatrical tour through the IES Ramiro de Maeztu and the National Museum of Natural Sciences. Discover the history of women scientists whose legacy is tied to these buildings."
+  },
+  "temas": [
+   "cultura",
+   "rutas",
+   "historia"
+  ],
+  "a_cubierto": null
+ },
+ "d987a943fc": {
+  "id": "42fdafa5e3",
+  "es": {
+   "titulo": "Salida Multiaventura: Laser Tag en Boadilla del Monte",
+   "resumen": "Actividad de Laser Tag al aire libre en Boadilla del Monte. Un juego de compañerismo y estrategia para todas las edades, con salida y regreso desde el Centro Cultural Galileo."
+  },
+  "en": {
+   "titulo": "Multi-adventure Outing: Laser Tag in Boadilla del Monte",
+   "resumen": "Outdoor Laser Tag activity in Boadilla del Monte. A game of teamwork and strategy for all ages, with departure and return from the Centro Cultural Galileo."
+  },
+  "temas": [
+   "deporte",
+   "actividades"
+  ],
+  "a_cubierto": null
+ },
+ "907b36bcd3": {
+  "id": "cbf24e2f5b",
+  "es": {
+   "titulo": "Sección Oficial Fescimed 2026 - Sesión 1: Deportados",
+   "resumen": "Proyección del cortometraje 'Deportados', que narra la historia de exiliados republicanos españoles deportados a campos nazis. Recupera la memoria de esta generación marcada por la guerra y el exilio."
+  },
+  "en": {
+   "titulo": "Official Section Fescimed 2026 - Session 1: Deportees",
+   "resumen": "Screening of the short film 'Deportados', recounting the story of Spanish Republican exiles deported to Nazi camps. It recovers the memory of this generation marked by war and exile."
+  },
+  "temas": [
+   "cultura",
+   "pantalla",
+   "historia"
+  ],
+  "a_cubierto": null
+ },
+ "a506a76d34": {
+  "id": "5644469e3b",
+  "es": {
+   "titulo": "Sección Oficial Fescimed 2026 - Sesión 2: La veu negada y Lección de arte",
+   "resumen": "Proyección de 'La veu negada', sobre la represión franquista en Riba-roja de Túria, y 'Lección de arte', sobre Picasso y el Guernica. Dos documentales que exploran la memoria histórica y el arte."
+  },
+  "en": {
+   "titulo": "Official Section Fescimed 2026 - Session 2: The Denied Voice and Art Lesson",
+   "resumen": "Screening of 'La veu negada', about Francoist repression in Riba-roja de Túria, and 'Lección de arte', about Picasso and Guernica. Two documentaries exploring historical memory and art."
+  },
+  "temas": [
+   "cultura",
+   "pantalla",
+   "historia"
+  ],
+  "a_cubierto": null
+ },
+ "1dade3cbb3": {
+  "id": "c0ec7ed529",
+  "es": {
+   "titulo": "Sección Oficial Fescimed 2026 - Sesión 3: Lest We Forget y Memento Fabulam",
+   "resumen": "Proyección de 'Lest We Forget', sobre un fotógrafo de la Guerra Civil española, y 'Memento Fabulam', que reconstruye la memoria silenciada de Jerez durante la represión franquista."
+  },
+  "en": {
+   "titulo": "Official Section Fescimed 2026 - Session 3: Lest We Forget and Memento Fabulam",
+   "resumen": "Screening of 'Lest We Forget', about a Spanish Civil War photographer, and 'Memento Fabulam', which reconstructs the silenced memory of Jerez during Francoist repression."
+  },
+  "temas": [
+   "cultura",
+   "pantalla",
+   "historia"
+  ],
+  "a_cubierto": null
+ },
+ "0a0344a7d5": {
+  "id": "79202e4813",
+  "es": {
+   "titulo": "Senda Circuito de Orientación de Pradolongo",
+   "resumen": "Actividad para conocer y explorar el nuevo Circuito Permanente de Orientación de Pradolongo. Aprende técnicas de orientación y encuentra las balizas del circuito en el parque."
+  },
+  "en": {
+   "titulo": "Pradolongo Orienteering Circuit Trail",
+   "resumen": "Activity to discover and explore the new permanent orienteering circuit in Pradolongo. Learn orientation techniques and find the circuit's markers in the park."
+  },
+  "temas": [
+   "naturaleza",
+   "deporte",
+   "rutas"
+  ],
+  "a_cubierto": null
+ },
+ "ec1d1f72b1": {
+  "id": "9f948b2333",
+  "es": {
+   "titulo": "Siempre será Navidad: Concierto de villancicos por Versos de Bolero",
+   "resumen": "Concierto navideño a cargo de Versos de Bolero que interpreta los villancicos más conocidos de la historia. Una actuación de 60 minutos para todos los públicos."
+  },
+  "en": {
+   "titulo": "It Will Always Be Christmas: Carol Concert by Versos de Bolero",
+   "resumen": "Christmas concert by Versos de Bolero featuring the most famous carols in history. A 60-minute performance for all audiences."
+  },
+  "temas": [
+   "musica",
+   "navidad"
+  ],
+  "a_cubierto": null
+ },
+ "7618e192e1": {
+  "id": "660b700f30",
+  "es": {
+   "titulo": "Silvia + Criatura: Cine sobre memoria y dolor",
+   "resumen": "Proyección de los cortometrajes 'Criatura', sobre el dolor y las sombras internas, y 'Silvia', una crónica familiar poética sobre la memoria y las relaciones."
+  },
+  "en": {
+   "titulo": "Silvia + Creature: Film on Memory and Pain",
+   "resumen": "Screening of the short films 'Criatura', about pain and inner shadows, and 'Silvia', a poetic family chronicle on memory and relationships."
+  },
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": null
+ },
+ "1a3e4b4efd": {
+  "id": "bfe7306e89",
+  "es": {
+   "titulo": "Simona Kossak: Mujer, ciencia y naturaleza",
+   "resumen": "Película inspirada en la vida de la científica y ecologista polaca Simona Kossak. Reflexiona sobre la libertad, la independencia y el compromiso con el medioambiente, desafiando las convenciones sociales."
+  },
+  "en": {
+   "titulo": "Simona Kossak: Woman, Science, and Nature",
+   "resumen": "Film inspired by the life of Polish scientist and ecologist Simona Kossak. It reflects on freedom, independence, and commitment to the environment, challenging social conventions."
+  },
+  "temas": [
+   "naturaleza",
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": null
+ },
+ "b4e2d77e14": {
+  "id": "82a2b1e86e",
+  "es": {
+   "titulo": "Sonata: La música como herramienta de superación",
+   "resumen": "Película basada en la historia real de Grzegorz Płonka, un músico con pérdida auditiva. Explora la inclusión, la empatía y el poder transformador de la música y las oportunidades."
+  },
+  "en": {
+   "titulo": "Sonata: Music as a Tool for Overcoming",
+   "resumen": "Film based on the true story of Grzegorz Płonka, a musician with hearing loss. It explores inclusion, empathy, and the transformative power of music and opportunities."
+  },
+  "temas": [
+   "cultura",
+   "pantalla",
+   "musica"
+  ],
+  "a_cubierto": null
+ },
+ "dbf9b472ab": {
+  "id": "a3b15a3cab",
+  "es": {
+   "titulo": "Sugar G & Mike Gaviria: Boleros íntimos",
+   "resumen": "Propuesta musical íntima y elegante con Sugar G y Mike Gaviria, que recorren grandes boleros con sensibilidad y un sello propio. Una velada cálida para dejarse llevar por la música."
+  },
+  "en": {
+   "titulo": "Sugar G & Mike Gaviria: Intimate Boleros",
+   "resumen": "An intimate and elegant musical performance by Sugar G and Mike Gaviria, who explore great boleros with sensitivity and their own unique style. A warm evening to get lost in the music."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null
+ },
+ "bdade39fb5": {
+  "id": "d1dad3adbc",
+  "es": {
+   "titulo": "Swing y Letras. Xmas Edition en la Biblioteca San Fermín",
+   "resumen": "Evento musical 'Swing y Letras. Xmas Edition' en la Biblioteca Pública Municipal San Fermín. Una celebración de música y letras con temática navideña."
+  },
+  "en": {
+   "titulo": "Swing and Lyrics. Xmas Edition at San Fermín Library",
+   "resumen": "Musical event 'Swing and Lyrics. Xmas Edition' at the San Fermín Municipal Public Library. A celebration of music and lyrics with a Christmas theme."
+  },
+  "temas": [
+   "musica",
+   "navidad",
+   "cultura"
+  ],
+  "a_cubierto": null
+ },
+ "ff6a3b3846": {
+  "id": "fa06ca0870",
+  "es": {
+   "titulo": "Taller de adornos navideños en el Centro Maris Stella",
+   "resumen": "Taller familiar para crear adornos navideños utilizando materiales reciclados. Aprende a dar una nueva vida a objetos cotidianos para la decoración festiva."
+  },
+  "en": {
+   "titulo": "Christmas Ornament Workshop at Maris Stella Center",
+   "resumen": "Family workshop to create Christmas ornaments using recycled materials. Learn to give everyday objects a new life for festive decoration."
+  },
+  "temas": [
+   "ninos",
+   "navidad",
+   "actividades"
+  ],
+  "a_cubierto": null
+ },
+ "8d235f2d65": {
+  "id": "236678186f",
+  "es": {
+   "titulo": "Taller de bichos en la Quinta de los Molinos",
+   "resumen": "Taller infantil sobre bichos en el Espacio Abierto Quinta de los Molinos. Una actividad para aprender sobre la fauna pequeña en un entorno natural."
+  },
+  "en": {
+   "titulo": "Bug Workshop at Quinta de los Molinos",
+   "resumen": "Children's workshop about bugs at the Quinta de los Molinos Open Space. An activity to learn about small fauna in a natural environment."
+  },
+  "temas": [
+   "ninos",
+   "naturaleza",
+   "actividades"
+  ],
+  "a_cubierto": null
+ },
+ "d50e1f8b58": {
+  "id": "5067e04f52",
+  "es": {
+   "titulo": "Taller de cartelería en el Huerto Urbano Garbanzal Las Montijas",
+   "resumen": "Taller de cartelería en el Huerto Urbano Comunitario Garbanzal Las Montijas. Una actividad para aprender sobre diseño y comunicación visual aplicada a huertos urbanos."
+  },
+  "en": {
+   "titulo": "Poster Workshop at Garbanzal Las Montijas Community Urban Garden",
+   "resumen": "Poster workshop at the Garbanzal Las Montijas Community Urban Garden. An activity to learn about design and visual communication applied to urban gardens."
+  },
+  "temas": [
+   "cultura",
+   "actividades",
+   "naturaleza"
+  ],
+  "a_cubierto": null
  }
 }

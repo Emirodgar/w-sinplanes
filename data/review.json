@@ -78,5 +78,35 @@
   "confianza": 0.5,
   "fuente": "Las Provincias (Culturas)",
   "url": "https://www.lasprovincias.es/culturas/musica/pecos-despiden-escenarios-roig-arena-20261117132359-nt.html"
+ },
+ {
+  "id": "13bfa3be6f",
+  "titulo": "Teatro inmersivo 'Cuerpos celestes' en el cementerio de El Carmen",
+  "inicio": "2026-11-29",
+  "municipio": null,
+  "provincia": "Castilla y León",
+  "confianza": 0.5,
+  "fuente": "El Norte de Castilla (Culturas)",
+  "url": "https://www.elnortedecastilla.es/culturas/teatro/teatro-inmersivo-cementerio-carmen-20261129100021-nt.html"
+ },
+ {
+  "id": "2101bf2fb3",
+  "titulo": "Estopa en Valencia",
+  "inicio": "2026-11-29",
+  "municipio": "Valencia",
+  "provincia": "Comunitat Valenciana",
+  "confianza": 0.5,
+  "fuente": "Las Provincias (Culturas)",
+  "url": "https://www.lasprovincias.es/culturas/musica/estopa-reflexiona-roig-arena-20261128235421-nt.html"
+ },
+ {
+  "id": "fdc0036acc",
+  "titulo": "Rogelio Blanco en Murcia",
+  "inicio": "2026-12-02",
+  "municipio": "Murcia",
+  "provincia": "Región de Murcia",
+  "confianza": 0.5,
+  "fuente": "La Verdad (Culturas)",
+  "url": "https://www.laverdad.es/culturas/sociedad-pretende-democratica-debe-tener-compromiso-raiz-20261129200717-nt.html"
  }
 ]
