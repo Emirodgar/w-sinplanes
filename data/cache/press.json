@@ -90,33 +90,6 @@
   "a_cubierto": true,
   "confianza": 0.93
  },
- "b3bb4ab7c0": {
-  "url": "https://elpais.com/cultura/2026-10-19/deep-purple-el-ultimo-solo-de-una-guerra-interminable.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-10-19",
-  "es_plan": true,
-  "titulo": "Deep Purple en concierto en Madrid",
-  "resumen": "La banda británica actúa en Madrid el 20 de octubre, un día después de su concierto en Barcelona.",
-  "en": {
-   "titulo": "Deep Purple live in Madrid",
-   "resumen": "The British band plays in Madrid on 20 October, a day after their Barcelona gig."
-  },
-  "inicio": "2026-10-20",
-  "fin": "2026-10-20",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Madrid",
-  "provincia": "Madrid",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.8
- },
  "4d5911ce69": {
   "url": "https://elpais.com/cultura/cine/2026-10-19/diez-peliculas-para-ver-en-la-fiesta-del-cine.html",
   "fuente": "El País (Cultura)",
@@ -1695,34 +1668,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "354f4e909c": {
-  "url": "https://www.ideal.es/culturas/almeria/sala-jayran-inaugura-exposicion-fotografica-teatro-calle-20261020202811-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-10-20",
-  "es_plan": true,
-  "titulo": "Exposición fotográfica 'El Teatro de la Calle' en Sala Jayrán",
-  "resumen": "La Sala Jayrán inaugura la exposición fotográfica 'El Teatro de la Calle', organizada por el Colectivo Fotográfico Desencuadre, que muestra 27 imágenes de la vida cotidiana.",
-  "en": {
-   "titulo": "Photographic Exhibition 'El Teatro de la Calle' at Sala Jayrán",
-   "resumen": "Sala Jayrán opens the photographic exhibition 'El Teatro de la Calle', organized by Colectivo Fotográfico Desencuadre, featuring 27 images of daily life."
-  },
-  "inicio": "2026-10-20",
-  "fin": "2026-10-20",
-  "hora": null,
-  "lugar": "Sala Jayrán",
-  "municipio": "Almería",
-  "provincia": "Almería",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "museos"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
  "6e0e6ac81d": {
   "url": "https://www.ideal.es/culturas/festival-grafic-llena-granada-arte-diciembre-20261020194732-nt.html",
   "fuente": "Ideal (Culturas)",
@@ -1751,34 +1696,6 @@
   "a_cubierto": null,
   "confianza": 0.8
  },
- "422b6b518a": {
-  "url": "https://www.ideal.es/culturas/jaen/museo-nacional-thyssenbornemisza-martos-unidos-exposicion-tierra-20261020130007-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-10-20",
-  "es_plan": true,
-  "titulo": "Exposición 'Tierra viva' en el Museo Nacional Thyssen-Bornemisza",
-  "resumen": "El Museo Nacional Thyssen-Bornemisza presenta la exposición 'Tierra viva', vinculada al proyecto 'Narraciones', que recoge experiencias y memorias de mujeres marteñas.",
-  "en": {
-   "titulo": "'Tierra viva' Exhibition at the Thyssen-Bornemisza National Museum",
-   "resumen": "The Thyssen-Bornemisza National Museum presents the exhibition 'Tierra viva', linked to the 'Narraciones' project, which collects experiences and memories of women from Martos."
-  },
-  "inicio": "2026-10-20",
-  "fin": "2026-10-20",
-  "hora": null,
-  "lugar": "Museo Nacional Thyssen-Bornemisza",
-  "municipio": "Madrid",
-  "provincia": "Madrid",
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "museos"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
  "67ac0e33f6": {
   "url": "https://www.ideal.es/culturas/teatro-alhambra-continua-sur-escena-trae-granada-20261020161217-nt.html",
   "fuente": "Ideal (Culturas)",
@@ -1803,34 +1720,6 @@
   "temas": [
    "cultura",
    "actividades"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
- "3489a97851": {
-  "url": "https://www.ideal.es/culturas/alhambra-redescubre-legado-maria-hungria-grandes-mujeres-20261020155351-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-10-20",
-  "es_plan": true,
-  "titulo": "Exposición sobre María de Hungría en la Alhambra",
-  "resumen": "La Alhambra presenta una exposición audiovisual en el Taller de Cordelería que redescubre el legado de María de Hungría, hermana de Carlos V.",
-  "en": {
-   "titulo": "Exhibition on Mary of Hungary at the Alhambra",
-   "resumen": "The Alhambra presents an audiovisual exhibition in the Cordelería Workshop that rediscovers the legacy of Mary of Hungary, sister of Charles V."
-  },
-  "inicio": "2026-10-20",
-  "fin": "2026-10-20",
-  "hora": null,
-  "lugar": "La Alhambra, Taller de Cordelería",
-  "municipio": "Granada",
-  "provincia": "Granada",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "museos"
   ],
   "a_cubierto": true,
   "confianza": 0.85
@@ -19005,83 +18894,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "952c622b6a": {
-  "url": "https://www.lavanguardia.com/cultura/20261115/11684466/teatrinos-clave-escondidos.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-15",
-  "es_plan": false
- },
- "30bf0033e4": {
-  "url": "https://www.lavanguardia.com/cultura/20261115/11684395/todos-caben-premios-nacionales-cultura-rajoy-sanchez-urtasun-plensa-colita-wert-lassalle.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-15",
-  "es_plan": false
- },
- "bd2b209d1b": {
-  "url": "https://www.lavanguardia.com/cultura/20261115/11684388/forum-mercado-controversia-sobre-ultimo-hallazgo-barcino-romana-continua.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-15",
-  "es_plan": false
- },
- "c65c240bf8": {
-  "url": "https://www.lavanguardia.com/cultura/20261115/11684195/u2-recuperar-mundo-perdido-otros-discos-semana.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-15",
-  "es_plan": false
- },
- "ffd0a8649d": {
-  "url": "https://www.lavanguardia.com/cultura/20261115/11683758/lisa-tuttle-sociedad-llego-creerse-hombres-podian-crear.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-15",
-  "es_plan": false
- },
- "0d4225938d": {
-  "url": "https://www.lavanguardia.com/cultura/20261115/11683727/perderle-miedo-raval.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-15",
-  "es_plan": false
- },
- "f71dc0671d": {
-  "url": "https://www.lavanguardia.com/cultura/culturas/20261115/11681555/belleza-locura-actor.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-15",
-  "es_plan": false
- },
- "b7b360ac0e": {
-  "url": "https://www.lavanguardia.com/cultura/culturas/20261115/11680796/critica-futboliza.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-15",
-  "es_plan": false
- },
- "0653483775": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/15/andres-roca-rey-30anos-vivo-solo-casa-campo-disfrito-mucho-necesito-concentrarme-centrado-mi-2066723.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-15",
-  "es_plan": false
- },
- "3c3260ce1d": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/15/mil-federicos-desvan-tiempo-escenario-circulo-bellas-artes-madrid-festival-ene-2068667.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-15",
-  "es_plan": false
- },
- "7883832252": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/15/bosco-bruegel-dos-artistas-osados-se-rien-mundo-exposicion-coruna-2068656.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-15",
-  "es_plan": false
- },
  "2405c3acf7": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/15/anton-castro-marta-borraz-nacho-ga-velilla-compania-d-click-entre-los-ganadores-los-premios-artes-letras-2068549.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -19109,55 +18921,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "23e2485552": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/15/inigo-tina-perra-aparecio-justo-cuando-mas-necesitaba-recuperar-ganas-seguir-adelante-2068432.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-15",
-  "es_plan": false
- },
- "3adc760bc7": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/15/casa-eva-amaral-piedra-alejada-ruido-chimenea-lena-llamada-naturaleza-2068390.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-15",
-  "es_plan": false
- },
- "45b775c961": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/15/mario-vaquerizo-me-he-dado-cuenta-podia-estar-muerto-frivolidad-bien-entendida-salva-vida-2066269.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-15",
-  "es_plan": false
- },
- "cded4ed03f": {
-  "url": "https://www.elnortedecastilla.es/culturas/musica/pianista-michel-camilo-energetico-trio-triunfa-festival-20261115134928-nt.html",
-  "fuente": "El Norte de Castilla (Culturas)",
-  "src": "prensa-nortecastilla-culturas",
-  "publicado": "2026-11-15",
-  "es_plan": false
- },
- "087182cccf": {
-  "url": "https://www.elnortedecastilla.es/culturas/bosco-bruegel-rien-mundo-20261022001535-ntrc.html",
-  "fuente": "El Norte de Castilla (Culturas)",
-  "src": "prensa-nortecastilla-culturas",
-  "publicado": "2026-11-15",
-  "es_plan": false
- },
- "c3f17894a8": {
-  "url": "https://www.diariosur.es/culturas/teatro-vuelve-hermoso-20261115091100-nt.html",
-  "fuente": "Diario Sur (Culturas)",
-  "src": "prensa-diariosur-culturas",
-  "publicado": "2026-11-15",
-  "es_plan": false
- },
- "9a8106187c": {
-  "url": "https://www.ideal.es/culturas/almeria/elena-anaya-laia-costa-gorka-otxoa-sergio-20261115112945-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-15",
-  "es_plan": false
  },
  "69ae3f1c3a": {
   "url": "https://www.ideal.es/culturas/musica/sabia-musica-persona-calar-corazon-gente-20261114001117-nt.html",
@@ -19214,27 +18977,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.7
- },
- "c039a80d67": {
-  "url": "https://www.diariovasco.com/culturas/cine/ekaitz-bertiz-la-bola-negra-javis-penelope-cruz-20261115162453-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-11-15",
-  "es_plan": false
- },
- "467fcb0cf7": {
-  "url": "https://www.diariovasco.com/culturas/eduardo-gonzalo-dialogan-nuevo-abrazo-dos-chillidas-20261115000939-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-11-15",
-  "es_plan": false
- },
- "718bf6c39f": {
-  "url": "https://www.lasprovincias.es/culturas/tv/nueva-serie-true-crime-netflix-creadores-asunta-20261111004616-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-15",
-  "es_plan": false
  },
  "9453a17eca": {
   "url": "https://www.laverdad.es/culturas/ainhoa-arteta-cantar-cuatro-ultimas-canciones-strauss-20261114220749-nt.html",
@@ -19319,13 +19061,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "c872513478": {
-  "url": "https://www.larioja.com/culturas/casa-imagen-fotografias-teo-20261115214220-nt.html",
-  "fuente": "La Rioja (Culturas)",
-  "src": "prensa-larioja-culturas",
-  "publicado": "2026-11-15",
-  "es_plan": false
  },
  "326b532335": {
   "url": "https://www.elnortedecastilla.es/culturas/musica/digno-homenaje-yellowjackets-kurt-elling-festival-jazz-20261114192324-nt.html",
@@ -20078,20 +19813,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "1c6709370f": {
-  "url": "https://www.europapress.es/cultura/noticia-sergio-ramirez-ingresa-rae-dedica-discurso-vargas-llosa-agradece-nunca-he-sido-extranjero-espana-20261115203310.html",
-  "fuente": "Europa Press (Cultura)",
-  "src": "prensa-europapress-cultura",
-  "publicado": "2026-11-15",
-  "es_plan": false
- },
- "43f74e7c65": {
-  "url": "https://www.20minutos.es/cultura/sergio-ramirez-ingresa-rae-dedica-su-discurso-su-predecesor-mario-vargas-llosa-nunca-he-sido-extranjero-espana_7061378_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-11-15",
-  "es_plan": false
- },
  "45d2915c87": {
   "url": "https://elpais.com/espana/catalunya/2026-11-15/las-pinturas-profanas-de-sijena-se-despiden-del-mnac-son-estas-las-que-se-llevan-el-martes.html",
   "fuente": "El País (Cultura)",
@@ -20119,13 +19840,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "38f4896e13": {
-  "url": "https://www.lavanguardia.com/cultura/20261115/11684903/escritor-nicaragueense-sergio-ramirez-ingresa-rae-sentida-loa-vargas-llosa.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-15",
-  "es_plan": false
  },
  "7fadffc55a": {
   "url": "https://www.lavanguardia.com/cultura/20261115/11684841/arlo-parks-bailar-belleza.html",
@@ -20155,13 +19869,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "d48e6a38d4": {
-  "url": "https://www.heraldo.es/ocio-y-cultura/fotos-escritor-nigaragueense-sergio-ramirez-ingresa-rae-2068891-1.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-15",
-  "es_plan": false
- },
  "10ef0ce49c": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/15/zaragoza-recrea-independencia-estados-unidos-2068881.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -20188,27 +19895,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.9
- },
- "68d7ca697a": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/15/gran-wyoming-propietario-19-viviendas-que-suban-impuestos-patrimonio-me-perjudican-puedo-estar-acuerdo-2065127.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-15",
-  "es_plan": false
- },
- "9dac4e3004": {
-  "url": "https://www.ideal.es/culturas/escuela-arte-superior-diseno-jose-val-omar-20261115235340-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-15",
-  "es_plan": false
- },
- "58d6742ae1": {
-  "url": "https://www.ideal.es/culturas/igual-feliz-teatro-tablao-20261115235151-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-15",
-  "es_plan": false
  },
  "03b7257d81": {
   "url": "https://www.ideal.es/culturas/almeria/justos-pone-prueba-conciencia-millon-euros-absolver-20261115215850-nt.html",
@@ -20377,13 +20063,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.95
- },
- "dc8481c4c4": {
-  "url": "https://www.lasprovincias.es/culturas/tv/nuevo-thriller-mario-casas-eduard-fernandez-blanca-20261105181417-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-15",
-  "es_plan": false
  },
  "e41f672e63": {
   "url": "https://www.laverdad.es/culturas/musica/samara-joy-firma-cierre-perfecto-cartagena-jazz-20261115222521-nt.html",
