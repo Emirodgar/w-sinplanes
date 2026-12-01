@@ -205,33 +205,6 @@
   "a_cubierto": true,
   "confianza": 0.62
  },
- "b6a7534a40": {
-  "url": "https://www.lavanguardia.com/cultura/20261018/11661512/dolores-redondo-novela-noches-entrevista.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-10-18",
-  "es_plan": true,
-  "titulo": "Dolores Redondo publica 'Todas las noches, todas las ciudades'",
-  "resumen": "El 21 de octubre llega a las librerías la nueva novela de la autora, un caso de la psicóloga Nash Elizondo sobre un novelista de éxito.",
-  "en": {
-   "titulo": "Dolores Redondo publishes 'Todas las noches, todas las ciudades'",
-   "resumen": "On 21 October the author's new novel reaches bookshops: a case for psychologist Nash Elizondo involving a successful novelist."
-  },
-  "inicio": "2026-10-21",
-  "fin": "2026-10-21",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "libros"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.88
- },
  "27544069fe": {
   "url": "https://www.ara.cat/cultura/arquitectura/48h-open-house-barcelona-2026-10-edificis-t-agradara-visitar_1_5880841.html",
   "fuente": "Ara (Cultura)",
@@ -834,34 +807,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "517035e760": {
-  "url": "https://www.20minutos.es/musica/primer-concierto-patti-smith-gijon-50-anos-despues-su-presentacion-espana-negro-con-un-coro-un-millar-voces_7051377_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-10-21",
-  "es_plan": true,
-  "titulo": "Patti Smith en concierto en Gijón",
-  "resumen": "Patti Smith ofrece dos conciertos en el Teatro Jovellanos de Gijón, coincidiendo con el 50 aniversario de su primera actuación en España y la concesión del Premio Princesa de Asturias de las Artes 2026.",
-  "en": {
-   "titulo": "Patti Smith in concert in Gijón",
-   "resumen": "Patti Smith performs two concerts at the Teatro Jovellanos in Gijón, coinciding with the 50th anniversary of her first performance in Spain and the awarding of the 2026 Princess of Asturias Award for the Arts."
-  },
-  "inicio": "2026-10-21",
-  "fin": "2026-10-21",
-  "hora": null,
-  "lugar": "Teatro Jovellanos",
-  "municipio": "Gijón",
-  "provincia": "Asturias",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
  "00bee87740": {
   "url": "https://www.20minutos.es/artes/pedrera-acoge-primera-exposicion-anselm-kiefer-barcelona-un-espectacular-universo-historia-naturaleza-cosmos_7051192_0.html",
   "fuente": "20minutos (Cultura)",
@@ -889,61 +834,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "f63046c581": {
-  "url": "https://elpais.com/espana/catalunya/2026-10-21/the-strokes-en-su-unico-concierto-en-espana-perdura-la-revolucion-del-calambre-con-un-sant-jordi-en-pie.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-10-21",
-  "es_plan": true,
-  "titulo": "The Strokes en concierto en Barcelona",
-  "resumen": "The Strokes ofrecen su único concierto en España en el Sant Jordi, presentando un repaso de su trayectoria que electriza al público.",
-  "en": {
-   "titulo": "The Strokes in concert in Barcelona",
-   "resumen": "The Strokes perform their only concert in Spain at the Sant Jordi, presenting a review of their career that electrifies the audience."
-  },
-  "inicio": "2026-10-21",
-  "fin": "2026-10-21",
-  "hora": null,
-  "lugar": "Sant Jordi",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
- "919b69e77f": {
-  "url": "https://elpais.com/cultura/2026-10-21/parlamentarias-de-ultraderecha-legislando-desde-una-nave-espacial-la-politica-del-futuro-en-clave-de-comedia.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-10-21",
-  "es_plan": true,
-  "titulo": "Estreno de la obra teatral 'Parlamento' en España",
-  "resumen": "El colectivo argentino Piel de Lava estrena en España la obra teatral 'Parlamento', una comedia sobre política futurista ambientada en una nave espacial.",
-  "en": {
-   "titulo": "Theatrical play 'Parlamento' premieres in Spain",
-   "resumen": "The Argentine collective Piel de Lava premieres the theatrical play 'Parlamento' in Spain, a comedy about futuristic politics set on a spaceship."
-  },
-  "inicio": "2026-10-21",
-  "fin": "2026-10-21",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.7
  },
  "972c219712": {
   "url": "https://www.ara.cat/cultura/teatre/xavier-alberti-coneixer-no-coneixer-teva-familia-biologica-no-pot-mai-trauma_1_5885524.html",
@@ -1169,34 +1059,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "446d277dcc": {
-  "url": "https://www.lasprovincias.es/culturas/tv/peliculas-ver-hoy-miercoles-television-popular-comedia-20261020000750-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-10-21",
-  "es_plan": true,
-  "titulo": "Películas en televisión: Miércoles 21 de Octubre",
-  "resumen": "La oferta cinematográfica televisiva para hoy, 21 de octubre, incluye una comedia romántica de los 90 y un drama con Brad Pitt, además de una adaptación de 'Los tres mosqueteros'.",
-  "en": {
-   "titulo": "Movies on TV: Wednesday, October 21st",
-   "resumen": "The television film offering for today, October 21st, includes a 90s romantic comedy and a drama with Brad Pitt, as well as an adaptation of 'The Three Musketeers'."
-  },
-  "inicio": "2026-10-21",
-  "fin": "2026-10-21",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": "Comunitat Valenciana",
-  "ambito": "nacional",
-  "gratis": true,
-  "precio": null,
-  "temas": [
-   "pantalla",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
  "124e23d191": {
   "url": "https://www.larioja.com/culturas/presentacion-retratos-literarios-libreria-cerezo-logrono-20261021112726-nt.html",
   "fuente": "La Rioja (Culturas)",
@@ -1310,34 +1172,6 @@
   "a_cubierto": true,
   "confianza": 0.5
  },
- "4fc961cdfd": {
-  "url": "https://www.20minutos.es/libros/investigador-xavier-nueno-conquista-54o-premio-anagrama-ensayo-con-un-libro-sobre-peso-vital-las-bibliotecas_7051078_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-10-20",
-  "es_plan": true,
-  "titulo": "Premio Anagrama de Ensayo: 'La revuelta de los copistas'",
-  "resumen": "El 54º Premio Anagrama de Ensayo ha sido otorgado a Xavier Nueno por 'La revuelta de los copistas. Cómo el conocimiento perdió el juicio', a la venta desde el 21 de octubre.",
-  "en": {
-   "titulo": "Anagram Essay Prize: 'La revuelta de los copistas'",
-   "resumen": "The 54th Anagram Essay Prize has been awarded to Xavier Nueno for 'La revuelta de los copistas. Cómo el conocimiento perdió el juicio', available since October 21st."
-  },
-  "inicio": "2026-10-21",
-  "fin": "2026-10-21",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": "España",
-  "ambito": "nacional",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "libros",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
  "d482de30db": {
   "url": "https://www.20minutos.es/musica/alcala-norte-presentara-su-nuevo-disco-cinco-conciertos-entre-espana-ciudad-mexico_7051015_0.html",
   "fuente": "20minutos (Cultura)",
@@ -1357,90 +1191,6 @@
   "municipio": null,
   "provincia": null,
   "ambito": "nacional",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
- "11e20132be": {
-  "url": "https://www.20minutos.es/musica/patti-smith-cambia-ubicacion-su-concierto-asturias-agota-2-000-nuevas-entradas-solo-nueve-minutos_7050967_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-10-20",
-  "es_plan": true,
-  "titulo": "Patti Smith cambia de ubicación su concierto en Asturias",
-  "resumen": "El concierto de Patti Smith en Asturias, parte de la Semana de los Premios Princesa de Asturias 2026, se traslada al Palacio de los Deportes de Gijón por previsión meteorológica. Se han agotado 2.000 entradas adicionales.",
-  "en": {
-   "titulo": "Patti Smith Changes Venue for Asturias Concert",
-   "resumen": "Patti Smith's concert in Asturias, part of the 2026 Princess of Asturias Awards Week, is moved to the Gijón Sports Palace due to unfavorable weather forecasts. An additional 2,000 tickets have been sold out."
-  },
-  "inicio": "2026-10-21",
-  "fin": "2026-10-21",
-  "hora": "20:30",
-  "lugar": "Palacio de los Deportes de la Guía Presidente Adolfo Suárez",
-  "municipio": "Gijón",
-  "provincia": "Asturias",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.95
- },
- "c2ccc3357f": {
-  "url": "https://elpais.com/cultura/2026-10-20/xavier-nueno-gana-el-premio-anagrama-de-ensayo-2026-alertando-de-la-privatizacion-del-saber-en-la-ia.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-10-20",
-  "es_plan": true,
-  "titulo": "Xavier Nueno gana el Premio Anagrama de Ensayo 2026",
-  "resumen": "Xavier Nueno gana el Premio Anagrama de Ensayo con 'La revuelta de los copistas', alertando sobre la privatización del saber en la era de la IA. El libro estará disponible en librerías desde el 21 de octubre.",
-  "en": {
-   "titulo": "Xavier Nueno Wins 2026 Anagram Essay Prize",
-   "resumen": "Xavier Nueno wins the Anagram Essay Prize with 'La revuelta de los copistas', warning about the privatization of knowledge in the AI era. The book will be available in bookstores from October 21st."
-  },
-  "inicio": "2026-10-21",
-  "fin": "2026-10-21",
-  "hora": null,
-  "lugar": "librerías",
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "libros",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.95
- },
- "948dfe178b": {
-  "url": "https://elpais.com/cultura/2026-10-20/radar-madrid-el-evento-que-busca-abrir-la-musica-espanola-al-mercado-internacional.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-10-20",
-  "es_plan": true,
-  "titulo": "Radar Madrid: evento para la música española internacional",
-  "resumen": "Radar Madrid es un encuentro profesional que busca proyectar la música española al mercado internacional, reuniendo a 100 profesionales y programando 35 actuaciones en cinco salas de la capital.",
-  "en": {
-   "titulo": "Radar Madrid: Event for International Spanish Music",
-   "resumen": "Radar Madrid is a professional gathering aiming to boost the international projection of Spanish music, bringing together 100 professionals and programming 35 performances in five venues across the capital."
-  },
-  "inicio": "2026-10-20",
-  "fin": "2026-10-21",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Madrid",
-  "provincia": "Madrid",
-  "ambito": "local",
   "gratis": false,
   "precio": null,
   "temas": [
@@ -1588,35 +1338,6 @@
    "pantalla"
   ],
   "a_cubierto": true,
-  "confianza": 0.9
- },
- "f69c5df70f": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/20/aljaferia-rvive-miercoles-trovatore-hydee-dabusti-ignacio-prieto-2061357.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-10-20",
-  "es_plan": true,
-  "titulo": "La Aljafería revive Il trovatore con recital de ópera y presentación de libro",
-  "resumen": "Este miércoles a las 19:00, la soprano Haydée Dabusti y el tenor Ignacio Prieto ofrecerán un recital de ópera de Verdi en la Aljafería, coincidiendo con la presentación del libro 'El imaginario de la Aljafería en Il trovatore'.",
-  "en": {
-   "titulo": "Aljafería Revives 'Il Trovatore' with Opera Recital and Book Presentation",
-   "resumen": "This Wednesday at 7:00 PM, soprano Haydée Dabusti and tenor Ignacio Prieto will perform a Verdi opera recital at Aljafería, coinciding with the presentation of the book 'El imaginario de la Aljafería en Il trovatore'."
-  },
-  "inicio": "2026-10-21",
-  "fin": "2026-10-21",
-  "hora": "19:00",
-  "lugar": "La Aljafería",
-  "municipio": "Zaragoza",
-  "provincia": "Zaragoza",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "musica",
-   "libros"
-  ],
-  "a_cubierto": null,
   "confianza": 0.9
  },
  "507e19261d": {
@@ -19209,20 +18930,6 @@
   "a_cubierto": null,
   "confianza": 0.5
  },
- "601caac19e": {
-  "url": "https://www.20minutos.es/libros/llega-nueva-ilustracion-mercado-explota-con-15-fabulosas-ediciones-graficas-novela-poesia-comic-pasen-lean-vean_7046715_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-11-16",
-  "es_plan": false
- },
- "5b49ddf499": {
-  "url": "https://www.20minutos.es/cultura/blogs/yaestaellistoquetodolosabe/cuando-jacinto-benavente-explico-para-que-sirve-dinero-si-no-somos-felices_7039304_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-11-16",
-  "es_plan": false
- },
  "227b61a666": {
   "url": "https://www.20minutos.es/musica/amaral-rozalen-m-d-reivindican-vivienda-un-concierto-con-puno-alto-ante-8-000-personas_7061414_0.html",
   "fuente": "20minutos (Cultura)",
@@ -19252,13 +18959,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "222df6e200": {
-  "url": "https://www.20minutos.es/musica/barry-b-vida-es-un-aprendizaje-continuo-tienes-que-saber-que-te-conviene-que-no-final-todos-vamos-acabar-hoyo_7058300_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-11-16",
-  "es_plan": false
- },
  "0f462017df": {
   "url": "https://elpais.com/cultura/musica/2026-11-16/quince-anos-despues-es-c-tangana-quien-presenta-a-agorazein.html",
   "fuente": "El País (Cultura)",
@@ -19286,34 +18986,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "51a10886ef": {
-  "url": "https://www.lavanguardia.com/cultura/20261116/11685341/emotivas-palabras-glenn-close-javis-recoger-oscar-honorifico.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-16",
-  "es_plan": false
- },
- "f087fa8ca7": {
-  "url": "https://www.lavanguardia.com/cultura/20261116/11684843/esta-atravesado-hilos-invisibles.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-16",
-  "es_plan": false
- },
- "09b970056e": {
-  "url": "https://www.ara.cat/cultura/teatre/lliure-grans-noms-quatre-funcions-irrepetibles_1_5912117.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-11-16",
-  "es_plan": false
- },
- "7ddd0c9874": {
-  "url": "https://www.ara.cat/media/no-voldria-home-peter_129_5911449.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-11-16",
-  "es_plan": false
  },
  "27f74e80b8": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/16/festival-mirada-tabu-premiara-cineasta-jose-luis-guerin-su-xiii-edicion-2069084.html",
@@ -19399,55 +19071,6 @@
   "a_cubierto": true,
   "confianza": 0.5
  },
- "763d222ab2": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/16/talento-espanol-bola-negra-deslumbra-governors-awards-hollywood-2068959.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-16",
-  "es_plan": false
- },
- "c9cf51c21d": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/16/chelo-garcia-cortes-reto-luchar-libertad-ser-humano-2068133.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-16",
-  "es_plan": false
- },
- "a96932fea9": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/16/maximo-huerta-ahora-television-belen-esteban-es-feijoo-abascal-engorado-monstruo-2068936.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-16",
-  "es_plan": false
- },
- "5e2ebb52cc": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/16/glenn-close-recibe-su-primer-oscar-tras-ocho-nominaciones-dedica-unas-palabras-espanol-los-javis-2068934.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-16",
-  "es_plan": false
- },
- "922d33eaf0": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/16/pancho-varona-giras-joaquin-sabina-presumia-persona-sobre-escenario-admiracion-sentia-joan-manuel-serrat-2063915.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-16",
-  "es_plan": false
- },
- "34a19915e6": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/16/pedro-ruiz-tengo-79anos-salud-escandalosamente-buena-merezco-enfermedad-2068923.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-16",
-  "es_plan": false
- },
- "c6c9fea7f9": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/16/rafael-amargo-estoy-paro-51anos-tenerlo-todo-quiten-fatigas-2068927.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-16",
-  "es_plan": false
- },
  "9aa3a8ebc8": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/16/primera-zaragoza-art-fair-un-exito-gente-ha-dado-do-pecho-ha-sido-alucinante-2068879.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -19476,13 +19099,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "7d2d4cd746": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/16/sonsoles-onega-trabajado-jefes-buenos-inaki-gabilondo-pedro-piqueras-2068452.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-16",
-  "es_plan": false
- },
  "023aa84818": {
   "url": "https://www.elnortedecastilla.es/culturas/libros/alvaro-pombo-miercoles-ciclo-cronistas-siglo-xxi-20261116121130-nt.html",
   "fuente": "El Norte de Castilla (Culturas)",
@@ -19510,20 +19126,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "803be002c0": {
-  "url": "https://www.diariosur.es/culturas/tv/alcaldesa-parauta-rumbo-vip-famosos-conviviran-20261116095826-nt.html",
-  "fuente": "Diario Sur (Culturas)",
-  "src": "prensa-diariosur-culturas",
-  "publicado": "2026-11-16",
-  "es_plan": false
- },
- "cc77cb78d7": {
-  "url": "https://www.ideal.es/culturas/granada-solicitara-llave-oro-ciudad-enrique-morente-20261116142806-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-16",
-  "es_plan": false
  },
  "481739a9ad": {
   "url": "https://www.ideal.es/culturas/musica/musica-llueve-gusto-20261116071726-nt.html",
@@ -19581,13 +19183,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "476894e1d9": {
-  "url": "https://www.elcorreo.com/culturas/cine/mejores-finales-historia-cine-vota-seleccion-envianos-20261115001719-nt.html",
-  "fuente": "El Correo (Culturas)",
-  "src": "prensa-elcorreo-culturas",
-  "publicado": "2026-11-16",
-  "es_plan": false
- },
  "617983737f": {
   "url": "https://www.diariovasco.com/culturas/lucia-lacarra-comienza-gira-china-20261116114412-nt.html",
   "fuente": "El Diario Vasco (Culturas)",
@@ -19616,13 +19211,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "14c8a77814": {
-  "url": "https://www.diariovasco.com/culturas/musica/landarbaso-latido-coral-errenteria-aniversario-concierto-musica-20261115232217-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-11-16",
-  "es_plan": false
- },
  "da66786d01": {
   "url": "https://www.diariovasco.com/culturas/libros/fabio-neri-patricio-pron-literraktum-20261116191339-nt.html",
   "fuente": "El Diario Vasco (Culturas)",
@@ -19650,13 +19238,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "30bd11a151": {
-  "url": "https://www.lasprovincias.es/culturas/tv/hormiguero-cancela-entrevista-jordi-wild-motivo-detras-20261116135141-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-16",
-  "es_plan": false
  },
  "257f27f8fe": {
   "url": "https://www.lasprovincias.es/culturas/tv/movistar-plus-confirma-regreso-exitosa-franquicia-thriller-20261103005538-nt.html",
@@ -19715,13 +19296,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "f5281fae34": {
-  "url": "https://www.laverdad.es/culturas/muere-anos-escritor-murciano-pablo-olivares-apasionado-20261116134345-nt.html",
-  "fuente": "La Verdad (Culturas)",
-  "src": "prensa-laverdad-culturas",
-  "publicado": "2026-11-16",
-  "es_plan": false
- },
  "c1c310da78": {
   "url": "https://www.laverdad.es/culturas/ficc55-homenajea-semana-rafael-azcona-20261116130720-nt.html",
   "fuente": "La Verdad (Culturas)",
@@ -19777,20 +19351,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.5
- },
- "4f7f241654": {
-  "url": "https://www.eldiariomontanes.es/culturas/ministerio-premia-juan-vicky-usle-lucia-simon-20261116072304-nt.html",
-  "fuente": "El Diario Montañés (Culturas)",
-  "src": "prensa-diariomontanes-culturas",
-  "publicado": "2026-11-16",
-  "es_plan": false
- },
- "dfa6796816": {
-  "url": "https://www.larioja.com/culturas/riojana-marina-olivan-gana-festival-cancion-extremadura-20261116100000-nt.html",
-  "fuente": "La Rioja (Culturas)",
-  "src": "prensa-larioja-culturas",
-  "publicado": "2026-11-16",
-  "es_plan": false
  },
  "a88a16c3c7": {
   "url": "https://www.larioja.com/culturas/seduce-trabajo-uriarte-propuse-dialogo-obras-20261116075426-nt.html",
