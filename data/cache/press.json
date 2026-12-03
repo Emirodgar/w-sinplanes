@@ -205,60 +205,6 @@
   "a_cubierto": null,
   "confianza": 0.92
  },
- "02a50a1bba": {
-  "url": "https://www.ara.cat/estils/desfilades-080-podran-seguir-des-carrer_1_5883841.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-10-20",
-  "es_plan": true,
-  "titulo": "Desfiles del 080 Barcelona Fashion en la calle",
-  "resumen": "Del 20 al 23 de octubre, pantallas gigantes retransmiten desfiles en plazas de la ciudad, sin invitación ni colas: Can Fabra, Glòries, la Barceloneta y el Born.",
-  "en": {
-   "titulo": "080 Barcelona Fashion shows on the street",
-   "resumen": "From 20 to 23 October, giant screens broadcast catwalk shows in city squares with no invitation or queues: Can Fabra, Glòries, Barceloneta and El Born."
-  },
-  "inicio": "2026-10-20",
-  "fin": "2026-10-23",
-  "hora": null,
-  "lugar": "Plaza de Can Fabra, Glòries, Barceloneta y Born",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": true,
-  "precio": "Gratis",
-  "temas": [
-   "cultura"
-  ],
-  "a_cubierto": false,
-  "confianza": 0.86
- },
- "00df8aa5fe": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/20/teatro-olimpia-huesca-agota-las-entradas-para-las-sesiones-bola-negra-2061073.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-10-20",
-  "es_plan": true,
-  "titulo": "'André & Dorine' de Kulunka Teatro en Huesca",
-  "resumen": "El viernes 23 de octubre, la compañía Kulunka Teatro presenta en el Teatro Olimpia su espectáculo multipremiado, una obra solidaria que combina emoción y humor.",
-  "en": {
-   "titulo": "Kulunka Teatro's 'André & Dorine' in Huesca",
-   "resumen": "On Friday 23 October Kulunka Teatro brings its award-winning show to the Teatro Olimpia, a charity performance mixing emotion and humour."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": null,
-  "lugar": "Teatro Olimpia",
-  "municipio": "Huesca",
-  "provincia": "Huesca",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
  "9ab326b640": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/20/rocio-guerrero-toda-feria-es-barroca-esta-llena-estimulos-2060721.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -285,33 +231,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.66
- },
- "08259e3a14": {
-  "url": "https://www.ideal.es/culturas/almeria/ana-mar-garcia-quero-marta-bonilla-miriam-20261019180909-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-10-19",
-  "es_plan": true,
-  "titulo": "Improvisación de flamenco, danza y sonido en Almería",
-  "resumen": "El viernes 23 de octubre, a las 19:30, tres artistas improvisan entre el cante flamenco, la danza española y el espacio sonoro. Entrada libre hasta completar aforo.",
-  "en": {
-   "titulo": "Flamenco, dance and sound improvisation in Almería",
-   "resumen": "On Friday 23 October at 19:30, three artists improvise between flamenco singing, Spanish dance and soundscape. Free entry until the venue is full."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": "19:30",
-  "lugar": "Centro Fundación Unicaja Almería",
-  "municipio": "Almería",
-  "provincia": "Almería",
-  "ambito": "local",
-  "gratis": true,
-  "precio": "Entrada libre hasta completar aforo",
-  "temas": [
-   "musica"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.94
  },
  "15c61cc0e2": {
   "url": "https://www.ideal.es/culturas/hocus-pocus-celebra-bodas-plata-increible-20261019142838-nt.html",
@@ -450,33 +369,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "ccc30c762d": {
-  "url": "https://www.eldiariomontanes.es/culturas/procesos-trabajo-chelo-matesanz-asoman-palacete-20261018104956-nt.html",
-  "fuente": "El Diario Montañés (Culturas)",
-  "src": "prensa-diariomontanes-culturas",
-  "publicado": "2026-10-18",
-  "es_plan": true,
-  "titulo": "Chelo Matesanz en el Palacete del Embarcadero",
-  "resumen": "El viernes 23 de octubre se inaugura la exposición de otoño sobre el imaginario y los procesos de trabajo de la artista cántabra.",
-  "en": {
-   "titulo": "Chelo Matesanz at the Palacete del Embarcadero",
-   "resumen": "The autumn exhibition on the imagery and working methods of the Cantabrian artist opens on Friday 23 October."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": null,
-  "lugar": "Palacete del Embarcadero",
-  "municipio": "Santander",
-  "provincia": "Cantabria",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.78
- },
  "50d6a26fa5": {
   "url": "https://www.eldiariomontanes.es/culturas/encuentro-torre-don-borja-nuria-mora-marco-20261018080525-nt.html",
   "fuente": "El Diario Montañés (Culturas)",
@@ -504,33 +396,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "2e595f721b": {
-  "url": "https://www.eldiariomontanes.es/culturas/pandemia-filosofica-potencia-reflexion-traves-nuevos-formatos-20261017074536-nt.html",
-  "fuente": "El Diario Montañés (Culturas)",
-  "src": "prensa-diariomontanes-culturas",
-  "publicado": "2026-10-17",
-  "es_plan": true,
-  "titulo": "VII edición de Pandemia Filosófica",
-  "resumen": "Desde el día 23 de octubre, el proyecto aborda temas como la virtud de discrepar o la compasión en la sociedad de la información, con nuevos formatos y más espacios.",
-  "en": {
-   "titulo": "Pandemia Filosófica, 7th edition",
-   "resumen": "From 23 October the project explores topics such as the virtue of disagreeing or compassion in the information society, with new formats and more venues."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": "Cantabria",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.6
- },
  "a3a8cff4d8": {
   "url": "https://www.elcomercio.es/culturas/arte/tempestad-avelino-sala-instala-laboral-centro-arte-20261017215302-nt.html",
   "fuente": "El Comercio (Culturas)",
@@ -557,33 +422,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.87
- },
- "ae8a26c7ee": {
-  "url": "https://www.larioja.com/culturas/cine/octubre-corto-arnedo-inicia-martes-proyeccion-cintas-20261019095050-nt.html",
-  "fuente": "La Rioja (Culturas)",
-  "src": "prensa-larioja-culturas",
-  "publicado": "2026-10-20",
-  "es_plan": true,
-  "titulo": "28 Octubre Corto de Arnedo",
-  "resumen": "Del martes 20 al viernes 23 de octubre se proyectan a las 20:30 los 27 cortos a concurso en el Teatro Cervantes de Arnedo y en los Cines 7 Infantes de Logroño.",
-  "en": {
-   "titulo": "28 Octubre Corto de Arnedo",
-   "resumen": "From Tuesday 20 to Friday 23 October the 27 competing short films are screened at 20:30 at the Teatro Cervantes in Arnedo and the Cines 7 Infantes in Logroño."
-  },
-  "inicio": "2026-10-20",
-  "fin": "2026-10-23",
-  "hora": "20:30",
-  "lugar": "Teatro Cervantes y Cines 7 Infantes",
-  "municipio": "Arnedo",
-  "provincia": "La Rioja",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
  },
  "16ed03c155": {
   "url": "https://www.elprogreso.es/articulo/deporte-local-lugo/lugo-acogera-miercoles-dia-29-entrega-premios-deporte-galego-2025/202610191847132007420.html",
@@ -976,34 +814,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "124e23d191": {
-  "url": "https://www.larioja.com/culturas/presentacion-retratos-literarios-libreria-cerezo-logrono-20261021112726-nt.html",
-  "fuente": "La Rioja (Culturas)",
-  "src": "prensa-larioja-culturas",
-  "publicado": "2026-10-21",
-  "es_plan": true,
-  "titulo": "Encuentro literario en Logroño: 'Retratos literarios'",
-  "resumen": "Este viernes se celebra en la Librería Cerezo de Logroño un encuentro literario con Jesús Marchamalo e Ignacio Martínez de Pisón para presentar 'Retratos literarios'.",
-  "en": {
-   "titulo": "Literary meeting in Logroño: 'Retratos literarios'",
-   "resumen": "This Friday, a literary meeting with Jesús Marchamalo and Ignacio Martínez de Pisón will take place at Librería Cerezo in Logroño to present 'Retratos literarios'."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": null,
-  "lugar": "Librería Cerezo",
-  "municipio": "Logroño",
-  "provincia": "La Rioja",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "libros",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
  },
  "a8011fcac2": {
   "url": "https://www.larioja.com/culturas/obras-teatro-breton-festival-teatro-octubre-logrono-20261021103833-nt.html",
@@ -1398,34 +1208,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "dc6fce1020": {
-  "url": "https://elpais.com/cultura/2026-10-22/paco-rabal-la-memoria-de-una-leyenda-a-traves-de-su-propia-voz.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-10-22",
-  "es_plan": true,
-  "titulo": "Estreno del documental '200 vidas. Paco Rabal' en cines",
-  "resumen": "Llega a los cines el documental '200 vidas. Paco Rabal', dirigido por Vanesa Benítez. La película reconstruye la vida del icónico actor español a través de grabaciones y testimonios.",
-  "en": {
-   "titulo": "Premiere of the documentary '200 vidas. Paco Rabal' in cinemas",
-   "resumen": "The documentary '200 vidas. Paco Rabal', directed by Vanesa Benítez, is released in cinemas. The film reconstructs the life of the iconic Spanish actor through recordings and testimonies."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
  "491b4112f6": {
   "url": "https://elpais.com/cultura/2026-10-22/la-generacion-del-27-en-el-centro-de-la-18-edicion-del-festival-ene.html",
   "fuente": "El País (Cultura)",
@@ -1679,34 +1461,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "aa46d24656": {
-  "url": "https://www.diariovasco.com/culturas/cine/pelicula-vasca-salitre-inaugurara-semana-terror-20261022122652-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-10-22",
-  "es_plan": true,
-  "titulo": "La película vasca 'Salitre' inaugura la Semana del Terror",
-  "resumen": "La película vasca 'Salitre' será la encargada de inaugurar la Semana del Terror. Los abonos salen a la venta este viernes y las entradas sueltas el lunes.",
-  "en": {
-   "titulo": "Basque film 'Salitre' to open the Terror Week",
-   "resumen": "The Basque film 'Salitre' will open the Terror Week festival. Passes go on sale this Friday, and individual tickets from next Monday."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": "Gipuzkoa",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
  "1b0116a499": {
   "url": "https://www.lasprovincias.es/culturas/tv/punt-retransmitira-directo-encierros-taurinos-fira-donda-20261019005229-nt.html",
   "fuente": "Las Provincias (Culturas)",
@@ -1761,34 +1515,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.7
- },
- "6b4435779c": {
-  "url": "https://www.eldiariomontanes.es/culturas/lucia-mir-invita-galeria-mecha-detenerse-paisajes-20261022073359-nt.html",
-  "fuente": "El Diario Montañés (Culturas)",
-  "src": "prensa-diariomontanes-culturas",
-  "publicado": "2026-10-22",
-  "es_plan": true,
-  "titulo": "Exposición 'Paisajes Soñados' de Lucía Mir",
-  "resumen": "La Galería Mecha acoge la exposición 'Paisajes Soñados' de la artista ilicitana Lucía Mir, explorando vínculos entre memoria e imaginación.",
-  "en": {
-   "titulo": "'Dream Landscapes' Exhibition by Lucía Mir",
-   "resumen": "The Mecha Gallery hosts the exhibition 'Dream Landscapes' by artist Lucía Mir, exploring links between memory and imagination."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": null,
-  "lugar": "Galería Mecha",
-  "municipio": null,
-  "provincia": "Cantabria",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "museos"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
  },
  "c871087bdf": {
   "url": "https://www.eldiariomontanes.es/culturas/artistas-cantabros-dia-muertos-estrenan-especiales-faro-20261022072429-nt.html",
@@ -2014,34 +1740,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "1aa51d8e23": {
-  "url": "https://elpais.com/cultura/2026-10-21/llega-a-espana-querido-evan-hansen-el-musical-improbable-convertido-en-fenomeno-social-que-engancha-a-jovenes-y-profanos-del-genero.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-10-21",
-  "es_plan": true,
-  "titulo": "El musical 'Querido Evan Hansen' llega a Madrid",
-  "resumen": "El musical 'Querido Evan Hansen', un fenómeno social sobre el suicidio adolescente y la ansiedad, se estrena en el Teatro Rialto de Madrid.",
-  "en": {
-   "titulo": "The musical 'Dear Evan Hansen' arrives in Madrid",
-   "resumen": "The musical 'Dear Evan Hansen', a social phenomenon about teenage suicide and anxiety, premieres at the Rialto Theatre in Madrid."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": null,
-  "lugar": "Teatro Rialto",
-  "municipio": "Madrid",
-  "provincia": "Madrid",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "musica"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
  "32346ea704": {
   "url": "https://www.lavanguardia.com/cultura/20261021/11664805/exposicion-reivindica-compromiso-social-legado-antibelicista-pau-casals.html",
   "fuente": "La Vanguardia (Cultura)",
@@ -2184,405 +1882,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "65d241719a": {
-  "url": "https://www.20minutos.es/musica/lisa-blackpink-lanza-su-primer-ep-solitario-press-play-junto-videoclip-sencillo-tarantino_7052529_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "Lisa de BLACKPINK lanza su EP 'Press Play' con videoclip de 'Tarantino'",
-  "resumen": "La estrella del K-pop Lisa, integrante de BLACKPINK, estrena su primer EP en solitario, 'Press Play', que incluye el videoclip de su nuevo sencillo 'Tarantino', con referencias a películas de Quentin Tarantino. El lanzamiento también presenta otros temas y sigue a su reconocimiento en los MTV Video ",
-  "en": {
-   "titulo": "BLACKPINK's Lisa releases 'Press Play' EP with 'Tarantino' music video",
-   "resumen": "K-pop star Lisa, a member of BLACKPINK, has released her first solo EP, 'Press Play', featuring the music video for her new single 'Tarantino', which includes references to Quentin Tarantino's films. The release also includes other tracks and follows her MTV Video Music Awards recognition."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
- "c80d70743a": {
-  "url": "https://elpais.com/cultura/2026-10-23/premios-princesa-de-asturias-2026-galardonados-muy-queridos-y-nuevos-retos-para-la-princesa-leonor.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "Premios Princesa de Asturias 2026: entrega de galardones en Oviedo",
-  "resumen": "Este viernes se celebra en el Teatro Campoamor de Oviedo la solemne gala de entrega de los Premios Princesa de Asturias 2026, reconociendo a figuras como Patti Smith, Leo Messi y Studio Ghibli, con la princesa Leonor presidiendo por primera vez en solitario.",
-  "en": {
-   "titulo": "Princess of Asturias Awards 2026: award ceremony in Oviedo",
-   "resumen": "The solemn award ceremony for the Princess of Asturias Awards 2026 will take place this Friday at the Campoamor Theatre in Oviedo, honoring figures like Patti Smith, Leo Messi, and Studio Ghibli, with Princess Leonor presiding solo for the first time."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": null,
-  "lugar": "Teatro Campoamor",
-  "municipio": "Oviedo",
-  "provincia": "Asturias",
-  "ambito": "nacional",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "libros",
-   "deporte"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
- "91cbb43fa8": {
-  "url": "https://elpais.com/cultura/cine/2026-10-23/sentido-y-sensibilidad-vean-sentido-y-sensibilidad-la-antigua-por-supuesto.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "Estreno de 'Sentido y sensibilidad' de Georgia Oakley",
-  "resumen": "La película 'Sentido y sensibilidad', dirigida por Georgia Oakley, se estrena este 23 de octubre. El drama británico de 132 minutos explora historias con encanto y emoción, protagonizado por Daisy Edgar-Jones y Esmé Creed-Miles.",
-  "en": {
-   "titulo": "Release of 'Sense and Sensibility' by Georgia Oakley",
-   "resumen": "The film 'Sense and Sensibility', directed by Georgia Oakley, premieres this October 23rd. The 132-minute British drama explores stories with charm and emotion, starring Daisy Edgar-Jones and Esmé Creed-Miles."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
- "7677715d19": {
-  "url": "https://elpais.com/cultura/cine/2026-10-23/wildwood-espectacular-animacion-en-stop-motion-con-aventura-guerra-y-traumas.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "Estreno de 'Wildwood', animación stop motion de Laika",
-  "resumen": "El estudio Laika estrena 'Wildwood', una película de animación stop motion que destaca por su espectacularidad visual y narrativa. La cinta de aventuras, dirigida por Travis Knight, se estrena el 23 de octubre.",
-  "en": {
-   "titulo": "Premiere of 'Wildwood', Laika's stop-motion animation",
-   "resumen": "The studio Laika premieres 'Wildwood', a stop-motion animation film noted for its spectacular visuals and narrative. The adventure film, directed by Travis Knight, is released on October 23rd."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "ninos",
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
- "a56db415c0": {
-  "url": "https://elpais.com/cultura/cine/2026-10-23/un-amor-posible-el-discreto-encanto-de-la-clase-trabajadora-segun-lee-chang-dong.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "Estreno de 'Un amor posible' de Lee Chang-dong",
-  "resumen": "El director surcoreano Lee Chang-dong estrena 'Un amor posible', un drama sobre dos matrimonios de distintas clases sociales. La película, de 164 minutos, se estrena el 23 de octubre y explora anhelos y contradicciones de clase.",
-  "en": {
-   "titulo": "Premiere of 'A Possible Love' by Lee Chang-dong",
-   "resumen": "South Korean director Lee Chang-dong premieres 'A Possible Love', a drama about two marriages from different social classes. The 164-minute film, released on October 23rd, explores class aspirations and contradictions."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
- "87c48a471d": {
-  "url": "https://elpais.com/cultura/cine/2026-10-23/moscas-un-pequeno-cuento-de-calamidades-y-sonrisas.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "Estreno de 'Moscas' de Fernando Eimbcke",
-  "resumen": "La película 'Moscas', del director mexicano Fernando Eimbcke, se estrena el 23 de octubre. Este drama con toques de comedia absurda, de 102 minutos, narra una historia mínima con sencillez.",
-  "en": {
-   "titulo": "Premiere of 'Flies' by Fernando Eimbcke",
-   "resumen": "The film 'Flies', by Mexican director Fernando Eimbcke, premieres on October 23rd. This drama with touches of absurd comedy, running 102 minutes, tells a minimal story with simplicity."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
- "1fa1591c3f": {
-  "url": "https://elpais.com/cultura/cine/2026-10-23/arriba-tutto-fascistas-contra-comicos-para-el-afable-debut-de-jose-mota.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "Estreno de 'Arriba Tutto' de José Mota",
-  "resumen": "El humorista José Mota debuta como director y protagonista con 'Arriba Tutto', una tragicomedia familiar para niños. La película, de 98 minutos, se estrena el 23 de octubre y cuenta con Karra Elejalde y Pablo Cabello.",
-  "en": {
-   "titulo": "Premiere of 'Arriba Tutto' by José Mota",
-   "resumen": "Comedian José Mota debuts as director and star in 'Arriba Tutto', a family tragicomedy for children. The 98-minute film, released on October 23rd, also features Karra Elejalde and Pablo Cabello."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "ninos",
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
- "2aec72e9ad": {
-  "url": "https://elpais.com/cultura/2026-10-23/fontaines-dc-la-grandeza-de-una-banda-capaz-de-ofrecer-una-epifania-en-un-mundo-colapsado.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "Concierto de Fontaines D.C. en Madrid",
-  "resumen": "La banda irlandesa Fontaines D.C. ofreció un concierto en el Movistar Arena de Madrid, desplegando su sonido postpunk y abordando temas sombríos de la sociedad occidental. El evento contó con la asistencia de Pedro Sánchez.",
-  "en": {
-   "titulo": "Fontaines D.C. concert in Madrid",
-   "resumen": "Irish band Fontaines D.C. performed a concert at Madrid's Movistar Arena, showcasing their post-punk sound and addressing dark themes of Western society. The event was attended by Pedro Sánchez."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": null,
-  "lugar": "Movistar Arena",
-  "municipio": "Madrid",
-  "provincia": "Madrid",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
- "4da6be906c": {
-  "url": "https://elpais.com/cultura/cine/2026-10-23/ester-exposito-y-oriol-pla-protagonizaran-la-regenta-en-una-nueva-version-filmica-de-netflix.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "Netflix rueda nueva versión de 'La Regenta' con Ester Expósito",
-  "resumen": "Netflix ha iniciado el rodaje de una nueva adaptación cinematográfica de 'La Regenta', la icónica novela de Leopoldo Alas \"Clarín\". La producción, dirigida por Mar Coll, cuenta con Ester Expósito y Oriol Pla como protagonistas.",
-  "en": {
-   "titulo": "Netflix films new version of 'La Regenta' with Ester Expósito",
-   "resumen": "Netflix has begun filming a new cinematic adaptation of 'La Regenta', the iconic novel by Leopoldo Alas \"Clarín\". The production, directed by Mar Coll, stars Ester Expósito and Oriol Pla."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "libros",
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "8d9b66ffbc": {
-  "url": "https://www.lavanguardia.com/cultura/20261023/11665850/modernisme-alemania-barcelona-gaudi-picasso-exposicion-primera-vez-catalan-arte.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "Exposición 'Barcelona moderna. De Gaudí a Picasso' en Múnich",
-  "resumen": "El Kunsthalle de Múnich acoge la exposición 'Barcelona moderna. De Gaudí a Picasso', la primera muestra exhaustiva en Alemania sobre el modernismo catalán. La exposición presenta 160 obras y abre sus puertas este viernes.",
-  "en": {
-   "titulo": "Exhibition 'Modern Barcelona. From Gaudí to Picasso' in Munich",
-   "resumen": "The Kunsthalle in Munich hosts the exhibition 'Modern Barcelona. From Gaudí to Picasso', the first comprehensive display in Germany of Catalan modernism. The exhibition features 160 works and opens this Friday."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": null,
-  "lugar": "Kunsthalle",
-  "municipio": "Múnich",
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "museos"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
- "00e5fc6569": {
-  "url": "https://www.lavanguardia.com/cultura/musica/20261023/11665832/corona-capa-freddie-mercury-vuelven-brillar-londres.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "Exposición de Freddie Mercury en Londres",
-  "resumen": "El museo Victoria and Albert de Londres acoge una exposición dedicada a Freddie Mercury, coincidiendo con el 80 aniversario de su nacimiento. Se exhibirán objetos emblemáticos del cantante.",
-  "en": {
-   "titulo": "Freddie Mercury Exhibition in London",
-   "resumen": "The Victoria and Albert Museum in London is hosting an exhibition dedicated to Freddie Mercury, coinciding with the 80th anniversary of his birth. Iconic items from the singer will be on display."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": null,
-  "lugar": "Victoria and Albert Museum",
-  "municipio": "Londres",
-  "provincia": null,
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "musica",
-   "museos"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.5
- },
- "7544690791": {
-  "url": "https://www.lavanguardia.com/qf/20261023/11665682/dani-martin-natural-palau-sant-jordi.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "Dani Martín en concierto en el Palau Sant Jordi",
-  "resumen": "Dani Martín despedirá su gira ‘25 putos años’ con dos conciertos en Barcelona, repasando clásicos de El Canto del Loco y temas de su último disco.",
-  "en": {
-   "titulo": "Dani Martín in concert at Palau Sant Jordi",
-   "resumen": "Dani Martín will conclude his '25 putos años' tour with two concerts in Barcelona, revisiting El Canto del Loco classics and songs from his latest album."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": null,
-  "lugar": "Palau Sant Jordi",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
- "e520db8d53": {
-  "url": "https://www.lavanguardia.com/qf/artes/20261023/11665601/cosmocaixa-invita-perder-miedo-tiburones-diez-replicas-tamano-real.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "Exposición 'Tiburones. Los guardianes del océano' en CosmoCaixa",
-  "resumen": "El CosmoCaixa de Barcelona presenta la exposición 'Tiburones. Los guardianes del océano' con diez réplicas a tamaño real para desmitificar a estos animales y conocer su importancia.",
-  "en": {
-   "titulo": "'Sharks. Guardians of the Ocean' exhibition at CosmoCaixa",
-   "resumen": "CosmoCaixa in Barcelona presents the exhibition 'Sharks. Guardians of the Ocean' with ten life-size replicas to demystify these animals and understand their importance."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": null,
-  "lugar": "CosmoCaixa",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "museos",
-   "naturaleza",
-   "agua",
-   "actividades"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
- "35ade6584d": {
-  "url": "https://www.lavanguardia.com/cultura/20261023/11665352/wildwood-bosque-salvaje-mas-cultura-esfuerzo-otros-estrenos-semana.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "Estrenos de cine: 'Wildwood: El bosque salvaje' y otros",
-  "resumen": "Se estrenan en cines varias películas este 23 de octubre, incluyendo 'Wildwood: El bosque salvaje', 'Sentido y sensibilidad' y 'Arriba Tutto'.",
-  "en": {
-   "titulo": "Cinema premieres: 'Wildwood: The Wild Forest' and others",
-   "resumen": "Several films premiere in cinemas this October 23rd, including 'Wildwood: The Wild Forest', 'Sense and Sensibility', and 'Arriba Tutto'."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": null,
-  "lugar": "Cines",
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "pantalla",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
  "a054f21878": {
   "url": "https://www.lavanguardia.com/qf/planes/20261023/11665131/marianne-faithfull-david-bowie-fermin-muguruza-jordi-savall-protagonistas-festival-in-edit.html",
   "fuente": "La Vanguardia (Cultura)",
@@ -2608,148 +1907,6 @@
    "musica",
    "cultura",
    "pantalla"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
- "7d44884657": {
-  "url": "https://www.lavanguardia.com/cultura/teatro/20261023/11664865/pecado-gola-beckett.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "Obra de teatro 'La Gola' en la Beckett",
-  "resumen": "Pau Matas y Oriol Pla presentan de nuevo la obra 'La Gola' en el teatro Beckett, un montaje que parte del pecado de gula y explora la insatisfacción.",
-  "en": {
-   "titulo": "'La Gola' play at Beckett",
-   "resumen": "Pau Matas and Oriol Pla are re-staging the play 'La Gola' at the Beckett theatre, a production that explores gluttony and dissatisfaction."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": null,
-  "lugar": "Teatro Beckett",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "actividades"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
- "9786c5a9cc": {
-  "url": "https://www.lavanguardia.com/cultura/teatro/20261023/11664850/tenoriu-vuelve-coliseum-todos-santos-silvia-abril-david-olivares.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "'El Tenoriu' en el teatro Coliseum",
-  "resumen": "La nueva versión del clásico de Zorrilla, 'El Tenoriu', vuelve al teatro Coliseum de Barcelona por Todos los Santos con Sílvia Abril y David Olivares.",
-  "en": {
-   "titulo": "'El Tenoriu' at the Coliseum theatre",
-   "resumen": "The new version of the Zorrilla classic, 'El Tenoriu', returns to the Coliseum theatre in Barcelona for All Saints' Day, starring Sílvia Abril and David Olivares."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": null,
-  "lugar": "Teatro Coliseum",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "actividades"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
- "e5540b3f89": {
-  "url": "https://www.lavanguardia.com/qf/20261023/11664800/libros-todos-festival-canalla-vic.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "Festival de literatura infantil y juvenil Canalla! en Vic",
-  "resumen": "Vic acoge este fin de semana el festival Canalla!, una nueva iniciativa para convertirse en referente de la literatura infantil y juvenil.",
-  "en": {
-   "titulo": "Canalla! Children's and Young Adult Literature Festival in Vic",
-   "resumen": "Vic hosts the Canalla! festival this weekend, a new initiative aiming to become a benchmark for children's and young adult literature."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Vic",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "libros",
-   "ninos",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "9e1248cd63": {
-  "url": "https://www.lavanguardia.com/qf/20261023/11663794/mazoni-amigos-celebrar-veinte.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "Concierto de Mazoni en Barcelona",
-  "resumen": "Jaume Pla (Mazoni) celebra las dos décadas de su disco 'Esgarrapada' con un concierto en el Paral·lel de Barcelona, repasando su trayectoria.",
-  "en": {
-   "titulo": "Mazoni concert in Barcelona",
-   "resumen": "Jaume Pla (Mazoni) celebrates the two-decade anniversary of his album 'Esgarrapada' with a concert at Barcelona's Paral·lel, reviewing his career."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": null,
-  "lugar": "Paral·lel",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
- "b52f124405": {
-  "url": "https://www.lavanguardia.com/cultura/20261023/11662867/talento-mallorquin-universo-magico-wildwood-bosque-salvaje.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "Estreno de 'Wildwood: El bosque salvaje' en cines",
-  "resumen": "La película de animación 'Wildwood: El bosque salvaje', aclamada por la crítica y con talento mallorquín en su equipo, se estrena este fin de semana.",
-  "en": {
-   "titulo": "Premiere of 'Wildwood: The Wild Forest' in cinemas",
-   "resumen": "The animated film 'Wildwood: The Wild Forest', critically acclaimed and featuring Mallorcan talent in its team, premieres this weekend."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": null,
-  "lugar": "Cines",
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "pantalla",
-   "cultura",
-   "ninos"
   ],
   "a_cubierto": true,
   "confianza": 0.9
@@ -2836,34 +1993,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "a06bc02329": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/23/marta-borraz-pesar-premio-tusquets-todavia-me-siento-mas-lectora-que-escritora-2061928.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "Presentación de \"Las leopardas\" de Marta Borraz en el IAACC Pablo Serrano",
-  "resumen": "La autora oscense Marta Borraz presentará su novela \"Las leopardas\", ganadora del XXII Premio Tusquets, este viernes en el IAACC Pablo Serrano de Zaragoza. El evento comenzará a las 19:00 horas.",
-  "en": {
-   "titulo": "Presentation of Marta Borraz's \"Las leopardas\" at IAACC Pablo Serrano",
-   "resumen": "The author from Huesca, Marta Borraz, will present her novel \"Las leopardas\", winner of the XXII Tusquets Prize, this Friday at the IAACC Pablo Serrano in Zaragoza. The event will start at 7:00 PM."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": "19:00",
-  "lugar": "IAACC Pablo Serrano",
-  "municipio": "Zaragoza",
-  "provincia": "Zaragoza",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "libros",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
  "3187fa5d43": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/23/pueblo-zaragoza-transformara-plato-cine-animacion-2061898.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -2889,60 +2018,6 @@
    "cultura"
   ],
   "a_cubierto": null,
-  "confianza": 0.9
- },
- "0a4ec9743f": {
-  "url": "https://www.elnortedecastilla.es/culturas/seminci/programa/programa-completo-seminci-2025-viernes-octubre-20261023064849-nt.html",
-  "fuente": "El Norte de Castilla (Culturas)",
-  "src": "prensa-nortecastilla-culturas",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "Programa de la Seminci 2026: Viernes 23 de octubre",
-  "resumen": "Consulta el programa completo de la primera jornada de la Semana Internacional de Cine de Valladolid (Seminci) para este viernes 23 de octubre.",
-  "en": {
-   "titulo": "Seminci 2026 Program: Friday, October 23rd",
-   "resumen": "Consult the full program for the first day of the Valladolid International Film Week (Seminci) for this Friday, October 23rd."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Valladolid",
-  "provincia": "Valladolid",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "f55818ce0e": {
-  "url": "https://www.elnortedecastilla.es/valladolid/trafico/calles-cortadas-viernes-gala-inauguracion-seminci-20261023064812-nt.html",
-  "fuente": "El Norte de Castilla (Culturas)",
-  "src": "prensa-nortecastilla-culturas",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "Calles cortadas por la gala de inauguración de la Seminci 2026",
-  "resumen": "Varias calles de Valladolid, incluyendo Angustias, Bajada de la Libertad y San Blas, estarán cortadas al tráfico este viernes a partir de las 15:00 horas debido a la ceremonia de inauguración de la Seminci en el Teatro Calderón.",
-  "en": {
-   "titulo": "Streets closed for the Seminci 2026 opening gala",
-   "resumen": "Several streets in Valladolid, including Angustias, Bajada de la Libertad, and San Blas, will be closed to traffic this Friday from 3:00 PM due to the Seminci opening ceremony at the Teatro Calderón."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": "15:00",
-  "lugar": "Teatro Calderón",
-  "municipio": "Valladolid",
-  "provincia": "Valladolid",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura"
-  ],
-  "a_cubierto": true,
   "confianza": 0.9
  },
  "0294e69094": {
@@ -2971,34 +2046,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.85
- },
- "16b969fea8": {
-  "url": "https://www.elcorreo.com/culturas/musica/macanita-morente-decia-nina-anos-vas-cantar-20261022002735-nt.html",
-  "fuente": "El Correo (Culturas)",
-  "src": "prensa-elcorreo-culturas",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "La Macanita actúa en el Teatro Barakaldo con \"Oro Molío\"",
-  "resumen": "La cantaora La Macanita actuará este viernes en el Teatro Barakaldo con su espectáculo \"Oro Molío\", acompañada a la guitarra por Manuel Valencia. El concierto comienza a las 21:00.",
-  "en": {
-   "titulo": "La Macanita performs at Teatro Barakaldo with \"Oro Molío\"",
-   "resumen": "The flamenco singer La Macanita will perform this Friday at the Teatro Barakaldo with her show \"Oro Molío\", accompanied on guitar by Manuel Valencia. The concert starts at 9:00 PM."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": "21:00",
-  "lugar": "Teatro Barakaldo",
-  "municipio": "Barakaldo",
-  "provincia": "Bizkaia",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
  },
  "9805b85f2b": {
   "url": "https://www.diariovasco.com/bidasoa/irun/habitacion-roja-paloma-pondran-bailar-sabado-sala-20261022202158-nt.html",
@@ -3084,62 +2131,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "09714f7f6b": {
-  "url": "https://www.lasprovincias.es/culturas/tv/cadena-tdt-bemad-emite-abierto-viernes-pulp-20261022005630-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "Estreno de 'Pulp Fiction' en TDT",
-  "resumen": "La cadena BeMad emite en abierto la icónica película de Quentin Tarantino 'Pulp Fiction' este viernes. Disfruta de esta obra maestra protagonizada por John Travolta y Samuel L. Jackson.",
-  "en": {
-   "titulo": "'Pulp Fiction' Premieres on TDT",
-   "resumen": "The BeMad channel is broadcasting Quentin Tarantino's iconic film 'Pulp Fiction' for free this Friday. Enjoy this masterpiece starring John Travolta and Samuel L. Jackson."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": true,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
- "64673bea8a": {
-  "url": "https://www.laverdad.es/culturas/musica/poster-boy-intentamos-poner-palabras-sencillas-posibles-20261022000215-nt.html",
-  "fuente": "La Verdad (Culturas)",
-  "src": "prensa-laverdad-culturas",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "Poster Boy lanza su primer trabajo discográfico",
-  "resumen": "El dúo murciano Poster Boy, formado por María Lázaro y Luz Abril, presenta este viernes su primer álbum. El proyecto busca expresar sentimientos generacionales.",
-  "en": {
-   "titulo": "Poster Boy Releases Their Debut Album",
-   "resumen": "The duo from Murcia, Poster Boy, formed by María Lázaro and Luz Abril, presents their first album this Friday. The project aims to express generational feelings."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.5
- },
  "f30c0ff392": {
   "url": "https://www.laverdad.es/culturas/caminos-risa-region-murcia-20261022210627-nt.html",
   "fuente": "La Verdad (Culturas)",
@@ -3167,64 +2158,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "9d98751a5a": {
-  "url": "https://www.laverdad.es/culturas/musica/aluvion-guitarras-radiantes-caravaca-20261022223912-nt.html",
-  "fuente": "La Verdad (Culturas)",
-  "src": "prensa-laverdad-culturas",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "Caravaca Power Pop celebra su octava edición",
-  "resumen": "La octava edición del festival Caravaca Power Pop arranca este viernes con un cartel encabezado por The Lemon Twigs. El evento promete guitarras vibrantes.",
-  "en": {
-   "titulo": "Caravaca Power Pop Celebrates Its Eighth Edition",
-   "resumen": "The eighth edition of the Caravaca Power Pop festival kicks off this Friday with a lineup headlined by The Lemon Twigs. The event promises vibrant guitars."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Caravaca",
-  "provincia": "Murcia",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura",
-   "fiestas"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
- "747f3c2527": {
-  "url": "https://www.eldiariomontanes.es/culturas/pablo-alana-frontera-verdad-justicia-linea-fina-20261023072622-nt.html",
-  "fuente": "El Diario Montañés (Culturas)",
-  "src": "prensa-diariomontanes-culturas",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "Presentación de 'La doble víctima' en Cantabria",
-  "resumen": "El abogado y novelista Pablo Alaña presenta su thriller judicial 'La doble víctima' este viernes en Taiga (Torrelavega). La presentación recorrerá varias localidades cántabras.",
-  "en": {
-   "titulo": "'La doble víctima' Presentation in Cantabria",
-   "resumen": "Lawyer and novelist Pablo Alaña presents his judicial thriller 'La doble víctima' this Friday at Taiga (Torrelavega). The presentation will tour several towns in Cantabria."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": "Cantabria",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "libros",
-   "cultura",
-   "actividades"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
  },
  "3d403669ba": {
   "url": "https://www.larioja.com/culturas/musica/abonos-ciegos-festival-moradillos-prejano-20261022160052-nt.html",
@@ -3618,34 +2551,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "4dc0d82701": {
-  "url": "https://www.europapress.es/cultura/exposiciones-00131/noticia-compania-nacional-danza-desata-ovacion-teatro-zarzuela-estreno-aion-20261023230015.html",
-  "fuente": "Europa Press (Cultura)",
-  "src": "prensa-europapress-cultura",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "Estreno de 'AIÓN' por la Compañía Nacional de Danza en el Teatro de la Zarzuela",
-  "resumen": "La Compañía Nacional de Danza estrena 'AIÓN' en el Teatro de la Zarzuela. La obra fusiona tradición y contemporaneidad en un viaje a través del cuerpo, el tiempo y la memoria.",
-  "en": {
-   "titulo": "'AIÓN' premiere by the National Dance Company at Teatro de la Zarzuela",
-   "resumen": "The National Dance Company premieres 'AIÓN' at the Teatro de la Zarzuela. The work blends tradition and contemporaneity in a journey through the body, time, and memory."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": null,
-  "lugar": "Teatro de la Zarzuela",
-  "municipio": "Madrid",
-  "provincia": "Madrid",
-  "ambito": "nacional",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "musica"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
  "a32d589749": {
   "url": "https://www.europapress.es/cultura/musica-00129/noticia-olivia-bay-lanza-admitelo-nuevo-adelanto-ep-debut-amor-no-moda-20261023190250.html",
   "fuente": "Europa Press (Cultura)",
@@ -3672,34 +2577,6 @@
    "cultura"
   ],
   "a_cubierto": null,
-  "confianza": 0.85
- },
- "fecf583400": {
-  "url": "https://elpais.com/cultura/cine/2026-10-23/la-seminci-se-defiende-en-su-gala-inaugural-como-espacio-de-libertad-creativa-ante-los-ataques-de-vox.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "La Seminci se defiende como 'espacio de libertad creativa'",
-  "resumen": "La 71ª edición del Festival de Cine de Valladolid, Seminci, se inaugura defendiendo su libertad creativa ante críticas sobre neutralidad ideológica.",
-  "en": {
-   "titulo": "Seminci defends itself as a 'space for creative freedom'",
-   "resumen": "The 71st edition of the Valladolid Film Festival, Seminci, opens by defending its creative freedom against criticism regarding ideological neutrality."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": null,
-  "lugar": "Valladolid",
-  "municipio": "Valladolid",
-  "provincia": "Valladolid",
-  "ambito": "nacional",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "libros"
-  ],
-  "a_cubierto": true,
   "confianza": 0.85
  },
  "20bb26c376": {
@@ -3866,33 +2743,6 @@
    "cultura"
   ],
   "a_cubierto": true,
-  "confianza": 0.85
- },
- "1a88634814": {
-  "url": "https://www.ara.cat/cultura/cinema/stephen-frears-monarquic-elisabet-ii-dona-extraordinaria_128_5888511.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "Stephen Frears recibe el Premio de Honor del Clam en Manresa",
-  "resumen": "El director Stephen Frears recibe el Premio de Honor del Clam, Festival Internacional de Cinema Social de Catalunya, en Manresa. También ofrecerá una clase magistral.",
-  "en": {
-   "titulo": "Stephen Frears receives the Clam Honorary Award in Manresa",
-   "resumen": "Director Stephen Frears receives the Honorary Award from Clam, the Social Cinema International Festival of Catalonia, in Manresa. He will also give a masterclass."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Manresa",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura"
-  ],
-  "a_cubierto": null,
   "confianza": 0.85
  },
  "1d8ce94b56": {
@@ -4626,62 +3476,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.9
- },
- "c380089eac": {
-  "url": "https://www.elnortedecastilla.es/culturas/seminci/sigue-llegada-invitados-gala-inauguracion-seminci-20261023175951-di.html",
-  "fuente": "El Norte de Castilla (Culturas)",
-  "src": "prensa-nortecastilla-culturas",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "Inauguración de la 71 Seminci en Valladolid",
-  "resumen": "La 71 Semana Internacional de Cine de Valladolid (Seminci) arranca con la proyección de 'My Notes on Mars', de Lili Horvát.",
-  "en": {
-   "titulo": "Opening of the 71st Seminci in Valladolid",
-   "resumen": "The 71st Valladolid International Film Festival (Seminci) kicks off with the screening of 'My Notes on Mars' by Lili Horvát."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Valladolid",
-  "provincia": "Castilla y León",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.5
- },
- "2232f7da62": {
-  "url": "https://www.elnortedecastilla.es/culturas/seminci/seminci-reivindica-libertad-creativa-ceremonia-rinde-homenaje-20261023224309-nt.html",
-  "fuente": "El Norte de Castilla (Culturas)",
-  "src": "prensa-nortecastilla-culturas",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "Seminci reivindica la libertad creativa en su gala inaugural",
-  "resumen": "La gala de inauguración de la Seminci homenajea a José Luis Cienfuegos y lanza mensajes contra la censura, reivindicando la libertad creativa.",
-  "en": {
-   "titulo": "Seminci champions creative freedom at its opening ceremony",
-   "resumen": "The Seminci opening ceremony pays tribute to José Luis Cienfuegos and sends messages against censorship, championing creative freedom."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-23",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Valladolid",
-  "provincia": "Castilla y León",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.5
  },
  "fd27d88751": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/26/ben-sims-dj-pepo-estella-boersma-halloween-florida-135-2062854.html",
@@ -20445,13 +19239,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "60ac19cc6f": {
-  "url": "https://www.20minutos.es/musica/agorazein-convierte-nostalgia-moda-diez-anos-despues_7062581_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-11-18",
-  "es_plan": false
- },
  "21832f86fc": {
   "url": "https://www.20minutos.es/musica/festival-glastonbury-anuncia-su-cartel-para-2027-con-harry-styles-billie-eilish-sam-fender-cher-cabeza_7062583_0.html",
   "fuente": "20minutos (Cultura)",
@@ -20479,13 +19266,6 @@
   ],
   "a_cubierto": false,
   "confianza": 0.9
- },
- "4a0c556a26": {
-  "url": "https://www.20minutos.es/musica/maluma-celebrara-12-julio-un-concierto-madrid-como-parte-loco-x-volver-tour_7062549_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-11-18",
-  "es_plan": false
  },
  "d0a649c3c4": {
   "url": "https://www.20minutos.es/artes/javier-bardem-se-sube-las-tablas-teatro-ante-cien-afortunados_7062487_0.html",
@@ -20542,48 +19322,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.9
- },
- "c411689293": {
-  "url": "https://www.20minutos.es/cultura/blogs/motel-margot/retorno-apartamentos-acapulco-es-uno-los-discos-ano_7040576_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-11-18",
-  "es_plan": false
- },
- "a6daec3d8c": {
-  "url": "https://elpais.com/cultura/2026-11-18/entrevista-con-la-oreja-de-van-gogh-cuando-sales-del-puto-infierno-cuando-te-tiras-siete-anos-en-la-cama-ya-superarlo-es-la-hostia.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-18",
-  "es_plan": false
- },
- "679f76f9a7": {
-  "url": "https://elpais.com/cultura/2026-11-18/el-dilema-del-festival-idfa-el-cannes-de-los-documentales-no-damos-voz-a-gobiernos-en-contra-de-los-derechos-humanos-pero-tampoco-condenamos-a-los-cineastas-por-el-camino.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-18",
-  "es_plan": false
- },
- "72385cbaac": {
-  "url": "https://elpais.com/cultura/branded/faro-santander/2026-11-18/asi-se-penso-diseno-y-construyo-uno-de-los-museos-mas-sostenibles-del-mundo.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-18",
-  "es_plan": false
- },
- "edce1104cf": {
-  "url": "https://www.lavanguardia.com/cultura/20261118/11687256/aragon-tacha-urtasun-supremacista-cobarde-criticar-sentencia-sijena.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-18",
-  "es_plan": false
- },
- "b9ea7faba5": {
-  "url": "https://www.lavanguardia.com/cultura/cine/20261118/11687224/jeff-bezos-satisfecho-robert-pattinson-nuevo-bond-participe-activamente-eleccion.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-18",
-  "es_plan": false
  },
  "bfe61e7878": {
   "url": "https://www.lavanguardia.com/cultura/20261118/11687131/museo-dali-figueres-expone-retrato-artista-hizo-madre-16-anos.html",
@@ -20697,55 +19435,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "bff206fb28": {
-  "url": "https://www.lavanguardia.com/cultura/20261118/11686828/kneecap-the-molotovs-jungle-primeros-confirmados-cruilla.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-18",
-  "es_plan": false
- },
- "8c48ced9db": {
-  "url": "https://www.lavanguardia.com/cultura/20261118/11686705/director-pelicula-incomoda-cuenta-cara-periodismo.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-18",
-  "es_plan": false
- },
- "a9dbbe8bb2": {
-  "url": "https://www.lavanguardia.com/cultura/20261118/11664664/salvador-sobral-conciertos-son-acto-resistencia-hoy-dia.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-18",
-  "es_plan": false
- },
- "31aa59a494": {
-  "url": "https://www.lavanguardia.com/cultura/musica/20261118/11686878/estopa-anuncia-nuevos-conciertos-valencia-barcelona-madrid-agotar-entradas.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-18",
-  "es_plan": false
- },
- "e21c50bd0f": {
-  "url": "https://www.ara.cat/cultura/musica/festivals-musica/kneecap-jungle-jorge-drexler-actuaran-festival-cruilla-2027_25_5914310.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-11-18",
-  "es_plan": false
- },
- "2aca82f117": {
-  "url": "https://www.ara.cat/societat/mobilitat/conflicte-ferroviari-l-acord-cuerpo-sindicats-no-convenc-maquinistes_1_5914634.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-11-18",
-  "es_plan": false
- },
- "1e808c3e07": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/18/anne-hathaway-madre-tercera-vez-2069673.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-18",
-  "es_plan": false
- },
  "5de87c7b81": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/18/comedia-teatral-53-domingos-cesc-gay-llega-olimpia-huesca-doble-sesion-2069672.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -20774,20 +19463,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "65f3d69f1f": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/18/joan-manuel-serrat-82anos-votar-proximas-elecciones-fijarse-amigos-candidatos-juntan-2069569.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-18",
-  "es_plan": false
- },
- "138840f7fb": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/18/juego-mejores-resenas-gta-arrasa-critica-alcanza-metacritic-lanzamiento-2069658.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-18",
-  "es_plan": false
- },
  "8be19607c5": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/18/eva-amaral-ultimos-dias-disfrutar-maravilla-ilusion-contaros-diseno-escenario-gira-2068059.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -20814,20 +19489,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.9
- },
- "5c711edac8": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/18/espana-cuarto-pais-mundo-crecen-solicitudes-libres-lanzamiento-grand-theft-auto-2069580.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-18",
-  "es_plan": false
- },
- "179daf98e5": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/18/ana-obregon-71anos-madre-mejor-marisco-no-podia-faltar-padres-encantaba-2069097.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-18",
-  "es_plan": false
  },
  "49320ec6b8": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/18/andres-roca-rey-30anos-soledad-bonita-eliges-tranquilidad-paz-2069570.html",
@@ -20856,41 +19517,6 @@
   "a_cubierto": null,
   "confianza": 0.5
  },
- "a916e22f37": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/18/katrin-ortega-alcaldesa-pueblo-270habitantes-entra-gran-hermano-vip-corazon-delante-2069363.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-18",
-  "es_plan": false
- },
- "e4b5d2eae4": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/18/victor-manuel-79anos-santiago-abascal-blanco-negro-sabe-claramente-expulsable-2069566.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-18",
-  "es_plan": false
- },
- "ef2693361b": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/18/pancho-varona-giras-hacia-joaquin-sabina-jactaba-persona-sobre-escenario-admiraba-joan-manuel-serrat-2063915.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-18",
-  "es_plan": false
- },
- "d0effe8bdb": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/18/alba-carrillo-confirma-demanda-llegado-feliciano-lopez-ser-tranquilo-nada-grave-afortunados-2066065.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-18",
-  "es_plan": false
- },
- "9edf1f2bbd": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/18/pedro-piqueras-71-anos-acuesto-pronto-no-duermo-mucho-leer-yoga-2069490.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-18",
-  "es_plan": false
- },
  "805795f839": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/18/carlos-hipolito-teatro-goza-una-salud-excelente-vivira-eternamente-2069481.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -20917,13 +19543,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "4cdc8fa017": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/18/luis-tosar-anos-padre-trabajaba-sastre-tenia-alternar-panadero-saliese-2069337.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-18",
-  "es_plan": false
  },
  "c44da57cb0": {
   "url": "https://www.elnortedecastilla.es/culturas/libros/bailarina-paula-valbuena-pone-palabras-formula-pureza-20261118125059-nt.html",
@@ -21008,13 +19627,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "a9efcfbc32": {
-  "url": "https://www.ideal.es/culturas/granadina-adopcion-nominada-grammy-portada-disco-lily-20261117000314-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-18",
-  "es_plan": false
  },
  "ee2190c433": {
   "url": "https://www.elcorreo.com/culturas/mejores-planes-culturales-fin-semana-bizkaia-20261117130605-nt.html",
@@ -21128,20 +19740,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.85
- },
- "5bf988c1c5": {
-  "url": "https://www.lasprovincias.es/culturas/cine/compromis-gusta-mostra-valencia-20261118132126-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-18",
-  "es_plan": false
- },
- "4a8573ed27": {
-  "url": "https://www.lasprovincias.es/culturas/empresa-seguridad-museo-sorolla-madrid-vigilara-exposicion-20261118100608-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-18",
-  "es_plan": false
  },
  "d8f87dee7a": {
   "url": "https://www.lasprovincias.es/culturas/musica/locura-estopa-valencia-vuelan-entradas-pista-20261118090831-nt.html",
@@ -21278,13 +19876,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "d555b7a898": {
-  "url": "https://www.laverdad.es/culturas/actor-roberto-alamo-premio-ficc55-20261118110556-nt.html",
-  "fuente": "La Verdad (Culturas)",
-  "src": "prensa-laverdad-culturas",
-  "publicado": "2026-11-18",
-  "es_plan": false
  },
  "e77f455b1d": {
   "url": "https://www.eldiariomontanes.es/culturas/archivo-historico-recobra-memoria-cantabras-vinculadas-lyceum-20261118071705-nt.html",
