@@ -314,34 +314,6 @@
   "a_cubierto": true,
   "confianza": 0.66
  },
- "c963a1a125": {
-  "url": "https://www.laverdad.es/culturas/amor-muerte-redencion-cementerio-san-javier-20261019233715-nt.html",
-  "fuente": "La Verdad (Culturas)",
-  "src": "prensa-laverdad-culturas",
-  "publicado": "2026-10-19",
-  "es_plan": true,
-  "titulo": "El Tenorio en el cementerio de San Javier",
-  "resumen": "El sábado 24 de octubre vuelve el espectáculo teatral basado en el Tenorio de Zorrilla, tras un paseo sensorial por las tumbas del cementerio.",
-  "en": {
-   "titulo": "Don Juan Tenorio in the San Javier cemetery",
-   "resumen": "On Saturday 24 October the theatre show based on Zorrilla's Tenorio returns, after a sensory walk among the graves."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-10-24",
-  "hora": null,
-  "lugar": "Cementerio de San Javier",
-  "municipio": "San Javier",
-  "provincia": "Murcia",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "fiestas"
-  ],
-  "a_cubierto": false,
-  "confianza": 0.88
- },
  "515e49def5": {
   "url": "https://www.laverdad.es/culturas/ecos-festival-celebra-decima-edicion-municipios-sierra-20261019190524-nt.html",
   "fuente": "La Verdad (Culturas)",
@@ -368,33 +340,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.9
- },
- "50d6a26fa5": {
-  "url": "https://www.eldiariomontanes.es/culturas/encuentro-torre-don-borja-nuria-mora-marco-20261018080525-nt.html",
-  "fuente": "El Diario Montañés (Culturas)",
-  "src": "prensa-diariomontanes-culturas",
-  "publicado": "2026-10-18",
-  "es_plan": true,
-  "titulo": "Nuria Mora en la Torre de Don Borja",
-  "resumen": "El día 24 de octubre, la artista madrileña protagoniza en Santillana del Mar el encuentro 'Fuera del marco: espacio y color' dentro de la Obra Invitada.",
-  "en": {
-   "titulo": "Nuria Mora at the Torre de Don Borja",
-   "resumen": "On 24 October the Madrid artist leads the 'Fuera del marco: espacio y color' meeting in Santillana del Mar as part of the Guest Work series."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-10-24",
-  "hora": null,
-  "lugar": "Torre de Don Borja",
-  "municipio": "Santillana del Mar",
-  "provincia": "Cantabria",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
  },
  "a3a8cff4d8": {
   "url": "https://www.elcomercio.es/culturas/arte/tempestad-avelino-sala-instala-laboral-centro-arte-20261017215302-nt.html",
@@ -815,34 +760,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "a8011fcac2": {
-  "url": "https://www.larioja.com/culturas/obras-teatro-breton-festival-teatro-octubre-logrono-20261021103833-nt.html",
-  "fuente": "La Rioja (Culturas)",
-  "src": "prensa-larioja-culturas",
-  "publicado": "2026-10-21",
-  "es_plan": true,
-  "titulo": "Teatro 'R&J' en El Bretón (Logroño)",
-  "resumen": "El Teatro Bretón de Logroño presenta la obra 'R&J' los días 23 y 24 de octubre, con Carolina Yuste y Eneko Sagardoy.",
-  "en": {
-   "titulo": "'R&J' Theater Play at El Bretón (Logroño)",
-   "resumen": "El Bretón Theater in Logroño presents the play 'R&J' on October 23rd and 24th, featuring Carolina Yuste and Eneko Sagardoy."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-24",
-  "hora": null,
-  "lugar": "El Bretón",
-  "municipio": "Logroño",
-  "provincia": "La Rioja",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "actividades"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
  "00115670a3": {
   "url": "https://www.larioja.com/culturas/congreso-ecos-sagasta-centro-cultura-rioja-20261021202036-nt.html",
   "fuente": "La Rioja (Culturas)",
@@ -927,34 +844,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.9
- },
- "34cbb152df": {
-  "url": "https://www.lavanguardia.com/cultura/20261020/11663883/publico-convierte-neuronas-espejo-stefan-kaegi-sasha-waltz.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-10-20",
-  "es_plan": true,
-  "titulo": "Espectáculo 'Spiegelneuronen' en el Teatre Lliure de Barcelona",
-  "resumen": "El Teatre Lliure de Montjuïc presenta 'Spiegelneuronen', un espectáculo de Stefan Kaegi y Sasha Waltz que explora la empatía a través de las neuronas espejo. Forma parte del festival Flaix de Tardor.",
-  "en": {
-   "titulo": "'Spiegelneuronen' Show at Barcelona's Teatre Lliure",
-   "resumen": "The Teatre Lliure de Montjuïc presents 'Spiegelneuronen', a show by Stefan Kaegi and Sasha Waltz that explores empathy through mirror neurons. It is part of the Flaix de Tardor festival."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-24",
-  "hora": null,
-  "lugar": "Teatre Lliure de Montjuïc",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "actividades"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.95
  },
  "e1f0cd38a9": {
   "url": "https://www.ara.cat/cultura/teatre/musical-catala-madrid-carregat-premis-assassinat-per-dos_1_5884693.html",
@@ -1068,62 +957,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "507e19261d": {
-  "url": "https://www.ideal.es/culturas/almeria/mayte-beltran-kasia-ozog-presentan-nueva-creacion-20261020203843-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-10-20",
-  "es_plan": true,
-  "titulo": "Mayte Beltrán y Kasia Ozog presentan 'A través del desierto' en el Teatro Apolo",
-  "resumen": "Este sábado, Mayte Beltrán y Kasia Ozog presentan su nueva creación 'A través del desierto' en el Teatro Apolo, un espectáculo inspirado en el desierto de Tabernas.",
-  "en": {
-   "titulo": "Mayte Beltrán and Kasia Ozog Present 'A través del desierto' at Teatro Apolo",
-   "resumen": "This Saturday, Mayte Beltrán and Kasia Ozog present their new creation 'A través del desierto' at Teatro Apolo, a show inspired by the Tabernas desert."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-10-24",
-  "hora": null,
-  "lugar": "Teatro Apolo",
-  "municipio": "Almería",
-  "provincia": "Almería",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "actividades"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "a93285af47": {
-  "url": "https://www.ideal.es/culturas/almeria/plaza-pablo-cazard-recibira-sabado-obra-circense-20261020203320-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-10-20",
-  "es_plan": true,
-  "titulo": "Obra circense 'W.C.' en la plaza Pablo Cazard este sábado",
-  "resumen": "La plaza Pablo Cazard acogerá este sábado la obra circense 'W.C.' de Lapso Producciones & David Cebrián a las 12:00 horas con entrada libre.",
-  "en": {
-   "titulo": "Circus Show 'W.C.' at Pablo Cazard Square This Saturday",
-   "resumen": "Pablo Cazard Square will host the circus show 'W.C.' by Lapso Producciones & David Cebrián this Saturday at 12:00 PM with free admission."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-10-24",
-  "hora": "12:00",
-  "lugar": "Plaza Pablo Cazard",
-  "municipio": "Granada",
-  "provincia": "Granada",
-  "ambito": "local",
-  "gratis": true,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "actividades"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
  "6e0e6ac81d": {
   "url": "https://www.ideal.es/culturas/festival-grafic-llena-granada-arte-diciembre-20261020194732-nt.html",
   "fuente": "Ideal (Culturas)",
@@ -1151,62 +984,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.8
- },
- "67ac0e33f6": {
-  "url": "https://www.ideal.es/culturas/teatro-alhambra-continua-sur-escena-trae-granada-20261020161217-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-10-20",
-  "es_plan": true,
-  "titulo": "Danza y títeres en el Teatro Alhambra dentro de 'Sur Escena'",
-  "resumen": "El Teatro Alhambra continúa con 'Sur Escena', presentando esta semana a la bailarina Isabel Vázquez y la compañía Titiritrán con creaciones andaluzas.",
-  "en": {
-   "titulo": "Dance and Puppets at Teatro Alhambra within 'Sur Escena'",
-   "resumen": "Teatro Alhambra continues with 'Sur Escena', featuring dancer Isabel Vázquez and the Titiritrán company with Andalusian creations this week."
-  },
-  "inicio": "2026-10-20",
-  "fin": "2026-10-24",
-  "hora": null,
-  "lugar": "Teatro Alhambra",
-  "municipio": "Granada",
-  "provincia": "Granada",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "actividades"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
- "cdac08477e": {
-  "url": "https://www.ideal.es/culturas/miguel-rios-lori-meyers-solea-morente-reunen-20261020154237-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-10-20",
-  "es_plan": true,
-  "titulo": "Homenaje a Los Ángeles en Granada con Miguel Ríos y Soleá Morente",
-  "resumen": "El 24 de octubre, el Teatro CajaGranada acogerá un concierto homenaje a Los Ángeles con Miguel Ríos, Lori Meyers y Soleá Morente, celebrando 50 años de la banda.",
-  "en": {
-   "titulo": "Tribute to Los Ángeles in Granada with Miguel Ríos and Soleá Morente",
-   "resumen": "On October 24th, Teatro CajaGranada will host a tribute concert to Los Ángeles featuring Miguel Ríos, Lori Meyers, and Soleá Morente, celebrating the band's 50th anniversary."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-10-24",
-  "hora": null,
-  "lugar": "Teatro CajaGranada",
-  "municipio": "Granada",
-  "provincia": "Granada",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
  },
  "491b4112f6": {
   "url": "https://elpais.com/cultura/2026-10-22/la-generacion-del-27-en-el-centro-de-la-18-edicion-del-festival-ene.html",
@@ -1264,35 +1041,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "24b725d35d": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/22/superthings-una-pelicula-con-ritmazo-sobre-unos-munecos-espanoles-exito-mundial-2061745.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-10-22",
-  "es_plan": true,
-  "titulo": "Estreno de la película 'Superthings: La película'",
-  "resumen": "Se estrena este jueves la película de animación 'Superthings: La película', basada en los populares muñecos españoles creados por Magic Box, con voces de Ana Morgade y Brays Efe.",
-  "en": {
-   "titulo": "Premiere of the movie 'Superthings: The Movie'",
-   "resumen": "The animated film 'Superthings: The Movie', based on the popular Spanish toys created by Magic Box and featuring voices by Ana Morgade and Brays Efe, premieres this Thursday."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-10-24",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla",
-   "ninos"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
  "85ed936a86": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/22/ciclo-mujeres-escena-regresa-teatro-las-esquinas-zaragoza-con-una-edicion-diez-2061633.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -1347,34 +1095,6 @@
    "actividades"
   ],
   "a_cubierto": true,
-  "confianza": 0.9
- },
- "2aec22a428": {
-  "url": "https://www.ideal.es/culturas/diputacion-ftl-presentan-cartel-final-iii-circuito-20261022090621-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-10-22",
-  "es_plan": true,
-  "titulo": "Final del III Circuito Provincial de novilladas en Huéscar",
-  "resumen": "La final del III Circuito Provincial de novilladas sin picadores se celebrará este sábado en la Plaza de Huéscar, con la participación de seis novilleros.",
-  "en": {
-   "titulo": "Final of the 3rd Provincial Novillada Circuit in Huéscar",
-   "resumen": "The final of the 3rd Provincial Novillada Circuit (without picadors) will take place this Saturday at the Huéscar Bullring, featuring six young bullfighters."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-10-24",
-  "hora": null,
-  "lugar": "Plaza de Huéscar",
-  "municipio": "Huéscar",
-  "provincia": "Granada",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "deporte",
-   "cultura"
-  ],
-  "a_cubierto": false,
   "confianza": 0.9
  },
  "b144c99bd3": {
@@ -1461,34 +1181,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "1b0116a499": {
-  "url": "https://www.lasprovincias.es/culturas/tv/punt-retransmitira-directo-encierros-taurinos-fira-donda-20261019005229-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-10-22",
-  "es_plan": true,
-  "titulo": "Encierros taurinos de la Fira d'Onda",
-  "resumen": "À Punt retransmitirá en directo los encierros taurinos de la Fira d'Onda. Participarán toros de ganaderías de primer nivel.",
-  "en": {
-   "titulo": "Bullruns of the Fira d'Onda",
-   "resumen": "À Punt will broadcast live the bullruns of the Fira d'Onda. Bulls from top-tier ranches will participate."
-  },
-  "inicio": "2026-10-22",
-  "fin": "2026-10-24",
-  "hora": null,
-  "lugar": "Fira d'Onda",
-  "municipio": "Onda",
-  "provincia": "Castellón",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "fiestas",
-   "deporte"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
  "c0762ea372": {
   "url": "https://www.laverdad.es/culturas/arde-bogota-abre-jueves-venta-general-entradas-20261022103522-nt.html",
   "fuente": "La Verdad (Culturas)",
@@ -1545,33 +1237,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "90484f6614": {
-  "url": "https://www.larioja.com/culturas/musica/grupo-rock-duro-stereo-logrono-20261022115341-nt.html",
-  "fuente": "La Rioja (Culturas)",
-  "src": "prensa-larioja-culturas",
-  "publicado": "2026-10-22",
-  "es_plan": true,
-  "titulo": "Conciertos de Rock en el Stereo",
-  "resumen": "El recinto Stereo de Logroño acoge conciertos de rock este viernes con Duro y Cuarentena, y el sábado con Naked Eva y Protocolo Snob.",
-  "en": {
-   "titulo": "Rock Concerts at Stereo",
-   "resumen": "The Stereo venue in Logroño hosts rock concerts this Friday with Duro y Cuarentena, and on Saturday with Naked Eva and Protocolo Snob."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-24",
-  "hora": null,
-  "lugar": "Stereo",
-  "municipio": "Logroño",
-  "provincia": "La Rioja",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
  "40aa747b4c": {
   "url": "https://www.larioja.com/culturas/musica/sala-fundicion-celebra-cinco-anos-musica-directo-20261021175206-nt.html",
   "fuente": "La Rioja (Culturas)",
@@ -1627,34 +1292,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "c3c38b2622": {
-  "url": "https://www.larioja.com/culturas/intercambio-coral-iglesia-santa-maria-palacio-logrono-20261022112758-nt.html",
-  "fuente": "La Rioja (Culturas)",
-  "src": "prensa-larioja-culturas",
-  "publicado": "2026-10-22",
-  "es_plan": true,
-  "titulo": "Intercambio coral en Logroño",
-  "resumen": "Las agrupaciones Cantemos y Mairu Abesbatza ofrecerán un intercambio coral conjunto este sábado a las 20:15 en la Iglesia de Palacio de Logroño.",
-  "en": {
-   "titulo": "Choral Exchange in Logroño",
-   "resumen": "The choirs Cantemos and Mairu Abesbatza will offer a joint choral exchange this Saturday at 8:15 PM in the Iglesia de Palacio in Logroño."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-10-24",
-  "hora": "20:15",
-  "lugar": "Iglesia de Palacio",
-  "municipio": "Logroño",
-  "provincia": "La Rioja",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
  },
  "4937f8e4a8": {
   "url": "https://www.larioja.com/culturas/grupo-enigma-taller-sonoro-xii-festival-musica-20261022092020-nt.html",
@@ -1939,33 +1576,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "d52e804e2e": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/23/horario-donde-ver-corrida-miranda-rufo-adrian-television-24octubre-feria-lima-2062099.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "Corrida de toros en la Feria de Lima (TV)",
-  "resumen": "Retransmisión televisiva de la corrida de toros en la Feria de Lima el 24 de octubre, con David de Miranda, Fernando Adrián y Tomás Rufo.",
-  "en": {
-   "titulo": "Bullfight in Lima Fair (TV)",
-   "resumen": "Television broadcast of the bullfight at the Lima Fair on October 24th, featuring David de Miranda, Fernando Adrián, and Tomás Rufo."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-10-24",
-  "hora": "22:30",
-  "lugar": "Plaza de Acho",
-  "municipio": "Lima",
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "deporte"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
  "b736687fc5": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/23/comedia-ultima-oportunidad-retorno-llega-teatro-mercado-zaragoza-2061944.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -2020,61 +1630,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "0294e69094": {
-  "url": "https://www.ideal.es/culturas/falla-abre-armario-fantasias-etcetera-20261023235045-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "Estreno de \"Donde sueñan los peces\" de Falla en Güéjar Sierra",
-  "resumen": "La compañía granadina Falla estrena mañana, sábado 24 de octubre, su espectáculo \"Donde sueñan los peces\" en su espacio creativo de Güéjar Sierra. Se trata de una \"miniatura gigante\" con una cuidada factura técnica.",
-  "en": {
-   "titulo": "Premiere of Falla's \"Donde sueñan los peces\" in Güéjar Sierra",
-   "resumen": "The Granada-based company Falla premieres its show \"Donde sueñan los peces\" tomorrow, Saturday, October 24th, at its creative space in Güéjar Sierra. It is a \"giant miniature\" with exquisite technical craftsmanship."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-10-24",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Güéjar Sierra",
-  "provincia": "Granada",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
- "9805b85f2b": {
-  "url": "https://www.diariovasco.com/bidasoa/irun/habitacion-roja-paloma-pondran-bailar-sabado-sala-20261022202158-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "Concierto de La Habitación Roja y La Paloma en Irun",
-  "resumen": "La Habitación Roja y La Paloma ofrecerán un concierto de rock este sábado en la sala Irun Zuzenean. La música comenzará a las 21:00 horas, con DJ Optigan 1 ambientando desde antes.",
-  "en": {
-   "titulo": "Concert by La Habitación Roja and La Paloma in Irun",
-   "resumen": "La Habitación Roja and La Paloma will perform a rock concert this Saturday at the Irun Zuzenean venue. The music will start at 9:00 PM, with DJ Optigan 1 setting the mood beforehand."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-10-24",
-  "hora": "21:00",
-  "lugar": "Irun Zuzenean",
-  "municipio": "Irun",
-  "provincia": "Gipuzkoa",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
  "e94e1441bf": {
   "url": "https://www.diariovasco.com/culturas/musica/exkixu-vuelve-alex-sardui-concierto-20261022125445-nt.html",
   "fuente": "El Diario Vasco (Culturas)",
@@ -2098,34 +1653,6 @@
   "precio": null,
   "temas": [
    "musica",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
- "6153109166": {
-  "url": "https://www.diariovasco.com/culturas/benetan-teatroaren-bidutzi-bihar-eibarko-coliseoan-20261023072458-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "Espectáculo infantil \"Bidutzi\" de Benetan Be Teatroaren en Eibar",
-  "resumen": "La compañía Benetan Be Teatroaren presenta \"Bidutzi\", un espectáculo en euskera para niños mayores de tres años y familias, que combina humor, títeres y música en directo. Se podrá ver mañana en el Coliseo de Eibar.",
-  "en": {
-   "titulo": "Children's show \"Bidutzi\" by Benetan Be Teatroaren in Eibar",
-   "resumen": "The company Benetan Be Teatroaren presents \"Bidutzi\", a show in Basque for children over three years old and families, combining humor, puppets, and live music. It can be seen tomorrow at the Coliseo de Eibar."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-10-24",
-  "hora": null,
-  "lugar": "Coliseo",
-  "municipio": "Eibar",
-  "provincia": "Gipuzkoa",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "ninos",
    "cultura"
   ],
   "a_cubierto": true,
@@ -2244,62 +1771,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "7888a074f4": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/24/karishma-chugani-artista-juega-zaragoza-recortables-luz-sombras-2062397.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-10-24",
-  "es_plan": true,
-  "titulo": "Exposición de Karishma Chugani en Zaragoza",
-  "resumen": "La artista Karishma Chugani inaugura una exposición de su obra reciente en la sala 1796 Lithocirkuit de Zaragoza, invitando al espectador a descubrir y jugar con sus creaciones.",
-  "en": {
-   "titulo": "Exhibition by Karishma Chugani in Zaragoza",
-   "resumen": "Artist Karishma Chugani inaugurates an exhibition of her recent work at the 1796 Lithocirkuit gallery in Zaragoza, inviting viewers to discover and engage with her creations."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-10-24",
-  "hora": null,
-  "lugar": "sala 1796 Lithocirkuit",
-  "municipio": "Zaragoza",
-  "provincia": "Zaragoza",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "museos"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
- "1618e927d7": {
-  "url": "https://www.heraldo.es/ocio-y-cultura/fotos-karishma-chugani-artista-juega-zaragoza-figuras-recortables-luz-sombras-2062393-1.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-10-24",
-  "es_plan": true,
-  "titulo": "Taller de Karishma Chugani en Zaragoza",
-  "resumen": "La artista Karishma Chugani imparte un taller en la sala 1796 Lithocirkuit de Zaragoza, complementando su exposición de obra reciente centrada en figuras recortadas, luz y sombras.",
-  "en": {
-   "titulo": "Workshop by Karishma Chugani in Zaragoza",
-   "resumen": "Artist Karishma Chugani leads a workshop at the 1796 Lithocirkuit gallery in Zaragoza, complementing her exhibition of recent work focusing on cut-out figures, light, and shadows."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-10-24",
-  "hora": null,
-  "lugar": "sala 1796 Lithocirkuit",
-  "municipio": "Zaragoza",
-  "provincia": "Zaragoza",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "actividades"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
  "49dc8fb075": {
   "url": "https://www.elcorreo.com/culturas/teatro/hemingway-bajo-obuses-pabellon-20261023201837-nt.html",
   "fuente": "El Correo (Culturas)",
@@ -2326,89 +1797,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.85
- },
- "e98c77dcca": {
-  "url": "https://www.lasprovincias.es/culturas/musica/morat-conquista-roig-arena-concierto-lleno-exitos-20261023001014-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-10-24",
-  "es_plan": true,
-  "titulo": "Morat conquista el Roig Arena",
-  "resumen": "La banda colombiana Morat actuó en el Roig Arena de Valencia dentro de su gira 'Ya es mañana', ofreciendo un concierto con éxitos y sorpresas donde el público fue protagonista.",
-  "en": {
-   "titulo": "Morat conquers the Roig Arena",
-   "resumen": "Colombian band Morat performed at Valencia's Roig Arena as part of their 'Ya es mañana' tour, delivering a concert filled with hits and surprises where the audience played a starring role."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-10-24",
-  "hora": null,
-  "lugar": "Roig Arena",
-  "municipio": "Valencia",
-  "provincia": "Valencia",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
- "ca3e5a5aa4": {
-  "url": "https://www.lasprovincias.es/culturas/tv/tve-emite-sabado-novia-fuga-comedia-romantica-20261023000820-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-10-24",
-  "es_plan": true,
-  "titulo": "TVE emite este sábado 'Novia a la fuga'",
-  "resumen": "La cadena pública TVE emitirá este sábado la comedia romántica 'Novia a la fuga', protagonizada por Richard Gere y Julia Roberts y dirigida por Garry Marshall.",
-  "en": {
-   "titulo": "TVE airs 'Runaway Bride' this Saturday",
-   "resumen": "Public broadcaster TVE will air the romantic comedy 'Runaway Bride' this Saturday, starring Richard Gere and Julia Roberts and directed by Garry Marshall."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-10-24",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "pantalla",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
- "b5edbcb5e1": {
-  "url": "https://www.eldiariomontanes.es/culturas/plataforma-santander-traslada-danza-teatro-performance-diferentes-20261024081825-nt.html",
-  "fuente": "El Diario Montañés (Culturas)",
-  "src": "prensa-diariomontanes-culturas",
-  "publicado": "2026-10-24",
-  "es_plan": true,
-  "titulo": "Plataforma Santander: Danza, Teatro y Performance",
-  "resumen": "La Plataforma Santander presenta un programa de danza, teatro y performance en diversos espacios de la ciudad, ofreciendo una variada oferta cultural.",
-  "en": {
-   "titulo": "Santander Platform: Dance, Theatre, and Performance",
-   "resumen": "The Santander Platform presents a program of dance, theatre, and performance across various city venues, offering a diverse cultural experience."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-10-24",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": "Cantabria",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "actividades"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.7
  },
  "6ddcf49f10": {
   "url": "https://www.eldiariomontanes.es/culturas/ateneo-recorre-huella-robert-mitchum-seis-peliculas-20261024190412-nt.html",
@@ -2465,91 +1853,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.85
- },
- "7138f6216f": {
-  "url": "https://www.eldiariomontanes.es/culturas/carroza-infancia-memoria-arte-chelo-matesanz-recala-20261024080532-nt.html",
-  "fuente": "El Diario Montañés (Culturas)",
-  "src": "prensa-diariomontanes-culturas",
-  "publicado": "2026-10-24",
-  "es_plan": true,
-  "titulo": "Exposición 'El Canto de la Oropéndola' de Chelo Matesanz",
-  "resumen": "La exposición 'El Canto de la Oropéndola' de Chelo Matesanz, comisariada por Juan Carlos Román, se inaugura en el Palacete, enlazando con la temporada 2027 del espacio portuario.",
-  "en": {
-   "titulo": "'The Oriole's Song' exhibition by Chelo Matesanz",
-   "resumen": "The exhibition 'The Oriole's Song' by Chelo Matesanz, curated by Juan Carlos Román, opens at the Palacete, connecting with the port space's 2027 season."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-10-24",
-  "hora": null,
-  "lugar": "El Palacete",
-  "municipio": null,
-  "provincia": "Cantabria",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "museos"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
- "f0e325e5e8": {
-  "url": "https://www.larioja.com/culturas/biblioteca-calle-filmoteca-rafael-azcona-20261023200431-nt.html",
-  "fuente": "La Rioja (Culturas)",
-  "src": "prensa-larioja-culturas",
-  "publicado": "2026-10-24",
-  "es_plan": true,
-  "titulo": "Legado de Rafael Azcona en La Rioja",
-  "resumen": "En el centenario de su nacimiento, La Rioja celebra este sábado la memoria y el legado del guionista Rafael Azcona con actos en la biblioteca, calle y filmoteca que llevan su nombre.",
-  "en": {
-   "titulo": "Rafael Azcona's legacy in La Rioja",
-   "resumen": "On the centenary of his birth, La Rioja celebrates the memory and legacy of screenwriter Rafael Azcona this Saturday with events at the library, street, and film archive named after him."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-10-24",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": "La Rioja",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "libros",
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "804e68a676": {
-  "url": "https://www.larioja.com/culturas/logrono-gospel-concierto-circulo-logrones-20261024165306-nt.html",
-  "fuente": "La Rioja (Culturas)",
-  "src": "prensa-larioja-culturas",
-  "publicado": "2026-10-24",
-  "es_plan": true,
-  "titulo": "'Logroño es Góspel', formación y concierto",
-  "resumen": "El Círculo Logroñés acoge una jornada de formación y concierto de góspel titulada 'Logroño es Góspel'. La actividad incluye una sesión de 'Gospel Sistémico' dirigida por Sonia Moreno.",
-  "en": {
-   "titulo": "'Logroño is Gospel', workshop and concert",
-   "resumen": "The Círculo Logroñés hosts a gospel workshop and concert titled 'Logroño is Gospel'. The activity includes a 'Gospel Sistémico' session led by Sonia Moreno."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-10-24",
-  "hora": "10:30",
-  "lugar": "Círculo Logroñés",
-  "municipio": "Logroño",
-  "provincia": "La Rioja",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
  },
  "a32d589749": {
   "url": "https://www.europapress.es/cultura/musica-00129/noticia-olivia-bay-lanza-admitelo-nuevo-adelanto-ep-debut-amor-no-moda-20261023190250.html",
@@ -2885,62 +2188,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "83520e6810": {
-  "url": "https://www.ideal.es/culturas/musica/eco-infinito-angeles-20261025000827-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-10-25",
-  "es_plan": true,
-  "titulo": "Homenaje a los pioneros del pop granadino en Granada",
-  "resumen": "Concierto histórico en el Teatro CajaGranada donde músicos de todas las generaciones rindieron homenaje a los pioneros del pop granadino.",
-  "en": {
-   "titulo": "Tribute to Granada Pop Pioneers in Granada",
-   "resumen": "Historic concert at the CajaGranada Theater where musicians of all generations paid tribute to the pioneers of Granada pop."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-10-24",
-  "hora": null,
-  "lugar": "Teatro CajaGranada",
-  "municipio": "Granada",
-  "provincia": "Granada",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
- "fc974c296f": {
-  "url": "https://www.elcorreo.com/culturas/musica/hijos-ruina-quema-cimientos-miribilla-versos-barrio-20261025014030-nt.html",
-  "fuente": "El Correo (Culturas)",
-  "src": "prensa-elcorreo-culturas",
-  "publicado": "2026-10-25",
-  "es_plan": true,
-  "titulo": "Hijos de la Ruina en concierto en el Bilbao Arena",
-  "resumen": "El trío Hijos de la Ruina ofreció un concierto de dos horas y media en el Bilbao Arena ante un público entregado.",
-  "en": {
-   "titulo": "Hijos de la Ruina in Concert at Bilbao Arena",
-   "resumen": "The trio Hijos de la Ruina performed a two-and-a-half-hour concert at the Bilbao Arena to an enthusiastic audience."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-10-24",
-  "hora": null,
-  "lugar": "Bilbao Arena",
-  "municipio": "Bilbao",
-  "provincia": "Vizcaya",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
  "a240359362": {
   "url": "https://www.elcorreo.com/culturas/musica/pasion-vega-musica-aliciente-importante-crear-unidad-20261024231339-nt.html",
   "fuente": "El Correo (Culturas)",
@@ -3055,90 +2302,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "5a5390d7f8": {
-  "url": "https://www.europapress.es/cultura/musica-00129/noticia-musica-esperanza-unen-madrid-mujeres-luchan-contra-cancer-mama-nadie-solo-20261024232138.html",
-  "fuente": "Europa Press (Cultura)",
-  "src": "prensa-europapress-cultura",
-  "publicado": "2026-10-24",
-  "es_plan": true,
-  "titulo": "Concierto solidario 'Cadena 100 Por Ellas' en Madrid",
-  "resumen": "El Movistar Arena de Madrid acogió el concierto solidario 'Cadena 100 Por Ellas' a beneficio de la Asociación Española Contra el Cáncer (AECC).",
-  "en": {
-   "titulo": "Charity Concert 'Cadena 100 Por Ellas' in Madrid",
-   "resumen": "The Movistar Arena in Madrid hosted the charity concert 'Cadena 100 Por Ellas' to benefit the Spanish Association Against Cancer (AECC)."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-10-24",
-  "hora": null,
-  "lugar": "Movistar Arena",
-  "municipio": "Madrid",
-  "provincia": "Madrid",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "actividades"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
- "33c9fc6e1c": {
-  "url": "https://elpais.com/cultura/2026-10-24/del-titubeo-a-la-firmeza-la-compania-nacional-de-danza-repasa-la-historia-mas-clasica-del-movimiento.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-10-24",
-  "es_plan": true,
-  "titulo": "Compañía Nacional de Danza presenta 'Aión'",
-  "resumen": "La Compañía Nacional de Danza estrena el programa 'Aión', que incluye las piezas 'Paquita', 'Petit Morte' y 'The second detail'. La obra explora la historia clásica de la danza con un enfoque en la precisión y la confianza.",
-  "en": {
-   "titulo": "National Dance Company presents 'Aión'",
-   "resumen": "The National Dance Company premieres the program 'Aión', featuring the pieces 'Paquita', 'Petit Morte', and 'The second detail'. The work explores the classic history of dance with a focus on precision and confidence."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-10-24",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "musica"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "213c1ca15b": {
-  "url": "https://www.lavanguardia.com/cultura/20261024/11667495/fenomeno-masas.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-10-24",
-  "es_plan": true,
-  "titulo": "Mariana Enríquez en Barcelona: actos literarios",
-  "resumen": "La escritora Mariana Enríquez visita Barcelona para participar en el jurado del premio Zaforteza y en varios actos literarios. Sus eventos, que incluyen conversaciones y presentaciones, han generado gran expectación y agotado entradas.",
-  "en": {
-   "titulo": "Mariana Enríquez in Barcelona: Literary Events",
-   "resumen": "Writer Mariana Enríquez visits Barcelona to participate in the Zaforteza award jury and several literary events. Her events, including talks and presentations, have generated great anticipation and sold-out tickets."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-10-24",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "libros"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.7
- },
  "f5d36a6e33": {
   "url": "https://www.lavanguardia.com/cultura/20261024/11667493/artista-mariaelena-roque.html",
   "fuente": "La Vanguardia (Cultura)",
@@ -3155,118 +2318,6 @@
   "fin": "2026-11-21",
   "hora": null,
   "lugar": "Galería Rocío Santa Cruz",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "museos"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "64ab8f1186": {
-  "url": "https://www.lavanguardia.com/cultura/20261024/11667209/riccardo-primo-reflejos.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-10-24",
-  "es_plan": true,
-  "titulo": "Ópera 'Riccardo Primo' de Händel en el Cicle Palau Òpera",
-  "resumen": "El Cicle Palau Òpera inaugura su temporada con una versión en concierto de la ópera 'Riccardo Primo' de Händel. La producción cuenta con una orquesta refinada y un reparto solvente.",
-  "en": {
-   "titulo": "Handel's Opera 'Riccardo Primo' at Cicle Palau Òpera",
-   "resumen": "The Cicle Palau Òpera opens its season with a concert version of Handel's opera 'Riccardo Primo'. The production features a refined orchestra and a capable cast."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-10-24",
-  "hora": null,
-  "lugar": "Palau Òpera",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "musica"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "1517c45428": {
-  "url": "https://www.lavanguardia.com/cultura/20261024/11667189/joe-jackson-grandes.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-10-24",
-  "es_plan": true,
-  "titulo": "Concierto de Joe Jackson en Barcelona",
-  "resumen": "Joe Jackson, a sus 72 años, ofrece un concierto en Barcelona presentando su nuevo disco 'Hope and Fury' y grandes éxitos de su carrera. El público disfrutó de su energía y maestría musical.",
-  "en": {
-   "titulo": "Joe Jackson Concert in Barcelona",
-   "resumen": "Joe Jackson, at 72, performs a concert in Barcelona, presenting his new album 'Hope and Fury' and career hits. The audience enjoyed his energy and musical mastery."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-10-24",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "a2ef5587c2": {
-  "url": "https://www.ara.cat/cultura/negre-banyoles-deute-museus-no-pagar_1_5879988.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-10-24",
-  "es_plan": true,
-  "titulo": "Exposiciones 'Llegats en potència' en Bòlit Centre d'Art Contemporani",
-  "resumen": "El Bòlit, Centre d’Art Contemporani de Girona, presenta el programa de exposiciones 'Llegats en potència'. La iniciativa reflexiona sobre el papel de los museos en la memoria de pueblos olvidados.",
-  "en": {
-   "titulo": "'Llegats en potència' Exhibitions at Bòlit Centre d'Art Contemporani",
-   "resumen": "Bòlit, Centre d’Art Contemporani de Girona, presents the exhibition program 'Llegats en potència'. The initiative reflects on the role of museums in the memory of forgotten peoples."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-10-24",
-  "hora": null,
-  "lugar": "Bòlit, Centre d’Art Contemporani",
-  "municipio": "Girona",
-  "provincia": "Girona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "museos"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "ed6ba40e08": {
-  "url": "https://www.ara.cat/cultura/arquitectura/tothom-vol-aconseguir-efecte-guggenheim-idea-passat_128_5886126.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-10-24",
-  "es_plan": true,
-  "titulo": "Elizabeth Diller en el Museu Nacional d'Art de Catalunya",
-  "resumen": "La arquitecta Elizabeth Diller participa en el ciclo 'Pensar el museu, imaginar futurs' en el Museu Nacional d'Art de Catalunya, Barcelona. Abordará los retos arquitectónicos de los museos y su financiación.",
-  "en": {
-   "titulo": "Elizabeth Diller at the Museu Nacional d'Art de Catalunya",
-   "resumen": "Architect Elizabeth Diller participates in the cycle 'Pensar el museu, imaginar futurs' at the Museu Nacional d'Art de Catalunya, Barcelona. She will address the architectural challenges of museums and their funding."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-10-24",
-  "hora": null,
-  "lugar": "Museu Nacional d'Art de Catalunya",
   "municipio": "Barcelona",
   "provincia": "Barcelona",
   "ambito": "local",
@@ -3336,118 +2387,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "40ea0dcff8": {
-  "url": "https://www.ideal.es/culturas/jaen/vilches-dedica-emotivo-homenaje-postumo-vida-obra-20261024171217-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-10-24",
-  "es_plan": true,
-  "titulo": "Homenaje póstumo a Juan Hervás en Vilches",
-  "resumen": "Vilches inaugura una exposición de arte en homenaje al pintor y dibujante Juan Hervás. La sala expositiva llevará su nombre.",
-  "en": {
-   "titulo": "Posthumous tribute to Juan Hervás in Vilches",
-   "resumen": "Vilches inaugurates an art exhibition in tribute to the painter and draftsman Juan Hervás. The exhibition hall will bear his name."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-10-24",
-  "hora": null,
-  "lugar": "sala expositiva",
-  "municipio": "Vilches",
-  "provincia": "Jaén",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "museos"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "ef20765bc9": {
-  "url": "https://www.lasprovincias.es/culturas/tv/eurovision-junior-2026-posicion-cantara-espana-20261020132805-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-10-24",
-  "es_plan": true,
-  "titulo": "Eurovisión Junior 2026: España en Malta",
-  "resumen": "Lucas Paulano representará a España en Eurovisión Junior 2026 cantando 'Cuore Bello (Te quiero, te quiero)' en Malta.",
-  "en": {
-   "titulo": "Junior Eurovision 2026: Spain in Malta",
-   "resumen": "Lucas Paulano will represent Spain at Junior Eurovision 2026 singing 'Cuore Bello (Te quiero, te quiero)' in Malta."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-10-24",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "54576f7a3b": {
-  "url": "https://www.lasprovincias.es/culturas/tv/eurovision-junior-2026-letra-video-cancion-espana-20261020132733-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-10-24",
-  "es_plan": true,
-  "titulo": "Eurovisión Junior 2026: Canción de España 'Cuore Bello'",
-  "resumen": "Lucas Paulano representa a España en la final del festival Eurovisión Junior 2026 en Ta' Qali (Malta) con la canción 'Cuore Bello (Te quiero, te quiero)'.",
-  "en": {
-   "titulo": "Junior Eurovision 2026: Spain's song 'Cuore Bello'",
-   "resumen": "Lucas Paulano represents Spain in the final of the Junior Eurovision 2026 festival in Ta' Qali (Malta) with the song 'Cuore Bello (Te quiero, te quiero)'."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-10-24",
-  "hora": null,
-  "lugar": "Ta' Qali",
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "17efbfdc9d": {
-  "url": "https://www.lasprovincias.es/culturas/libros/fiesta-literaria-rambleta-20261024124737-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-10-24",
-  "es_plan": true,
-  "titulo": "Premios de la Crítica de la Comunitat Valenciana en La Rambleta",
-  "resumen": "Los escritores recibirán los Premios de la Crítica de la Comunitat Valenciana en un evento literario celebrado en La Rambleta.",
-  "en": {
-   "titulo": "Valencian Community Critics' Awards at La Rambleta",
-   "resumen": "Writers will receive the Valencian Community Critics' Awards at a literary event held at La Rambleta."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-10-24",
-  "hora": null,
-  "lugar": "La Rambleta",
-  "municipio": null,
-  "provincia": "Comunitat Valenciana",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "libros",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.5
  },
  "c6c31dcf0f": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/23/ultima-oportunidad-ferias-valdespartera-zaragoza-atracciones-descuento-2062173.html",
@@ -20072,13 +19011,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "bbd7d7514a": {
-  "url": "https://www.20minutos.es/musica/retiran-varias-canciones-barrio-las-plataformas-digitales-tras-una-sentencia-dejaron-ser-solamente-mias_7063176_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-11-19",
-  "es_plan": false
- },
  "6acb5c0056": {
   "url": "https://www.20minutos.es/artes/andre-dorine-obra-teatro-muda-que-dice-muchas-cosas-tras-una-mascara_7062745_0.html",
   "fuente": "20minutos (Cultura)",
@@ -20106,13 +19038,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "822ec664cf": {
-  "url": "https://www.20minutos.es/musica/rosalia-sorprende-los-musicos-que-intentaron-descifrar-berghain-hace-un-ano-con-un-regalo-muy-especial_7063127_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-11-19",
-  "es_plan": false
  },
  "d5bf15bb95": {
   "url": "https://www.20minutos.es/musica/raya-real-presenta-con-alegria-su-nuevo-villancico-junto-amazon-music-una-gira-por-espana_7063096_0.html",
@@ -20142,20 +19067,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.9
- },
- "7f78b71ce1": {
-  "url": "https://www.20minutos.es/musica/crean-un-cantante-flamenco-con-ia-contratan-un-artista-que-se-le-parece-fisicamente-para-dar-un-concierto_7063033_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-11-19",
-  "es_plan": false
- },
- "ef49e3e3bf": {
-  "url": "https://www.20minutos.es/musica/telonera-los-secretos-gran-promesa-pop-espanol-debut-julieta-carrasco_7062938_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-11-19",
-  "es_plan": false
  },
  "04b49cfd28": {
   "url": "https://elpais.com/cultura/cine/2026-11-19/you-can-see-everything-un-profundo-analisis-sobre-la-conducta-humana.html",
@@ -20242,13 +19153,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "7c5428b695": {
-  "url": "https://www.lavanguardia.com/cultura/musica/20261119/11688249/quiere-le-apague-movil-exitosa-cruzada-festival-edimburgo-sonidos-indiscretos.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-19",
-  "es_plan": false
- },
  "729d4fd217": {
   "url": "https://www.lavanguardia.com/cultura/musica/20261119/11688198/belen-nueva-orleans-joni-witzi-trae-villancicos-siempre-clave-jazz.html",
   "fuente": "La Vanguardia (Cultura)",
@@ -20306,13 +19210,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "2744164a2b": {
-  "url": "https://www.lavanguardia.com/cultura/20261119/11688136/reina-cuela-ultimo-ensayo-espectaculo-centro-danza-matadero.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-19",
-  "es_plan": false
- },
  "592418a99a": {
   "url": "https://www.lavanguardia.com/cultura/20261119/11688120/victoria-camps-galardonada-premio-atlantida-gremi-d-editors-catalunya.html",
   "fuente": "La Vanguardia (Cultura)",
@@ -20340,13 +19237,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "7713230fd8": {
-  "url": "https://www.lavanguardia.com/cultura/20261119/11687995/fallece-xose-luis-mendez-ferrin-mayores-escritores-lengua-gallega-siglo-xx.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-19",
-  "es_plan": false
  },
  "502dac8840": {
   "url": "https://www.lavanguardia.com/cultura/20261119/11687615/peeping-tom-revisita-temporada-alta.html",
@@ -20542,34 +19432,6 @@
   "a_cubierto": null,
   "confianza": 0.75
  },
- "65e15e1345": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/19/pedro-almodovar-no-rechazaria-nicole-kidman-ademas-ser-buena-actriz-operado-resulta-esta-mejor-nunca-2069996.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-19",
-  "es_plan": false
- },
- "6e3c546ebf": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/19/guitarricadelafuente-actor-bola-negra-madre-medico-acaba-jubilar-siempre-deseado-comediante-2069969.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-19",
-  "es_plan": false
- },
- "9a2a9a698b": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/19/javier-bardem-espero-gane-gobierno-progresista-respete-derechos-mujeres-vivienda-educacion-sanidad-publica-2069951.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-19",
-  "es_plan": false
- },
- "061b6b2989": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/19/critica-cine-como-robar-banco-revolucion-superficial-2069967.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-19",
-  "es_plan": false
- },
  "f9f25ab385": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/19/primer-cine-tecnologia-4dx-aragon-aragonia-zaragoza-2069934.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -20652,13 +19514,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "8581c817b0": {
-  "url": "https://www.diariovasco.com/culturas/libros/novela-asesinato-donostiarra-era-reto-situar-thriller-tamborrada-20261119194851-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-11-19",
-  "es_plan": false
  },
  "3571e4d242": {
   "url": "https://www.diariovasco.com/oarsoaldea/pasaia/vuelve-cine-revela-riqueza-natural-esconde-fondo-mar-20261118163234-nt.html",
@@ -20774,20 +19629,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "9e062cae78": {
-  "url": "https://www.lasprovincias.es/culturas/teatro/conselleria-disposicion-total-llegar-acuerdos-teatro-principal-20261119131735-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-19",
-  "es_plan": false
- },
- "af6cde3d5b": {
-  "url": "https://www.lasprovincias.es/culturas/inyeccion-economica-ivam-pueda-completar-programacion-ano-20261119113026-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-19",
-  "es_plan": false
- },
  "6cdac13caa": {
   "url": "https://www.lasprovincias.es/culturas/musica/abogados-valencianos-juegan-hombres-bad-bunny-20261117164409-nt.html",
   "fuente": "Las Provincias (Culturas)",
@@ -20844,13 +19685,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.5
- },
- "fe9f6efe24": {
-  "url": "https://www.laverdad.es/culturas/cineasta-eva-libertad-critico-javier-ocana-completan-20261119113354-nt.html",
-  "fuente": "La Verdad (Culturas)",
-  "src": "prensa-laverdad-culturas",
-  "publicado": "2026-11-19",
-  "es_plan": false
  },
  "dd4abd7130": {
   "url": "https://www.laverdad.es/culturas/dysphoria-realidad-personas-trans-20261119001207-nt.html",
