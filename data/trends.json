@@ -346,9 +346,9 @@
    "traffic": 2000,
    "lastSeen": "2026-12-04",
    "news": [
-    "‘GH VIP 9’ resuelve un duelo histórico con su primera expulsión: Cristina Porta o Gianmarco Onestini",
-    "Terremoto en 'GH VIP 9' con su primera expulsión y \"la gran mentira\" de Belén Esteban a la luz: \"¡Qué tristeza de país!\"",
-    "La primera expulsión de 'GH VIP 9' ya tiene veredicto: Cristina Porta y Gianmarco Onestini, cara a cara antes de la resolución"
+    "Cristina Porta ('GH VIP 9'): “Tenía nostalgia por volver a esta cadena en la que nunca me sentí muy valorada y dije creo que ahora es el momento. No ha sido así\"",
+    "La primera expulsión de 'GH VIP 9' ya tiene veredicto: Cristina Porta y Gianmarco Onestini, cara a cara antes de la resolución",
+    "Terremoto en 'GH VIP 9' con su primera expulsión y \"la gran mentira\" de Belén Esteban a la luz: \"¡Qué tristeza de país!\""
    ]
   },
   {
@@ -369,6 +369,16 @@
     "José Ignacio García responde a Óscar Puente: «Es justo llegar Andalucía y ya molestamos. Enternecedor»",
     "Los andalucistas se levantan contra Óscar Puente tras sus ataques a Adelante Andalucía: \"Lecciones, ninguna\"",
     "Adelante Andalucía planta cara a Puente y reivindica su independencia frente a los pactos del PSOE con Bildu y PNV"
+   ]
+  },
+  {
+   "term": "inspección técnica de vehículos",
+   "traffic": 2000,
+   "lastSeen": "2026-12-04",
+   "news": [
+    "Acuerdo en Europa para endurecer la ITV y las inspecciones técnicas en carretera",
+    "La UE acuerda facilitar que los vehículos puedan pasar la ITV en otros países miembros",
+    "La UE acuerda adaptar revisiones técnicas al coche eléctrico y reforzar el control de vehículos viejos"
    ]
   },
   {
@@ -569,6 +579,16 @@
     "Resultado Lotería Primitiva: Comprobar número hoy jueves 03 de diciembre de 2026",
     "La Primitiva hoy: comprobar resultados del sorteo del jueves 3 de diciembre, en directo",
     "La Primitiva: comprobar sorteo del jueves 3 de diciembre"
+   ]
+  },
+  {
+   "term": "posiciones de rubio ñu contra cerro porteno",
+   "traffic": 1000,
+   "lastSeen": "2026-12-04",
+   "news": [
+    "Precios bien populares para despedir a Cerro Porteño y Rubio Ñu",
+    "Pablo Vegetti anotó un doblete y Cerro Porteño despidió el año con una victoria",
+    "Cierre victorioso del Ciclón"
    ]
   },
   {
@@ -1020,13 +1040,33 @@
    ]
   },
   {
-   "term": "posiciones de rubio ñu contra cerro porteno",
+   "term": "bulls - cavaliers",
    "traffic": 500,
    "lastSeen": "2026-12-04",
    "news": [
-    "Cerro se despide con una ajustada victoria en Trinidad",
-    "Cierre victorioso del Ciclón",
-    "Duelo de heridos para maquillar el fracaso"
+    "INSIDE THE LOCKER ROOM: Splitter, Giddey & Smith RESPOND After Cavaliers Snap Their Winning Streak",
+    "How to Watch Cavs vs. Bulls for Free: TV Channels, Live Stream Options",
+    "‘Getting deeper’: Giddey’s raw concession after Aussie clash as NBA great makes history — Wrap"
+   ]
+  },
+  {
+   "term": "trail blazers - jazz",
+   "traffic": 500,
+   "lastSeen": "2026-12-04",
+   "news": [
+    "Trail Blazers 118-109 Jazz (Dec 3, 2026) Game Recap",
+    "Deni Avdija News: Sniffs triple-double in win",
+    "Scoot Henderson chips in 26 points off bench"
+   ]
+  },
+  {
+   "term": "línea de alta velocidad madrid-sevilla",
+   "traffic": 500,
+   "lastSeen": "2026-12-04",
+   "news": [
+    "Adif concluye la reforma de la línea Madrid-Sevilla en Urda, pero no se compromete con una fecha de reapertura",
+    "Transportes anuncia el fin de las obras Madrid-Andalucía pero no da fecha de su reapertura",
+    "Informativos Castilla-La Mancha - 03_12_2026"
    ]
   },
   {
@@ -2069,16 +2109,6 @@
    ]
   },
   {
-   "term": "bulls - cavaliers",
-   "traffic": 200,
-   "lastSeen": "2026-12-04",
-   "news": [
-    "Cavaliers 116-104 Bulls (Dec 3, 2026) Game Recap",
-    "Dribbles: Cavs finally give everyone something else to talk about",
-    "Jarrett Allen News: Double-doubles in win"
-   ]
-  },
-  {
    "term": "heat - wizards",
    "traffic": 200,
    "lastSeen": "2026-12-04",
@@ -2096,6 +2126,16 @@
     "Liga AUF Uruguaya: Liverpool y Peñarol empataron 1-1 Viera y todo se define en el CDS",
     "«CADA UNO QUISO GANAR CON SUS ARMAS»",
     "1-1. El campeón uruguayo se decidirá en los últimos 90 de la final"
+   ]
+  },
+  {
+   "term": "construcción",
+   "traffic": 200,
+   "lastSeen": "2026-12-04",
+   "news": [
+    "Los constructores ven \"realista\" levantar un millón de viviendas nuevas sólo si se libera suelo y se regularizan inmigrantes de forma \"controlada\"",
+    "La CEOE aboga por regularizar inmigrantes para sumar 650.000 empleos a la construcción",
+    "Construir un millón de viviendas sí, pero respetando los derechos laborales de las personas trabajadoras"
    ]
   },
   {
@@ -2643,16 +2683,6 @@
    ]
   },
   {
-   "term": "trail blazers - jazz",
-   "traffic": 100,
-   "lastSeen": "2026-12-04",
-   "news": [
-    "Jazz Develop Young Core Ahead of Portland Road Matchup",
-    "NBA: Utah Jazz at Portland Trail Blazers",
-    "Jazz Trail Blazers Basketball"
-   ]
-  },
-  {
    "term": "vicente guaita",
    "traffic": 100,
    "lastSeen": "2026-12-04",
@@ -2660,6 +2690,36 @@
     "Condenan al exportero del Celta Guaita a pagar 28.773 euros por romperle un diente a un fan que quiso sacarse un selfi con él vapeando en un pub de Nigrán",
     "Condenado el exportero del Celta Vicente Guaita por agredir a un hombre en un pub de Nigrán",
     "Guaita, condenado por agredir a un hombre en un pub de Nigrán cuando aún era jugador del Celta"
+   ]
+  },
+  {
+   "term": "edificio",
+   "traffic": 100,
+   "lastSeen": "2026-12-04",
+   "news": [
+    "Este edificio francés no necesita calefacción ni aire acondicionado: su secreto está en unas paredes de 61 centímetros",
+    "Empresa francesa dedicada a mantener las viviendas calientes",
+    "El edificio de Tabacalera, en Gijón, se abre al arte en mayúsculas con «Ventanas al Prado»"
+   ]
+  },
+  {
+   "term": "davion mitchell",
+   "traffic": 100,
+   "lastSeen": "2026-12-04",
+   "news": [
+    "Davion Mitchell Leads Heat Offense Ahead of Wizards Matchup",
+    "Leonard Miller (hamstring) available Thursday",
+    "Davion Mitchell records double-double Wednesday against 76ers"
+   ]
+  },
+  {
+   "term": "rams - chiefs",
+   "traffic": 100,
+   "lastSeen": "2026-12-04",
+   "news": [
+    "Kenneth Walker lifts Chiefs past Rams as Justin Tucker makes Kansas City debut",
+    "The Chiefs Didn’t Need a Shootout to Beat the Rams",
+    "Rams five game win streak ends due to costly errors"
    ]
   }
  ]

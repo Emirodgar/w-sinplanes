@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-04T05:14:07.571Z",
+  "generated": "2026-12-04T06:26:40.098Z",
   "today": "2026-12-04",
-  "events": 11879,
-  "review": 10,
+  "events": 11909,
+  "review": 12,
   "ai": {
-    "calls": 0,
-    "seconds": 32,
+    "calls": 18,
+    "seconds": 294,
     "tripped": false
   },
   "sources": [
@@ -66,7 +66,7 @@
     {
       "id": "prensa-ara-cultura",
       "status": "ok",
-      "count": 5,
+      "count": 4,
       "candidatos": true
     },
     {
