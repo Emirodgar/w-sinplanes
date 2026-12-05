@@ -32400,5 +32400,977 @@
   "src": "prensa-heraldo-ocio",
   "publicado": "2026-12-03",
   "es_plan": false
+ },
+ "c471d8ae04": {
+  "url": "https://www.20minutos.es/libros/lorenzo-silva-se-atreve-con-francisco-vitoria-su-ultimo-libro-un-humanista-intelectual-que-no-se-ha-hecho-justicia_7069783_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-05",
+  "es_plan": false
+ },
+ "c594cd64b2": {
+  "url": "https://elpais.com/cultura/2026-12-05/djehuty-era-el-o-ella-dos-libros-y-una-exposicion-resucitan-al-fiel-ministro-de-la-faraona-hatshepsut-mientras-se-plantea-el-enigma-de-su-identidad.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-05",
+  "es_plan": true,
+  "titulo": "Exposición y libros sobre Djehuty, ministro de Hatshepsut",
+  "resumen": "El Museo Arqueológico Nacional en Madrid inaugura la exposición 'Proyecto Djehuty' y se publican dos libros sobre la excavación de la tumba del ministro de la faraona Hatshepsut.",
+  "en": {
+   "titulo": "Exhibition and books about Djehuty, Hatshepsut's minister",
+   "resumen": "The National Archaeological Museum in Madrid inaugurates the 'Proyecto Djehuty' exhibition, and two books are published about the excavation of the tomb of Pharaoh Hatshepsut's minister."
+  },
+  "inicio": "2026-12-05",
+  "fin": "2026-12-05",
+  "hora": null,
+  "lugar": "Museo Arqueológico Nacional",
+  "municipio": "Madrid",
+  "provincia": "Madrid",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "libros",
+   "museos"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "73c57dc810": {
+  "url": "https://www.lavanguardia.com/cultura/20261205/11701664/sylvester-stallone-sera-homenajeado-premio-cecil-b-demille-globos-oro.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-05",
+  "es_plan": false
+ },
+ "04601e73a7": {
+  "url": "https://www.lavanguardia.com/cultura/20261205/11701651/madurez-orchestra-dell-accademia-nazionale-di-santa-cecilia.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-05",
+  "es_plan": false
+ },
+ "43626ed9bb": {
+  "url": "https://www.lavanguardia.com/cultura/20261205/11701317/hoy-michael-caine-michael-caine-sistema-facilita-vivan-interpretacion-hijos-porteros-limpiadoras.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-05",
+  "es_plan": false
+ },
+ "fe61f56cfb": {
+  "url": "https://www.lavanguardia.com/cultura/20261205/11701285/pulsiones-barrocas-cocina-ferran-adria-sujetame-cubata.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-05",
+  "es_plan": false
+ },
+ "d920ce0543": {
+  "url": "https://www.lavanguardia.com/cultura/20261205/11701259/junji-ito-hay-sutileza-dar-miedo.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-05",
+  "es_plan": true,
+  "titulo": "Junji Ito en Manga Barcelona",
+  "resumen": "El maestro del terror Junji Ito es una de las estrellas del salón Manga Barcelona, que abre sus puertas hoy en Fira Gran Via de l’Hospitalet de Llobregat. Se presentan sus últimos trabajos.",
+  "en": {
+   "titulo": "Junji Ito at Manga Barcelona",
+   "resumen": "Horror master Junji Ito is one of the stars of the Manga Barcelona fair, which opens its doors today at Fira Gran Via in L'Hospitalet de Llobregat. His latest works are being presented."
+  },
+  "inicio": "2026-12-05",
+  "fin": "2026-12-05",
+  "hora": null,
+  "lugar": "Fira Gran Via",
+  "municipio": "L'Hospitalet de Llobregat",
+  "provincia": "Barcelona",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "0f6b3b6dbc": {
+  "url": "https://www.lavanguardia.com/cultura/culturas/20261205/11700945/cultura-conservadora-feijoo-semper.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-05",
+  "es_plan": false
+ },
+ "74e4fca7d6": {
+  "url": "https://www.lavanguardia.com/cultura/culturas/20261205/11697906/mann-cine-encuentros-desencuentros.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-05",
+  "es_plan": false
+ },
+ "24acb3fcef": {
+  "url": "https://diumenge.ara.cat/diumenge/feixisme-no-fantasma_128_5924897.html",
+  "fuente": "Ara (Cultura)",
+  "src": "prensa-ara-cultura",
+  "publicado": "2026-12-05",
+  "es_plan": false
+ },
+ "a7961657bb": {
+  "url": "https://www.heraldo.es/ocio-y-cultura/inicio-los-actos-425-aniversario-nacimiento-baltasar-gracian-desde-belmonte-imagenes-2074980-1.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-05",
+  "es_plan": true,
+  "titulo": "Actos del 425 aniversario del nacimiento de Baltasar Gracián",
+  "resumen": "Inicio de los actos conmemorativos del 425 aniversario del nacimiento de Baltasar Gracián en Belmonte, promovidos por Miguel Conde, centrados en la figura del escritor.",
+  "en": {
+   "titulo": "Events for the 425th anniversary of Baltasar Gracián's birth",
+   "resumen": "Start of the commemorative events for the 425th anniversary of Baltasar Gracián's birth in Belmonte, promoted by Miguel Conde, focusing on the writer's figure."
+  },
+  "inicio": "2026-12-05",
+  "fin": "2026-12-05",
+  "hora": null,
+  "lugar": null,
+  "municipio": "Belmonte",
+  "provincia": "Cuenca",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "8d925e8e23": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/05/belmonte-ensalza-legado-gracian-un-425-aniversario-que-llegara-tarazona-sabinan-2074961.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-05",
+  "es_plan": true,
+  "titulo": "Belmonte ensalza el legado de Gracián en su 425 aniversario",
+  "resumen": "Belmonte inicia los actos por el 425 aniversario del nacimiento de Baltasar Gracián, un itinerario que continuará en Tarazona y Sabiñán, coordinado por la Casa de Aragón en Madrid.",
+  "en": {
+   "titulo": "Belmonte celebrates Gracián's legacy on his 425th anniversary",
+   "resumen": "Belmonte begins the events for the 425th anniversary of Baltasar Gracián's birth, an itinerary that will continue in Tarazona and Sabiñán, coordinated by the Casa de Aragón in Madrid."
+  },
+  "inicio": "2026-12-05",
+  "fin": "2026-12-07",
+  "hora": null,
+  "lugar": null,
+  "municipio": "Belmonte",
+  "provincia": "Cuenca",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "d08f735af6": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/05/sala-creedence-celebra-sus-15-anos-con-una-programacion-navidena-mas-una-decena-conciertos-2074937.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-05",
+  "es_plan": true,
+  "titulo": "Sala Creedence celebra 15 años con programación navideña",
+  "resumen": "La Sala Creedence de Zaragoza celebra su 15 aniversario con una programación especial de conciertos en diciembre, incluyendo la actuación de los italianos AGA este sábado.",
+  "en": {
+   "titulo": "Sala Creedence celebrates 15 years with Christmas programming",
+   "resumen": "Sala Creedence in Zaragoza celebrates its 15th anniversary with a special Christmas concert program in December, including a performance by Italians AGA this Saturday."
+  },
+  "inicio": "2026-12-05",
+  "fin": "2027-01-01",
+  "hora": null,
+  "lugar": "Sala Creedence",
+  "municipio": "Zaragoza",
+  "provincia": "Zaragoza",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "fiestas",
+   "actividades"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "79d215666c": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/05/horario-donde-ver-hoy-gratis-corrida-final-liga-escuelas-taurinas-television-2073865.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-05",
+  "es_plan": true,
+  "titulo": "Horario y dónde ver gratis la Final de la Liga de Escuelas Taurinas",
+  "resumen": "La Final de la Liga Internacional de Escuelas Taurinas se celebra este sábado 5 de diciembre en Linares (Jaén) y será retransmitida en directo y gratis por Canal Sur.",
+  "en": {
+   "titulo": "Schedule and where to watch the Schools of Bullfighting League Final for free",
+   "resumen": "The Final of the International League of Schools of Bullfighting takes place this Saturday, December 5th, in Linares (Jaén) and will be broadcast live and for free on Canal Sur."
+  },
+  "inicio": "2026-12-05",
+  "fin": "2026-12-05",
+  "hora": "17:00",
+  "lugar": "Plaza de Toros de Linares",
+  "municipio": "Linares",
+  "provincia": "Jaén",
+  "ambito": "nacional",
+  "gratis": true,
+  "precio": "Gratis",
+  "temas": [
+   "deporte"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "4cbb422c8b": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/05/joan-manuel-serrat-82anos-madre-aragonesa-trabajaba-mula-oficialmente-documenta-labores-2072324.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-05",
+  "es_plan": false
+ },
+ "4cf95286fb": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/05/isabel-diaz-ayuso-entregada-bunbury-concierto-madrid-musico-2074935.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-05",
+  "es_plan": true,
+  "titulo": "Bunbury en concierto en Madrid y gira por España",
+  "resumen": "Enrique Bunbury ofrece una serie de conciertos en España, comenzando en Madrid y continuando en Valencia, La Coruña y Zaragoza. El artista repasa su trayectoria en solitario y con Héroes del Silencio.",
+  "en": {
+   "titulo": "Bunbury concert in Madrid and tour across Spain",
+   "resumen": "Enrique Bunbury is offering a series of concerts in Spain, starting in Madrid and continuing in Valencia, La Coruña, and Zaragoza. The artist revisits his solo career and his work with Héroes del Silencio."
+  },
+  "inicio": "2026-12-04",
+  "fin": "2026-12-12",
+  "hora": null,
+  "lugar": "Movistar Arena",
+  "municipio": "Madrid",
+  "provincia": "Madrid",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "05ce6f50a7": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/05/frase-maria-montessori-educacion-hijos-unica-manera-conseguir-disciplina-ninos-libertad-2043640.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-05",
+  "es_plan": false
+ },
+ "0fdff224ec": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/05/goya-jota-cosmopolita-unen-nuevo-espectaculo-teatro-principal-2074898.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-05",
+  "es_plan": true,
+  "titulo": "Espectáculo 'Goya y la jota eterna' en Zaragoza",
+  "resumen": "Se estrena un nuevo espectáculo de jota que fusiona la tradición con la figura de Goya. Habrá cuatro funciones en el Teatro Principal de Zaragoza.",
+  "en": {
+   "titulo": "'Goya and the eternal jota' show in Zaragoza",
+   "resumen": "A new jota show is premiering, blending tradition with the figure of Goya. There will be four performances at the Teatro Principal in Zaragoza."
+  },
+  "inicio": "2026-12-10",
+  "fin": "2026-12-13",
+  "hora": null,
+  "lugar": "Teatro Principal",
+  "municipio": "Zaragoza",
+  "provincia": "Zaragoza",
+  "ambito": "local",
+  "gratis": false,
+  "precio": "entre 5 y 25 euros",
+  "temas": [
+   "cultura",
+   "musica",
+   "fiestas"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "69c29e05b9": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/05/jose-luis-guerin-ver-cine-clasico-es-como-leer-un-libro-un-acto-intimo-2074845.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-05",
+  "es_plan": true,
+  "titulo": "Festival La Mirada Tabú en Zaragoza",
+  "resumen": "El cineasta José Luis Guerín es el padrino del festival La Mirada Tabú, que programará cine de calidad y actividades complementarias en varios puntos de Zaragoza.",
+  "en": {
+   "titulo": "La Mirada Tabú Festival in Zaragoza",
+   "resumen": "Filmmaker José Luis Guerín is the patron of the La Mirada Tabú festival, which will screen quality films and offer complementary activities in various locations in Zaragoza."
+  },
+  "inicio": "2026-12-05",
+  "fin": "2026-12-11",
+  "hora": null,
+  "lugar": null,
+  "municipio": "Zaragoza",
+  "provincia": "Zaragoza",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.7
+ },
+ "d9a0955fd2": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/05/43a-feria-artesania-zaragoza-se-propone-animar-puente-diciembre-2074811.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-05",
+  "es_plan": true,
+  "titulo": "43ª Feria de Artesanía de Zaragoza",
+  "resumen": "La 43ª Feria de Artesanía de Zaragoza presenta 32 firmas aragonesas y tres talleres invitados. Se exhiben cerámica, piel, joyería, textil y más.",
+  "en": {
+   "titulo": "43rd Zaragoza Craft Fair",
+   "resumen": "The 43rd Zaragoza Craft Fair features 32 Aragonese firms and three guest workshops, showcasing ceramics, leather, jewelry, textiles, and more."
+  },
+  "inicio": "2026-12-05",
+  "fin": "2026-12-08",
+  "hora": null,
+  "lugar": "Cámara de Comercio",
+  "municipio": "Zaragoza",
+  "provincia": "Zaragoza",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "eb323fde55": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/05/planes-zaragoza-navidad-puente-diciembre-tiendas-abiertas-pista-hielo-mercadillo-belen-plaza-pilar-2074726.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-05",
+  "es_plan": true,
+  "titulo": "Navidad en Zaragoza: Pista de hielo, mercadillo y Belén",
+  "resumen": "Zaragoza celebra la Navidad con actividades como una pista de hielo, un mercadillo navideño y un gran Belén en la Plaza del Pilar, extendiéndose hasta el 6 de enero.",
+  "en": {
+   "titulo": "Christmas in Zaragoza: Ice rink, market, and Nativity scene",
+   "resumen": "Zaragoza celebrates Christmas with activities including an ice rink, a Christmas market, and a large Nativity scene in Plaza del Pilar, running until January 6th."
+  },
+  "inicio": "2026-12-05",
+  "fin": "2026-12-05",
+  "hora": null,
+  "lugar": "Plaza del Pilar",
+  "municipio": "Zaragoza",
+  "provincia": "Zaragoza",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "fiestas",
+   "ninos",
+   "navidad",
+   "actividades"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "2910842b8a": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/05/ruben-montoya-asociar-nuestra-identidad-unicamente-un-pasado-romano-conlleva-muchos-riesgos-2074489.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-05",
+  "es_plan": false
+ },
+ "238af724e4": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/05/jose-sacristan-famoso-albacete-logrono-bien-valorarlo-justa-medida-sentido-comun-2074445.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-05",
+  "es_plan": false
+ },
+ "bca55a5092": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/05/ortega-cano-siempre-he-tenido-deseo-pintar-desde-nino-he-estado-pintando-cerdo-2073666.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-05",
+  "es_plan": false
+ },
+ "fa2ac37794": {
+  "url": "https://www.elnortedecastilla.es/culturas/tv/patricia-conde-rechazar-propuestas-perderme-crianza-hijo-20261205000515-ntrc.html",
+  "fuente": "El Norte de Castilla (Culturas)",
+  "src": "prensa-nortecastilla-culturas",
+  "publicado": "2026-12-05",
+  "es_plan": true,
+  "titulo": "Patricia Conde presenta 'Juego de pelotas' en Antena 3",
+  "resumen": "Patricia Conde presenta la segunda temporada del concurso 'Juego de pelotas' en Antena 3, compaginando este proyecto con sus trabajos como actriz.",
+  "en": {
+   "titulo": "Patricia Conde presents 'Juego de pelotas' on Antena 3",
+   "resumen": "Patricia Conde hosts the second season of the game show 'Juego de pelotas' on Antena 3, balancing this project with her acting work."
+  },
+  "inicio": "2026-12-05",
+  "fin": "2026-12-05",
+  "hora": "22:00",
+  "lugar": null,
+  "municipio": null,
+  "provincia": "Castilla y León",
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "pantalla",
+   "actividades"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "c5a4e7f99c": {
+  "url": "https://www.elnortedecastilla.es/salamanca/herido-gravedad-inconsciente-tras-pelea-madrugada-salamanca-20261205111819-nt.html",
+  "fuente": "El Norte de Castilla (Salamanca)",
+  "src": "prensa-nortecastilla-salamanca",
+  "publicado": "2026-12-05",
+  "es_plan": false
+ },
+ "3bac8a5e64": {
+  "url": "https://www.diariosur.es/culturas/musica/delaossa-eazyboi-reunen-familia-hiphop-20261205112455-nt.html",
+  "fuente": "Diario Sur (Culturas)",
+  "src": "prensa-diariosur-culturas",
+  "publicado": "2026-12-05",
+  "es_plan": false
+ },
+ "1eda786d2e": {
+  "url": "https://www.ideal.es/culturas/escuela-taurina-antonio-ramirez-inaugurara-diciembre-monumental-20261205123330-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-05",
+  "es_plan": true,
+  "titulo": "Inauguración Escuela Taurina 'Antonio Ramírez' en Granada",
+  "resumen": "La Escuela Taurina 'Antonio Ramírez' se inaugurará el 20 de diciembre en la Monumental de Frascuelo con una clase práctica.",
+  "en": {
+   "titulo": "Inauguration of 'Antonio Ramírez' Bullfighting School in Granada",
+   "resumen": "The 'Antonio Ramírez' Bullfighting School will be inaugurated on December 20th at the Monumental de Frascuelo with a practical class."
+  },
+  "inicio": "2026-12-20",
+  "fin": "2026-12-20",
+  "hora": null,
+  "lugar": "Monumental de Frascuelo",
+  "municipio": null,
+  "provincia": "Granada",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "deporte",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "2de1f166af": {
+  "url": "https://www.elcorreo.com/culturas/musica/toc-banda-euskera-puede-tener-carrera-internacional-20261205152348-nt.html",
+  "fuente": "El Correo (Culturas)",
+  "src": "prensa-elcorreo-culturas",
+  "publicado": "2026-12-05",
+  "es_plan": true,
+  "titulo": "Presentación EP de TOC en la Azoka de Durango",
+  "resumen": "La banda TOC presenta su nuevo EP, 'Beste adabu bat', en la Azoka de Durango, destacando la posibilidad de carreras internacionales para grupos en euskera.",
+  "en": {
+   "titulo": "TOC EP presentation at Azoka de Durango",
+   "resumen": "The band TOC is presenting their new EP, 'Beste adabu bat', at the Azoka de Durango, highlighting the potential for international careers for Basque-language groups."
+  },
+  "inicio": "2026-12-05",
+  "fin": "2026-12-05",
+  "hora": null,
+  "lugar": "Azoka de Durango",
+  "municipio": "Durango",
+  "provincia": "Vizcaya",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "e0f7c5ac66": {
+  "url": "https://www.elcorreo.com/culturas/territorios/monet-luz-permanece-cien-anos-despues-muerte-20261205194513-nt.html",
+  "fuente": "El Correo (Culturas)",
+  "src": "prensa-elcorreo-culturas",
+  "publicado": "2026-12-05",
+  "es_plan": true,
+  "titulo": "Exposiciones en Francia sobre Claude Monet",
+  "resumen": "Francia conmemora el centenario de la muerte de Claude Monet con diversas exposiciones y la conservación de sus jardines en Giverny.",
+  "en": {
+   "titulo": "Claude Monet exhibitions in France",
+   "resumen": "France commemorates the centenary of Claude Monet's death with various exhibitions and the preservation of his gardens in Giverny."
+  },
+  "inicio": "2026-12-05",
+  "fin": "2026-12-05",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": "País Vasco",
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.6
+ },
+ "c19db9bd90": {
+  "url": "https://www.diariovasco.com/culturas/pep-ramis-coreografo-danza-mal-pelo-20261205192445-nt.html",
+  "fuente": "El Diario Vasco (Culturas)",
+  "src": "prensa-diariovasco-culturas",
+  "publicado": "2026-12-05",
+  "es_plan": true,
+  "titulo": "Mal Pelo presenta 'We' en el Victoria Eugenia",
+  "resumen": "La compañía Mal Pelo, galardonada con el Premio Nacional de Danza, presenta su obra 'We', una reflexión sobre el legado, este sábado en el teatro Victoria Eugenia.",
+  "en": {
+   "titulo": "Mal Pelo presents 'We' at Victoria Eugenia",
+   "resumen": "The Mal Pelo company, winner of the National Dance Award, presents their work 'We', a reflection on legacy, this Saturday at the Victoria Eugenia theater."
+  },
+  "inicio": "2026-12-05",
+  "fin": "2026-12-05",
+  "hora": null,
+  "lugar": "Victoria Eugenia",
+  "municipio": null,
+  "provincia": "Gipuzkoa",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "ed2e5b6164": {
+  "url": "https://www.lasprovincias.es/culturas/tv/tve-anuncia-emision-guapo-heredero-busca-esposa-20261204001712-nt.html",
+  "fuente": "Las Provincias (Culturas)",
+  "src": "prensa-lasprovincias-culturas",
+  "publicado": "2026-12-05",
+  "es_plan": true,
+  "titulo": "TVE emite 'Guapo heredero busca esposa' y 'Los Vengadores'",
+  "resumen": "La programación de cine en abierto de Televisión Española para este sábado incluye la película 'Guapo heredero busca esposa', protagonizada por Alfredo Landa, y una entrega de 'Los Vengadores'.",
+  "en": {
+   "titulo": "TVE broadcasts 'Guapo heredero busca esposa' and 'The Avengers'",
+   "resumen": "Spanish public television's open-air cinema programming for this Saturday includes the film 'Guapo heredero busca esposa', starring Alfredo Landa, and an installment of 'The Avengers'."
+  },
+  "inicio": "2026-12-05",
+  "fin": "2026-12-05",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": true,
+  "precio": null,
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "c92136be01": {
+  "url": "https://www.eldiariomontanes.es/culturas/recta-final-meeting-baby-escena-mirinaque-20261205082946-nt.html",
+  "fuente": "El Diario Montañés (Culturas)",
+  "src": "prensa-diariomontanes-culturas",
+  "publicado": "2026-12-05",
+  "es_plan": true,
+  "titulo": "Últimos días del 'Meeting Baby' con 'Tumbalafusta'",
+  "resumen": "El ciclo 'Meeting Baby' de Escena Miriñaque concluye el 27 de diciembre, ofreciendo este fin de semana la obra 'Tumbalafusta' de la compañía catalana La Ruta 40.",
+  "en": {
+   "titulo": "Last days of 'Meeting Baby' with 'Tumbalafusta'",
+   "resumen": "The 'Meeting Baby' cycle by Escena Miriñaque concludes on December 27th, offering the play 'Tumbalafusta' by the Catalan company La Ruta 40 this weekend."
+  },
+  "inicio": "2026-12-05",
+  "fin": "2026-12-06",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": "Cantabria",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "ninos",
+   "actividades"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "159ad7c507": {
+  "url": "https://www.eldiariomontanes.es/culturas/rechazan-inmigracion-corazon-tremendamente-podrido-20261205075801-nt.html",
+  "fuente": "El Diario Montañés (Culturas)",
+  "src": "prensa-diariomontanes-culturas",
+  "publicado": "2026-12-05",
+  "es_plan": true,
+  "titulo": "Obra 'Fronteras' en el Palacio de Festivales",
+  "resumen": "La ganadora de dos Goyas presenta la obra 'Fronteras' en el Palacio de Festivales, una pieza que reflexiona sobre la indiferencia de Occidente ante las crisis humanitarias.",
+  "en": {
+   "titulo": "'Fronteras' play at Palacio de Festivales",
+   "resumen": "The two-time Goya award winner presents the play 'Fronteras' at the Palacio de Festivales, a piece that reflects on Western indifference to humanitarian crises."
+  },
+  "inicio": "2026-12-05",
+  "fin": "2026-12-05",
+  "hora": null,
+  "lugar": "Palacio de Festivales",
+  "municipio": null,
+  "provincia": "Cantabria",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "846bb49368": {
+  "url": "https://www.larioja.com/culturas/exposicion-ratilla-historia-fanzine-logrones-20261205145933-nt.html",
+  "fuente": "La Rioja (Culturas)",
+  "src": "prensa-larioja-culturas",
+  "publicado": "2026-12-05",
+  "es_plan": true,
+  "titulo": "Exposición 'La Ratilla' sobre fanzines logroñeses",
+  "resumen": "La exposición 'La Ratilla' en Logroño rescata la historia del fanzine local de los años 90, recorriendo los nueve números de una publicación artesanal.",
+  "en": {
+   "titulo": "'La Ratilla' exhibition on Logroño fanzines",
+   "resumen": "The 'La Ratilla' exhibition in Logroño revives the history of local 90s fanzines, showcasing the nine issues of a handmade publication."
+  },
+  "inicio": "2026-12-05",
+  "fin": "2026-12-05",
+  "hora": null,
+  "lugar": null,
+  "municipio": "Logroño",
+  "provincia": "La Rioja",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "libros",
+   "museos"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "cf788043b4": {
+  "url": "https://www.20minutos.es/musica/ghetto-anuncia-trilogy-tour-2027-su-primera-gira-salas-por-espana_7069993_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-04",
+  "es_plan": true,
+  "titulo": "De La Ghetto: Trilogy Tour 2027 en España",
+  "resumen": "El artista de reguetón De La Ghetto inicia en marzo de 2027 su primera gira de salas por España, 'Trilogy Tour 2027', visitando seis ciudades.",
+  "en": {
+   "titulo": "De La Ghetto: Trilogy Tour 2027 in Spain",
+   "resumen": "Reggaeton artist De La Ghetto kicks off his first Spanish club tour, 'Trilogy Tour 2027', in March 2027, visiting six cities."
+  },
+  "inicio": "2027-03-09",
+  "fin": "2027-03-19",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": "España",
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "actividades"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "adf608f5f7": {
+  "url": "https://www.20minutos.es/libros/isabel-allende-ya-es-best-seller-con-su-premio-planeta-un-mes-hora-antes-alba-arrasa-espana-latinoamerica_7069995_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-04",
+  "es_plan": false
+ },
+ "cf28fdd29b": {
+  "url": "https://www.20minutos.es/musica/asi-suena-not-giving-up-on-us-esperada-colaboracion-aitana-martin-garrix_7069872_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-04",
+  "es_plan": false
+ },
+ "b637e06a26": {
+  "url": "https://www.20minutos.es/musica/nick-cave-regresa-espana-septiembre-junto-colin-greenwood-bajista-radiohead_7069842_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-04",
+  "es_plan": true,
+  "titulo": "Nick Cave actúa en Barcelona y Valencia en 2027",
+  "resumen": "Nick Cave actuará en España el 13 de septiembre de 2027 en Barcelona y el 20 de septiembre en Valencia, acompañado por Colin Greenwood de Radiohead.",
+  "en": {
+   "titulo": "Nick Cave performs in Barcelona and Valencia in 2027",
+   "resumen": "Nick Cave will perform in Spain on September 13, 2027, in Barcelona and on September 20 in Valencia, accompanied by Radiohead's Colin Greenwood."
+  },
+  "inicio": "2027-09-13",
+  "fin": "2027-09-20",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": "España",
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "0a982fdc94": {
+  "url": "https://www.20minutos.es/musica/luis-miguel-novio-paloma-cuevas-saca-nuevo-disco-mi-gran-amor-nueve-anos-despues-ultimo_7069684_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-04",
+  "es_plan": false
+ },
+ "beeff8b1f8": {
+  "url": "https://www.20minutos.es/cultura/japon-se-cansa-promocionar-anime-su-cultura-extranjero-tras-perder-310-millones-euros-da-tijeretazo_7069670_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-04",
+  "es_plan": false
+ },
+ "c3f45f2da0": {
+  "url": "https://www.20minutos.es/musica/rocio-carrasco-rescata-disco-pendiente-rocio-jurado-verla-cantando-este-disco-me-daba-sensacion-que-estaba-viva_7069390_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-04",
+  "es_plan": false
+ },
+ "e8596c82ad": {
+  "url": "https://elpais.com/cultura/cine/2026-12-04/vengadores-doomsday-contra-dune-parte-3-y-otros-esperados-estrenos-de-cine-en-diciembre.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-04",
+  "es_plan": false
+ },
+ "99f5f20c33": {
+  "url": "https://elpais.com/espana/catalunya/2026-12-04/la-generalitat-eleva-al-constitucional-el-litigio-por-los-murales-de-sijena-y-amenaza-con-prolongar-el-proceso.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-04",
+  "es_plan": false
+ },
+ "dccc05e57b": {
+  "url": "https://elpais.com/cultura/2026-12-04/estafa-en-la-venta-de-entradas-para-un-concierto-de-estopa-en-valencia-se-puede-reclamar-el-dinero-perdido.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-04",
+  "es_plan": false
+ },
+ "a5efb2969e": {
+  "url": "https://elpais.com/cultura/2026-12-04/yunchan-lim-hace-suyo-a-mozart-sin-alterar-sus-partituras.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-04",
+  "es_plan": false
+ },
+ "8757796749": {
+  "url": "https://elpais.com/suscripciones/elpaismas/experiencias/2026-12-04/disfruta-de-una-visita-guiada-en-el-centro-botin-de-santander.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-04",
+  "es_plan": true,
+  "titulo": "Visita guiada en el Centro Botín de Santander",
+  "resumen": "El Centro Botín ofrece una visita guiada exclusiva para suscriptores de EL PAÍS a dos de sus exposiciones. La visita tendrá lugar el sábado 19 de diciembre a las 12:00.",
+  "en": {
+   "titulo": "Guided tour at the Botín Centre in Santander",
+   "resumen": "The Botín Centre is offering an exclusive guided tour for EL PAÍS subscribers to two of its exhibitions. The tour will take place on Saturday, December 19th at 12:00 PM."
+  },
+  "inicio": "2026-12-19",
+  "fin": "2026-12-19",
+  "hora": "12:00",
+  "lugar": "Centro Botín",
+  "municipio": "Santander",
+  "provincia": "Cantabria",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "a36294542a": {
+  "url": "https://www.lavanguardia.com/cultura/20261204/11701294/ethan-iverson-liceu-big-band-poco.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-04",
+  "es_plan": false
+ },
+ "6032d5684e": {
+  "url": "https://www.lavanguardia.com/cultura/musica/20261204/11701276/nick-cave-regresa-espana-septiembre-dos-conciertos-barcelona-valencia.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-04",
+  "es_plan": true,
+  "titulo": "Nick Cave en concierto en Barcelona y Valencia",
+  "resumen": "Nick Cave actuará en España en septiembre de 2027, con conciertos en Barcelona (13 de septiembre) y Valencia (20 de septiembre). Estará acompañado por el bajista de Radiohead.",
+  "en": {
+   "titulo": "Nick Cave in concert in Barcelona and Valencia",
+   "resumen": "Nick Cave will perform in Spain in September 2027, with concerts in Barcelona (September 13th) and Valencia (September 20th). He will be accompanied by Radiohead's bassist."
+  },
+  "inicio": "2027-09-13",
+  "fin": "2027-09-20",
+  "hora": null,
+  "lugar": "L'Auditori (Barcelona), Palau de les Arts (Valencia)",
+  "municipio": "Barcelona, València",
+  "provincia": "Barcelona, Valencia",
+  "ambito": "nacional",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "4acc078907": {
+  "url": "https://www.lavanguardia.com/cultura/20261204/11701269/jonathan-nott-me-gusta-actitud-gente-catalana-dicen.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-04",
+  "es_plan": false
+ },
+ "1757850bcf": {
+  "url": "https://www.lavanguardia.com/cultura/20261204/11701225/presentacion-oficial-jonathan-nott-nuevo-director-musical-liceu.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-04",
+  "es_plan": false
+ },
+ "ab6d7cad82": {
+  "url": "https://www.lavanguardia.com/cultura/20261204/11701154/catalunya-eleva-constitucional-litigio-pinturas-sala-capitular-sijena.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-04",
+  "es_plan": false
+ },
+ "c4c742f6c6": {
+  "url": "https://www.lavanguardia.com/cultura/20261204/11701071/mil-nuevas-maneras-llegar-libro-amazon-foro-lectura-brl.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-04",
+  "es_plan": false
+ },
+ "513da9223f": {
+  "url": "https://www.lavanguardia.com/cultura/20261204/11701014/homenaje-raimon-palau-musica-suma-segundo-concierto-2-febrero.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-04",
+  "es_plan": true,
+  "titulo": "Segundo concierto homenaje a Raimon en Barcelona",
+  "resumen": "Debido a la gran acogida, se ha programado una segunda fecha para el concierto homenaje al cantautor Raimon en el Palau de la Música Catalana de Barcelona. Será el 2 de febrero.",
+  "en": {
+   "titulo": "Second tribute concert to Raimon in Barcelona",
+   "resumen": "Due to high demand, a second date has been scheduled for the tribute concert to singer-songwriter Raimon at the Palau de la Música Catalana in Barcelona. It will take place on February 2nd."
+  },
+  "inicio": "2027-02-02",
+  "fin": "2027-02-02",
+  "hora": null,
+  "lugar": "Palau de la Música Catalana",
+  "municipio": "Barcelona",
+  "provincia": "Barcelona",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "ef6a1cd9eb": {
+  "url": "https://www.lavanguardia.com/cultura/20261204/11700787/eli-cortinas-reflexiona-sobre-capacidad-manipuladora-imagenes-reina-sofia.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-04",
+  "es_plan": false
+ },
+ "7e5234c4af": {
+  "url": "https://www.lavanguardia.com/cultura/20261204/11700697/mnac-certifica-pinturas-profanas-llegaron-buen-monasterio-sijena.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-04",
+  "es_plan": false
+ },
+ "7ad4289f3c": {
+  "url": "https://www.ara.cat/cultura/teatre/sergi-belbel-torna-l-univers-quantic-drama-sentimental_1_5933469.html",
+  "fuente": "Ara (Cultura)",
+  "src": "prensa-ara-cultura",
+  "publicado": "2026-12-04",
+  "es_plan": false
+ },
+ "1c0dbe0dd9": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/04/bola-negra-hace-historia-con-11-nominaciones-los-premios-critics-choice-awards-2074878.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-04",
+  "es_plan": false
+ },
+ "92c091e1f2": {
+  "url": "https://www.heraldo.es/ocio-y-cultura/las-fotos-43a-feria-artesania-zaragoza-2074815-1.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-04",
+  "es_plan": true,
+  "titulo": "43ª Feria de Artesanía de Zaragoza",
+  "resumen": "La 43ª Feria de Artesanía de Zaragoza se celebra hasta el martes 8 de diciembre en la Cámara de Comercio. Presenta 32 puestos de joyería, vidrio, piel, cerámica y textil.",
+  "en": {
+   "titulo": "43rd Zaragoza Craft Fair",
+   "resumen": "The 43rd Zaragoza Craft Fair is being held until Tuesday, December 8th at the Chamber of Commerce. It features 32 stalls offering jewelry, glass, leather, ceramics, and textiles."
+  },
+  "inicio": "2026-12-04",
+  "fin": "2026-12-08",
+  "hora": null,
+  "lugar": "Cámara de Comercio",
+  "municipio": "Zaragoza",
+  "provincia": "Zaragoza",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "fiestas",
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "6e0bdef269": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/04/critica-concierto-little-barrie-vivan-las-rarezas-2074814.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-04",
+  "es_plan": false
  }
 }

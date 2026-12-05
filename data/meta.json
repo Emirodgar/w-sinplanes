@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-05T13:21:20.795Z",
+  "generated": "2026-12-05T14:47:12.455Z",
   "today": "2026-12-05",
-  "events": 12121,
-  "review": 11,
+  "events": 12149,
+  "review": 12,
   "ai": {
-    "calls": 0,
-    "seconds": 41,
+    "calls": 14,
+    "seconds": 232,
     "tripped": false
   },
   "sources": [
@@ -108,7 +108,7 @@
     {
       "id": "prensa-elcorreo-culturas",
       "status": "ok",
-      "count": 15,
+      "count": 16,
       "candidatos": true
     },
     {
@@ -144,7 +144,7 @@
     {
       "id": "prensa-larioja-culturas",
       "status": "ok",
-      "count": 14,
+      "count": 15,
       "candidatos": true
     },
     {
