@@ -178,33 +178,6 @@
   "a_cubierto": true,
   "confianza": 0.62
  },
- "27544069fe": {
-  "url": "https://www.ara.cat/cultura/arquitectura/48h-open-house-barcelona-2026-10-edificis-t-agradara-visitar_1_5880841.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-10-19",
-  "es_plan": true,
-  "titulo": "48h Open House Barcelona 2026",
-  "resumen": "Festival de arquitectura con visitas a edificios abiertos el sábado 24 y el domingo 25 de octubre en Barcelona y cinco poblaciones más.",
-  "en": {
-   "titulo": "48h Open House Barcelona 2026",
-   "resumen": "Architecture festival with visits to open buildings on Saturday 24 and Sunday 25 October in Barcelona and five more towns."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-10-25",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.92
- },
  "9ab326b640": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/20/rocio-guerrero-toda-feria-es-barroca-esta-llena-estimulos-2060721.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -590,35 +563,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "4b9ceb6227": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/21/doblete-solidario-kase-asturias-para-promover-musica-los-espacios-rurales-2061411.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-10-21",
-  "es_plan": true,
-  "titulo": "Conciertos de Kase.O en Asturias",
-  "resumen": "Kase.O ofrecerá dos conciertos en Asturias, en Grandas de Salime y Boal, como cierre de unos talleres creativos para promover la música en espacios rurales.",
-  "en": {
-   "titulo": "Kase.O concerts in Asturias",
-   "resumen": "Kase.O will perform two concerts in Asturias, in Grandas de Salime and Boal, as the closing event of creative workshops promoting music in rural areas."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-10-25",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": "Asturias",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura",
-   "actividades"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
  },
  "5aa88dc836": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/21/jose-miguel-contreras-ceo-septima-espana-hueco-debate-tranquilo-sin-gritos-insultos-2061323.html",
@@ -1013,34 +957,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "aee3c01d21": {
-  "url": "https://www.lavanguardia.com/cultura/20261022/11664947/tolcachir-morganti-forest.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-10-22",
-  "es_plan": true,
-  "titulo": "Estreno de 'The forest' en España dentro del festival Temporada Alta",
-  "resumen": "La obra 'The forest', una fusión de teatro y danza de Claudio Tolcachir y Cristiana Morganti, se estrena en España en el Teatre de Salt. Forma parte del festival Temporada Alta.",
-  "en": {
-   "titulo": "Premiere of 'The forest' in Spain as part of the Temporada Alta festival",
-   "resumen": "The play 'The forest', a fusion of theater and dance by Claudio Tolcachir and Cristiana Morganti, premieres in Spain at the Teatre de Salt. It is part of the Temporada Alta festival."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-10-25",
-  "hora": null,
-  "lugar": "Teatre de Salt",
-  "municipio": "Salt",
-  "provincia": "Girona",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "actividades"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
  "85ed936a86": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/22/ciclo-mujeres-escena-regresa-teatro-las-esquinas-zaragoza-con-una-edicion-diez-2061633.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -1153,34 +1069,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "436e86187e": {
-  "url": "https://www.elcorreo.com/culturas/musica/flamencas-mercedes-ruiz-paca-rodriguez-macanita-actuan-20261022012938-nt.html",
-  "fuente": "El Correo (Culturas)",
-  "src": "prensa-elcorreo-culturas",
-  "publicado": "2026-10-22",
-  "es_plan": true,
-  "titulo": "Actuaciones flamencas en Bizkaia",
-  "resumen": "Las cantaoras Mercedes Ruiz, Paca Rodríguez y La Macanita ofrecerán tres espectáculos flamencos separados en Bizkaia durante el fin de semana.",
-  "en": {
-   "titulo": "Flamenco performances in Bizkaia",
-   "resumen": "Singers Mercedes Ruiz, Paca Rodríguez, and La Macanita will offer three separate flamenco shows in Bizkaia over the weekend."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-25",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": "Bizkaia",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "musica"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
  "c0762ea372": {
   "url": "https://www.laverdad.es/culturas/arde-bogota-abre-jueves-venta-general-entradas-20261022103522-nt.html",
   "fuente": "La Verdad (Culturas)",
@@ -1236,62 +1124,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "40aa747b4c": {
-  "url": "https://www.larioja.com/culturas/musica/sala-fundicion-celebra-cinco-anos-musica-directo-20261021175206-nt.html",
-  "fuente": "La Rioja (Culturas)",
-  "src": "prensa-larioja-culturas",
-  "publicado": "2026-10-22",
-  "es_plan": true,
-  "titulo": "Aniversario de la sala Fundición",
-  "resumen": "La sala Fundición celebra su quinto aniversario con conciertos que se extenderán hasta este domingo.",
-  "en": {
-   "titulo": "Fundición Venue's Anniversary",
-   "resumen": "The Fundición venue celebrates its fifth anniversary with concerts running until this Sunday."
-  },
-  "inicio": "2026-10-22",
-  "fin": "2026-10-25",
-  "hora": null,
-  "lugar": "Sala Fundición",
-  "municipio": null,
-  "provincia": "La Rioja",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
- "ebd2377e4f": {
-  "url": "https://www.larioja.com/culturas/agenda-cultural-rioja-octubre-20261015113024-nt.html",
-  "fuente": "La Rioja (Culturas)",
-  "src": "prensa-larioja-culturas",
-  "publicado": "2026-10-22",
-  "es_plan": true,
-  "titulo": "Agenda cultural de La Rioja (22-25 Oct)",
-  "resumen": "La Rioja ofrece música con Vivaldi y 'El lago de los cisnes', teatro en el Bretón y microteatro en Calahorra entre el 22 y 25 de octubre.",
-  "en": {
-   "titulo": "Cultural Agenda of La Rioja (Oct 22-25)",
-   "resumen": "La Rioja offers music with Vivaldi and 'Swan Lake', theater at Bretón, and micro-theater in Calahorra between October 22 and 25."
-  },
-  "inicio": "2026-10-22",
-  "fin": "2026-10-25",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": "La Rioja",
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "musica",
-   "libros"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
  },
  "4937f8e4a8": {
   "url": "https://www.larioja.com/culturas/grupo-enigma-taller-sonoro-xii-festival-musica-20261022092020-nt.html",
@@ -1404,35 +1236,6 @@
    "libros"
   ],
   "a_cubierto": true,
-  "confianza": 0.9
- },
- "3e0ac8e2db": {
-  "url": "https://www.lavanguardia.com/local/barcelones-nord/20261021/11663894/passage-insolit-vuelve-santa-coloma-16-espectaculos-tres-estrenos.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-10-21",
-  "es_plan": true,
-  "titulo": "Festival Passatge Insòlit en Santa Coloma de Gramenet",
-  "resumen": "La 21ª edición del festival Passatge Insòlit se celebra en Santa Coloma de Gramenet con 16 espectáculos de artes escénicas, incluyendo tres estrenos.",
-  "en": {
-   "titulo": "Passage Insòlit Festival in Santa Coloma de Gramenet",
-   "resumen": "The 21st edition of the Passatge Insòlit festival takes place in Santa Coloma de Gramenet with 16 performing arts shows, including three premieres."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-10-25",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Santa Coloma de Gramenet",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "actividades",
-   "fiestas"
-  ],
-  "a_cubierto": null,
   "confianza": 0.9
  },
  "b350fa259c": {
@@ -1576,60 +1379,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "b736687fc5": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/23/comedia-ultima-oportunidad-retorno-llega-teatro-mercado-zaragoza-2061944.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "La comedia \"La última oportunidad, el retorno\" en el Teatro del Mercado de Zaragoza",
-  "resumen": "La compañía Teatro con Botas presenta \"La última oportunidad, el retorno\" en el Teatro del Mercado de Zaragoza. La obra, que coincide con el décimo aniversario de la compañía, se podrá ver desde este viernes hasta el domingo.",
-  "en": {
-   "titulo": "The comedy \"La última oportunidad, el retorno\" at the Teatro del Mercado in Zaragoza",
-   "resumen": "The company Teatro con Botas presents \"La última oportunidad, el retorno\" at the Teatro del Mercado in Zaragoza. The play, coinciding with the company's tenth anniversary, can be seen from this Friday to Sunday."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-25",
-  "hora": null,
-  "lugar": "Teatro del Mercado",
-  "municipio": "Zaragoza",
-  "provincia": "Zaragoza",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
- "3187fa5d43": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/23/pueblo-zaragoza-transformara-plato-cine-animacion-2061898.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "XXIII Festival Nacional de Cortos de Animación \"Animainzón\" en Ainzón",
-  "resumen": "El municipio de Ainzón celebra la XXIII edición del festival nacional de cortos de animación \"Animainzón\" este fin de semana, del viernes 23 al domingo 25 de octubre. El evento se ha consolidado como una cita imprescindible en el Campo de Borja.",
-  "en": {
-   "titulo": "XXIII National Animation Short Film Festival \"Animainzón\" in Ainzón",
-   "resumen": "The municipality of Ainzón celebrates the XXIII edition of the national animation short film festival \"Animainzón\" this weekend, from Friday, October 23rd to Sunday, October 25th. The event has become an essential date in the Campo de Borja region."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-25",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Ainzón",
-  "provincia": "Zaragoza",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
  "e94e1441bf": {
   "url": "https://www.diariovasco.com/culturas/musica/exkixu-vuelve-alex-sardui-concierto-20261022125445-nt.html",
   "fuente": "El Diario Vasco (Culturas)",
@@ -1657,34 +1406,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "f30c0ff392": {
-  "url": "https://www.laverdad.es/culturas/caminos-risa-region-murcia-20261022210627-nt.html",
-  "fuente": "La Verdad (Culturas)",
-  "src": "prensa-laverdad-culturas",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "Fin de semana de humor en la Región de Murcia",
-  "resumen": "La Región de Murcia celebra un fin de semana lleno de humor con eventos en el Teatro Circo Apolo, La Puerta Falsa y el festival Murcia Sonríe.",
-  "en": {
-   "titulo": "Weekend of Comedy in the Region of Murcia",
-   "resumen": "The Region of Murcia celebrates a weekend full of comedy with events at Teatro Circo Apolo, La Puerta Falsa, and the Murcia Sonríe festival."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-25",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": "Murcia",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "fiestas"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
  },
  "3d403669ba": {
   "url": "https://www.larioja.com/culturas/musica/abonos-ciegos-festival-moradillos-prejano-20261022160052-nt.html",
@@ -2048,34 +1769,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "1d8ce94b56": {
-  "url": "https://llegim.ara.cat/comic/comic-independent-protagonitza-quarta-edicio-festival-patac-lleida_25_5888547.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "Festival Patac de cómic independent en Lleida",
-  "resumen": "Lleida acoge la cuarta edición del Festival Patac, dedicado al cómic independiente, con 54 expositores, autores invitados y actividades hasta el 25 de octubre.",
-  "en": {
-   "titulo": "Patac Festival of independent comics in Lleida",
-   "resumen": "Lleida hosts the fourth edition of the Patac Festival, dedicated to independent comics, featuring 54 exhibitors, invited authors, and activities until October 25."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-25",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Lleida",
-  "provincia": "Lleida",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "libros"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
  "c2339e14b1": {
   "url": "https://llegim.ara.cat/actualitat/pors-futurs-possibles-marquen-programacio-festival-42_25_5888089.html",
   "fuente": "Ara (Cultura)",
@@ -2118,148 +1811,6 @@
   },
   "inicio": "2026-11-05",
   "fin": "2026-11-05",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "pantalla",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "03afea2c2f": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/23/fuegos-artificiales-zaragoza-horario-donde-ferias-valdespartera-2062154.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "Fuegos artificiales y fin de fiestas en Zaragoza",
-  "resumen": "Este fin de semana, Zaragoza celebra el cierre del Recinto Ferial de Valdespartera con fuegos artificiales el sábado 24 a las 22:00 y atracciones al 50% de descuento el domingo 25.",
-  "en": {
-   "titulo": "Fireworks and end of festivities in Zaragoza",
-   "resumen": "This weekend, Zaragoza celebrates the closing of the Valdespartera Fairgrounds with fireworks on Saturday the 24th at 10:00 PM and 50% off attractions on Sunday the 25th."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-10-25",
-  "hora": "22:00",
-  "lugar": "Recinto Ferial de Valdespartera",
-  "municipio": "Zaragoza",
-  "provincia": "Zaragoza",
-  "ambito": "local",
-  "gratis": null,
-  "precio": "50% descuento atracciones el domingo",
-  "temas": [
-   "fiestas",
-   "ninos"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "e6f31e36ae": {
-  "url": "https://www.elnortedecastilla.es/culturas/seminci/programa/programa-completo-seminci-2026-domingo-octubre-20261025092537-nt.html",
-  "fuente": "El Norte de Castilla (Culturas)",
-  "src": "prensa-nortecastilla-culturas",
-  "publicado": "2026-10-25",
-  "es_plan": true,
-  "titulo": "Programa Seminci 2026: domingo 25 de octubre",
-  "resumen": "Consulta el programa completo de la tercera jornada de la Semana Internacional del Cine de Valladolid, que se celebra hoy.",
-  "en": {
-   "titulo": "Seminci 2026 Program: Sunday, October 25",
-   "resumen": "Check out the full program for the third day of the Valladolid International Film Week, taking place today."
-  },
-  "inicio": "2026-10-25",
-  "fin": "2026-10-25",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Valladolid",
-  "provincia": "Valladolid",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "a240359362": {
-  "url": "https://www.elcorreo.com/culturas/musica/pasion-vega-musica-aliciente-importante-crear-unidad-20261024231339-nt.html",
-  "fuente": "El Correo (Culturas)",
-  "src": "prensa-elcorreo-culturas",
-  "publicado": "2026-10-25",
-  "es_plan": true,
-  "titulo": "Pasión Vega en el Teatro Arriaga con temas de Almodóvar",
-  "resumen": "Pasión Vega actuará el próximo domingo en el Teatro Arriaga interpretando temas de películas de Almodóvar, como parte de su proyecto 'Ura Bere Bidean'.",
-  "en": {
-   "titulo": "Pasión Vega at Arriaga Theater with Almodóvar Film Themes",
-   "resumen": "Pasión Vega will perform next Sunday at the Arriaga Theater, singing songs from Almodóvar's films, as part of her 'Ura Bere Bidean' project."
-  },
-  "inicio": "2026-10-25",
-  "fin": "2026-10-25",
-  "hora": null,
-  "lugar": "Teatro Arriaga",
-  "municipio": "Bilbao",
-  "provincia": "Vizcaya",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
- "2bca9ab977": {
-  "url": "https://www.lasprovincias.es/culturas/musica/valenciano-salva-videojuegos-olvido-20261014235831-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-10-25",
-  "es_plan": true,
-  "titulo": "Concierto de música de videojuegos en el Roig Arena",
-  "resumen": "Luis García, coleccionista de videojuegos, promueve un concierto en el Roig Arena con música de sagas como Final Fantasy y Super Mario Bros.",
-  "en": {
-   "titulo": "Video Game Music Concert at Roig Arena",
-   "resumen": "Video game collector Luis García is promoting a concert at the Roig Arena featuring music from sagas like Final Fantasy and Super Mario Bros."
-  },
-  "inicio": "2026-10-25",
-  "fin": "2026-10-25",
-  "hora": null,
-  "lugar": "Roig Arena",
-  "municipio": "Valencia",
-  "provincia": "Valencia",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
- "060379a31e": {
-  "url": "https://www.lasprovincias.es/culturas/tv/tve-emite-domingo-orgullo-prejuicio-keira-knightley-20261024235242-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-10-25",
-  "es_plan": true,
-  "titulo": "TVE emite 'Orgullo y prejuicio' este domingo",
-  "resumen": "La oferta televisiva de TVE para este domingo 25 de octubre incluye la emisión de la película 'Orgullo y prejuicio', además de una de James Bond y 'Captain Fantastic'.",
-  "en": {
-   "titulo": "TVE Airs 'Pride and Prejudice' This Sunday",
-   "resumen": "TVE's television offering for this Sunday, October 25, includes the broadcast of the film 'Pride and Prejudice', as well as a James Bond movie and 'Captain Fantastic'."
-  },
-  "inicio": "2026-10-25",
-  "fin": "2026-10-25",
   "hora": null,
   "lugar": null,
   "municipio": null,
@@ -2387,34 +1938,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "c6c31dcf0f": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/23/ultima-oportunidad-ferias-valdespartera-zaragoza-atracciones-descuento-2062173.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "Último día de ferias en Valdespartera (Zaragoza): atracciones al 50%",
-  "resumen": "Este domingo 25 de octubre es el último día para disfrutar de las ferias de Valdespartera en Zaragoza, con atracciones al 50% de descuento.",
-  "en": {
-   "titulo": "Last day of fairs in Valdespartera (Zaragoza): 50% off rides",
-   "resumen": "This Sunday, October 25th, is the last day to enjoy the Valdespartera fairs in Zaragoza, with rides at 50% discount."
-  },
-  "inicio": "2026-10-25",
-  "fin": "2026-10-25",
-  "hora": null,
-  "lugar": "Recinto Ferial de Valdespartera",
-  "municipio": "Zaragoza",
-  "provincia": "Zaragoza",
-  "ambito": "local",
-  "gratis": false,
-  "precio": "50% de descuento en atracciones",
-  "temas": [
-   "fiestas",
-   "actividades"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
  },
  "fd27d88751": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/26/ben-sims-dj-pepo-estella-boersma-halloween-florida-135-2062854.html",
@@ -19827,13 +19350,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "58cb855600": {
-  "url": "https://www.20minutos.es/libros/una-biblioteca-con-1-984-ejemplares-novela-1984-george-orwell-podria-llegar-cataluna-tras-su-paso-por-glasgow_7063648_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-11-20",
-  "es_plan": false
- },
  "00166378ab": {
   "url": "https://www.20minutos.es/libros/corazon-llamas-un-libro-ilustrado-que-recuerda-pensadora-maria-zambrano_7063644_0.html",
   "fuente": "20minutos (Cultura)",
@@ -19890,13 +19406,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "f31d58af00": {
-  "url": "https://www.20minutos.es/libros/coque-malla-macarena-cabo-pasion-contada-como-una-novela-nos-une-una-conexion-quimica-fisica-emocional_7062328_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-11-20",
-  "es_plan": false
- },
  "4ce935dbc9": {
   "url": "https://www.20minutos.es/musica/alejandro-sanz-anuncia-ahora-que-una-nueva-gira-por-espana-para-2027-otro-verano-juntos_7063553_0.html",
   "fuente": "20minutos (Cultura)",
@@ -19952,62 +19461,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.9
- },
- "9da004c275": {
-  "url": "https://www.20minutos.es/artes/una-nina-pintor-yoshitomo-nara-se-vende-por-15-9-millones-dolares-plena-fiebre-por-artista-nueva-york_7063448_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-11-20",
-  "es_plan": false
- },
- "d45cc3c95d": {
-  "url": "https://www.20minutos.es/musica/entrevista-mafalda-cardenal-disco-belonia_7056572_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-11-20",
-  "es_plan": false
- },
- "1d331de6c6": {
-  "url": "https://elpais.com/cultura/cine/2026-11-20/david-verdaguer-actor-un-problema-del-periodismo-y-de-la-interpretacion-es-que-hay-egos-por-medio-todo-el-rato.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-20",
-  "es_plan": false
- },
- "923c78f434": {
-  "url": "https://elpais.com/cultura/cine/2026-11-20/el-mal-padre-otra-de-tensiones-entre-un-padre-y-sus-hijos-y-esta-bien.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-20",
-  "es_plan": false
- },
- "693e8ca67b": {
-  "url": "https://elpais.com/cultura/cine/2026-11-20/adolescencia-sexo-y-muerte-en-campamento-miasma-un-orgasmo-de-cine.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-20",
-  "es_plan": false
- },
- "2d778f94f5": {
-  "url": "https://elpais.com/cultura/cine/2026-11-20/rose-sandra-huller-lleva-los-pantalones-en-otra-actuacion-prodigiosa.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-20",
-  "es_plan": false
- },
- "3ef1754913": {
-  "url": "https://elpais.com/cultura/cine/2026-11-20/iron-boy-crecer-con-la-emocion-sencilla-de-la-acuarela.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-20",
-  "es_plan": false
- },
- "2c7386e7db": {
-  "url": "https://elpais.com/cultura/cine/2026-11-20/el-director-la-gran-pelicula-sobre-el-periodismo-espanol-aun-esta-por-llegar.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-20",
-  "es_plan": false
  },
  "1f8c8328f4": {
   "url": "https://www.lavanguardia.com/cultura/20261120/11687086/maketa-manantial-fecha-caducidad.html",
@@ -20235,13 +19688,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "c03402ec75": {
-  "url": "https://www.lavanguardia.com/cultura/20261120/11688752/tonto-tonto.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-20",
-  "es_plan": false
- },
  "d4ff71ffdc": {
   "url": "https://www.ara.cat/cultura/art/gabriela-galceran-escoltessim-mes-artistes-coses-anirien-millor-tots_1_5916862.html",
   "fuente": "Ara (Cultura)",
@@ -20271,13 +19717,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "6b077b9add": {
-  "url": "https://llegim.ara.cat/actualitat/viola-ardone-fills-han-desil-lusionar-pares-llibertat_1_5866187.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-11-20",
-  "es_plan": false
- },
  "2fa32e4f93": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/20/joan-manuel-serrat-82anos-cuando-vaya-votar-proximas-elecciones-pensar-tiranos-crean-complicidad-buena-gente-2069268.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -20305,20 +19744,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "b057b20180": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/20/david-bisbal-desayuno-huevos-rancheros-arepas-pieza-fruta-zumo-buen-cafe-para-mi-comida-mas-importante-2070353.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-20",
-  "es_plan": false
- },
- "98c98e0f8e": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/20/vampiro-agente-007-memes-que-ha-dejado-eleccion-robert-pattinson-como-nuevo-james-bond-2070262.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-20",
-  "es_plan": false
  },
  "324dac0aa9": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/20/alejandro-sanz-anuncia-concierto-zaragoza-para-2027-donde-cuando-comprar-las-entradas-2070278.html",
@@ -20515,13 +19940,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "34381c943a": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/20/macarena-gomez-creo-isabel-diaz-ayuso-persona-hecho-cultura-este-pais-2070009.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-20",
-  "es_plan": false
- },
  "68673284d4": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/20/gema-ruperez-duda-es-imprescindible-para-desafiar-establecido-2069801.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -20550,27 +19968,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "d6532097bb": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/20/luis-tosar-55anos-desayuno-perfecto-huevos-fritos-beicon-tostada-pan-bien-fresco-cafe-leche-zumo-naranja-2069760.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-20",
-  "es_plan": false
- },
- "b802dfd679": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/20/joan-manuel-serrat-82anos-elecciones-perderemos-capaces-defender-avanzan-tendencias-totalitarias-2069682.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-20",
-  "es_plan": false
- },
- "3e865b0f8c": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/20/arturo-perez-reverte-santiago-abascal-subir-mucho-elecciones-voz-unico-partido-ideas-2069651.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-20",
-  "es_plan": false
  },
  "2ab888b188": {
   "url": "https://www.elnortedecastilla.es/culturas/teatro/tozuda-canta-calderon-colectivo-incomunicacion-agua-sucia-20261120072718-nt.html",
@@ -20738,13 +20135,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "d87d776054": {
-  "url": "https://www.ideal.es/culturas/almeria/alejandro-sanz-llega-plaza-toros-almeria-tour-20261120142508-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-20",
-  "es_plan": false
- },
  "b3647c272d": {
   "url": "https://www.elcorreo.com/culturas/musica/bec-vivira-maraton-horas-musica-electronica-hallucinarium-20261120141135-nt.html",
   "fuente": "El Correo (Culturas)",
@@ -20830,20 +20220,6 @@
   "a_cubierto": true,
   "confianza": 0.95
  },
- "b5b260460e": {
-  "url": "https://www.diariovasco.com/culturas/tv/henar-alvarez-despide-sorpresa-rtve-cancelacion-alcieloconella-20261120112808-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-11-20",
-  "es_plan": false
- },
- "8ec326be2a": {
-  "url": "https://www.diariovasco.com/culturas/eduardo-gonzalo-chillida-20261119131944-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-11-20",
-  "es_plan": false
- },
  "29d6f19502": {
   "url": "https://www.diariovasco.com/culturas/musica/catherine-russell-reivindica-linaje-clasico-jazz-sabado-20261120070939-nt.html",
   "fuente": "El Diario Vasco (Culturas)",
@@ -20928,34 +20304,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.95
- },
- "b1a15c346d": {
-  "url": "https://www.lasprovincias.es/culturas/musica/estopa-valencia-tercer-concierto-estadio-levante-20261120100541-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-20",
-  "es_plan": false
- },
- "fc2f021dcd": {
-  "url": "https://www.lasprovincias.es/culturas/musica/love-lesbian-exageracion-fallera-valencia-conecta-20261119011241-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-20",
-  "es_plan": false
- },
- "82a662a989": {
-  "url": "https://www.eldiariomontanes.es/culturas/fuego-cuerpo-20261120135831-nt.html",
-  "fuente": "El Diario Montañés (Culturas)",
-  "src": "prensa-diariomontanes-culturas",
-  "publicado": "2026-11-20",
-  "es_plan": false
- },
- "4588dcbe64": {
-  "url": "https://www.eldiariomontanes.es/culturas/sotileza/infancia-rota-robada-invisible-20261120072722-nt.html",
-  "fuente": "El Diario Montañés (Culturas)",
-  "src": "prensa-diariomontanes-culturas",
-  "publicado": "2026-11-20",
-  "es_plan": false
  },
  "06ea4b1aba": {
   "url": "https://www.eldiariomontanes.es/culturas/lafuente-cultura-material-dialoga-coleccion-massimo-minini-20261120073139-nt.html",
@@ -21635,20 +20983,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "799887a7a7": {
-  "url": "https://www.europapress.es/cultura/libros-00132/noticia-martin-caparros-espera-fervientemente-vox-pp-no-gobiernen-buscan-regresar-pasado-no-existio-20261120193348.html",
-  "fuente": "Europa Press (Cultura)",
-  "src": "prensa-europapress-cultura",
-  "publicado": "2026-11-20",
-  "es_plan": false
- },
- "2d7ba41d10": {
-  "url": "https://www.20minutos.es/musica/los-excompaneros-robe-iniesta-publican-cancion-vertigo-una-declaracion-musical-recuerdo-cantante_7063734_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-11-20",
-  "es_plan": false
- },
  "578694ff32": {
   "url": "https://elpais.com/cultura/2026-11-20/llegan-a-a-coruna-las-imagenes-de-david-sims-el-fotografo-que-capturo-la-esencia-de-la-juventud-de-los-noventa.html",
   "fuente": "El País (Cultura)",
@@ -21705,13 +21039,6 @@
   "a_cubierto": null,
   "confianza": 0.95
  },
- "a397694bf1": {
-  "url": "https://www.lavanguardia.com/cultura/20261120/11689367/mary-halvorson-canis-major-estrella-refulgente.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-20",
-  "es_plan": false
- },
  "387178be63": {
   "url": "https://www.heraldo.es/ocio-y-cultura/fotos-alfombra-roja-los-premios-los40-music-awards-los-mejores-los-peores-looks-2070567-1.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -21739,83 +21066,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.95
- },
- "730c884ba9": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/20/disney-prepara-regreso-home-alone-macaulay-culkin-segun-variety-eeuu-cine-2070547.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-20",
-  "es_plan": false
- },
- "1f0eec7a77": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/20/bo-derek-mujer-perfecta-cumple-70-anos-alejada-hollywood-2070520.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-20",
-  "es_plan": false
- },
- "90cc373830": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/20/muere-cyra-toledo-actriz-cine-hermana-presentadora-jose-toledo-2070438.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-20",
-  "es_plan": false
- },
- "1b5a1752a4": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/20/sandra-golpe-trabajo-factura-fisicamente-persona-sentida-dejo-alma-mis-noticias-2070124.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-20",
-  "es_plan": false
- },
- "6a38b9da08": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/20/muere-72-anos-antropologo-oscense-gaspar-mairal-2070396.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-20",
-  "es_plan": false
- },
- "039f2c3c72": {
-  "url": "https://www.elnortedecastilla.es/culturas/musica/tonina-poner-centro-invisible-20261120231533-nt.html",
-  "fuente": "El Norte de Castilla (Culturas)",
-  "src": "prensa-nortecastilla-culturas",
-  "publicado": "2026-11-20",
-  "es_plan": false
- },
- "6dfa388037": {
-  "url": "https://www.diariosur.es/culturas/desconocida-opera-juventud-bizet-vuelve-vida-teatro-20261120172810-nt.html",
-  "fuente": "Diario Sur (Culturas)",
-  "src": "prensa-diariosur-culturas",
-  "publicado": "2026-11-20",
-  "es_plan": false
- },
- "cf5e7b15bc": {
-  "url": "https://www.ideal.es/culturas/almeria/almeria-corto-rinde-homenaje-emma-suarez-reconoce-20261120230153-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-20",
-  "es_plan": false
- },
- "be29a646e7": {
-  "url": "https://www.ideal.es/culturas/jaen/teatro-musica-visitas-patrimoniales-programacion-palacios-invierno-20261120181057-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-20",
-  "es_plan": false
- },
- "a9e46738d4": {
-  "url": "https://www.ideal.es/culturas/almeria/actriz-emma-suarez-descubre-estrella-almeria-cine-20261120172631-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-20",
-  "es_plan": false
- },
- "eb57ba371c": {
-  "url": "https://www.ideal.es/culturas/jaen/san-juan-cruz-figura-alcance-gracias-lectura-20261120170638-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-20",
-  "es_plan": false
  },
  "49e80987ad": {
   "url": "https://elpais.com/cultura/2026-11-22/rosendo-rompe-ocho-anos-de-silencio-toda-mi-vida-ha-sido-una-pelea-constante-conmigo-mismo.html",
