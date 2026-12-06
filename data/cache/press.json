@@ -1492,33 +1492,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "49dc8fb075": {
-  "url": "https://www.elcorreo.com/culturas/teatro/hemingway-bajo-obuses-pabellon-20261023201837-nt.html",
-  "fuente": "El Correo (Culturas)",
-  "src": "prensa-elcorreo-culturas",
-  "publicado": "2026-10-24",
-  "es_plan": true,
-  "titulo": "Un Hemingway bajo los obuses en Pabellón 6",
-  "resumen": "Este fin de semana se estrena en Pabellón 6 un monólogo teatral que recrea la experiencia de Ernest Hemingway en la Guerra Civil española, interpretado por José Fernández.",
-  "en": {
-   "titulo": "Hemingway under the shells at Pabellón 6",
-   "resumen": "This weekend, a theatrical monologue recreating Ernest Hemingway's experience in the Spanish Civil War premieres at Pabellón 6, performed by José Fernández."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-10-26",
-  "hora": null,
-  "lugar": "Pabellón 6",
-  "municipio": null,
-  "provincia": "Vizcaya",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
  "6ddcf49f10": {
   "url": "https://www.eldiariomontanes.es/culturas/ateneo-recorre-huella-robert-mitchum-seis-peliculas-20261024190412-nt.html",
   "fuente": "El Diario Montañés (Culturas)",
@@ -1543,34 +1516,6 @@
   "temas": [
    "cultura",
    "pantalla"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
- "06b31d8fb4": {
-  "url": "https://www.eldiariomontanes.es/culturas/zarzuela-montanesa-revive-otono-gala-historica-sala-20261024080551-nt.html",
-  "fuente": "El Diario Montañés (Culturas)",
-  "src": "prensa-diariomontanes-culturas",
-  "publicado": "2026-10-24",
-  "es_plan": true,
-  "titulo": "Gala histórica de zarzuela montañesa en la Sala Argenta",
-  "resumen": "La Sala Argenta acogerá el 26 de octubre una gala histórica que revive la zarzuela montañesa, presentando 18 números de 13 obras compuestas entre 1853 y 1956.",
-  "en": {
-   "titulo": "Historic mountain zarzuela gala at Sala Argenta",
-   "resumen": "Sala Argenta will host a historic gala on October 26th reviving mountain zarzuela, featuring 18 numbers from 13 works composed between 1853 and 1956."
-  },
-  "inicio": "2026-10-26",
-  "fin": "2026-10-26",
-  "hora": null,
-  "lugar": "Sala Argenta",
-  "municipio": null,
-  "provincia": "Cantabria",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
   ],
   "a_cubierto": true,
   "confianza": 0.85
@@ -2023,34 +1968,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "9a46abaf81": {
-  "url": "https://www.elnortedecastilla.es/culturas/seminci/programa/programa-completo-seminci-2026-lunes-octubre-20261026093617-nt.html",
-  "fuente": "El Norte de Castilla (Culturas)",
-  "src": "prensa-nortecastilla-culturas",
-  "publicado": "2026-10-26",
-  "es_plan": true,
-  "titulo": "Programa de la Seminci 2026: Lunes 26 de octubre",
-  "resumen": "Consulta el programa completo de la cuarta jornada de la Semana Internacional del Cine de Valladolid (Seminci) para el lunes 26 de octubre.",
-  "en": {
-   "titulo": "Seminci 2026 Program: Monday, October 26th",
-   "resumen": "Consult the complete program for the fourth day of the Valladolid International Film Week (Seminci) for Monday, October 26th."
-  },
-  "inicio": "2026-10-26",
-  "fin": "2026-10-26",
-  "hora": null,
-  "lugar": "Seminci",
-  "municipio": "Valladolid",
-  "provincia": "Valladolid",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
  "39455b4c47": {
   "url": "https://www.diariovasco.com/culturas/musica/orfeon-donostiarra-concierto-ivan-terrible-prokofiev-inaki-gabilondo-kursaal-20261026111857-nt.html",
   "fuente": "El Diario Vasco (Culturas)",
@@ -2134,34 +2051,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "4f2a2a242b": {
-  "url": "https://www.lavanguardia.com/cultura/20261025/11667707/cultura-espanol-filnyc-nueva-ucles-york-trump.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-10-25",
-  "es_plan": true,
-  "titulo": "La ‘resistencia’ a Trump habla (y lee) español",
-  "resumen": "La octava edición de la Feria del Libro en Español de Nueva York (FILNYC) ha batido récords de asistencia y ventas. El evento se celebra hasta hoy domingo.",
-  "en": {
-   "titulo": "The 'resistance' to Trump speaks (and reads) Spanish",
-   "resumen": "The eighth edition of the New York Spanish Book Fair (FILNYC) has broken attendance and sales records. The event is held until this Sunday."
-  },
-  "inicio": "2026-10-25",
-  "fin": "2026-10-26",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Nueva York",
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "libros"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
  },
  "b7f0ca7147": {
   "url": "https://www.20minutos.es/musica/rapero-jay-z-protagonizara-intermedio-super-bowl-los-angeles_7053762_0.html",
@@ -20333,13 +20222,6 @@
   "a_cubierto": true,
   "confianza": 0.75
  },
- "89abb62c08": {
-  "url": "https://www.europapress.es/cultura/cine-00128/noticia-ayudas-cine-29n-vox-quiere-acabar-subvenciones-pp-promete-no-estar-lado-censura-20261121124500.html",
-  "fuente": "Europa Press (Cultura)",
-  "src": "prensa-europapress-cultura",
-  "publicado": "2026-11-21",
-  "es_plan": false
- },
  "74231eed83": {
   "url": "https://www.20minutos.es/musica/rosalia-reina-absoluta-los40-music-awards-2026_7063002_0.html",
   "fuente": "20minutos (Cultura)",
@@ -20367,20 +20249,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "3589aa818c": {
-  "url": "https://elpais.com/cultura/2026-11-21/un-centro-de-arte-contemporaneo-de-segovia-denuncia-que-el-pp-y-vox-quieren-cambiarlo-por-uno-de-cultura-tradicional.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-21",
-  "es_plan": false
- },
- "8d2fbd6d20": {
-  "url": "https://elpais.com/cultura/cine/2026-11-21/peter-mullan-actor-y-director-los-cineastas-militantes-de-izquierda-estamos-rozando-la-extincion.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-21",
-  "es_plan": false
  },
  "d1d48ec5a4": {
   "url": "https://elpais.com/cultura/2026-11-21/alberto-cortes-el-creador-escenico-de-culto-que-encarna-a-lorca-hay-que-tener-cuidado-para-no-mercantilizar-los-iconos.html",
@@ -20467,13 +20335,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "d6cb8b6e79": {
-  "url": "https://www.lavanguardia.com/cultura/20261121/11689374/higado-bolano-otros-debitos.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-21",
-  "es_plan": false
- },
  "6e9aca4c5e": {
   "url": "https://www.lavanguardia.com/cultura/culturas/20261121/11686625/libro-pincha.html",
   "fuente": "La Vanguardia (Cultura)",
@@ -20501,13 +20362,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.7
- },
- "9f8fb6be99": {
-  "url": "https://www.lavanguardia.com/cultura/culturas/20261121/11686380/generacion-27-cultura-catalana.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-21",
-  "es_plan": false
  },
  "871b060834": {
   "url": "https://www.ara.cat/cultura/musica/rosalia-triomfa-gran-festival-los40-music-awards_1_5918150.html",
@@ -20537,20 +20391,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "6c84fc78c5": {
-  "url": "https://www.ara.cat/societat/barcelona/meitat-dels-busos-d-hidrogen-barcelona-aturats-falta-combustible_1_5917085.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-11-21",
-  "es_plan": false
- },
- "2d62832ab3": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/21/pedro-piqueras-71anos-acuesto-pronto-hora-me-levanto-buena-leer-yoga-2069490.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-21",
-  "es_plan": false
- },
  "b8ed72961e": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/21/rosalia-su-lux-triunfan-barcelona-con-cuatro-galardones-los40-music-awards-2070577.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -20578,62 +20418,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "e10544698f": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/21/david-ucles-ser-isabel-diaz-ayuso-como-sufrir-paralisis-sueno-vida-dios-2070576.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-21",
-  "es_plan": false
- },
- "6c8517e46d": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/21/pancho-varona-69anos-se-como-es-joaquin-sabina-loco-aires-repente-2070575.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-21",
-  "es_plan": false
- },
- "60f626e940": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/21/andres-roca-rey-30anos-vivo-solo-casa-campo-necesito-estar-concentrado-disfruto-2066723.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-21",
-  "es_plan": false
- },
- "ce73765ff3": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/21/gran-wyoming-propietario-19-viviendas-subidas-impuestos-patrimonio-perjudican-aunque-pueda-no-estar-deacuerdo-2065127.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-21",
-  "es_plan": false
- },
- "96851281e4": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/21/musica-estopa-sacamos-maketa-ahora-porque-corriamos-riesgo-convirtiera-disco-postumo-2070531.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-21",
-  "es_plan": false
- },
- "8f5df8cbb9": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/21/una-noche-magica-que-sentirse-orgulloso-ser-aragon-2070363.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-21",
-  "es_plan": false
- },
- "91225a7b2e": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/21/miguel-angel-silvestre-desayunar-espaguetis-bastante-comun-mananas-pienso-buena-oportunidad-comerlos-2069619.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-21",
-  "es_plan": false
- },
- "04443b5891": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/21/ana-pastor-accionista-unica-newtral-no-multimillonaria-trabajo-horas-conseguir-proyectos-salgan-2069436.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-21",
-  "es_plan": false
  },
  "4f0568267b": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/21/paquito-d-rivera-jazz-es-algo-imposible-definir-pero-muy-facil-reconocer-2069350.html",
@@ -20663,41 +20447,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "1bd094a6f2": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/21/teresa-aguirre-jotera-bilbilitana-homenajeada-calatayud-jota-me-vino-sin-buscarla-2070507.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-21",
-  "es_plan": false
- },
- "ba5ece582c": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/21/las-raices-mestizaje-hacen-resplandecer-jota-desde-calatayud-2070537.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-21",
-  "es_plan": false
- },
- "842646766c": {
-  "url": "https://www.heraldo.es/ocio-y-cultura/fotos-gala-aragon-tierra-jota-2026-2070569-1.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-21",
-  "es_plan": false
- },
- "d55ef9d14f": {
-  "url": "https://www.elnortedecastilla.es/culturas/gta-arrasa-estreno-3790-millones-dolares-primeras-20261121113515-ntrc.html",
-  "fuente": "El Norte de Castilla (Culturas)",
-  "src": "prensa-nortecastilla-culturas",
-  "publicado": "2026-11-21",
-  "es_plan": false
- },
- "19559a2a8f": {
-  "url": "https://www.elnortedecastilla.es/culturas/teatro/latido-tanido-lenguaje-emociones-musica-cuerpo-20261121083221-nt.html",
-  "fuente": "El Norte de Castilla (Culturas)",
-  "src": "prensa-nortecastilla-culturas",
-  "publicado": "2026-11-21",
-  "es_plan": false
- },
  "586ca4c070": {
   "url": "https://www.ideal.es/culturas/almeria/tom-berenger-regresa-almeria-anos-despues-platoon-20261121142549-nt.html",
   "fuente": "Ideal (Culturas)",
@@ -20725,13 +20474,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "f6feaefb06": {
-  "url": "https://www.ideal.es/culturas/almeria/goyo-jimenez-invade-risas-teatro-auditorio-roquetas-20261121134801-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-21",
-  "es_plan": false
  },
  "b5eb5025d2": {
   "url": "https://www.ideal.es/culturas/jaen/rayo-barro-rinde-tributo-miguel-hernandez-museo-20261121133537-nt.html",
@@ -20761,20 +20503,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "da63393ee5": {
-  "url": "https://www.ideal.es/culturas/retomar-camino-entendimiento-parte-cultura-pervive-20261120000545-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-21",
-  "es_plan": false
- },
- "006f2f4945": {
-  "url": "https://www.elcorreo.com/culturas/cine/joseba-lopezortega-gran-noticia-abrieran-nuevas-salas-20261120010208-nt.html",
-  "fuente": "El Correo (Culturas)",
-  "src": "prensa-elcorreo-culturas",
-  "publicado": "2026-11-21",
-  "es_plan": false
- },
  "07fcf83e40": {
   "url": "https://www.elcorreo.com/culturas/drogas-baja-escenario-largo-tiempo-tras-concierto-20261121001452-nt.html",
   "fuente": "El Correo (Culturas)",
@@ -20802,20 +20530,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "11ed8efd7f": {
-  "url": "https://www.diariovasco.com/culturas/musica/maren-creo-enfado-cantado-euskera-duda-20261121002407-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-11-21",
-  "es_plan": false
- },
- "0c2b5def03": {
-  "url": "https://www.diariovasco.com/culturas/dentro-nuevo-topo-primer-viaje-estacion-barrio-20261121002504-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-11-21",
-  "es_plan": false
  },
  "493ffb3a70": {
   "url": "https://www.lasprovincias.es/culturas/tv/disney-estrena-fin-semana-tercera-temporada-series-20261120002011-nt.html",
@@ -21608,41 +21322,6 @@
   "a_cubierto": false,
   "confianza": 0.85
  },
- "09a619b6cf": {
-  "url": "https://www.europapress.es/cultura/teatroreal-01040/noticia-teatro-real-elegido-mejor-teatro-opera-mundo-international-opera-awards-segunda-vez-20261121224847.html",
-  "fuente": "Europa Press (Cultura)",
-  "src": "prensa-europapress-cultura",
-  "publicado": "2026-11-21",
-  "es_plan": false
- },
- "9ce5c58f75": {
-  "url": "https://elpais.com/cultura/2026-11-21/una-productora-teatral-denuncia-al-ayuntamiento-de-pinto-pp-de-cancelar-por-motivos-ideologicos-una-obra-inspirada-en-lorca-y-otros-cuatro-montajes.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-21",
-  "es_plan": false
- },
- "508a6d7cf2": {
-  "url": "https://elpais.com/cultura/2026-11-21/raphael-suspende-un-concierto-en-a-coruna-a-ultima-hora-por-una-indisposicion.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-21",
-  "es_plan": false
- },
- "cda82e4ab8": {
-  "url": "https://www.lavanguardia.com/cultura/20261121/11690025/museologos-catalanes-premian-muestra-sobre-gitanos-vinseum.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-21",
-  "es_plan": false
- },
- "ecd6236b8d": {
-  "url": "https://www.ara.cat/cultura/musica-armenia-lyana-ulikhanyan-guanya-guardo-internacional-pau-casals-joves-violoncel-listes-2026_25_5918498.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-11-21",
-  "es_plan": false
- },
  "ab59ea14a6": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/21/los-incombustibles-hombres-g-repasan-todos-sus-himnos-ante-un-graderio-extasiado-2070667.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -21698,20 +21377,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "2303cd83d1": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/21/critica-cine-amanecer-cosecha-enviados-morir-2070664.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-21",
-  "es_plan": false
- },
- "a861f5aafc": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/21/isabel-preysler-76anos-desayuno-agua-caliente-lima-semillas-lino-vaso-agua-jamaica-2069461.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-21",
-  "es_plan": false
- },
  "82811af51b": {
   "url": "https://www.elnortedecastilla.es/culturas/musica/ana-maria-valderrama-alba-ventura-cuarteto-ribera-20261120222133-nt.html",
   "fuente": "El Norte de Castilla (Culturas)",
@@ -21739,13 +21404,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "55e9f35341": {
-  "url": "https://www.diariosur.es/culturas/cine/adelfa-calvo-sobre-abuela-nina-puebla-guerra-20261119213844-nt.html",
-  "fuente": "Diario Sur (Culturas)",
-  "src": "prensa-diariosur-culturas",
-  "publicado": "2026-11-21",
-  "es_plan": false
  },
  "dae4019308": {
   "url": "https://www.diariosur.es/culturas/zambombas-navidad-cuelan-primera-vez-albeniz-20261119213717-nt.html",
@@ -21999,13 +21657,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.85
- },
- "18387b05a6": {
-  "url": "https://www.elprogreso.es/sociedad/gente/raphael-suspende-ultima-hora-concierto-coruna-sufrir-indisposicion/202611212247452015743.html",
-  "fuente": "El Progreso (Lugo)",
-  "src": "prensa-elprogreso",
-  "publicado": "2026-11-21",
-  "es_plan": false
  },
  "4783193202": {
   "url": "https://www.20minutos.es/musica/leticia-sabater-lanza-su-tradicional-villancico-navideno-con-un-mensaje-sus-criticos-que-le-pique-que-se-rasque_7064542_0.html",
