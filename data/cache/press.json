@@ -33023,5 +33023,1039 @@
   "src": "prensa-heraldo-ocio",
   "publicado": "2026-12-04",
   "es_plan": false
+ },
+ "92e04453e0": {
+  "url": "https://elpais.com/cultura/2026-12-06/el-cuadro-era-de-bernini-los-huesos-no-eran-de-la-hermana-de-cleopatra.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-06",
+  "es_plan": true,
+  "titulo": "Exposiciones de arte e investigación en Viena",
+  "resumen": "El Museo de Historia del Arte de Viena presenta dos exposiciones centradas en la investigación artística, una sobre la atribución de un óleo de Bernini y otra sobre un misterioso enterramiento. Ambas buscan fomentar la reflexión sobre las colecciones.",
+  "en": {
+   "titulo": "Art and Research Exhibitions in Vienna",
+   "resumen": "The Kunsthistorisches Museum Vienna presents two exhibitions focused on artistic research, one on the attribution of a Bernini oil painting and another on a mysterious burial. Both aim to encourage reflection on the collections."
+  },
+  "inicio": "2026-12-06",
+  "fin": "2026-12-06",
+  "hora": null,
+  "lugar": "Museo de Historia del Arte",
+  "municipio": "Viena",
+  "provincia": null,
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.5
+ },
+ "6e9ac57876": {
+  "url": "https://www.lavanguardia.com/cultura/20261206/11702149/piedad-bonett-estrenara-residencia-literaria-narrar-barcelona-ayuntamiento.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-06",
+  "es_plan": true,
+  "titulo": "Residencia literaria 'Narrar Barcelona' con Piedad Bonett",
+  "resumen": "La escritora colombiana Piedad Bonett inaugura la residencia literaria 'Narrar Barcelona', impulsada por el Ayuntamiento, como parte del festival 'Km Amèrica'. Bonett creará una obra vinculada a la ciudad.",
+  "en": {
+   "titulo": "'Narrar Barcelona' Literary Residency with Piedad Bonett",
+   "resumen": "Colombian writer Piedad Bonett inaugurates the 'Narrar Barcelona' literary residency, promoted by the City Council as part of the 'Km Amèrica' festival. Bonett will create a work linked to the city."
+  },
+  "inicio": "2026-12-06",
+  "fin": "2026-12-06",
+  "hora": null,
+  "lugar": null,
+  "municipio": "Barcelona",
+  "provincia": "Barcelona",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.7
+ },
+ "30b66f6b2d": {
+  "url": "https://www.lavanguardia.com/cultura/20261206/11702097/rosalia-conquista-premios-variety-agradece-angeles-abrirle-puertas.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-06",
+  "es_plan": false
+ },
+ "f0377946cd": {
+  "url": "https://www.lavanguardia.com/cultura/20261206/11701755/biombos-disfraces-moduladores-voz-asi-preserva-identidad-mangakas-salon-manga-barcelona.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-06",
+  "es_plan": true,
+  "titulo": "Manga Barcelona: medidas para preservar la identidad de los mangakas",
+  "resumen": "El salón Manga Barcelona, que se celebra del 5 al 8 de diciembre en Fira Gran Via, implementa medidas como biombos y moduladores de voz para garantizar el anonimato de sus invitados.",
+  "en": {
+   "titulo": "Manga Barcelona: Measures to Preserve Mangaka Identity",
+   "resumen": "The Manga Barcelona event, held from December 5th to 8th at Fira Gran Via, is implementing measures such as screens and voice modulators to ensure the anonymity of its guests."
+  },
+  "inicio": "2026-12-05",
+  "fin": "2026-12-08",
+  "hora": null,
+  "lugar": "Fira Gran Via",
+  "municipio": "L'Hospitalet de Llobregat",
+  "provincia": "Barcelona",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "bf2dd130dd": {
+  "url": "https://www.lavanguardia.com/cultura/20261206/11701688/mantilla-ideologia.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-06",
+  "es_plan": false
+ },
+ "b21d73ce3e": {
+  "url": "https://www.lavanguardia.com/cultura/20261206/11701686/magnifico-1492-tesoros-lorenzo-medici-vuelven-florencia.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-06",
+  "es_plan": false
+ },
+ "bd749cda2f": {
+  "url": "https://www.lavanguardia.com/cultura/20261206/11701659/cine-mato-estrella-pop-literario.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-06",
+  "es_plan": false
+ },
+ "81307704fb": {
+  "url": "https://www.lavanguardia.com/cultura/20261206/11701343/santa-eulalia-cien-anos-alta-costura-nueve-panetone.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-06",
+  "es_plan": true,
+  "titulo": "Santa Eulalia celebra 100 años de alta costura y 9 de fiesta del panetone",
+  "resumen": "La casa de moda Santa Eulalia en Barcelona celebra su centenario de alta costura con una fiesta de panetone, conmemorando el primer desfile de 1926 y lanzando una edición limitada.",
+  "en": {
+   "titulo": "Santa Eulalia Celebrates 100 Years of Haute Couture and 9 Years of Panettone Festival",
+   "resumen": "The fashion house Santa Eulalia in Barcelona celebrates its centenary of haute couture with a panettone festival, commemorating its first fashion show in 1926 and launching a limited edition."
+  },
+  "inicio": "2026-12-06",
+  "fin": "2026-12-06",
+  "hora": null,
+  "lugar": null,
+  "municipio": "Barcelona",
+  "provincia": "Barcelona",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "fiestas"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "7fd25dac0d": {
+  "url": "https://www.lavanguardia.com/local/valencia/20261206/11699216/decada-compania-valenciana-curte-jovenes-bailarines-escenarios.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-06",
+  "es_plan": true,
+  "titulo": "Valencia Dancing Forward celebra 10 años de danza y apoyo a jóvenes bailarines",
+  "resumen": "La compañía valenciana Valencia Dancing Forward (VDF) celebra su décimo aniversario, apoyando la transición de jóvenes bailarines al mundo profesional con actuaciones y becas.",
+  "en": {
+   "titulo": "Valencia Dancing Forward Celebrates 10 Years of Dance and Support for Young Dancers",
+   "resumen": "The Valencian company Valencia Dancing Forward (VDF) celebrates its tenth anniversary, supporting young dancers' transition to the professional world with performances and scholarships."
+  },
+  "inicio": "2026-12-06",
+  "fin": "2026-12-06",
+  "hora": null,
+  "lugar": null,
+  "municipio": "Valencia",
+  "provincia": "Valencia",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "actividades",
+   "deporte"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "bf64fc989a": {
+  "url": "https://www.lavanguardia.com/cultura/20261206/11702020/cien-anos-alta-costura-nueve-panetone.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-06",
+  "es_plan": true,
+  "titulo": "Santa Eulalia celebra 100 años de alta costura y 9 de fiesta del panetone",
+  "resumen": "La casa de moda Santa Eulalia en Barcelona celebra su centenario de alta costura con una fiesta de panetone, conmemorando el primer desfile de 1926 y lanzando una edición limitada.",
+  "en": {
+   "titulo": "Santa Eulalia Celebrates 100 Years of Haute Couture and 9 Years of Panettone Festival",
+   "resumen": "The fashion house Santa Eulalia in Barcelona celebrates its centenary of haute couture with a panettone festival, commemorating its first fashion show in 1926 and launching a limited edition."
+  },
+  "inicio": "2026-12-06",
+  "fin": "2026-12-06",
+  "hora": null,
+  "lugar": null,
+  "municipio": "Barcelona",
+  "provincia": "Barcelona",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "fiestas"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "110ec3a26e": {
+  "url": "https://www.ara.cat/cultura/piedad-bonnett-estrenara-polemica-beca-literaria-narrar-barcelona_25_5934955.html",
+  "fuente": "Ara (Cultura)",
+  "src": "prensa-ara-cultura",
+  "publicado": "2026-12-06",
+  "es_plan": true,
+  "titulo": "Piedad Bonett estrena la residencia literaria 'Narrar Barcelona'",
+  "resumen": "La escritora colombiana Piedad Bonett será la primera autora en la residencia literaria 'Narrar Barcelona' del Ayuntamiento, un proyecto que ha generado debate en el sector literario.",
+  "en": {
+   "titulo": "Piedad Bonett Premieres the 'Narrar Barcelona' Literary Residency",
+   "resumen": "Colombian writer Piedad Bonett will be the first author in the City Council's 'Narrar Barcelona' literary residency, a project that has generated debate in the literary sector."
+  },
+  "inicio": "2026-12-06",
+  "fin": "2026-12-06",
+  "hora": null,
+  "lugar": null,
+  "municipio": "Barcelona",
+  "provincia": "Barcelona",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.7
+ },
+ "2c38c4b413": {
+  "url": "https://www.ara.cat/llengua/polemica-pot-millorar-subvencio-cultural_1_5934413.html",
+  "fuente": "Ara (Cultura)",
+  "src": "prensa-ara-cultura",
+  "publicado": "2026-12-06",
+  "es_plan": false
+ },
+ "de799e0b1a": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/06/enrique-bunbury-59anos-padre-hermoso-cuestiona-enfrenta-morralla-arrastrando-2075104.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-06",
+  "es_plan": true,
+  "titulo": "Enrique Bunbury continúa su gira 'Nuevas Mutaciones Tour' en España",
+  "resumen": "Enrique Bunbury actúa esta próxima semana en Valencia, La Coruña y Zaragoza como parte de su gira 'Nuevas Mutaciones Tour', presentando su último disco y defendiendo su legado musical.",
+  "en": {
+   "titulo": "Enrique Bunbury Continues 'Nuevas Mutaciones Tour' in Spain",
+   "resumen": "Enrique Bunbury will perform this coming week in Valencia, La Coruña, and Zaragoza as part of his 'Nuevas Mutaciones Tour', presenting his latest album and defending his musical legacy."
+  },
+  "inicio": "2026-12-08",
+  "fin": "2026-12-15",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.75
+ },
+ "3f87e00634": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/06/alaska-63anos-dia-zaragoza-40000personas-tuve-sensaciones-raras-2072786.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-06",
+  "es_plan": true,
+  "titulo": "Fangoria (Alaska) actúa en Pamplona el 12 de diciembre",
+  "resumen": "Fangoria, liderado por Alaska, presenta su último disco 'La verdad o la imaginación' en una gira que llegará al Navarra Arena de Pamplona el próximo 12 de diciembre.",
+  "en": {
+   "titulo": "Fangoria (Alaska) Performs in Pamplona on December 12th",
+   "resumen": "Fangoria, led by Alaska, presents their latest album 'La verdad o la imaginación' on a tour that will reach the Navarra Arena in Pamplona on December 12th."
+  },
+  "inicio": "2026-12-12",
+  "fin": "2026-12-12",
+  "hora": null,
+  "lugar": "Navarra Arena",
+  "municipio": "Pamplona",
+  "provincia": "Navarra",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "0400dd76ee": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/06/joaquin-sabina-77anos-auge-pequenos-nacionalismos-siento-patria-grande-lengua-espanola-2073630.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-06",
+  "es_plan": false
+ },
+ "6fb769ccdf": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/06/zaragoza-art-fair-alcanza-315-000-euros-ventas-2075091.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-06",
+  "es_plan": false
+ },
+ "805056cec5": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/06/las-cenizas-ingeniero-sonido-morrissey-estan-lata-bombillas-zaragoza-2075086.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-06",
+  "es_plan": false
+ },
+ "b7344e24b2": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/06/cristina-gutierrez-piloto-desierto-he-descubierto-muchas-cosas-mi-misma-2075065.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-06",
+  "es_plan": false
+ },
+ "18575abde3": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/06/cuadrilla-roscaderos-utebo-despedida-plaza-toros-zaragoza-2075010.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-06",
+  "es_plan": false
+ },
+ "9f748f2299": {
+  "url": "https://www.heraldo.es/ocio-y-cultura/alejandro-peiro-dennis-sanchez-campeones-roscaderos-zaragoza-visitan-plato-toro-2074708-2.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-06",
+  "es_plan": false
+ },
+ "fd7ff0e84e": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/06/pablo-rioja-presenta-libro-testigos-mal-zaragoza-exorcismos-2074441.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-06",
+  "es_plan": false
+ },
+ "5d3d370bc4": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/06/israel-amo-experto-musical-sobre-karol-g-haciendo-cosas-no-le-benefician-absoluto-2071404.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-06",
+  "es_plan": false
+ },
+ "1b2f332cd4": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/06/rosalia-conquista-los-premios-variety-agradece-los-angeles-por-abrirle-sus-puertas-2075102.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-06",
+  "es_plan": false
+ },
+ "667f58f7c7": {
+  "url": "https://www.elnortedecastilla.es/culturas/arte/galaxia-flamenca-lorca-sigue-expansion-20261204000309-ntrc.html",
+  "fuente": "El Norte de Castilla (Culturas)",
+  "src": "prensa-nortecastilla-culturas",
+  "publicado": "2026-12-06",
+  "es_plan": false
+ },
+ "3c2e675ecb": {
+  "url": "https://www.elcorreo.com/culturas/musica/max-ionata-hammond-trio-despidiendo-jazzon-fest-20261206082031-nt.html",
+  "fuente": "El Correo (Culturas)",
+  "src": "prensa-elcorreo-culturas",
+  "publicado": "2026-12-06",
+  "es_plan": false
+ },
+ "9822ad4c59": {
+  "url": "https://www.elcorreo.com/culturas/tv/vascos-mundo-vuelve-pantalla-20261205001255-nt.html",
+  "fuente": "El Correo (Culturas)",
+  "src": "prensa-elcorreo-culturas",
+  "publicado": "2026-12-06",
+  "es_plan": true,
+  "titulo": "'Vascos por el Mundo' estrena temporada en ETB2",
+  "resumen": "El veterano programa 'Vascos por el Mundo' regresa a la pantalla con el estreno de su nueva temporada este domingo en ETB2. La emisión comenzará a las 22:20 horas.",
+  "en": {
+   "titulo": "'Vascos por el Mundo' premieres new season on ETB2",
+   "resumen": "The long-running program 'Vascos por el Mundo' returns to the screen with the premiere of its new season this Sunday on ETB2. The broadcast will begin at 10:20 PM."
+  },
+  "inicio": "2026-12-06",
+  "fin": "2026-12-06",
+  "hora": "22:20",
+  "lugar": null,
+  "municipio": null,
+  "provincia": "País Vasco",
+  "ambito": "nacional",
+  "gratis": true,
+  "precio": null,
+  "temas": [
+   "pantalla"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "2c7c98a370": {
+  "url": "https://www.diariovasco.com/culturas/musica/mikel-erentxun-despide-enero-duncan-dhu-seis-20261206074741-nt.html",
+  "fuente": "El Diario Vasco (Culturas)",
+  "src": "prensa-diariovasco-culturas",
+  "publicado": "2026-12-06",
+  "es_plan": false
+ },
+ "310b7733ed": {
+  "url": "https://www.lasprovincias.es/culturas/tv/netflix-anuncia-estreno-pelicula-espanola-protagonizada-hugo-20261205001424-nt.html",
+  "fuente": "Las Provincias (Culturas)",
+  "src": "prensa-lasprovincias-culturas",
+  "publicado": "2026-12-06",
+  "es_plan": false
+ },
+ "2eb3f24f75": {
+  "url": "https://www.lasprovincias.es/culturas/tv/tve-emite-domingo-maraton-musicales-grease-mamma-20261205001341-nt.html",
+  "fuente": "Las Provincias (Culturas)",
+  "src": "prensa-lasprovincias-culturas",
+  "publicado": "2026-12-06",
+  "es_plan": true,
+  "titulo": "Maratón de musicales en TVE: 'Grease' y 'Mamma Mia!'",
+  "resumen": "TVE emitirá este domingo un maratón de musicales que incluirá las aclamadas películas 'Grease' y 'Mamma Mia!'. La programación también ofrecerá cine de superhéroes, suspense y un documental.",
+  "en": {
+   "titulo": "Musical marathon on TVE: 'Grease' and 'Mamma Mia!'",
+   "resumen": "TVE will broadcast a musical marathon this Sunday featuring the acclaimed films 'Grease' and 'Mamma Mia!'. The programming will also include superhero movies, thrillers, and a documentary."
+  },
+  "inicio": "2026-12-06",
+  "fin": "2026-12-06",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": "Comunitat Valenciana",
+  "ambito": "nacional",
+  "gratis": true,
+  "precio": null,
+  "temas": [
+   "pantalla",
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "0c994210e4": {
+  "url": "https://www.eldiariomontanes.es/culturas/obras-trece-artistas-suman-coleccion-norte-camino-20261206074340-nt.html",
+  "fuente": "El Diario Montañés (Culturas)",
+  "src": "prensa-diariomontanes-culturas",
+  "publicado": "2026-12-06",
+  "es_plan": false
+ },
+ "c5fede1462": {
+  "url": "https://www.eldiariomontanes.es/culturas/enciclopedia-romanico-peninsula-iberica-alcanza-final-tras-20261206074345-nt.html",
+  "fuente": "El Diario Montañés (Culturas)",
+  "src": "prensa-diariomontanes-culturas",
+  "publicado": "2026-12-06",
+  "es_plan": false
+ },
+ "de5f631010": {
+  "url": "https://www.elcomercio.es/culturas/cine/actor-asturiano-mario-tardon-desposados-cines-20261206125319-nt.html",
+  "fuente": "El Comercio (Culturas)",
+  "src": "prensa-elcomercio-culturas",
+  "publicado": "2026-12-06",
+  "es_plan": false
+ },
+ "ebb20692e0": {
+  "url": "https://www.elcomercio.es/culturas/arte/exposicion-palacio-revillagigedo-gijon-legado-asturias-20261205083928-nt.html",
+  "fuente": "El Comercio (Culturas)",
+  "src": "prensa-elcomercio-culturas",
+  "publicado": "2026-12-06",
+  "es_plan": false
+ },
+ "b019431945": {
+  "url": "https://www.20minutos.es/musica/josep-carreras-celebra-cumpleanos-concierto-duetos-australia_7070270_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-05",
+  "es_plan": true,
+  "titulo": "Concierto 80 cumpleaños Josep Carreras en Australia",
+  "resumen": "Josep Carreras celebra su 80 cumpleaños con un concierto de duetos en Brisbane, Australia, el pasado sábado 5 de diciembre. El evento contó con artistas como Robbie Williams y The Corrs.",
+  "en": {
+   "titulo": "Josep Carreras' 80th Birthday Concert in Australia",
+   "resumen": "Josep Carreras celebrates his 80th birthday with a duet concert in Brisbane, Australia, last Saturday, December 5th. The event featured artists like Robbie Williams and The Corrs."
+  },
+  "inicio": "2026-12-05",
+  "fin": "2026-12-05",
+  "hora": null,
+  "lugar": "Gabba Stadium",
+  "municipio": "Brisbane",
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "727fb586e0": {
+  "url": "https://www.lavanguardia.com/cultura/musica/20261205/11701882/josep-carreras-celebra-80-cumpleanos-concierto-duetos-brisbane.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-05",
+  "es_plan": true,
+  "titulo": "Concierto 80 cumpleaños Josep Carreras en Brisbane",
+  "resumen": "El tenor Josep Carreras celebró su 80 cumpleaños con un concierto de duetos en Brisbane, Australia, el pasado sábado 5 de diciembre. El evento incluyó colaboraciones con Robbie Williams y The Corrs.",
+  "en": {
+   "titulo": "Josep Carreras' 80th Birthday Concert in Brisbane",
+   "resumen": "Tenor Josep Carreras celebrated his 80th birthday with a duet concert in Brisbane, Australia, last Saturday, December 5th. The event included collaborations with Robbie Williams and The Corrs."
+  },
+  "inicio": "2026-12-05",
+  "fin": "2026-12-05",
+  "hora": null,
+  "lugar": "Gabba Stadium",
+  "municipio": "Brisbane",
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "108a167b84": {
+  "url": "https://www.lavanguardia.com/cultura/20261205/11701779/un-dia-mayor-salon-europa-manga-barcelona.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-05",
+  "es_plan": true,
+  "titulo": "Manga Barcelona: Salón de manga y cultura japonesa",
+  "resumen": "El salón Manga Barcelona se celebra en Fira Gran Via de l’Hospitalet de Llobregat hasta el domingo 7 de diciembre. Cuenta con Junji Ito como invitado especial.",
+  "en": {
+   "titulo": "Manga Barcelona: Manga and Japanese Culture Fair",
+   "resumen": "The Manga Barcelona fair takes place at Fira Gran Via in L'Hospitalet de Llobregat until Sunday, December 7th. It features Junji Ito as a special guest."
+  },
+  "inicio": "2026-12-05",
+  "fin": "2026-12-07",
+  "hora": null,
+  "lugar": "Fira Gran Via",
+  "municipio": "L'Hospitalet de Llobregat",
+  "provincia": "Barcelona",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "ee7869d32f": {
+  "url": "https://www.ara.cat/cultura/musica/dirigeixo-he-trobar-arquitectura-explicar-historia_128_5934185.html",
+  "fuente": "Ara (Cultura)",
+  "src": "prensa-ara-cultura",
+  "publicado": "2026-12-05",
+  "es_plan": false
+ },
+ "61c82dca98": {
+  "url": "https://www.ara.cat/societat/emergencia-social/quins-drets-ajudes-socials-risc-pp-vox_1_5931972.html",
+  "fuente": "Ara (Cultura)",
+  "src": "prensa-ara-cultura",
+  "publicado": "2026-12-05",
+  "es_plan": false
+ },
+ "f86af0b134": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/05/ruta-relojes-zaragoza-2074850.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-05",
+  "es_plan": true,
+  "titulo": "Ruta turística de relojes de sol en Zaragoza",
+  "resumen": "Se está creando una ruta turística con una docena de relojes de sol en Zaragoza. Diez ya están instalados y los dos restantes se prevé que se instalen entre enero y febrero de 2027.",
+  "en": {
+   "titulo": "Tourist route of sundials in Zaragoza",
+   "resumen": "A tourist route featuring a dozen sundials is being created in Zaragoza. Ten are already installed, and the remaining two are expected to be installed between January and February 2027."
+  },
+  "inicio": "2027-01-01",
+  "fin": "2027-02-28",
+  "hora": null,
+  "lugar": null,
+  "municipio": "Zaragoza",
+  "provincia": "Zaragoza",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "rutas",
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": false,
+  "confianza": 0.7
+ },
+ "0782f4de85": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/05/feria-libro-aragones-monzon-2026-distingue-libreros-incorpora-rap-2075069.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-05",
+  "es_plan": true,
+  "titulo": "Feria del Libro Aragonés de Monzón",
+  "resumen": "La XXXII edición de la Feria del Libro Aragonés se celebra en Monzón este fin de semana, reconociendo la labor de los libreros e incorporando el rap. Participan 35 editoriales y 20 autoeditores.",
+  "en": {
+   "titulo": "Aragonese Book Fair of Monzón",
+   "resumen": "The XXXII edition of the Aragonese Book Fair takes place in Monzón this weekend, honoring booksellers and featuring rap. 35 publishers and 20 self-publishers are participating."
+  },
+  "inicio": "2026-12-05",
+  "fin": "2026-12-07",
+  "hora": null,
+  "lugar": null,
+  "municipio": "Monzón",
+  "provincia": "Huesca",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "libros",
+   "cultura",
+   "fiestas"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "d62413f649": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/05/manuscrito-cancion-dont-look-back-in-anger-oasis-vendido-alto-precio-2074994.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-05",
+  "es_plan": false
+ },
+ "281815970c": {
+  "url": "https://www.ideal.es/culturas/jaen/momento-evolucion-vez-disfrutando-pasa-20261124203328-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-05",
+  "es_plan": true,
+  "titulo": "Chico Pérez habla de su trayectoria musical",
+  "resumen": "El pianista Chico Pérez participará en el Aula de Cultura de IDEAL el próximo 9 de diciembre para hablar sobre su trayectoria musical.",
+  "en": {
+   "titulo": "Chico Pérez discusses his musical career",
+   "resumen": "Pianist Chico Pérez will participate in the IDEAL Cultural Hall on December 9th to discuss his musical career."
+  },
+  "inicio": "2026-12-09",
+  "fin": "2026-12-09",
+  "hora": null,
+  "lugar": "Aula de Cultura de IDEAL",
+  "municipio": null,
+  "provincia": "Granada",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "9d9618b924": {
+  "url": "https://www.ideal.es/culturas/homenaje-jjg-enciclopedia-andante-cuida-escena-musical-20261205192333-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-05",
+  "es_plan": true,
+  "titulo": "Homenaje a Juan Jesús García en Granada",
+  "resumen": "Lemon Rock en Granada acoge una charla y un concierto en homenaje al periodista y escritor musical Juan Jesús García, conocido como 'JJG', por sus 40 años de dedicación a la escena musical.",
+  "en": {
+   "titulo": "Tribute to Juan Jesús García in Granada",
+   "resumen": "Lemon Rock in Granada hosts a talk and concert to honor music journalist and writer Juan Jesús García, known as 'JJG', for his 40 years dedicated to the music scene."
+  },
+  "inicio": "2026-12-05",
+  "fin": "2026-12-05",
+  "hora": null,
+  "lugar": "Lemon Rock",
+  "municipio": "Granada",
+  "provincia": "Granada",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "musica",
+   "libros"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "94e9d8e094": {
+  "url": "https://www.elcorreo.com/culturas/musica/izaro-vivir-euskera-lucha-diaria-solo-pedimos-20261205233849-nt.html",
+  "fuente": "El Correo (Culturas)",
+  "src": "prensa-elcorreo-culturas",
+  "publicado": "2026-12-05",
+  "es_plan": true,
+  "titulo": "Presentación del disco 'Arkitektura' de Izaro en Durango",
+  "resumen": "La artista Izaro presenta su quinto disco, 'Arkitektura', en Durango. La cantante también abordará las dificultades de conciliar la maternidad con su carrera.",
+  "en": {
+   "titulo": "Presentation of Izaro's album 'Arkitektura' in Durango",
+   "resumen": "Artist Izaro presents her fifth album, 'Arkitektura', in Durango. The singer will also discuss the challenges of balancing motherhood with her career."
+  },
+  "inicio": "2026-12-05",
+  "fin": "2026-12-05",
+  "hora": null,
+  "lugar": null,
+  "municipio": "Durango",
+  "provincia": "Bizkaia",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "c424959f8f": {
+  "url": "https://www.elcorreo.com/culturas/conocen-clasificados-gran-final-bertsos-20261205203712-nt.html",
+  "fuente": "El Correo (Culturas)",
+  "src": "prensa-elcorreo-culturas",
+  "publicado": "2026-12-05",
+  "es_plan": false
+ },
+ "b4cf9522f9": {
+  "url": "https://www.elcorreo.com/culturas/rap-euskera-verso-acaba-palabra-gara-ponemos-20261204210111-nt.html",
+  "fuente": "El Correo (Culturas)",
+  "src": "prensa-elcorreo-culturas",
+  "publicado": "2026-12-05",
+  "es_plan": false
+ },
+ "e9b1e58721": {
+  "url": "https://www.diariovasco.com/tolosa-goierri/tolosa/dora-salazar-esculpe-fuerza-femenina-local-20261205174158-nt.html",
+  "fuente": "El Diario Vasco (Culturas)",
+  "src": "prensa-diariovasco-culturas",
+  "publicado": "2026-12-05",
+  "es_plan": false
+ },
+ "a05c2ba798": {
+  "url": "https://www.diariovasco.com/culturas/muestra-sobre-pequenos-cortes-superficies-cierra-ano-tabakalera-20261205154646-nt.html",
+  "fuente": "El Diario Vasco (Culturas)",
+  "src": "prensa-diariovasco-culturas",
+  "publicado": "2026-12-05",
+  "es_plan": true,
+  "titulo": "Exposición 'Ehun trinkoan ebaki txikiak' en Tabakalera",
+  "resumen": "Javier Rodríguez Perez-Curiel presenta una exposición que combina escultura, sonido y performance. La muestra estará abierta al público hasta febrero.",
+  "en": {
+   "titulo": "'Ehun trinkoan ebaki txikiak' exhibition at Tabakalera",
+   "resumen": "Javier Rodríguez Perez-Curiel presents an exhibition combining sculpture, sound, and performance. The show will be open to the public until February."
+  },
+  "inicio": "2026-12-05",
+  "fin": "2027-02-28",
+  "hora": null,
+  "lugar": "Tabakalera",
+  "municipio": null,
+  "provincia": "Gipuzkoa",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "5a46904103": {
+  "url": "https://www.laverdad.es/culturas/musica/frutos-decidido-mejor-20261205174116-nt.html",
+  "fuente": "La Verdad (Culturas)",
+  "src": "prensa-laverdad-culturas",
+  "publicado": "2026-12-05",
+  "es_plan": false
+ },
+ "fd330ed7ee": {
+  "url": "https://www.diariosur.es/culturas/musica/martin-carpena-celebra-alto-25o-aniversario-proximo-20261204174008-nt.html",
+  "fuente": "Diario Sur (Culturas)",
+  "src": "prensa-diariosur-culturas",
+  "publicado": "2026-12-04",
+  "es_plan": true,
+  "titulo": "25º aniversario del Martín Carpena con concierto",
+  "resumen": "El Martín Carpena celebra su 25º aniversario el sábado 12 de diciembre con un gran concierto. Contará con la actuación de varios artistas reconocidos.",
+  "en": {
+   "titulo": "Martín Carpena celebrates its 25th anniversary with a concert",
+   "resumen": "Martín Carpena celebrates its 25th anniversary on Saturday, December 12th, with a major concert featuring performances by several renowned artists."
+  },
+  "inicio": "2026-12-12",
+  "fin": "2026-12-12",
+  "hora": null,
+  "lugar": "Martín Carpena",
+  "municipio": null,
+  "provincia": "Málaga",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "3867026ee5": {
+  "url": "https://www.ideal.es/culturas/jaen/exposicion-uja-analiza-impacto-narrativas-extremistas-democracias-20261204183552-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-04",
+  "es_plan": true,
+  "titulo": "Exposición 'Going Extreme' en la UJA",
+  "resumen": "La Universidad de Jaén acoge la exposición 'Going Extreme' que analiza el impacto de las narrativas extremistas. Se podrá visitar hasta el 12 de enero.",
+  "en": {
+   "titulo": "'Going Extreme' exhibition at UJA",
+   "resumen": "The University of Jaén hosts the exhibition 'Going Extreme', which analyzes the impact of extremist narratives. It can be visited until January 12th."
+  },
+  "inicio": "2026-12-04",
+  "fin": "2027-01-12",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": "Jaén",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "9d629ba51f": {
+  "url": "https://www.ideal.es/culturas/jaen/historia-detras-alhondiga-jaen-edificio-anterior-teatro-20261204181131-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-04",
+  "es_plan": false
+ },
+ "ed0abecd91": {
+  "url": "https://www.ideal.es/culturas/interpol-pablo-alboran-junto-ocg-james-suman-20261204152735-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-04",
+  "es_plan": true,
+  "titulo": "1001 Músicas 2027 en Granada",
+  "resumen": "El ciclo 1001 Músicas anuncia nuevas confirmaciones para 2027, incluyendo a Interpol, Pablo Alborán y James, sumándose a Los Secretos. El evento celebra la designación de Granada como Capital Europea de la Cultura.",
+  "en": {
+   "titulo": "1001 Músicas 2027 in Granada",
+   "resumen": "The 1001 Músicas cycle announces new confirmations for 2027, including Interpol, Pablo Alborán, and James, joining Los Secretos. The event celebrates Granada's designation as European Capital of Culture."
+  },
+  "inicio": "2027-01-01",
+  "fin": "2027-12-31",
+  "hora": null,
+  "lugar": null,
+  "municipio": "Granada",
+  "provincia": "Granada",
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.7
+ },
+ "e7872255dd": {
+  "url": "https://www.ideal.es/culturas/almeria/llegan-jornadas-comic-almeria-exposiciones-talleres-encuentros-20261204143534-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-04",
+  "es_plan": true,
+  "titulo": "Jornadas del Cómic de Almería",
+  "resumen": "Almería celebra sus Jornadas del Cómic los días 11 y 12 de diciembre en la Biblioteca Central José María Artero. Habrá exposiciones, talleres y encuentros con autores.",
+  "en": {
+   "titulo": "Almería Comic Days",
+   "resumen": "Almería celebrates its Comic Days on December 11th and 12th at the José María Artero Central Library. There will be exhibitions, workshops, and meetings with authors."
+  },
+  "inicio": "2026-12-11",
+  "fin": "2026-12-12",
+  "hora": null,
+  "lugar": "Biblioteca Central José María Artero",
+  "municipio": "Almería",
+  "provincia": "Almería",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "a7301448c0": {
+  "url": "https://www.ideal.es/culturas/almeria/regresa-magica-historia-navidena-cascanueces-maestro-padilla-20261204142911-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-04",
+  "es_plan": true,
+  "titulo": "El Cascanueces en el Teatro Maestro Padilla",
+  "resumen": "La obra navideña 'El Cascanueces', representada por el Ballet Clásico Internacional, regresa al Teatro Maestro Padilla. Quedan pocas entradas a la venta.",
+  "en": {
+   "titulo": "'The Nutcracker' at Maestro Padilla Theater",
+   "resumen": "The Christmas play 'The Nutcracker', performed by the International Classical Ballet, returns to the Maestro Padilla Theater. Few tickets remain for sale."
+  },
+  "inicio": "2026-12-04",
+  "fin": "2026-12-31",
+  "hora": null,
+  "lugar": "Teatro Maestro Padilla",
+  "municipio": null,
+  "provincia": "Almería",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "ninos",
+   "navidad"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "f17d18e51c": {
+  "url": "https://www.ideal.es/culturas/luz-granada-une-andres-garcia-ibanez-sorolla-20261204130717-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-04",
+  "es_plan": true,
+  "titulo": "Exposición 'La luz de Granada' en la Alhambra",
+  "resumen": "La Alhambra de Granada acoge una exposición gratuita que une a Andrés García Ibáñez con Sorolla y Antonio López. Podrá visitarse hasta el 7 de febrero.",
+  "en": {
+   "titulo": "'The Light of Granada' exhibition at the Alhambra",
+   "resumen": "The Alhambra in Granada hosts a free exhibition uniting Andrés García Ibáñez with Sorolla and Antonio López. It can be visited until February 7th."
+  },
+  "inicio": "2026-12-04",
+  "fin": "2027-02-07",
+  "hora": null,
+  "lugar": "La Alhambra",
+  "municipio": "Granada",
+  "provincia": "Granada",
+  "ambito": "local",
+  "gratis": true,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "09bceb0c2a": {
+  "url": "https://www.ideal.es/culturas/almeria/luz-granada-une-andres-garcia-ibanez-sorolla-20261204141244-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-04",
+  "es_plan": true,
+  "titulo": "Exposición 'La luz de Granada' en la Alhambra",
+  "resumen": "La Alhambra de Granada presenta una exposición gratuita que explora la influencia de Sorolla en Andrés García Ibáñez, con obras de Antonio López. Estará abierta hasta el 7 de febrero.",
+  "en": {
+   "titulo": "'The Light of Granada' exhibition at the Alhambra",
+   "resumen": "The Alhambra in Granada presents a free exhibition exploring Sorolla's influence on Andrés García Ibáñez, featuring works by Antonio López. It will be open until February 7th."
+  },
+  "inicio": "2026-12-04",
+  "fin": "2027-02-07",
+  "hora": null,
+  "lugar": "La Alhambra",
+  "municipio": "Granada",
+  "provincia": "Granada",
+  "ambito": "local",
+  "gratis": true,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "461292aa8c": {
+  "url": "https://www.ideal.es/culturas/jaen/planetas-delinquentes-encabezan-cartel-oleosonica-2027-20261204132850-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-04",
+  "es_plan": true,
+  "titulo": "Festival Oleosónica 2027 en Jaén",
+  "resumen": "El festival Oleosónica se celebrará en Jaén el 21 y 22 de mayo de 2027, con la participación de Los Planetas, Los Delinqüentes y otros 14 artistas.",
+  "en": {
+   "titulo": "Oleosónica Festival 2027 in Jaén",
+   "resumen": "The Oleosónica festival will take place in Jaén on May 21st and 22nd, 2027, featuring Los Planetas, Los Delinqüentes, and 14 other artists."
+  },
+  "inicio": "2027-05-21",
+  "fin": "2027-05-22",
+  "hora": null,
+  "lugar": null,
+  "municipio": "Jaén",
+  "provincia": "Jaén",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "fiestas"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "0c1740b244": {
+  "url": "https://www.ideal.es/culturas/cine/promesa-goya-volveremos-2031-granada-capital-europea-20261204104812-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-04",
+  "es_plan": false
+ },
+ "aa49573c16": {
+  "url": "https://www.hoy.es/culturas/trazos/siempre-guerra-20261205174753-nt.html",
+  "fuente": "Hoy (Culturas)",
+  "src": "prensa-hoy-culturas",
+  "publicado": "2026-12-04",
+  "es_plan": true,
+  "titulo": "Exposición de fotografías de guerra de Arturo Pérez-Reverte",
+  "resumen": "La Sala Europa de Badajoz presenta una exposición de fotografías de guerra del escritor Arturo Pérez-Reverte. La muestra se centra en su visión sobre conflictos bélicos.",
+  "en": {
+   "titulo": "Exhibition of war photographs by Arturo Pérez-Reverte",
+   "resumen": "The Sala Europa in Badajoz presents an exhibition of war photographs by the writer Arturo Pérez-Reverte. The exhibition focuses on his perspective on armed conflicts."
+  },
+  "inicio": "2026-12-04",
+  "fin": "2026-12-04",
+  "hora": null,
+  "lugar": "Sala Europa",
+  "municipio": "Badajoz",
+  "provincia": "Badajoz",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
  }
 }

@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-06T13:30:39.291Z",
+  "generated": "2026-12-06T14:45:38.469Z",
   "today": "2026-12-06",
-  "events": 12282,
-  "review": 10,
+  "events": 12312,
+  "review": 11,
   "ai": {
-    "calls": 0,
-    "seconds": 40,
+    "calls": 13,
+    "seconds": 214,
     "tripped": false
   },
   "sources": [
@@ -120,7 +120,7 @@
     {
       "id": "prensa-lasprovincias-culturas",
       "status": "ok",
-      "count": 22,
+      "count": 23,
       "candidatos": true
     },
     {
