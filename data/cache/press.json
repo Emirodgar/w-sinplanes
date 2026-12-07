@@ -6,13 +6,6 @@
   "publicado": "2026-11-29",
   "es_plan": false
  },
- "1592413670": {
-  "url": "https://www.diariovasco.com/culturas/musica/abrazo-duda-madera-20261122000017-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-11-22",
-  "es_plan": false
- },
  "2027321795": {
   "url": "https://www.laverdad.es/culturas/vuelve-ficc-peliculas-sugieren-emocionan-inspiran-20261120000926-nt.html",
   "fuente": "La Verdad (Culturas)",
@@ -646,34 +639,6 @@
    "pantalla"
   ],
   "a_cubierto": null,
-  "confianza": 0.9
- },
- "a03198b1c6": {
-  "url": "https://www.ideal.es/culturas/almeria/ballet-almeria-directo-royal-opera-house-20261021115638-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-10-21",
-  "es_plan": true,
-  "titulo": "Ballet en Almería: Directo desde la Royal Opera House",
-  "resumen": "Disfruta de una retransmisión vía satélite de ballet desde la Royal Opera House en Kinepolis Almería Mediterráneo el martes 27 de octubre a las 20:15h.",
-  "en": {
-   "titulo": "Ballet in Almería: Live from the Royal Opera House",
-   "resumen": "Enjoy a satellite broadcast of ballet from the Royal Opera House at Kinepolis Almería Mediterráneo on Tuesday, October 27th at 8:15 PM."
-  },
-  "inicio": "2026-10-27",
-  "fin": "2026-10-27",
-  "hora": "20:15",
-  "lugar": "Kinepolis Almería Mediterráneo",
-  "municipio": "Almería",
-  "provincia": "Almería",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "musica"
-  ],
-  "a_cubierto": true,
   "confianza": 0.9
  },
  "273ed92375": {
@@ -2024,34 +1989,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "24f6697135": {
-  "url": "https://elpais.com/cultura/2026-10-25/habemus-sigfrido-michael-volle-reina-como-wotan-papal-en-el-anillo-romano-de-daniel-harding.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-10-25",
-  "es_plan": true,
-  "titulo": "Habemus ‘Sigfrido’: Michael Volle reina como Wotan papal en el ‘Anillo’ romano",
-  "resumen": "Crónica de la representación de 'Sigfrido', segunda jornada de la tetralogía wagneriana 'El anillo del nibelungo', en el Auditorio Parco della Musica de Roma. La obra se podrá ver hasta el 27 de octubre.",
-  "en": {
-   "titulo": "Habemus 'Siegfried': Michael Volle reigns as papal Wotan in the Roman 'Ring'",
-   "resumen": "Review of the performance of 'Siegfried', the second part of Wagner's 'Ring of the Nibelung' tetralogy, at the Auditorium Parco della Musica in Rome. The opera runs until October 27th."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-10-27",
-  "hora": null,
-  "lugar": "Auditorio Parco della Musica, Sala Santa Cecilia",
-  "municipio": "Roma",
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "musica"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
  "b7f0ca7147": {
   "url": "https://www.20minutos.es/musica/rapero-jay-z-protagonizara-intermedio-super-bowl-los-angeles_7053762_0.html",
   "fuente": "20minutos (Cultura)",
@@ -2193,62 +2130,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "41c4466b2a": {
-  "url": "https://www.elnortedecastilla.es/culturas/seminci/programa/programa-completo-seminci-2026-martes-octubre-20261027074041-nt.html",
-  "fuente": "El Norte de Castilla (Culturas)",
-  "src": "prensa-nortecastilla-culturas",
-  "publicado": "2026-10-27",
-  "es_plan": true,
-  "titulo": "Seminci 2026: Programa del martes 27 de octubre",
-  "resumen": "Consulta el programa completo de la quinta jornada de la Semana Internacional del Cine de Valladolid, que se celebra hoy.",
-  "en": {
-   "titulo": "Seminci 2026: Program for Tuesday, October 27",
-   "resumen": "Check out the full program for the fifth day of the Valladolid International Film Week, taking place today."
-  },
-  "inicio": "2026-10-27",
-  "fin": "2026-10-27",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Valladolid",
-  "provincia": "Valladolid",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
- "e1e58b569a": {
-  "url": "https://www.diariovasco.com/culturas/musica/recitales-piano-solitario-prioridad-20261027000516-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-10-27",
-  "es_plan": true,
-  "titulo": "Recital de piano en Kursaal Eszena",
-  "resumen": "El pianista polaco inaugura la temporada de conciertos de música clásica de Kursaal Eszena con un recital dedicado a Brahms y Beethoven.",
-  "en": {
-   "titulo": "Piano Recital at Kursaal Eszena",
-   "resumen": "The Polish pianist opens the classical music concert season at Kursaal Eszena with a recital dedicated to Brahms and Beethoven."
-  },
-  "inicio": "2026-10-27",
-  "fin": "2026-10-27",
-  "hora": null,
-  "lugar": "Kursaal Eszena",
-  "municipio": null,
-  "provincia": "Gipuzkoa",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "musica"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
  "f5282604df": {
   "url": "https://www.laverdad.es/culturas/cine/abre-casting-pelicula-rodar-murcia-noviembre-perfil-20261027085503-nt.html",
   "fuente": "La Verdad (Culturas)",
@@ -2276,33 +2157,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.5
- },
- "8ec78af85c": {
-  "url": "https://www.20minutos.es/cultura/una-foto-juan-carlos-i-dedicada-franco-varios-retratos-dictador-subasta-entre-los-objetos-meiras_7053722_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-10-26",
-  "es_plan": true,
-  "titulo": "Subasta de objetos del Pazo de Meirás en Madrid",
-  "resumen": "Se subastan 689 objetos retirados del Pazo de Meirás en Madrid, incluyendo retratos de Franco y una foto de Juan Carlos I, con precios desde 20 euros.",
-  "en": {
-   "titulo": "Auction of Objects from Pazo de Meirás in Madrid",
-   "resumen": "689 objects removed from Pazo de Meirás are being auctioned in Madrid, including portraits of Franco and a photo of Juan Carlos I, with starting prices from 20 euros."
-  },
-  "inicio": "2026-10-27",
-  "fin": "2026-10-27",
-  "hora": null,
-  "lugar": "Magna Art Auctions",
-  "municipio": "Madrid",
-  "provincia": "Madrid",
-  "ambito": "local",
-  "gratis": null,
-  "precio": "desde 20 euros",
-  "temas": [
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
  },
  "ac47aba42b": {
   "url": "https://www.20minutos.es/musica/grupo-vasco-exkixu-vuelve-musica-tres-decadas-despues-su-disolucion_7053470_0.html",
@@ -2892,62 +2746,6 @@
   "temas": [
    "musica",
    "actividades"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
- "d29ebae0bb": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/27/santiago-auseron-deslumbra-zaragoza-con-un-viaje-corazon-musica-griega-2063531.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-10-27",
-  "es_plan": true,
-  "titulo": "Concierto de Santiago Auserón en Zaragoza",
-  "resumen": "Santiago Auserón ofreció un concierto en el Teatro Principal de Zaragoza explorando la música griega, acompañado por Theodoros Karellas, Vaggelis Tzeretas y Anni B Sweet.",
-  "en": {
-   "titulo": "Santiago Auserón concert in Zaragoza",
-   "resumen": "Santiago Auserón gave a concert at the Teatro Principal in Zaragoza exploring Greek music, accompanied by Theodoros Karellas, Vaggelis Tzeretas, and Anni B Sweet."
-  },
-  "inicio": "2026-10-27",
-  "fin": "2026-10-27",
-  "hora": null,
-  "lugar": "Teatro Principal",
-  "municipio": "Zaragoza",
-  "provincia": "Zaragoza",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
- "f302e327fc": {
-  "url": "https://www.heraldo.es/ocio-y-cultura/fotos-concierto-santiago-auseron-teatro-principal-zaragoza-2063518-1.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-10-27",
-  "es_plan": true,
-  "titulo": "Fotos del concierto de Santiago Auserón en Zaragoza",
-  "resumen": "El músico Santiago Auserón ofreció un concierto en el Teatro Principal de Zaragoza, compartiendo escenario con Theodoros Karellas, Vaggelis Tzeretas y Anni B Sweet.",
-  "en": {
-   "titulo": "Photos of Santiago Auserón's concert in Zaragoza",
-   "resumen": "Musician Santiago Auserón performed a concert at the Teatro Principal in Zaragoza, sharing the stage with Theodoros Karellas, Vaggelis Tzeretas, and Anni B Sweet."
-  },
-  "inicio": "2026-10-27",
-  "fin": "2026-10-27",
-  "hora": null,
-  "lugar": "Teatro Principal",
-  "municipio": "Zaragoza",
-  "provincia": "Zaragoza",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
   ],
   "a_cubierto": true,
   "confianza": 0.85
@@ -20781,20 +20579,6 @@
   "a_cubierto": null,
   "confianza": 0.95
  },
- "49e80987ad": {
-  "url": "https://elpais.com/cultura/2026-11-22/rosendo-rompe-ocho-anos-de-silencio-toda-mi-vida-ha-sido-una-pelea-constante-conmigo-mismo.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-22",
-  "es_plan": false
- },
- "3bf9079470": {
-  "url": "https://elpais.com/cultura/2026-11-22/el-teatro-real-reconquista-en-viena-el-titulo-de-mejor-teatro-de-opera-del-mundo.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-22",
-  "es_plan": false
- },
  "be62f8ee92": {
   "url": "https://elpais.com/cultura/2026-11-22/un-documental-para-visitar-los-otros-mundos-de-cristina-fernandez-cubas-una-escritora-permanentemente-en-la-cuerda-floja.html",
   "fuente": "El País (Cultura)",
@@ -20824,27 +20608,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "4023da622c": {
-  "url": "https://elpais.com/cultura/2026-11-22/rito-y-geografia-del-cine-flamenco-nuevas-miradas-sobre-el-cruce-de-dos-artes-populares.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-22",
-  "es_plan": false
- },
- "88659f8472": {
-  "url": "https://elpais.com/cultura/2026-11-22/jesus-lopez-solo-acierto-con-el-1-de-los-artistas-y-soy-un-genio.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-22",
-  "es_plan": false
- },
- "0be28fe015": {
-  "url": "https://www.lavanguardia.com/cultura/20261122/11690448/armenia-lyana-ulikhanyan-alza-galardon-pau-casals-jovenes-cellistas.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-22",
-  "es_plan": false
- },
  "a3dd87d176": {
   "url": "https://www.lavanguardia.com/cultura/20261122/11689429/homenaje-serrat-barnasants-50-anos-res-es-mesqui.html",
   "fuente": "La Vanguardia (Cultura)",
@@ -20872,62 +20635,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "0d8c590af7": {
-  "url": "https://www.lavanguardia.com/cultura/20261122/11690393/teatro-real-nuevo-premiado-mejor-opera-mundo-oscars-lirica.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-22",
-  "es_plan": false
- },
- "40b9161ea1": {
-  "url": "https://www.lavanguardia.com/cultura/20261122/11690360/pinto-rechaza-acusaciones-censura-eliminar-cinco-obras-programacion.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-22",
-  "es_plan": false
- },
- "ebf2b53093": {
-  "url": "https://www.lavanguardia.com/cultura/20261122/11690357/teatro-real-madrid-premiado-mejor-opera-mundo-oscars-lirica.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-22",
-  "es_plan": false
- },
- "5d0616ce4c": {
-  "url": "https://www.lavanguardia.com/cultura/20261122/11690314/peeping-tom-beso-danzado-mas-bonito-temporada-alta.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-22",
-  "es_plan": false
- },
- "a5d0948fa1": {
-  "url": "https://www.lavanguardia.com/cultura/20261122/11689960/videojuegos-definen-siglo.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-22",
-  "es_plan": false
- },
- "06a05b377d": {
-  "url": "https://www.lavanguardia.com/cultura/20261122/11689815/gillian-anderson-valiente-espacio-creativo-debil-otros-ambitos-vida.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-22",
-  "es_plan": false
- },
- "1c131e7ece": {
-  "url": "https://www.lavanguardia.com/cultura/culturas/20261122/11685378/nvidia-honeytrap.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-22",
-  "es_plan": false
- },
- "7242b0e251": {
-  "url": "https://www.lavanguardia.com/cultura/20261122/11690234/coreografias-metro.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-22",
-  "es_plan": false
  },
  "ca5c3a4f49": {
   "url": "https://www.lavanguardia.com/cultura/20261122/11689894/candy-crush-joana-moll-santa-monica-cookies-arte-anthropic.html",
@@ -21014,13 +20721,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "d4825c720f": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/22/jose-sacristan-tengo89anos-estremece-santiago-abascal-ilegal-recorte-libertades-2070764.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-22",
-  "es_plan": false
- },
  "70742eeb5b": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/22/oreja-gogh-amaia-montero-pone-mirar-redes-gente-dano-personal-2070766.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -21047,13 +20747,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.9
- },
- "380163a278": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/22/miguel-bose-70anos-estoy-orgulloso-ser-espanol-no-cansaremos-emcima-pais-2064804.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-22",
-  "es_plan": false
  },
  "9ce4495218": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/22/maria-bernardeau-etiqueta-nepobaby-hace-que-me-juzguen-triple-2070762.html",
@@ -21082,13 +20775,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.9
- },
- "e97726638f": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/22/puntadas-con-hilo-por-gloria-salgado-los-secretos-armario-james-bond-2070760.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-22",
-  "es_plan": false
  },
  "e40da52614": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/22/gta-vi-arrasa-su-estreno-con-3-790-millones-dolares-sus-primeras-24-horas-2070754.html",
@@ -21147,34 +20833,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "e95b5c6ad8": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/22/alaska-desayuno-antes-si-no-estoy-dieta-me-puedo-comer-bollo-churros-cafe-leche-2070221.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-22",
-  "es_plan": false
- },
- "0c09002af5": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/22/azucar-moreno-infancia-ayudar-familia-arrimabamos-hombro-poder-llevar-algo-casa-2069737.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-22",
-  "es_plan": false
- },
- "2b89f5da5d": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/22/raices-separadas-bertin-osborne-71-anos-fabiola-martinez-53-madrid-maracaibo-7-378-km-linea-recta-una-distancia-que-marco-origen-su-historia-amor-2068008.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-22",
-  "es_plan": false
- },
- "b601d3c4f8": {
-  "url": "https://www.elnortedecastilla.es/culturas/real-elegido-nuevo-mejor-teatro-opera-mundo-20261122124239-ntrc.html",
-  "fuente": "El Norte de Castilla (Culturas)",
-  "src": "prensa-nortecastilla-culturas",
-  "publicado": "2026-11-22",
-  "es_plan": false
- },
  "9618fe620b": {
   "url": "https://www.ideal.es/culturas/jaen/comedia-tomas-afan-alcanza-exito-jaen-relato-20261122142017-nt.html",
   "fuente": "Ideal (Culturas)",
@@ -21229,41 +20887,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.5
- },
- "77d171b4a1": {
-  "url": "https://www.ideal.es/culturas/analistas-financieros-suman-carrera-granada-capitalidad-cultural-20261122114246-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-22",
-  "es_plan": false
- },
- "a848342c16": {
-  "url": "https://www.ideal.es/culturas/manager-mano-oro-presenta-nueva-compania-gold-20261122011724-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-22",
-  "es_plan": false
- },
- "1540758dd1": {
-  "url": "https://www.elcorreo.com/culturas/musica/row-bec-noche-luces-confeti-tecno-fantasia-20261122013602-nt.html",
-  "fuente": "El Correo (Culturas)",
-  "src": "prensa-elcorreo-culturas",
-  "publicado": "2026-11-22",
-  "es_plan": false
- },
- "50a475c519": {
-  "url": "https://www.diariovasco.com/culturas/musica/frenetico-maraton-musical-bulego-pasa-donostia-20261122000009-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-11-22",
-  "es_plan": false
- },
- "001d5c2609": {
-  "url": "https://www.lasprovincias.es/culturas/tv/avecina-vuelve-telecinco-15a-temporada-dos-anos-20261120002542-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-22",
-  "es_plan": false
  },
  "b34821b4c4": {
   "url": "https://www.elprogreso.es/noticia-patrocinio/andaina-sumase-hoxe-aos-diversoss-actos-promovidos-burela-polo-25n/202611221156182015162.html",
@@ -22643,62 +22266,6 @@
   "fuente": "La Rioja (Culturas)",
   "src": "prensa-larioja-culturas",
   "publicado": "2026-11-23",
-  "es_plan": false
- },
- "756079ea81": {
-  "url": "https://elpais.com/cultura/2026-11-22/big-bang-de-artes-escenicas-en-girona-teatro-de-objetos-sangre-y-el-beso-bailado-mas-iconico.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-22",
-  "es_plan": false
- },
- "5af051ce6d": {
-  "url": "https://elpais.com/cultura/2026-11-22/almudena-grandes-vuelve-a-reunir-a-los-suyos-cinco-anos-despues-de-su-muerte.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-22",
-  "es_plan": false
- },
- "89e7af804d": {
-  "url": "https://www.ara.cat/media/mundo-no-existeix-pel-licula-mundo_129_5919507.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-11-22",
-  "es_plan": false
- },
- "173d10258e": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/22/muere-musico-luis-fatas-fundador-grupo-chicoten-2070896.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-22",
-  "es_plan": false
- },
- "df81f609b7": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/22/raphael-suspende-concierto-indisposicion-regresa-madrid-alta-medica-2070884.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-22",
-  "es_plan": false
- },
- "e513466696": {
-  "url": "https://www.elnortedecastilla.es/culturas/mejor-escenario-opera-20261122180209-ntrc.html",
-  "fuente": "El Norte de Castilla (Culturas)",
-  "src": "prensa-nortecastilla-culturas",
-  "publicado": "2026-11-22",
-  "es_plan": false
- },
- "7e2dfc0a70": {
-  "url": "https://www.diariosur.es/culturas/america-decadente-llega-malaga-20261119215027-nt.html",
-  "fuente": "Diario Sur (Culturas)",
-  "src": "prensa-diariosur-culturas",
-  "publicado": "2026-11-22",
-  "es_plan": false
- },
- "7c16f4e5c1": {
-  "url": "https://www.ideal.es/culturas/emilio-lacarcel-vilchez-musica-solidaridad-concierto-ocg-20261122173818-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-22",
   "es_plan": false
  },
  "99bfc5483f": {

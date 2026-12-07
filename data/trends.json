@@ -1,26 +1,6 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "terms": [
-  {
-   "term": "barcelona - villarreal",
-   "traffic": 20000,
-   "lastSeen": "2026-11-22",
-   "news": [
-    "Barcelona - Villarreal, en directo: previa y última hora de LaLiga EA Sports, hoy en vivo",
-    "El encaje de la defensa, la energía de Gavi y otras claves del Barça - Villarreal",
-    "Vila-real CF: Vuelve la Liga al Spotify Camp Nou"
-   ]
-  },
-  {
-   "term": "moto gp",
-   "traffic": 20000,
-   "lastSeen": "2026-11-22",
-   "news": [
-    "Carrera MotoGP del GP Portugal en directo | Marc Márquez hoy en vivo",
-    "GP de Portugal en directo, la carrera de MotoGP en vivo",
-    "Marc Márquez retrasa su coronación al caerse en la Sprint a falta de una vuelta y media"
-   ]
-  },
   {
    "term": "nvidia",
    "traffic": 20000,
@@ -62,16 +42,6 @@
    ]
   },
   {
-   "term": "movistar plus",
-   "traffic": 10000,
-   "lastSeen": "2026-11-22",
-   "news": [
-    "La Séptima emitirá la docuserie sobre Pedro Sánchez en abierto tras su estreno en Movistar Plus",
-    "La Séptima rescata el documental de Pedro Sánchez que nadie quiso emitir y lo programa a una semana de las elecciones y tras su derrota en el cara a cara",
-    "La épica de los mindundis"
-   ]
-  },
-  {
    "term": "ampliacion permiso nacimiento",
    "traffic": 10000,
    "lastSeen": "2026-11-24",
@@ -92,13 +62,12 @@
    ]
   },
   {
-   "term": "barca hoy",
-   "traffic": 5000,
-   "lastSeen": "2026-11-22",
+   "term": "programacion tv",
+   "traffic": 10000,
+   "lastSeen": "2026-12-07",
    "news": [
-    "Barcelona - Villarreal en directo | Lamine falla un penalti",
-    "Hansi Flick: \"Estamos en un buen momento\"",
-    "Once del Barça con novedades en defensa y ataque"
+    "Programación de Andalucía TV del Jueves 10 de Diciembre del 2026",
+    "Programación de Andalucía TV del Miércoles 09 de Diciembre del 2026"
    ]
   },
   {
@@ -149,6 +118,16 @@
     "US billionaire investing magnate Warren Buffett dies aged 96",
     "Warren Buffett, famed investor and philanthropist, dies aged 96",
     "Warren Buffett, legendary investor and the 'Oracle of Omaha,' dies at 96"
+   ]
+  },
+  {
+   "term": "burgos - cádiz",
+   "traffic": 5000,
+   "lastSeen": "2026-12-07",
+   "news": [
+    "Burgos - Cádiz: alineaciones, horario, dónde ver, pronósticos y estadísticas",
+    "Burgos CF - Cádiz en directo",
+    "el plantío: Un Cádiz metido de nuevo en descenso, a aprovecharse de la depresión burgalesa"
    ]
   },
   {
@@ -372,13 +351,13 @@
    ]
   },
   {
-   "term": "estadísticas de fc barcelona contra villarreal club de fútbol",
-   "traffic": 1000,
-   "lastSeen": "2026-11-22",
+   "term": "selección de fútbol de españa",
+   "traffic": 2000,
+   "lastSeen": "2026-12-07",
    "news": [
-    "Sabah vs. Barcelona (Nov 25, 2026) Odds and Spread",
-    "Arizona 35-28 Kansas State (Nov 21, 2026) Game Recap",
-    "Juventus vs. Omonia (Nov 26, 2026) Odds and Spread"
+    "Así han quedado los grupos de clasificación a la Eurocopa 2028",
+    "España ya conoce sus rivales en la fase de clasificación para la Eurocopa 2028 (y dependen de si derrota o no a Francia)",
+    "Dos caramelos para España"
    ]
   },
   {
@@ -1080,6 +1059,26 @@
    ]
   },
   {
+   "term": "uefa",
+   "traffic": 500,
+   "lastSeen": "2026-12-07",
+   "news": [
+    "La UEFA anuncia que Inglaterra será sede la Final Four de la Nations si se clasifica; el Europeo sub 21 será en Austria",
+    "Golpe de la UEFA a España",
+    "Fase final de la UEFA Nations League 2027: Inglaterra, nombrada anfitriona provisional"
+   ]
+  },
+  {
+   "term": "michael jordan",
+   "traffic": 500,
+   "lastSeen": "2026-12-07",
+   "news": [
+    "“If we just start in those chapter cities, we …",
+    "Michael Jordan donating $20 million to assist former pro players",
+    "Michael Jordan donates staggering eight-digit sum to support retired NBA players"
+   ]
+  },
+  {
    "term": "binter",
    "traffic": 200,
    "lastSeen": "2026-12-02",
@@ -1087,102 +1086,6 @@
     "Binter refuerza su programación para el puente de diciembre con casi 6.000 asientos extra en las jornadas de salida y regreso",
     "Binter programa 74 vuelos extra, con el mayor refuerzo el 8 de diciembre",
     "¿Quieres ir a Canarias este puente? Binter programa más de 500 asientos adicionales con Vigo"
-   ]
-  },
-  {
-   "term": "crvena zvezda - cibona",
-   "traffic": 200,
-   "lastSeen": "2026-11-22",
-   "news": []
-  },
-  {
-   "term": "córdoba - real oviedo",
-   "traffic": 200,
-   "lastSeen": "2026-11-22",
-   "news": [
-    "Córdoba - Real Oviedo, en directo: LaLiga Hypermotion hoy en vivo",
-    "El Córdoba CF pone a prueba su ambición en el fortín de El Arcángel ante un Oviedo de viejos conocidos",
-    "Córdoba - Real Oviedo: alineaciones, horario, dónde ver, pronósticos y estadísticas"
-   ]
-  },
-  {
-   "term": "quentin tarantino",
-   "traffic": 200,
-   "lastSeen": "2026-11-22",
-   "news": [
-    "In 2012, Quentin Tarantino called ‘Death Proof’ his worst movie. He also said it has “the best line of dialogue I’ve ever written”",
-    "Quentin Tarantino’s First Movie in 7 Years Officially Arrives in 10 Days",
-    "David Fincher got to make his own Tarantino movie. First he needed to find himself in it"
-   ]
-  },
-  {
-   "term": "baskonia",
-   "traffic": 200,
-   "lastSeen": "2026-11-22",
-   "news": [
-    "En directo, Surne Bilbao-Baskonia",
-    "«Cada partido ACB es difícil, pero un derbi y con un rival herido como el Baskonia, mucho más»",
-    "El Baskonia busca coger aire en el talismán de Miribilla"
-   ]
-  },
-  {
-   "term": "gonzalo tapia",
-   "traffic": 200,
-   "lastSeen": "2026-11-22",
-   "news": [
-    "El pelotazo de Messi a la cara de un rival por pura frustración que desata la polémica en EE.UU.",
-    "Messi tuvo una noche de pesadilla en los playoffs de la MLS: tuvo un tenso cruce con un ex River y su Inter Miami perdió por goleada",
-    "Drama para Leo Messi... ¡con balonazo a la cara del rival!"
-   ]
-  },
-  {
-   "term": "ajax - den haag",
-   "traffic": 200,
-   "lastSeen": "2026-11-22",
-   "news": [
-    "Ajax vs ADO Den Haag: Dutch Eredivisie stats & head-to-head",
-    "Preview: Ajax vs. ADO Den Haag - prediction, team news, lineups",
-    "Brandt, Amrabat, Kehrer, Gaaei, Berghuis And Tsygankov: Ajax Injury News Ahead Of ADO Den Haag Clash"
-   ]
-  },
-  {
-   "term": "livetv",
-   "traffic": 200,
-   "lastSeen": "2026-11-22",
-   "news": [
-    "Argentina midfielder Paredes collapses during TV interview",
-    "Argentina’s Leandro Paredes collapses during live TV interview after Boca Juniors win",
-    "Paredes Collapses During TV Interview After Boca Juniors Trophy Win"
-   ]
-  },
-  {
-   "term": "live tv",
-   "traffic": 200,
-   "lastSeen": "2026-11-22",
-   "news": [
-    "This early Black Friday YouTube TV streaming deal saves you $75 on 5 months of live TV",
-    "This early YouTube TV Black Friday streaming deal gets you 100+ live TV channels at a serious discount",
-    "Fubo vs YouTube TV"
-   ]
-  },
-  {
-   "term": "hull city - brighton",
-   "traffic": 200,
-   "lastSeen": "2026-11-22",
-   "news": [
-    "Hull City vs Brighton & Hove Albion LIVE: Premier League build-up, team news, stats & updates",
-    "Hull vs Brighton predictions: 8-1 Bet Builder tip, team news and odds",
-    "Hull get Belloumi and Mendy back for Brighton visit"
-   ]
-  },
-  {
-   "term": "fcb hoy",
-   "traffic": 200,
-   "lastSeen": "2026-11-22",
-   "news": [
-    "Lamine recibió tratamiento en un tobillo durante el calentamiento",
-    "Preocupación en el Barcelona: Yamal recibe tratamiento antes del duelo ante el Villarreal",
-    "¿Juega Lamine Yamal a pesar de las molestias que ha sufrido en el calentamiento?"
    ]
   },
   {
@@ -2128,43 +2031,13 @@
    ]
   },
   {
-   "term": "agua potable",
-   "traffic": 100,
-   "lastSeen": "2026-11-22",
+   "term": "hospitalización",
+   "traffic": 200,
+   "lastSeen": "2026-12-07",
    "news": [
-    "Granada pierde una de sus reservas de agua potable por las obras en la presa de Quéntar",
-    "Las lluvias dejan a dos municipios de Ávila sin agua potable",
-    "Piedralaves y Aqualia preparan una campaña batimétrica en la presa del Horcajo para evaluar el impacto de las lluvias"
-   ]
-  },
-  {
-   "term": "euskal herria bildu",
-   "traffic": 100,
-   "lastSeen": "2026-11-22",
-   "news": [
-    "Bildu: de la ikurriña a la bandera 'antifascista' para asaltar el poder del PNV",
-    "La inédita debilidad del PNV: se quedará sin grupo parlamentario si PP y Vox no lo autorizan",
-    "Las generales más difíciles para el PNV: las encuestas encienden las alarmas y marca distancias con Sánchez a última hora"
-   ]
-  },
-  {
-   "term": "juventus vs venezia",
-   "traffic": 100,
-   "lastSeen": "2026-11-22",
-   "news": [
-    "Juventus - Venezia LIVE. Serie A latest updates",
-    "A Spalletti no le afectan los comentarios de Conte",
-    "Licensable picture: Serie A - Juventus v Venezia"
-   ]
-  },
-  {
-   "term": "leyma coruña",
-   "traffic": 100,
-   "lastSeen": "2026-11-22",
-   "news": [
-    "El análisis de Nacho Rama: Un partido de valor doble en el camino a la permanencia",
-    "El Leyma, a apuntalar el fortín del Coliseum ante un Lleida con las alarmas encendidas",
-    "Básquet Coruña, contra su rival favorito y en su mejor momento"
+    "Los seguros sanitarios sin hospitalización se disparan entre los jóvenes por su bajo coste y rapidez",
+    "Juanma Lorente, abogado laboralista: “Puedes pedir el permiso por hospitalización de un familiar tantas veces",
+    "Miguel Benito, abogado: \"El artículo 37.9 del Estatuto recoge un permiso de 4 días para urgencias familiares\""
    ]
   },
   {
@@ -2699,6 +2572,46 @@
     "Vídeo: así ha sido el gol de penalti anotado por Budimir ante el Elche",
     "El centenario de Ante Budimir en Osasuna: cien goles y un flequillo",
     "Leyenda Budimir: llega a los 100 goles con Osasuna"
+   ]
+  },
+  {
+   "term": "eric garcía",
+   "traffic": 100,
+   "lastSeen": "2026-12-07",
+   "news": [
+    "El gran elogio de Flick a su jugador intocable: Eric Garcia",
+    "El socio ideal de Yamal: la estrella del Barcelona imprescindible en el once de Flick",
+    "Eric Garcia, imprescindible en el Barça de Flick"
+   ]
+  },
+  {
+   "term": "cartelera cine",
+   "traffic": 100,
+   "lastSeen": "2026-12-07",
+   "news": [
+    "Carteles de Momonsters. La película de Navidad (2026)",
+    "Momonsters llega a la cartelera navideña con una aventura en Laponia",
+    "Trailer de Momonsters: la pelicula de Navidad"
+   ]
+  },
+  {
+   "term": "totana",
+   "traffic": 100,
+   "lastSeen": "2026-12-07",
+   "news": [
+    "La Guardia Civil investiga a una conductora que circuló más de 20 kilómetros en sentido contrario por la autovía RM-3 a la altura de Mazarrón",
+    "Investigan a una conductora por recorrer 20 km en sentido contrario por la autovía que une Totana con Mazarrón",
+    "RM-3: investigan a una conductora por ir 20 km en sentido contrario"
+   ]
+  },
+  {
+   "term": "servicio de control de inmigración y aduanas",
+   "traffic": 100,
+   "lastSeen": "2026-12-07",
+   "news": [
+    "Santi Almarcha, el joven catalán detenido por el ICE, regresa a España",
+    "Regresa a España el estudiante catalán retenido hace tres semanas por el ICE en Estados Unidos",
+    "Santi Almarcha, el joven catalán retenido por el lCE en Estados Unidos: “Lo peor era no saber qué pasaría”"
    ]
   }
  ]
