@@ -253,33 +253,6 @@
   "a_cubierto": true,
   "confianza": 0.82
  },
- "8de31bade0": {
-  "url": "https://www.diariovasco.com/culturas/donostiarra-itziar-okariz-galardonada-trayectoria-premios-gure-artea-20261019114706-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-10-19",
-  "es_plan": true,
-  "titulo": "Entrega de los premios Gure Artea en Tabakalera",
-  "resumen": "El 28 de octubre se entregan en Tabakalera los premios Gure Artea, con reconocimiento a la trayectoria de la artista donostiarra Itziar Okariz.",
-  "en": {
-   "titulo": "Gure Artea awards at Tabakalera",
-   "resumen": "On 28 October the Gure Artea awards are presented at Tabakalera, honouring the career of San Sebastián artist Itziar Okariz."
-  },
-  "inicio": "2026-10-28",
-  "fin": "2026-10-28",
-  "hora": null,
-  "lugar": "Tabakalera",
-  "municipio": "San Sebastián",
-  "provincia": "Gipuzkoa",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.66
- },
  "515e49def5": {
   "url": "https://www.laverdad.es/culturas/ecos-festival-celebra-decima-edicion-municipios-sierra-20261019190524-nt.html",
   "fuente": "La Verdad (Culturas)",
@@ -1735,34 +1708,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "051629a71e": {
-  "url": "https://www.eldiariomontanes.es/culturas/jose-cobo-lleva-obras-propone-intervencion-dialoga-20261025075606-nt.html",
-  "fuente": "El Diario Montañés (Culturas)",
-  "src": "prensa-diariomontanes-culturas",
-  "publicado": "2026-10-25",
-  "es_plan": true,
-  "titulo": "Exposición 'humus' de José Cobo en el MAS",
-  "resumen": "El Museo inaugura este miércoles 28 de octubre la exposición 'humus' del escultor José Cobo, que dialoga con la Colección del MAS.",
-  "en": {
-   "titulo": "'humus' Exhibition by José Cobo at MAS",
-   "resumen": "The Museum inaugurates the 'humus' exhibition by sculptor José Cobo this Wednesday, October 28, which dialogues with the MAS Collection."
-  },
-  "inicio": "2026-10-28",
-  "fin": "2026-10-28",
-  "hora": null,
-  "lugar": "Museo",
-  "municipio": "Santander",
-  "provincia": "Cantabria",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "museos"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
  "f5d36a6e33": {
   "url": "https://www.lavanguardia.com/cultura/20261024/11667493/artista-mariaelena-roque.html",
   "fuente": "La Vanguardia (Cultura)",
@@ -2270,34 +2215,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "693071db4f": {
-  "url": "https://www.ara.cat/cultura/teatre/piel-lava-aterra-barcelona-totes-entrades-venudes_1_5890761.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-10-26",
-  "es_plan": true,
-  "titulo": "Piel de Lava presenta 'Petróleo' y 'Parlamento' en Barcelona y Girona",
-  "resumen": "La compañía argentina Piel de Lava presenta sus aclamados espectáculos 'Petróleo' en La Villarroel de Barcelona y 'Parlamento' en el Teatre de Salt (Girona), ambos con entradas agotadas.",
-  "en": {
-   "titulo": "Piel de Lava Presents 'Petróleo' and 'Parlamento' in Barcelona and Girona",
-   "resumen": "The Argentine company Piel de Lava is presenting their acclaimed shows 'Petróleo' at La Villarroel in Barcelona and 'Parlamento' at the Teatre de Salt (Girona), both with sold-out tickets."
-  },
-  "inicio": "2026-10-27",
-  "fin": "2026-10-28",
-  "hora": null,
-  "lugar": "La Villarroel, Teatre de Salt",
-  "municipio": "Barcelona, Salt",
-  "provincia": "Barcelona, Girona",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "actividades"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.5
- },
  "9605900a5e": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/26/paloma-san-basilio-dulcinea-teatro-principal-zaragoza-cervantes-feminista-2062936.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -2439,34 +2356,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "6cc49398ef": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/28/victor-manuel-79anos-harto-hoteles-iguales-gira-2063549.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-10-28",
-  "es_plan": true,
-  "titulo": "Últimos conciertos de la gira 'Solo a solas conmigo' de Víctor Manuel",
-  "resumen": "Víctor Manuel, a sus 79 años, ofrece los últimos conciertos de su gira 'Solo a solas conmigo' en 2026, recorriendo ciudades como Las Palmas, Málaga y Madrid.",
-  "en": {
-   "titulo": "Final Concerts of Víctor Manuel's 'Solo a solas conmigo' Tour",
-   "resumen": "Víctor Manuel, at 79, is performing the final concerts of his 'Solo a solas conmigo' tour in 2026, visiting cities like Las Palmas, Málaga, and Madrid."
-  },
-  "inicio": "2026-10-28",
-  "fin": "2026-10-28",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
  "a3535852e5": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/28/enrique-bunbury-naci-viviamos-piso-pequeno-zaragoza-padres-hermanos-abuelos-2063541.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -2522,34 +2411,6 @@
    "actividades"
   ],
   "a_cubierto": false,
-  "confianza": 0.85
- },
- "42a727bf27": {
-  "url": "https://www.elnortedecastilla.es/culturas/seminci/programa/programa-completo-seminci-2026-miercoles-octubre-20261028075109-nt.html",
-  "fuente": "El Norte de Castilla (Culturas)",
-  "src": "prensa-nortecastilla-culturas",
-  "publicado": "2026-10-28",
-  "es_plan": true,
-  "titulo": "Programa de la Seminci 2026: Miércoles 28 de octubre",
-  "resumen": "Consulta el programa completo de la sexta jornada de la Semana Internacional del Cine de Valladolid (Seminci) para el miércoles 28 de octubre de 2026.",
-  "en": {
-   "titulo": "Seminci 2026 Program: Wednesday, October 28",
-   "resumen": "Consult the full program for the sixth day of the Valladolid International Film Week (Seminci) on Wednesday, October 28, 2026."
-  },
-  "inicio": "2026-10-28",
-  "fin": "2026-10-28",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Valladolid",
-  "provincia": "Valladolid",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": null,
   "confianza": 0.85
  },
  "a7ff22c87a": {
@@ -2659,35 +2520,6 @@
   "gratis": null,
   "precio": null,
   "temas": [
-   "cultura",
-   "museos"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
- "3c9742c776": {
-  "url": "https://www.20minutos.es/cultura/fundacion-canal-presenta-una-muestra-legado-sebastiao-salgado-sobre-fuerza-fragilidad-agua_7054172_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-10-27",
-  "es_plan": true,
-  "titulo": "Exposición 'Aqua Mater' de Sebastião Salgado en Madrid",
-  "resumen": "La Fundación Canal presenta 'Aqua Mater', una exposición fotográfica de Sebastião Salgado sobre la belleza y fragilidad del agua, celebrando el 25 aniversario de la Fundación.",
-  "en": {
-   "titulo": "'Aqua Mater' Exhibition by Sebastião Salgado in Madrid",
-   "resumen": "Fundación Canal presents 'Aqua Mater', a photographic exhibition by Sebastião Salgado on the beauty and fragility of water, celebrating the Foundation's 25th anniversary."
-  },
-  "inicio": "2026-10-28",
-  "fin": "2026-10-28",
-  "hora": null,
-  "lugar": "Fundación Canal",
-  "municipio": "Madrid",
-  "provincia": "Madrid",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "agua",
    "cultura",
    "museos"
   ],
@@ -3226,34 +3058,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "00c99c3223": {
-  "url": "https://www.lavanguardia.com/cultura/20261028/11670114/llega-espana-nueva-entrega-acotar-sarah-j-maas.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-10-28",
-  "es_plan": true,
-  "titulo": "Llega a España 'Una corte de armonía rota' de Sarah J. Maas",
-  "resumen": "La saga 'Una corte de rosas y espinas' de Sarah J. Maas suma un nuevo libro, 'Una corte de armonía rota', publicado en España. La novela es el primer volumen del Ciclo de las Valquirias.",
-  "en": {
-   "titulo": "'A Court of Harmony Broken' by Sarah J. Maas arrives in Spain",
-   "resumen": "The 'A Court of Thorns and Roses' saga by Sarah J. Maas adds a new book, 'A Court of Harmony Broken', published in Spain. The novel is the first volume of the Valkyrie Cycle."
-  },
-  "inicio": "2026-10-28",
-  "fin": "2026-10-28",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": "Cataluña",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "libros",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.5
- },
  "0a36f70452": {
   "url": "https://www.ara.cat/cultura/dansa/mal-pelo-ballar-familia-hit-teva-carrera_1_5892789.html",
   "fuente": "Ara (Cultura)",
@@ -3423,33 +3227,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.5
- },
- "286d477810": {
-  "url": "https://www.ideal.es/culturas/lucia-rey-reina-jazz-inaugura-festival-granada-20261028172711-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-10-28",
-  "es_plan": true,
-  "titulo": "Lucía Rey inaugura el Festival de Jazz de Granada",
-  "resumen": "La cantante Lucía Rey inaugura el Festival de Jazz de Granada. Los conciertos programados para el miércoles y jueves se suspenden en señal de luto por el accidente ferroviario.",
-  "en": {
-   "titulo": "Lucía Rey opens the Granada Jazz Festival",
-   "resumen": "Singer Lucía Rey opens the Granada Jazz Festival. Concerts scheduled for Wednesday and Thursday are suspended in mourning for the railway accident."
-  },
-  "inicio": "2026-10-28",
-  "fin": "2026-10-28",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Granada",
-  "provincia": "Granada",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
  },
  "7f3c8b06d9": {
   "url": "https://www.ideal.es/culturas/jaen/mujeres-hogar-cruda-realidad-llegara-escenario-teatro-20261028170943-nt.html",
@@ -21339,13 +21116,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "1e38313df0": {
-  "url": "https://elpais.com/cultura/2026-11-23/la-buena-musica.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-23",
-  "es_plan": false
- },
  "d75386047d": {
   "url": "https://elpais.com/suscripciones/elpaismas/experiencias/2026-11-23/el-fenomeno-yunchan-lim-llega-en-diciembre-de-la-mano-de-ibermusica.html",
   "fuente": "El País (Cultura)",
@@ -21403,20 +21173,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "e23de137f7": {
-  "url": "https://elpais.com/suscripciones/elpaismas/experiencias/2026-11-23/philippe-jaroussky-en-el-ciclo-impacta.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-23",
-  "es_plan": false
- },
- "d07f8b3547": {
-  "url": "https://www.lavanguardia.com/cultura/cine/20261123/11691320/bola-negra-mas-spiderman-pelicula-mas-taquillera-ano-espana.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-23",
-  "es_plan": false
  },
  "dbc8740e5e": {
   "url": "https://www.lavanguardia.com/cultura/20261123/11691291/batalla-lepanto-molinos-viento-rey-sumerge-universo-cervantes.html",
@@ -21476,13 +21232,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "68180e3226": {
-  "url": "https://www.lavanguardia.com/cultura/20261123/11691015/daniel-kehlmann-seguro-fascismo-llegara-alemania.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-23",
-  "es_plan": false
- },
  "020348d4e7": {
   "url": "https://www.ara.cat/cultura/cinema/critiques/oro-sin-ley-ethan-hawke-paul-newman_1_5920087.html",
   "fuente": "Ara (Cultura)",
@@ -21540,13 +21289,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "f7b8b7446a": {
-  "url": "https://www.ara.cat/cultura/arquitectura/benedetta-tagliabue-inaugura-xina-conservatori-musica-shenzhen_25_5920381.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-11-23",
-  "es_plan": false
- },
  "faf6724bf9": {
   "url": "https://www.ara.cat/cultura/figa-flawas-anuncia-nova-gira-2027_25_5920053.html",
   "fuente": "Ara (Cultura)",
@@ -21575,13 +21317,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "32bb52aecb": {
-  "url": "https://www.ara.cat/cultura/opera/teatro-real-madrid-guanya-segon-cop-premi-millor-escenari-d-opera-mon_25_5919880.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-11-23",
-  "es_plan": false
  },
  "55789ef027": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/23/museo-prado-analiza-huella-goya-pintura-espanola-los-poemas-rilke-2070850.html",
@@ -21612,13 +21347,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "a472e8ffad": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/23/bola-negra-pelicula-mas-taquillera-ano-espana-millones-recaudados-cine-2071001.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-23",
-  "es_plan": false
- },
  "c9a917427a": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/23/exitosa-pelicula-documental-con-tierra-los-pies-llega-pantalla-olimpia-huesca-2071054.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -21647,34 +21375,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "6036ac18af": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/23/pedro-almodovar-no-rechazaria-nicole-kidman-aparte-ser-buena-actriz-operado-resulta-esta-mejor-nunca-2069996.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-23",
-  "es_plan": false
- },
- "40c7535fa9": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/23/artista-promotor-musical-bilbilitano-sanxis-debuta-como-miembro-votante-los-latin-grammy-2026-2071008.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-23",
-  "es_plan": false
- },
- "b430a0cd0d": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/23/isabel-preysler-76anos-desayuno-agua-caliente-lima-semillas-lino-acabo-vaso-agua-jamaica-2069461.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-23",
-  "es_plan": false
- },
- "05e0568f56": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/23/muere-gabriel-felix-modelo-influencer-jugando-futbol-nunca-pense-escribir-esto-dificil-palabras-2070990.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-23",
-  "es_plan": false
  },
  "304ef34cce": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/23/hora-salen-venta-entradas-concierto-alejandro-sanz-zaragoza-2070977.html",
@@ -21787,27 +21487,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "5567497211": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/23/andres-roca-rey-cumplir-30anos-tengo-ganas-terminarlo-bien-poder-sentir-2070956.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-23",
-  "es_plan": false
- },
- "ff781397d8": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/23/gran-wyoming-propietario-19-viviendas-si-suben-impuestos-patrimonio-perjudican-aunque-pueda-estar-deacuerdo-2065127.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-23",
-  "es_plan": false
- },
- "108f8c5b06": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/23/david-bisbal-desayuno-huevos-rancheros-arepas-pieza-fruta-zumo-buen-cafe-comenzar-manana-2070353.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-23",
-  "es_plan": false
- },
  "1f29efbb8b": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/23/delacueva-musica-hay-que-pelear-disfrutar-cada-etapa-2070903.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -21864,13 +21543,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "cdf2c5457e": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/23/suena-muy-loco-pudo-venir-u2-expo-zaragoza-2070898.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-23",
-  "es_plan": false
- },
  "eb4d9a73ac": {
   "url": "https://www.elnortedecastilla.es/culturas/musica/anticipo-romanticismo-20261123120040-nt.html",
   "fuente": "El Norte de Castilla (Culturas)",
@@ -21898,13 +21570,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.7
- },
- "47ae5bf7fa": {
-  "url": "https://www.elnortedecastilla.es/culturas/musica/cobham-cucurucho-valdes-lecciones-virtuosismo-festival-jazz-20261123114142-nt.html",
-  "fuente": "El Norte de Castilla (Culturas)",
-  "src": "prensa-nortecastilla-culturas",
-  "publicado": "2026-11-23",
-  "es_plan": false
  },
  "712f9a424e": {
   "url": "https://www.diariosur.es/culturas/toys-rock-musica-juguetes-malaga-20261123170411-nt.html",
@@ -22020,13 +21685,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.85
- },
- "be4eab58de": {
-  "url": "https://www.ideal.es/culturas/almeria/almeria-licita-116161-euros-sondeos-arqueologicos-previos-20261123155205-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-23",
-  "es_plan": false
  },
  "a6b9fb93c5": {
   "url": "https://www.ideal.es/culturas/almeria/celia-pirez-david-galera-clausuran-iii-ciclo-20261123154912-nt.html",
@@ -22198,27 +21856,6 @@
   "a_cubierto": false,
   "confianza": 0.85
  },
- "dd910c71a8": {
-  "url": "https://www.lasprovincias.es/culturas/tv/thriller-espanol-sobre-extrana-desaparicion-solo-cuatro-20261109003518-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-23",
-  "es_plan": false
- },
- "a01a7acaef": {
-  "url": "https://www.lasprovincias.es/culturas/tv/movistar-plus-pone-fecha-estreno-querido-pelicula-20261117003447-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-23",
-  "es_plan": false
- },
- "864d14f841": {
-  "url": "https://www.laverdad.es/culturas/sorpresa-batel-20261123130137-nt.html",
-  "fuente": "La Verdad (Culturas)",
-  "src": "prensa-laverdad-culturas",
-  "publicado": "2026-11-23",
-  "es_plan": false
- },
  "0029afb2bb": {
   "url": "https://www.eldiariomontanes.es/culturas/cafe-artes-abre-investigacion-escenica-sobre-formas-20261123072045-nt.html",
   "fuente": "El Diario Montañés (Culturas)",
@@ -22246,27 +21883,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.9
- },
- "999e4220c7": {
-  "url": "https://www.larioja.com/culturas/regresa-breton-flauta-magica-ciencia-ficcion-20261123140929-nt.html",
-  "fuente": "La Rioja (Culturas)",
-  "src": "prensa-larioja-culturas",
-  "publicado": "2026-11-23",
-  "es_plan": false
- },
- "c00d6f7e3d": {
-  "url": "https://www.larioja.com/culturas/fallece-musico-aragones-luis-fatas-vinculado-cultura-20261123101548-nt.html",
-  "fuente": "La Rioja (Culturas)",
-  "src": "prensa-larioja-culturas",
-  "publicado": "2026-11-23",
-  "es_plan": false
- },
- "53c9588f2c": {
-  "url": "https://www.larioja.com/culturas/suite-dianas-rafa-perez-jarrero-exposicion-logrono-20261123153231-nt.html",
-  "fuente": "La Rioja (Culturas)",
-  "src": "prensa-larioja-culturas",
-  "publicado": "2026-11-23",
-  "es_plan": false
  },
  "99bfc5483f": {
   "url": "https://www.20minutos.es/artes/nathan-sawaya-escultor-que-moldea-sus-obras-con-piezas-lego-llega-barcelona_7065198_0.html",
@@ -24035,13 +23651,6 @@
   "fuente": "La Rioja (Culturas)",
   "src": "prensa-larioja-culturas",
   "publicado": "2026-11-24",
-  "es_plan": false
- },
- "603ed077d0": {
-  "url": "https://www.europapress.es/cultura/cine-00128/noticia-cultura-recurrira-tc-orden-cyl-condicionar-ayudas-cine-clausula-no-adoctrinamiento-20261123193657.html",
-  "fuente": "Europa Press (Cultura)",
-  "src": "prensa-europapress-cultura",
-  "publicado": "2026-11-23",
   "es_plan": false
  },
  "d0c7c1ee6a": {
