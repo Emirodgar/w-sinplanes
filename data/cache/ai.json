@@ -71066,5 +71066,1648 @@
    "actividades"
   ],
   "a_cubierto": null
+ },
+ "878c9fc12c": {
+  "id": "f2e03ea41e",
+  "es": {
+   "titulo": "Actividad familiar «Ding Dong»",
+   "resumen": "Dos duendes navideños deben completar la misión de entregar el último regalo en el taller de Papá Noel. Un espectáculo familiar lleno de humor, magia, clown, acrobacias y números aéreos que recuerda la importancia de compartir la alegría en Navidad."
+  },
+  "en": {
+   "titulo": "Family Activity \"Ding Dong\"",
+   "resumen": "Two Christmas elves are tasked with delivering the last gift from Santa's workshop. A family show filled with humor, magic, clowning, acrobatics, and aerial acts, reminding us of the joy of sharing during Christmas."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "fiestas"
+  ],
+  "a_cubierto": true
+ },
+ "f0778f16cc": {
+  "id": "f8bddc65f0",
+  "es": {
+   "titulo": "Carrillón Navideño",
+   "resumen": "Disfruta de un espectáculo navideño gratuito en la Plaza de Daoíz y Velarde. Consulta los horarios de las funciones disponibles."
+  },
+  "en": {
+   "titulo": "Christmas Chime Show",
+   "resumen": "Enjoy a free Christmas show at Plaza de Daoíz y Velarde. Check the available showtimes."
+  },
+  "temas": [
+   "cultura",
+   "fiestas",
+   "musica"
+  ],
+  "a_cubierto": false
+ },
+ "3493c7e22d": {
+  "id": "a21d2b29a9",
+  "es": {
+   "titulo": "Concierto de Navidad en Parroquia San Antonio María Claret",
+   "resumen": "Asiste a un concierto especial de Navidad en la Parroquia San Antonio María Claret. Un evento para celebrar la temporada con música."
+  },
+  "en": {
+   "titulo": "Christmas Concert at San Antonio María Claret Parish",
+   "resumen": "Attend a special Christmas concert at the San Antonio María Claret Parish. An event to celebrate the season with music."
+  },
+  "temas": [
+   "musica",
+   "fiestas"
+  ],
+  "a_cubierto": true
+ },
+ "fcdd5a0c5e": {
+  "id": "35b7243930",
+  "es": {
+   "titulo": "Concierto teatralizado familiar «Las Hadas de Navidad»",
+   "resumen": "Un concierto infantil y familiar con divertidas canciones navideñas y de la tradición popular, presentado por La Ratonera Teatro."
+  },
+  "en": {
+   "titulo": "Theatrical Concert for Families \"The Christmas Fairies\"",
+   "resumen": "A children's and family concert featuring fun Christmas songs and popular traditions, presented by La Ratonera Teatro."
+  },
+  "temas": [
+   "ninos",
+   "musica",
+   "fiestas"
+  ],
+  "a_cubierto": true
+ },
+ "0f24e9a527": {
+  "id": "e56b4c00f8",
+  "es": {
+   "titulo": "Concierto: Poesía sonora",
+   "resumen": "Josué Bonnín de Góngora interpreta su música en un concierto que combina lirismo y expresividad. Una experiencia sonora única en el Centro Dotacional Integrado Arganzuela."
+  },
+  "en": {
+   "titulo": "Concert: Sound Poetry",
+   "resumen": "Josué Bonnín de Góngora performs his music in a concert blending lyricism and expressiveness. A unique sound experience at the Centro Dotacional Integrado Arganzuela."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "b78d546f12": {
+  "id": "c605a993a0",
+  "es": {
+   "titulo": "Coro en Plaza Valparaiso",
+   "resumen": "Disfruta de una actuación coral en la Plaza Valparaiso. Un momento musical para celebrar la temporada."
+  },
+  "en": {
+   "titulo": "Choir Performance in Plaza Valparaiso",
+   "resumen": "Enjoy a choir performance in Plaza Valparaiso. A musical moment to celebrate the season."
+  },
+  "temas": [
+   "musica",
+   "fiestas"
+  ],
+  "a_cubierto": false
+ },
+ "2513557dfb": {
+  "id": "507a62034d",
+  "es": {
+   "titulo": "Cuento de invierno",
+   "resumen": "Una historia de amor y reencuentros ambientada en París, donde la protagonista duda entre dos hombres mientras no olvida a su amor de verano. No recomendada para menores de 12 años."
+  },
+  "en": {
+   "titulo": "Winter Tale",
+   "resumen": "A story of love and reunion set in Paris, where the protagonist hesitates between two men while still remembering her summer romance. Not recommended for children under 12."
+  },
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "2953abd303": {
+  "id": "25b04e4f8d",
+  "es": {
+   "titulo": "El niño al que no le gustaba la Navidad",
+   "resumen": "Un niño que no ama la Navidad entra en un mundo de fantasía a través de un libro y debe encontrar al mago Erasmus para recuperar la alegría navideña. Recomendado a partir de cuatro años, con intérprete de lengua de signos."
+  },
+  "en": {
+   "titulo": "The Boy Who Didn't Like Christmas",
+   "resumen": "A boy who dislikes Christmas enters a fantasy world through a book and must find the wizard Erasmus to restore Christmas cheer. Recommended for ages 4 and up, with a sign language interpreter."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "fiestas"
+  ],
+  "a_cubierto": true
+ },
+ "a6a8f05078": {
+  "id": "fd61ccacd2",
+  "es": {
+   "titulo": "El príncipe que no sabía jugar",
+   "resumen": "Una actividad en la Biblioteca Pública Municipal Eugenio Trías, ubicada en la Casa de Fieras de El Retiro."
+  },
+  "en": {
+   "titulo": "The Prince Who Didn't Know How to Play",
+   "resumen": "An activity at the Eugenio Trías Municipal Public Library, located in the Casa de Fieras of El Retiro."
+  },
+  "temas": [
+   "ninos",
+   "libros"
+  ],
+  "a_cubierto": true
+ },
+ "cd77428c99": {
+  "id": "2d5ef116d4",
+  "es": {
+   "titulo": "Elmer, el elefante de colores",
+   "resumen": "Una representación de títeres del elefante de colores Elmer en el Teatro de Títeres de El Retiro."
+  },
+  "en": {
+   "titulo": "Elmer, the Colorful Elephant",
+   "resumen": "A puppet show featuring Elmer, the colorful elephant, at the El Retiro Puppet Theater."
+  },
+  "temas": [
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "9063ba011b": {
+  "id": "cac9e3899a",
+  "es": {
+   "titulo": "Escape room: ¡Salvemos la Navidad!",
+   "resumen": "Los niños (6-12 años) deberán encontrar el saco mágico de la Navidad perdido por un elfo. Una actividad de escape room para salvar las fiestas, con plazas limitadas."
+  },
+  "en": {
+   "titulo": "Escape Room: Let's Save Christmas!",
+   "resumen": "Children (ages 6-12) must find Santa's magic sack, lost by an elf. An escape room activity to save the holidays, with limited spots available."
+  },
+  "temas": [
+   "ninos",
+   "fiestas",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "0cb037baad": {
+  "id": "5a87875b6e",
+  "es": {
+   "titulo": "Grillos y luciérnagas",
+   "resumen": "Un dibujo teatral y juego poético sobre la noche, la luz y la oscuridad, dedicado a los más pequeños y su asombro ante lo desconocido. Recomendado para todos los públicos."
+  },
+  "en": {
+   "titulo": "Crickets and Fireflies",
+   "resumen": "A theatrical drawing and poetic game about night, light, and darkness, dedicated to young children and their wonder at the unknown. Recommended for all audiences."
+  },
+  "temas": [
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "dc03ad2d02": {
+  "id": "7486a8a326",
+  "es": {
+   "titulo": "Ileana Mora canta a la Navidad del Retiro",
+   "resumen": "La cantante, compositora y productora Ileana Mora ofrece un musical para celebrar la Navidad en los Jardines del Buen Retiro. Entrada libre hasta completar aforo."
+  },
+  "en": {
+   "titulo": "Ileana Mora Sings to Christmas in El Retiro",
+   "resumen": "Singer, songwriter, and producer Ileana Mora presents a musical to celebrate Christmas in the Gardens of El Retiro. Free entry until capacity is reached."
+  },
+  "temas": [
+   "musica",
+   "fiestas"
+  ],
+  "a_cubierto": true
+ },
+ "52ae8b5e57": {
+  "id": "443795ad02",
+  "es": {
+   "titulo": "La magia de los cuentos",
+   "resumen": "Una niña que no quiere oír más cuentos ve cómo su libro favorito cobra vida y la transporta al mundo de Disney. Un espectáculo para todos los públicos."
+  },
+  "en": {
+   "titulo": "The Magic of Stories",
+   "resumen": "A girl tired of stories finds her favorite book coming to life and transporting her to the world of Disney. A show for all audiences."
+  },
+  "temas": [
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "c2d43da473": {
+  "id": "5209812f7f",
+  "es": {
+   "titulo": "Los colores de la Navidad",
+   "resumen": "El Coro de Colmenar Viejo ofrece un concierto navideño que combina canciones festivas con música clásica. Una propuesta llena de armonía y espíritu navideño."
+  },
+  "en": {
+   "titulo": "The Colors of Christmas",
+   "resumen": "The Colmenar Viejo Choir presents a Christmas concert blending festive songs with classical music. A performance full of harmony and Christmas spirit."
+  },
+  "temas": [
+   "musica",
+   "fiestas"
+  ],
+  "a_cubierto": true
+ },
+ "9f409714b2": {
+  "id": "e48325c78f",
+  "es": {
+   "titulo": "Los Teleñecos en Cuento de Navidad",
+   "resumen": "Los Teleñecos presentan su versión del clásico cuento de Charles Dickens sobre el avaro Mr. Scrooge y su visita de fantasmas en Nochebuena. Apta para todos los públicos."
+  },
+  "en": {
+   "titulo": "The Muppets in A Christmas Carol",
+   "resumen": "The Muppets present their version of Charles Dickens' classic tale about the miserly Mr. Scrooge and his Christmas Eve ghost visits. Suitable for all audiences."
+  },
+  "temas": [
+   "pantalla",
+   "cultura",
+   "ninos"
+  ],
+  "a_cubierto": true
+ },
+ "1739fdeb89": {
+  "id": "05db6d6dec",
+  "es": {
+   "titulo": "Niña Luna en Navidad",
+   "resumen": "Un evento especial llamado 'Niña Luna en Navidad', recomendado para público a partir de 4 años, en el Centro Cultural Fuente de San Pedro."
+  },
+  "en": {
+   "titulo": "Little Moon at Christmas",
+   "resumen": "A special event called 'Niña Luna en Navidad', recommended for audiences aged 4 and up, at the Fuente de San Pedro Cultural Center."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "fiestas"
+  ],
+  "a_cubierto": true
+ },
+ "b423447ceb": {
+  "id": "e3666819f6",
+  "es": {
+   "titulo": "Partida familiar con música, retos y sorpresas `Bingo Enredo´",
+   "resumen": "Un divertido juego de bingo familiar con música, retos y sorpresas donde lo importante es compartir risas y pasar un buen rato. Para todos los públicos."
+  },
+  "en": {
+   "titulo": "Family Game with Music, Challenges, and Surprises \"Bingo Enredo\"",
+   "resumen": "A fun family bingo game with music, challenges, and surprises where the main goal is to share laughter and have a good time. For all audiences."
+  },
+  "temas": [
+   "ninos",
+   "actividades",
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "6fc3942a97": {
+  "id": "288264c7b5",
+  "es": {
+   "titulo": "Pasacalles navideño: Cascanueces en Calle Padre Damián",
+   "resumen": "Un pasacalles navideño inspirado en 'El Cascanueces' que recorrerá la Calle Padre Damián."
+  },
+  "en": {
+   "titulo": "Christmas Parade: The Nutcracker on Padre Damián Street",
+   "resumen": "A Christmas parade inspired by 'The Nutcracker' will take place on Padre Damián Street."
+  },
+  "temas": [
+   "fiestas",
+   "cultura"
+  ],
+  "a_cubierto": false
+ },
+ "8cb7da58ae": {
+  "id": "88a6002e0e",
+  "es": {
+   "titulo": "Pequeña Serenata Navideña",
+   "resumen": "El cocodrilo Fermín intenta conquistar a Amanda con una serenata navideña en una divertida aventura de teatro, clown y títeres con música en directo."
+  },
+  "en": {
+   "titulo": "Little Christmas Serenade",
+   "resumen": "Fermín the crocodile tries to win over Amanda with a Christmas serenade in a fun adventure of theater, clowning, and puppetry with live music."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "fiestas"
+  ],
+  "a_cubierto": true
+ },
+ "691283953a": {
+  "id": "179761ce56",
+  "es": {
+   "titulo": "Ratoncito Pérez, ¡soy yo!",
+   "resumen": "Un colorido espectáculo musical de títeres y actores para toda la familia, con humor, música y aventuras. Recomendado a partir de 2 años."
+  },
+  "en": {
+   "titulo": "Tooth Fairy, It's Me!",
+   "resumen": "A colorful musical puppet and actor show for the whole family, filled with humor, music, and adventure. Recommended for ages 2 and up."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "b6d0220254": {
+  "id": "2a37fd7677",
+  "es": {
+   "titulo": "Representación teatral: Rudolph y otros cuentos de Navidad",
+   "resumen": "Una representación teatral familiar de 'Rudolph y otros pequeños cuentos de Navidad' en el Teatro Sanpol. Dirigido a socios de centros de mayores con acompañantes."
+  },
+  "en": {
+   "titulo": "Theatrical Performance: Rudolph and Other Christmas Tales",
+   "resumen": "A family theatrical performance of 'Rudolph and Other Little Christmas Tales' at Teatro Sanpol. Aimed at senior center members with companions."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "fiestas"
+  ],
+  "a_cubierto": true
+ },
+ "c9b65be152": {
+  "id": "3dfde2084a",
+  "es": {
+   "titulo": "Señor Circo",
+   "resumen": "Un viaje por la historia del circo, desde los juglares hasta el circo contemporáneo, presentado por Ferro Teatro. Recomendado de 3 a 12 años."
+  },
+  "en": {
+   "titulo": "Mr. Circus",
+   "resumen": "A journey through the history of the circus, from jugglers to contemporary circus, presented by Ferro Teatro. Recommended for ages 3 to 12."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "5f38e52d51": {
+  "id": "d839616fa3",
+  "es": {
+   "titulo": "Taller de circo",
+   "resumen": "Un taller de circo para niños de 5 a 12 años donde podrán explorar sus límites, descubrir sus posibilidades y aprender a relacionarse con respeto e inclusión."
+  },
+  "en": {
+   "titulo": "Circus Workshop",
+   "resumen": "A circus workshop for children aged 5 to 12, where they can explore their limits, discover their potential, and learn to interact with respect and inclusion."
+  },
+  "temas": [
+   "ninos",
+   "deporte",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "d6f9b38958": {
+  "id": "31d9a30986",
+  "es": {
+   "titulo": "Taller infantil 'Cuentos de piedras'",
+   "resumen": "Un taller infantil titulado 'Cuentos de piedras' que se celebra en la Biblioteca Pública Municipal San Fermín."
+  },
+  "en": {
+   "titulo": "Children's Workshop 'Stone Tales'",
+   "resumen": "A children's workshop titled 'Cuentos de piedras' (Stone Tales) taking place at the San Fermín Municipal Public Library."
+  },
+  "temas": [
+   "ninos",
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "dc1e719e0e": {
+  "id": "855f29a18c",
+  "es": {
+   "titulo": "Taller Infantil: Guirnaldas Navideñas de Colores",
+   "resumen": "Los niños podrán crear sus propias guirnaldas navideñas en este taller. La actividad se realizará en el Centro Cultural Nicolás Salmerón de Madrid y la inscripción será diez minutos antes de su inicio."
+  },
+  "en": {
+   "titulo": "Children's Workshop: Colorful Christmas Garlands",
+   "resumen": "Children can create their own Christmas garlands in this workshop. The activity will take place at the Nicolás Salmerón Cultural Center in Madrid, with registration available ten minutes before it begins."
+  },
+  "temas": [
+   "ninos",
+   "navidad",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "53c1838d78": {
+  "id": "af753c17d5",
+  "es": {
+   "titulo": "Teatro Infantil: Las 4 Estaciones esperando la Navidad",
+   "resumen": "Disfruta de una obra de teatro infantil que explora las cuatro estaciones mientras esperamos la Navidad. La función tendrá lugar en el Centro Cultural Nicolás Salmerón de Madrid."
+  },
+  "en": {
+   "titulo": "Children's Theater: The 4 Seasons Waiting for Christmas",
+   "resumen": "Enjoy a children's play exploring the four seasons as we await Christmas. The performance will be held at the Nicolás Salmerón Cultural Center in Madrid."
+  },
+  "temas": [
+   "ninos",
+   "navidad",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "9a7f62fe26": {
+  "id": "0245a39110",
+  "es": {
+   "titulo": "Visita Teatralizada: Un día de 1926",
+   "resumen": "Viaja al Madrid de 1926 con un recorrido teatralizado por la exposición 'El Antiguo Madrid'. Descubre cómo nació la idea de conservar la memoria de la ciudad. Se ofrecen dos pases y requiere inscripción previa."
+  },
+  "en": {
+   "titulo": "Theatrical Tour: A Day in 1926",
+   "resumen": "Travel back to 1926 Madrid with a theatrical tour of the 'Old Madrid' exhibition. Discover how the idea of preserving the city's memory originated. Two sessions are available and prior registration is required."
+  },
+  "temas": [
+   "cultura",
+   "museos",
+   "rutas"
+  ],
+  "a_cubierto": true
+ },
+ "78403d05b4": {
+  "id": "42bf4a6ebb",
+  "es": {
+   "titulo": "Taller de Estrellas",
+   "resumen": "Crea tu propia Estrella de Oriente para guiar a los Reyes Magos y diseña un cielo mágico lleno de estrellas únicas. Taller recomendado para mayores de 5 años en el Centro Sociocultural Blasco Ibáñez de Madrid."
+  },
+  "en": {
+   "titulo": "Star Workshop",
+   "resumen": "Create your own Star of Bethlehem to guide the Three Wise Men and design a magical sky full of unique stars. This workshop is recommended for ages 5 and up at the Blasco Ibáñez Sociocultural Center in Madrid."
+  },
+  "temas": [
+   "ninos",
+   "navidad",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "edf1980bce": {
+  "id": "005e94e9e4",
+  "es": {
+   "titulo": "Taller de Marionetas de Dedos",
+   "resumen": "Recrea la llegada de los Reyes Magos a través de maravillosas historias y crea tus propias marionetas de dedos. Taller recomendado para mayores de 5 años en el Centro Sociocultural Oporto de Madrid."
+  },
+  "en": {
+   "titulo": "Finger Puppet Workshop",
+   "resumen": "Recreate the arrival of the Three Wise Men through wonderful stories and create your own finger puppets. This workshop is recommended for ages 5 and up at the Oporto Sociocultural Center in Madrid."
+  },
+  "temas": [
+   "ninos",
+   "navidad",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "18040a877a": {
+  "id": "3a9b61f82e",
+  "es": {
+   "titulo": "Taller de Renos",
+   "resumen": "Conoce a los ayudantes de Papá Noel, descubre sus secretos y crea un compañero único para vivir aventuras navideñas. Taller recomendado para mayores de 5 años en el Centro Cultural Fernando Lázaro Carreter de Madrid."
+  },
+  "en": {
+   "titulo": "Reindeer Workshop",
+   "resumen": "Meet Santa's helpers, discover their secrets, and create a unique companion for Christmas adventures. This workshop is recommended for ages 5 and up at the Fernando Lázaro Carreter Cultural Center in Madrid."
+  },
+  "temas": [
+   "ninos",
+   "navidad",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "57f0f4a6af": {
+  "id": "693e749fe5",
+  "es": {
+   "titulo": "Taller Mini Arbolitos de Navidad",
+   "resumen": "Crea tu propio árbol de Navidad en miniatura utilizando materiales sencillos e imaginación. Decora cualquier rincón con tu toque especial. Taller recomendado para mayores de 6 años en el Centro Cultural San Francisco La Prensa de Madrid."
+  },
+  "en": {
+   "titulo": "Mini Christmas Tree Workshop",
+   "resumen": "Create your own miniature Christmas tree using simple materials and imagination. Decorate any corner with your special touch. This workshop is recommended for ages 6 and up at the San Francisco La Prensa Cultural Center in Madrid."
+  },
+  "temas": [
+   "ninos",
+   "navidad",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "4b2b6c9149": {
+  "id": "89e8502254",
+  "es": {
+   "titulo": "'The Christmas Show' con Music in Action",
+   "resumen": "Un concierto-espectáculo familiar lleno de ritmo y diversión, con versiones sorprendentes de clásicos navideños. ¡Canta, baila y vive la Navidad! Recomendado para mayores de 6 años en el Centro Cultural Fernando Lázaro Carreter de Madrid."
+  },
+  "en": {
+   "titulo": "'The Christmas Show' with Music in Action",
+   "resumen": "A family concert-show full of rhythm and fun, featuring surprising versions of Christmas classics. Sing, dance, and experience Christmas! Recommended for ages 6 and up at the Fernando Lázaro Carreter Cultural Center in Madrid."
+  },
+  "temas": [
+   "musica",
+   "navidad",
+   "ninos"
+  ],
+  "a_cubierto": true
+ },
+ "9b6cffeabe": {
+  "id": "1efd632365",
+  "es": {
+   "titulo": "Último Cabaret antes de Nochebuena",
+   "resumen": "Espectáculo musical y teatral en un viejo cabaret a punto de cerrar. Entre villancicos reinventados y humor, podría ocurrir un pequeño milagro navideño. Recomendado para mayores de 16 años en el Centro Sociocultural Oporto de Madrid."
+  },
+  "en": {
+   "titulo": "Last Cabaret Before Christmas Eve",
+   "resumen": "A musical and theatrical show in an old cabaret on the verge of closing. Amidst reinvented carols and humor, a small Christmas miracle might occur. Recommended for ages 16 and up at the Oporto Sociocultural Center in Madrid."
+  },
+  "temas": [
+   "musica",
+   "cultura",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "bf4d88a8d0": {
+  "id": "b7fbef652c",
+  "es": {
+   "titulo": "Bulos y mentiras que generan exclusión",
+   "resumen": "Exposición en Burgos que desmonta bulos persistentes sobre la inmigración, utilizando datos oficiales. Busca promover la convivencia pacífica y la verdad frente a la desinformación."
+  },
+  "en": {
+   "titulo": "Rumors and Lies that Generate Exclusion",
+   "resumen": "An exhibition in Burgos that debunks persistent rumors about immigration using official data. It aims to promote peaceful coexistence and truth over misinformation."
+  },
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "002f9d586b": {
+  "id": "b33c6198ad",
+  "es": {
+   "titulo": "Eva al desnudo (Cine para no olvidar 2026)",
+   "resumen": "Proyección de la película 'Eva al desnudo', un drama de 1950 sobre las ambiciones y traiciones en el mundo del espectáculo. Entrada libre y gratuita en la Biblioteca Pública Municipal 'Miguel de Cervantes' de Burgos."
+  },
+  "en": {
+   "titulo": "All About Eve (Cinema to Remember 2026)",
+   "resumen": "Screening of the 1950 film 'All About Eve', a drama about ambitions and betrayals in the entertainment world. Free admission at the 'Miguel de Cervantes' Municipal Public Library in Burgos."
+  },
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "9479f4576c": {
+  "id": "573399caa1",
+  "es": {
+   "titulo": "Mago de cabecera",
+   "resumen": "Espectáculo de magia y humor a cargo del mago internacional Héctor Sansegundo. Actividad recomendada para mayores de 3 años en la Biblioteca Pública Municipal 'Gonzalo de Berceo' de Burgos. Requiere invitación."
+  },
+  "en": {
+   "titulo": "Resident Magician",
+   "resumen": "A magic and humor show by international magician Héctor Sansegundo. Recommended for ages 3 and up at the 'Gonzalo de Berceo' Municipal Public Library in Burgos. Tickets are required."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "e78796541e": {
+  "id": "ac788a1a5b",
+  "es": {
+   "titulo": "Conversaciones en francés: Parlez, échangez, souriez",
+   "resumen": "Sesiones de conversación en francés para adultos con nivel medio/alto en la Biblioteca 'Gonzalo de Berceo' de Burgos. Se debate sobre cultura, viajes, gastronomía y actualidad. Requiere carné de biblioteca."
+  },
+  "en": {
+   "titulo": "French Conversations: Parlez, échangez, souriez",
+   "resumen": "French conversation sessions for adults with intermediate/advanced level at the 'Gonzalo de Berceo' Library in Burgos. Topics include culture, travel, gastronomy, and current events. A library card is required."
+  },
+  "temas": [
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "af82954cbf": {
+  "id": "8acadbd526",
+  "es": {
+   "titulo": "Conversaciones en francés: Parlez, échangez, souriez",
+   "resumen": "Únete a nuestras sesiones de conversación en francés para adultos en la Biblioteca 'Miguel de Cervantes' de Burgos. Se fomenta el diálogo sobre diversos temas de interés. Requiere carné de biblioteca."
+  },
+  "en": {
+   "titulo": "French Conversations: Parlez, échangez, souriez",
+   "resumen": "Join our French conversation sessions for adults at the 'Miguel de Cervantes' Library in Burgos. Dialogue on various topics of interest is encouraged. A library card is required."
+  },
+  "temas": [
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "e9f91acf36": {
+  "id": "06d9bb0352",
+  "es": {
+   "titulo": "Jugando con los cuentos: Un año entero",
+   "resumen": "Taller infantil basado en el álbum ilustrado de Leo Lionni, que explora las estaciones y el paso del tiempo. Dirigido a niños a partir de 4 años en la Biblioteca de Castilla y León."
+  },
+  "en": {
+   "titulo": "Playing with Stories: A Whole Year",
+   "resumen": "A children's workshop based on Leo Lionni's illustrated album, exploring the seasons and the passage of time. Aimed at children aged 4 and up at the Library of Castilla y León."
+  },
+  "temas": [
+   "ninos",
+   "libros",
+   "naturaleza"
+  ],
+  "a_cubierto": true
+ },
+ "d25422f2dd": {
+  "id": "1b9e0aa25b",
+  "es": {
+   "titulo": "Cuentos robóticos: Talleres de robótica",
+   "resumen": "Talleres de robótica para niños de 6 a 11 años en la Biblioteca de Castilla y León. Aprende y programa de forma divertida con actividades como 'Carreras de autos locos' y 'Atrapa la bandera'."
+  },
+  "en": {
+   "titulo": "Robotic Tales: Robotics Workshops",
+   "resumen": "Robotics workshops for children aged 6 to 11 at the Library of Castilla y León. Learn and program in a fun way with activities like 'Crazy Car Races' and 'Capture the Flag'."
+  },
+  "temas": [
+   "ninos",
+   "actividades",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "1391c2607d": {
+  "id": "4239946f69",
+  "es": {
+   "titulo": "Concierto de Navidad - Grupo de Cámara Ad Libitum",
+   "resumen": "Concierto familiar que combina música clásica barroca, piezas vienesas y villancicos populares. Una celebración musical navideña en la Biblioteca de Castilla y León."
+  },
+  "en": {
+   "titulo": "Christmas Concert - Ad Libitum Chamber Group",
+   "resumen": "A family concert combining Baroque classical music, Viennese pieces, and popular Christmas carols. A musical celebration for the holidays at the Library of Castilla y León."
+  },
+  "temas": [
+   "musica",
+   "navidad",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "935e8dfb33": {
+  "id": "f23537854c",
+  "es": {
+   "titulo": "Taller Diario Collage a lo Martín Gaite",
+   "resumen": "Crea tu propio diario collage inspirado en Carmen Martín Gaite. Taller de escritura creativa y plástica para iniciar un diario personal. Se entregará un cuaderno artesanal. En la Biblioteca de Castilla y León."
+  },
+  "en": {
+   "titulo": "Collage Diary Workshop à la Martín Gaite",
+   "resumen": "Create your own collage diary inspired by Carmen Martín Gaite. A creative writing and art workshop to start a personal journal. A handmade notebook will be provided. At the Library of Castilla y León."
+  },
+  "temas": [
+   "cultura",
+   "libros",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "434f47d2e6": {
+  "id": "011f5619f9",
+  "es": {
+   "titulo": "Cuentos de ayer y de hoy: taller creativo",
+   "resumen": "Un taller para niños a partir de 5 años que conecta la literatura tradicional con historias modernas. Los participantes crearán manualidades inspiradas en los personajes de los cuentos."
+  },
+  "en": {
+   "titulo": "Tales of Yesterday and Today: Creative Workshop",
+   "resumen": "A workshop for children aged 5 and up that connects traditional literature with modern stories. Participants will create crafts inspired by the characters from the tales."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": null
+ },
+ "d90a429773": {
+  "id": "4b23479bc2",
+  "es": {
+   "titulo": "Conferencia: 'El estrés en nuestro día a día'",
+   "resumen": "Conferencia impartida por Ana Arija Díez sobre cómo manejar el estrés en la vida cotidiana. Forma parte del ciclo 'La Psicología hoy'. Entrada libre en la Biblioteca Pública de Palencia."
+  },
+  "en": {
+   "titulo": "Conference: 'Stress in Our Daily Lives'",
+   "resumen": "A conference by Ana Arija Díez on how to manage stress in daily life. Part of the 'Psychology Today' cycle. Free admission at the Public Library of Palencia."
+  },
+  "temas": [
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "ec3a5e2a83": {
+  "id": "eee1792c49",
+  "es": {
+   "titulo": "Presentación del libro 'Lloverán tormentas'",
+   "resumen": "Presentación de la novela 'Lloverán tormentas' de Maire Ordejón en la Biblioteca Pública de Palencia. Una historia ambientada en 1927 que explora miedos, leyendas y supersticiones."
+  },
+  "en": {
+   "titulo": "Book Presentation: 'Lloverán tormentas'",
+   "resumen": "Presentation of the novel 'Lloverán tormentas' by Maire Ordejón at the Public Library of Palencia. A story set in 1927 exploring fears, legends, and superstitions."
+  },
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "3227fcaa62": {
+  "id": "770ce28fcf",
+  "es": {
+   "titulo": "Salamanca Acoge: Barreras de la denuncia",
+   "resumen": "Coloquio sobre el informe 'Barreras de la Denuncia', que analiza los obstáculos que enfrentan los migrantes para acceder a la justicia en España. Incluye testimonios y mesa de expertos."
+  },
+  "en": {
+   "titulo": "Salamanca Acoge: Barriers to Reporting",
+   "resumen": "A panel discussion on the report 'Barriers to Reporting', analyzing the obstacles migrants face in accessing justice in Spain. Includes testimonies and expert discussions."
+  },
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "5a6ae3a871": {
+  "id": "c610253744",
+  "es": {
+   "titulo": "Taller: Cita a ciegas con un libro",
+   "resumen": "Taller para niños mayores de 8 años en el Salón del Libro Infantil y Juvenil de Salamanca. Los participantes intercambiarán y comentarán libros, sugiriendo modificaciones. Requiere inscripción."
+  },
+  "en": {
+   "titulo": "Workshop: Blind Date with a Book",
+   "resumen": "A workshop for children over 8 years old at the Salamanca Children's and Youth Book Fair. Participants will exchange and discuss books, suggesting modifications. Registration required."
+  },
+  "temas": [
+   "ninos",
+   "libros",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "6b1396070c": {
+  "id": "22a12fe96e",
+  "es": {
+   "titulo": "Concierto de Adviento - Masamadre",
+   "resumen": "Grupo intergeneracional que recupera y difunde música tradicional de Castilla y León, utilizando instrumentos cotidianos. Un homenaje a la música popular que une generaciones."
+  },
+  "en": {
+   "titulo": "Advent Concert - Masamadre",
+   "resumen": "An intergenerational group that revives and promotes traditional music from Castilla y León, using everyday objects as instruments. A tribute to folk music that unites generations."
+  },
+  "temas": [
+   "musica",
+   "cultura",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "af456acb87": {
+  "id": "0d7a2b6a4c",
+  "es": {
+   "titulo": "Taller de Mosaico: Estrella de Navidad",
+   "resumen": "Taller de mosaico para niños mayores de 7 años en la Biblioteca de Soria. Crea una estrella de Navidad utilizando técnicas de mosaico, guiado por SoriaMuseum."
+  },
+  "en": {
+   "titulo": "Mosaic Workshop: Christmas Star",
+   "resumen": "A mosaic workshop for children over 7 years old at the Soria Library. Create a Christmas star using mosaic techniques, guided by SoriaMuseum."
+  },
+  "temas": [
+   "ninos",
+   "navidad",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "83cd9746c1": {
+  "id": "f317a61331",
+  "es": {
+   "titulo": "Tributo a Queen con el Cuarteto Tizona",
+   "resumen": "Disfruta de un concierto único de rock inspirado en la energía de Queen, interpretado por el Cuarteto Tizona. El evento, apto para adultos, finalizará con villancicos navideños."
+  },
+  "en": {
+   "titulo": "Tribute to Queen with Cuarteto Tizona",
+   "resumen": "Enjoy a unique rock concert inspired by Queen's energy, performed by Cuarteto Tizona. This event for adults will conclude with Christmas carols."
+  },
+  "temas": [
+   "musica",
+   "cultura",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "dc4ab7dbaa": {
+  "id": "06656cf78e",
+  "es": {
+   "titulo": "'A Cappella Christmas' (B VOCAL)",
+   "resumen": "El grupo B Vocal ofrece un espectáculo navideño a cappella que combina gospel, villancicos y música pop. Una experiencia vocal y humorística para toda la familia."
+  },
+  "en": {
+   "titulo": "'A Cappella Christmas' (B VOCAL)",
+   "resumen": "The group B Vocal presents a Christmas a cappella show combining gospel, carols, and pop music. A vocal and humorous experience for the whole family."
+  },
+  "temas": [
+   "musica",
+   "navidad",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "d5f9be71e4": {
+  "id": "975874f346",
+  "es": {
+   "titulo": "Exposición 'Acéfalo' de Daniel Verbis",
+   "resumen": "Daniel Verbis presenta 'Acéfalo', una exposición que explora la crisis de autoridad del artista y la experiencia estética fragmentada, inspirada en Georges Bataille."
+  },
+  "en": {
+   "titulo": "'Acéfalo' Exhibition by Daniel Verbis",
+   "resumen": "Daniel Verbis presents 'Acéfalo', an exhibition exploring the crisis of artistic authority and fragmented aesthetic experience, inspired by Georges Bataille."
+  },
+  "temas": [
+   "cultura",
+   "museos",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "bcc8857347": {
+  "id": "166d75e27e",
+  "es": {
+   "titulo": "'Alicia descubre la Navidad' (ALICIA BEATO)",
+   "resumen": "Acompaña a Alicia en su descubrimiento de la Navidad. Un espectáculo infantil que incluye decoración, muñecos de nieve, villancicos y un cuento para entender el verdadero significado de estas fiestas."
+  },
+  "en": {
+   "titulo": "'Alice Discovers Christmas' (ALICIA BEATO)",
+   "resumen": "Join Alice as she discovers Christmas. A children's show featuring decoration, snowmen, carols, and a story to understand the true meaning of the holidays."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "46e32a4ac4": {
+  "id": "7dcb71b71b",
+  "es": {
+   "titulo": "'Alicia descubre la Navidad' (ALICIA BEATO)",
+   "resumen": "Acompaña a Alicia en su descubrimiento de la Navidad. Un espectáculo infantil que incluye decoración, muñecos de nieve, villancicos y un cuento para entender el verdadero significado de estas fiestas."
+  },
+  "en": {
+   "titulo": "'Alice Discovers Christmas' (ALICIA BEATO)",
+   "resumen": "Join Alice as she discovers Christmas. A children's show featuring decoration, snowmen, carols, and a story to understand the true meaning of the holidays."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "9958484098": {
+  "id": "547f01af23",
+  "es": {
+   "titulo": "'Bichitos' (SPASMO TEATRO)",
+   "resumen": "Un espectáculo de humor gestual para toda la familia que, en formato documental teatral, enseña a respetar y valorar a los invertebrados, promoviendo el cuidado del medio ambiente."
+  },
+  "en": {
+   "titulo": "'Little Critters' (SPASMO TEATRO)",
+   "resumen": "A gesture-based comedy show for the whole family that, in a theatrical documentary format, teaches respect and appreciation for invertebrates, promoting environmental care."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "naturaleza"
+  ],
+  "a_cubierto": true
+ },
+ "b7e6b853bc": {
+  "id": "27b2e9273c",
+  "es": {
+   "titulo": "'Chiflados' (TEATRO LA SONRISA)",
+   "resumen": "Una comedia teatral sobre un centro de investigación de la estupidez humana. Ayuda al Dr. Bacterio y al Dr. Virulín en sus experimentos para encontrar un antídoto contra la estupidez."
+  },
+  "en": {
+   "titulo": "'Crazy Ones' (TEATRO LA SONRISA)",
+   "resumen": "A theatrical comedy about a research center for human stupidity. Help Dr. Bacterio and Dr. Virulín in their experiments to find an antidote for stupidity."
+  },
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "a73458656d": {
+  "id": "e4a9af3a8a",
+  "es": {
+   "titulo": "'Clic, clac, mú' (TITIRIGUIRI)",
+   "resumen": "Teatro infantil basado en el cuento 'Clic, clac, muu vacas escritoras'. Narra la historia de una granja donde los animales se declaran en huelga ante la llegada de la modernidad."
+  },
+  "en": {
+   "titulo": "'Click, Clack, Moo' (TITIRIGUIRI)",
+   "resumen": "Children's theater based on the story 'Click, Clack, Moo Cows That Type'. It tells the tale of a farm where animals go on strike due to the arrival of modernity."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "animales"
+  ],
+  "a_cubierto": true
+ },
+ "033ecd88fa": {
+  "id": "d5fede710f",
+  "es": {
+   "titulo": "'Cuentilaura: Navidad' (CUENTA LAURA CUENTOS)",
+   "resumen": "Laura, maestra y apasionada de la infancia, ofrece un espectáculo de cuentos navideños. Una experiencia creativa y emotiva para los más pequeños."
+  },
+  "en": {
+   "titulo": "'Cuentilaura: Christmas' (CUENTA LAURA CUENTOS)",
+   "resumen": "Laura, a teacher and passionate about childhood, presents a Christmas storytelling show. A creative and emotional experience for young children."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "4916c40bd4": {
+  "id": "be3f5f0c88",
+  "es": {
+   "titulo": "'Disco fiesta' (KAMARU TEATRO)",
+   "resumen": "Una discoteca familiar interactiva y teatralizada con personajes animados. Disfruta de música, juegos y sorpresas en una fiesta inolvidable para todas las edades."
+  },
+  "en": {
+   "titulo": "'Disco Party' (KAMARU TEATRO)",
+   "resumen": "An interactive and theatrical family disco with animated characters. Enjoy music, games, and surprises at an unforgettable party for all ages."
+  },
+  "temas": [
+   "musica",
+   "ninos",
+   "fiestas"
+  ],
+  "a_cubierto": true
+ },
+ "dc24309628": {
+  "id": "87f953418e",
+  "es": {
+   "titulo": "'El Principito' (FABULARIA TEATRO)",
+   "resumen": "Una nueva versión teatral de 'El Principito' con títeres, que adapta el clásico literario a un formato contemporáneo para espectadores de todas las edades."
+  },
+  "en": {
+   "titulo": "'The Little Prince' (FABULARIA TEATRO)",
+   "resumen": "A new theatrical puppet version of 'The Little Prince', adapting the literary classic into a contemporary format for audiences of all ages."
+  },
+  "temas": [
+   "cultura",
+   "ninos",
+   "libros"
+  ],
+  "a_cubierto": true
+ },
+ "f7c0167592": {
+  "id": "4dd0bb8eed",
+  "es": {
+   "titulo": "'La ratita presumida' (TROPOS, TEATRO DE TITERES)",
+   "resumen": "Una divertida versión del cuento tradicional 'La ratita presumida' con títeres, canciones y retahílas infantiles. Una historia sobre el amor y la elección."
+  },
+  "en": {
+   "titulo": "'The Vain Little Mouse' (TROPOS, TEATRO DE TITERES)",
+   "resumen": "A fun puppet version of the traditional tale 'The Vain Little Mouse', featuring songs and children's rhymes. A story about love and choice."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "teatro"
+  ],
+  "a_cubierto": true
+ },
+ "a45763a179": {
+  "id": "a070b17943",
+  "es": {
+   "titulo": "'Los habitantes de la casa deshabitada' (PONTE A LA COLA PRODUCCIONES)",
+   "resumen": "Comedia de intriga y enigmas en una casa encantada. Dos hombres sufren una avería y se refugian en una mansión llena de criaturas fantasmagóricas y personajes peculiares."
+  },
+  "en": {
+   "titulo": "'The Inhabitants of the Uninhabited House' (PONTE A LA COLA PRODUCCIONES)",
+   "resumen": "A comedy of intrigue and enigmas in a haunted house. Two men have a car breakdown and take refuge in a mansion full of ghostly creatures and peculiar characters."
+  },
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "bea79d614c": {
+  "id": "6dee421816",
+  "es": {
+   "titulo": "'Magia entre ratones' (FERNANDO SALDAÑA)",
+   "resumen": "Un espectáculo de magia familiar con el mago Fernando Saldaña, que presenta un mundo de roedores, personajes divertidos y trucos sorprendentes."
+  },
+  "en": {
+   "titulo": "'Magic Among Mice' (FERNANDO SALDAÑA)",
+   "resumen": "A family magic show with magician Fernando Saldaña, presenting a world of rodents, fun characters, and surprising tricks."
+  },
+  "temas": [
+   "cultura",
+   "ninos",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "1c035d358c": {
+  "id": "43fdcc2a54",
+  "es": {
+   "titulo": "'Navidades Gospel y Gospel Fest' (MUNDO LÍRICO ARTE Y CULTURA)",
+   "resumen": "Concierto de Gospel que fusiona temas tradicionales y modernos con villancicos populares. Dirigido por Raquel Soto, ofrece una experiencia musical emotiva y festiva."
+  },
+  "en": {
+   "titulo": "'Christmas Gospel and Gospel Fest' (MUNDO LÍRICO ARTE Y CULTURA)",
+   "resumen": "A Gospel concert that fuses traditional and modern themes with popular carols. Directed by Raquel Soto, it offers an emotional and festive musical experience."
+  },
+  "temas": [
+   "musica",
+   "navidad",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "9cc8d6c642": {
+  "id": "04de1637d5",
+  "es": {
+   "titulo": "'Navidades Gospel y Gospel Fest' (MUNDO LÍRICO ARTE Y CULTURA)",
+   "resumen": "Concierto de Gospel que fusiona temas tradicionales y modernos con villancicos populares. Dirigido por Raquel Soto, ofrece una experiencia musical emotiva y festiva."
+  },
+  "en": {
+   "titulo": "'Christmas Gospel and Gospel Fest' (MUNDO LÍRICO ARTE Y CULTURA)",
+   "resumen": "A Gospel concert that fuses traditional and modern themes with popular carols. Directed by Raquel Soto, it offers an emotional and festive musical experience."
+  },
+  "temas": [
+   "musica",
+   "navidad",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "4c3be97e64": {
+  "id": "fea870b9c4",
+  "es": {
+   "titulo": "Museo Etnográfico de Castilla y León: Exposiciones",
+   "resumen": "El Museo Etnográfico de Castilla y León presenta exposiciones temporales: 'Regressar' sobre la Beira Alta, 'Esencial, alma y oficio' sobre artesanía y 'Mercedes Guillén y la Escuela de París'."
+  },
+  "en": {
+   "titulo": "Ethnographic Museum of Castilla y León: Exhibitions",
+   "resumen": "The Ethnographic Museum of Castilla y León presents temporary exhibitions: 'Regressar' about Beira Alta, 'Essential, Soul and Craft' about craftsmanship, and 'Mercedes Guillén and the Paris School'."
+  },
+  "temas": [
+   "museos",
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": true
+ },
+ "4b018dadba": {
+  "id": "cce2752aa3",
+  "es": {
+   "titulo": "Exposición: 'La despensa de la legión. Ánforas romanas'",
+   "resumen": "El Museo de Palencia exhibe ánforas romanas de Herrera de Pisuerga, mostrando la variedad de productos que llegaban a los campamentos y la integración en rutas comerciales del Mediterráneo."
+  },
+  "en": {
+   "titulo": "Exhibition: 'The Legion's Larder. Roman Amphorae'",
+   "resumen": "The Museum of Palencia displays Roman amphorae from Herrera de Pisuerga, showcasing the variety of products that reached Roman camps and their integration into Mediterranean trade routes."
+  },
+  "temas": [
+   "museos",
+   "cultura",
+   "historia"
+  ],
+  "a_cubierto": true
+ },
+ "718a2fd4a2": {
+  "id": "239c1981c6",
+  "es": {
+   "titulo": "XXII Festival Internacional Vive La Magia León",
+   "resumen": "Festival de magia en León. Se requiere inscripción previa para asistir a este evento."
+  },
+  "en": {
+   "titulo": "XXII International Festival Vive La Magia León",
+   "resumen": "Magic festival in León. Prior registration is required to attend this event."
+  },
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "32decac5f8": {
+  "id": "81a19951cc",
+  "es": {
+   "titulo": "XXIII Festival Internacional Vive La Magia León",
+   "resumen": "La XXIII edición del Festival Internacional 'Vive La Magia' trae a los mejores magos del mundo a León. Consulta el programa de fechas y horarios."
+  },
+  "en": {
+   "titulo": "XXIII International Festival Vive La Magia León",
+   "resumen": "The XXIII edition of the 'Vive La Magia' International Festival brings the world's best magicians to León. Check the schedule for dates and times."
+  },
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "2cb06074c5": {
+  "id": "887d5683bc",
+  "es": {
+   "titulo": "Buscando a Melchor. (Cultura en tu Barrio)",
+   "resumen": "Actividad infantil donde Carlitos busca a su Rey Mago, Melchor, en un castillo lleno de sorpresas. Requiere recogida de invitación previa."
+  },
+  "en": {
+   "titulo": "Looking for Melchor. (Culture in your Neighborhood)",
+   "resumen": "A children's activity where Carlitos searches for his favorite Three King, Melchor, in a castle full of surprises. Requires picking up an invitation in advance."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "1d10184350": {
+  "id": "97ca4e8589",
+  "es": {
+   "titulo": "Conversaciones en inglés en la biblioteca «Gonzalo de Berceo»",
+   "resumen": "Sesiones semanales gratuitas de conversación en inglés para adultos con nivel medio/alto. Coordinadas por un nativo, requieren reserva previa en la biblioteca."
+  },
+  "en": {
+   "titulo": "English Conversations at the 'Gonzalo de Berceo' Library",
+   "resumen": "Weekly free English conversation sessions for intermediate/advanced adult learners. Coordinated by a native speaker, they require prior booking at the library."
+  },
+  "temas": [
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": true
+ },
+ "006f6aec28": {
+  "id": "e44b22a069",
+  "es": {
+   "titulo": "Conversaciones en inglés en la biblioteca «Miguel de Cervantes»",
+   "resumen": "Sesiones semanales gratuitas de conversación en inglés para adultos con nivel medio/alto. Coordinadas por un nativo, requieren reserva previa en la biblioteca."
+  },
+  "en": {
+   "titulo": "English Conversations at the 'Miguel de Cervantes' Library",
+   "resumen": "Weekly free English conversation sessions for intermediate/advanced adult learners. Coordinated by a native speaker, they require prior booking at the library."
+  },
+  "temas": [
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": true
+ },
+ "148a143406": {
+  "id": "d15cb2b5ca",
+  "es": {
+   "titulo": "Cine en francés: 'Le cours de la vie' (V.O.S.)",
+   "resumen": "Proyección de la película francesa 'Le cours de la vie' en versión original subtitulada. Un drama sobre el arte de escribir guiones y vivir apasionadamente."
+  },
+  "en": {
+   "titulo": "French Cinema: 'Le cours de la vie' (V.O.S.)",
+   "resumen": "Screening of the French film 'Le cours de la vie' in its original version with subtitles. A drama about the art of screenwriting and living passionately."
+  },
+  "temas": [
+   "cultura",
+   "pantalla",
+   "libros"
+  ],
+  "a_cubierto": true
+ },
+ "0501aee0d0": {
+  "id": "5fbc27fc23",
+  "es": {
+   "titulo": "Exposición de fotografía: 'A Través del Espejo'",
+   "resumen": "Exposición fotográfica de Ángela González titulada 'A Través del Espejo'. Explora la mirada creativa y emocional a través de paisajes, flora, fauna y retratos."
+  },
+  "en": {
+   "titulo": "Photography Exhibition: 'Through the Looking Glass'",
+   "resumen": "Photography exhibition by Ángela González titled 'Through the Looking Glass'. It explores creative and emotional perspectives through landscapes, flora, fauna, and portraits."
+  },
+  "temas": [
+   "cultura",
+   "museos",
+   "naturaleza"
+  ],
+  "a_cubierto": true
+ },
+ "19983b51e8": {
+  "id": "a7da5c2a04",
+  "es": {
+   "titulo": "Taller de estampación 'Fábulas de Esopo'",
+   "resumen": "Niños de 7 a 12 años crearán diseños inspirados en las fábulas de Esopo utilizando sellos modulares y diversas técnicas de estampación. Una actividad creativa para experimentar con el arte y los libros."
+  },
+  "en": {
+   "titulo": "'Aesop's Fables' Stamping Workshop",
+   "resumen": "Children aged 7-12 will create designs inspired by Aesop's fables using modular stamps and various printing techniques. A creative activity to experiment with art and books."
+  },
+  "temas": [
+   "cultura",
+   "ninos",
+   "libros"
+  ],
+  "a_cubierto": null
+ },
+ "46415978d8": {
+  "id": "e4ef8fd7e9",
+  "es": {
+   "titulo": "Construye tu instrumento pastoril",
+   "resumen": "Los niños de 7 a 10 años construirán su propio instrumento musical con materiales reciclados y aprenderán a tocar villancicos. ¡Se lo llevarán a casa para seguir disfrutando de la música!"
+  },
+  "en": {
+   "titulo": "Build Your Own Shepherd's Instrument",
+   "resumen": "Children aged 7-10 will build their own musical instrument from recycled materials and learn to play Christmas carols. They can take it home to continue enjoying music!"
+  },
+  "temas": [
+   "ninos",
+   "musica",
+   "navidad"
+  ],
+  "a_cubierto": null
+ },
+ "deea9e85c6": {
+  "id": "399db5d132",
+  "es": {
+   "titulo": "Concurso de Microrrelatos de la Asociación",
+   "resumen": "La Asociación de Amigos de la Biblioteca convoca su primer concurso de microrrelatos para usuarios mayores de 18 años. Se admitirán los primeros 150 relatos recibidos por categoría."
+  },
+  "en": {
+   "titulo": "Association's Micro-story Contest",
+   "resumen": "The Friends of the Library Association is holding its first micro-story contest for users over 18. The first 150 submissions per category will be accepted."
+  },
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": null
+ },
+ "c88067701d": {
+  "id": "304dfaf30c",
+  "es": {
+   "titulo": "Biblioescena: Bernarda Alba sugar free/ Guetto 16-23",
+   "resumen": "Dos espectáculos teatrales: 'Bernarda Alba sugar free', que explora la represión en la obra de Lorca, y 'Guetto 13-26', de una compañía vallisoletana conocida por su experimentación escénica."
+  },
+  "en": {
+   "titulo": "Biblioescena: Bernarda Alba sugar free/ Guetto 16-23",
+   "resumen": "Two theater performances: 'Bernarda Alba sugar free,' exploring repression in Lorca's work, and 'Guetto 13-26,' by a Valladolid company known for its experimental stage productions."
+  },
+  "temas": [
+   "cultura",
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "50bb965d9d": {
+  "id": "638f7b3555",
+  "es": {
+   "titulo": "Leonor Veredas Ugarte. Pintura abulense 1950-1970. Exposición",
+   "resumen": "Exposición de acuarelas y óleos de Leonor Veredas Ugarte, artista abulense del siglo XX. La muestra incluye paisajes naturales y urbanos, además de documentos y fotografías sobre su vida."
+  },
+  "en": {
+   "titulo": "Leonor Veredas Ugarte. Ávila Painting 1950-1970. Exhibition",
+   "resumen": "Exhibition of watercolors and oil paintings by Leonor Veredas Ugarte, an artist from Ávila in the 20th century. The display features natural and urban landscapes, along with documents and photographs about her life."
+  },
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true
+ },
+ "bd53dc26df": {
+  "id": "d3d9c8df4c",
+  "es": {
+   "titulo": "Bebés de cuento: taller de animación prelectora",
+   "resumen": "Taller mensual de animación a la prelectura para bebés y adultos, utilizando cuentos, canciones y retahílas para fomentar el amor por la lectura desde temprana edad."
+  },
+  "en": {
+   "titulo": "Baby Tales: Early Literacy Animation Workshop",
+   "resumen": "A monthly early literacy animation workshop for babies and adults, using stories, songs, and rhymes to foster a love for reading from an early age."
+  },
+  "temas": [
+   "ninos",
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": null
+ },
+ "c2491adc57": {
+  "id": "e06de0fcb1",
+  "es": {
+   "titulo": "El circo de los monstruos",
+   "resumen": "Un espectáculo teatral de la compañía Popy Vegas Teatro que invita a viajar por un circo de fantasía y magia, descubriendo las historias de sus peculiares monstruos."
+  },
+  "en": {
+   "titulo": "The Circus of Monsters",
+   "resumen": "A theater performance by the company Popy Vegas Teatro that invites audiences on a journey through a circus of fantasy and magic, discovering the stories of its peculiar monsters."
+  },
+  "temas": [
+   "cultura",
+   "ninos"
+  ],
+  "a_cubierto": true
+ },
+ "5c57ee0fd9": {
+  "id": "920f0497f6",
+  "es": {
+   "titulo": "Estrella de Navidad",
+   "resumen": "Taller para crear estrellas de Navidad con materiales naturales, concienciando sobre la importancia de los cielos limpios y aprendiendo sobre constelaciones."
+  },
+  "en": {
+   "titulo": "Christmas Star",
+   "resumen": "Workshop to create Christmas stars using natural materials, raising awareness about clean skies and learning about constellations."
+  },
+  "temas": [
+   "ninos",
+   "navidad",
+   "naturaleza"
+  ],
+  "a_cubierto": null
+ },
+ "9ac70123cc": {
+  "id": "dc8c09a166",
+  "es": {
+   "titulo": "Maneras de vivir. Asociación Kintsugi de Segovia",
+   "resumen": "La asociación Kintsugi ofrece tiro con arco para personas con patologías de cáncer y organiza charlas con deportistas y profesionales de la salud para compartir experiencias vitales."
+  },
+  "en": {
+   "titulo": "Ways of Living. Kintsugi Association of Segovia",
+   "resumen": "The Kintsugi association offers archery for cancer patients and organizes talks with athletes and health professionals to share life experiences."
+  },
+  "temas": [
+   "deporte",
+   "cultura"
+  ],
+  "a_cubierto": null
+ },
+ "310e0d5845": {
+  "id": "198c6fdeb8",
+  "es": {
+   "titulo": "Campanillas de invierno, de Sandra Sesma",
+   "resumen": "Una novela LGBTIAQ+ ambientada en Japón que narra una historia de amor y superación, recordando el acoso escolar y la importancia de proteger a quienes queremos."
+  },
+  "en": {
+   "titulo": "Winter Bellflowers, by Sandra Sesma",
+   "resumen": "An LGBTIAQ+ novel set in Japan, telling a story of love and overcoming adversity, recalling school bullying and the importance of protecting loved ones."
+  },
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "214a16ae3f": {
+  "id": "eae3adabe0",
+  "es": {
+   "titulo": "Killers. 'In memoriam' del periodista Francisco Pérez Abellán",
+   "resumen": "Exposición 'Killers' que recorre la historia de los asesinos en serie desde el siglo XIX, enmarcada en el Festival de Cultura Noir Zamora Negra. Incluye textos, fotografías y objetos."
+  },
+  "en": {
+   "titulo": "Killers. 'In memoriam' of journalist Francisco Pérez Abellán",
+   "resumen": "The 'Killers' exhibition traces the history of serial killers since the 19th century, as part of the Zamora Negra Noir Culture Festival. It includes texts, photographs, and objects."
+  },
+  "temas": [
+   "cultura",
+   "libros",
+   "museos"
+  ],
+  "a_cubierto": true
+ },
+ "b4bf924649": {
+  "id": "caf65c17be",
+  "es": {
+   "titulo": "Bebé de cuento / Unpuntocurioso. Infantil",
+   "resumen": "Sesión infantil de cuentacuentos especial Navidad con 'Un Punto Curioso' y el cuento 'Cena de Navidad'. Una actividad familiar para disfrutar de historias y celebrar las fiestas."
+  },
+  "en": {
+   "titulo": "Baby Story / Unpuntocurioso. Children's",
+   "resumen": "Special Christmas children's storytelling session with 'Un Punto Curioso' and the story 'Christmas Dinner.' A family activity to enjoy stories and celebrate the holidays."
+  },
+  "temas": [
+   "ninos",
+   "navidad",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "7d2ce900b7": {
+  "id": "5feaa7ed15",
+  "es": {
+   "titulo": "'Alicia descubre la Navidad' (ALICIA BEATO)",
+   "resumen": "Espectáculo teatral cómico donde Alicia descubre la Navidad y celebra la fiesta con sus amigos, decorando el árbol, cantando villancicos y compartiendo el verdadero significado de estas fechas."
+  },
+  "en": {
+   "titulo": "'Alice Discovers Christmas' (ALICIA BEATO)",
+   "resumen": "A comedic theater performance where Alice discovers Christmas and celebrates the holiday with her friends, decorating the tree, singing carols, and sharing the true meaning of the season."
+  },
+  "temas": [
+   "ninos",
+   "navidad",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "a326ff3ee3": {
+  "id": "2ac22df386",
+  "es": {
+   "titulo": "'Azul y la revolución de los colores' (MAR ROJO TEATRO)",
+   "resumen": "Teatro multidisciplinar basado en el libro 'Azul', que narra la historia de una hormiga que descubre el mundo de los colores y lucha por compartirlo con su colonia, abriendo la mente a nuevas posibilidades."
+  },
+  "en": {
+   "titulo": "'Blue and the Revolution of Colors' (MAR ROJO TEATRO)",
+   "resumen": "Multidisciplinary theater based on the book 'Blue,' telling the story of an ant who discovers the world of colors and strives to share it with her colony, opening minds to new possibilities."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "3ef32853d5": {
+  "id": "6c02b021fa",
+  "es": {
+   "titulo": "'Cuentacuentos Navidad + Halloween + Carnaval + Etnográfico' (CRISPÍN D'OLOT)",
+   "resumen": "Espectáculo de cuentacuentos con tres opciones: 'El Elfo Mágico de la Navidad', 'La Casa Embrujada de la Música' (Halloween) y 'Caravana' (Carnaval), llenos de magia, humor y participación."
+  },
+  "en": {
+   "titulo": "'Storytelling Christmas + Halloween + Carnival + Ethnographic' (CRISPÍN D'OLOT)",
+   "resumen": "Storytelling show with three options: 'The Magical Christmas Elf,' 'The Haunted House of Music' (Halloween), and 'Caravan' (Carnival), filled with magic, humor, and audience participation."
+  },
+  "temas": [
+   "ninos",
+   "navidad",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "95c92acd22": {
+  "id": "c894dc9296",
+  "es": {
+   "titulo": "'El espíritu de la Navidad' (JOSE A ECHEVARRIA)",
+   "resumen": "Concierto de villancicos clásicos y éxitos de Il Divo interpretados por un cuarteto, con una puesta en escena que invita a vivir la emoción de las fiestas navideñas."
+  },
+  "en": {
+   "titulo": "'The Spirit of Christmas' (JOSE A ECHEVARRIA)",
+   "resumen": "A concert of classic Christmas carols and Il Divo hits performed by a quartet, with a staging that invites the audience to experience the emotion of the holiday season."
+  },
+  "temas": [
+   "musica",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "2e2495ff35": {
+  "id": "b9708db80f",
+  "es": {
+   "titulo": "'Especial de navidad' (TRÍO CARACOL)",
+   "resumen": "El Trío Caracol presenta su 'Especial de Navidad' con sorpresas, interacción, música y risas. Un espectáculo donde el público decide el orden de las actuaciones."
+  },
+  "en": {
+   "titulo": "'Christmas Special' (TRÍO CARACOL)",
+   "resumen": "Trío Caracol presents its 'Christmas Special' with surprises, interaction, music, and laughter. A show where the audience decides the order of performances."
+  },
+  "temas": [
+   "cultura",
+   "musica",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "01a8a23e94": {
+  "id": "830f9c5d87",
+  "es": {
+   "titulo": "'La niñera fantástica. Homenaje a M. Poppins' (PTCLAM)",
+   "resumen": "Musical inspirado en Mary Poppins, con una institutriz mágica, un deshollinador y una familia especial. Enseña que la felicidad se basa en la generosidad, el amor y la amistad."
+  },
+  "en": {
+   "titulo": "'The Fantastic Nanny. Homage to M. Poppins' (PTCLAM)",
+   "resumen": "A musical inspired by Mary Poppins, featuring a magical nanny, a chimney sweep, and a special family. It teaches that happiness is based on generosity, love, and friendship."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "c22b20b02a": {
+  "id": "d54ac159cc",
+  "es": {
+   "titulo": "'La ratita presumida' (TROPOS, TEATRO DE TITERES)",
+   "resumen": "Versión teatral de títeres del cuento 'La ratita presumida', llena de canciones y retahílas, que explora el amor y la elección de pareja de una manera divertida para toda la familia."
+  },
+  "en": {
+   "titulo": "'The Vain Little Mouse' (TROPOS, PUPPET THEATER)",
+   "resumen": "A puppet theater version of the traditional tale 'The Vain Little Mouse,' filled with songs and rhymes, humorously exploring love and choosing a partner for the whole family."
+  },
+  "temas": [
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "8c03f790af": {
+  "id": "2035546b08",
+  "es": {
+   "titulo": "'La ratita presumida' (TROPOS, TEATRO DE TITERES)",
+   "resumen": "Versión teatral de títeres del cuento 'La ratita presumida', llena de canciones y retahílas, que explora el amor y la elección de pareja de una manera divertida para toda la familia."
+  },
+  "en": {
+   "titulo": "'The Vain Little Mouse' (TROPOS, PUPPET THEATER)",
+   "resumen": "A puppet theater version of the traditional tale 'The Vain Little Mouse,' filled with songs and rhymes, humorously exploring love and choosing a partner for the whole family."
+  },
+  "temas": [
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "82ee44b566": {
+  "id": "daf32057ef",
+  "es": {
+   "titulo": "'Las artistas trashumantes y olé' (LÍBERA TEATRO)",
+   "resumen": "Teatro y debate sobre género y bullying, protagonizado por Lola, una joven actriz que encuentra apoyo en Maruja Mallo y Margarita Xirgu para visibilizar el papel de las mujeres artistas."
+  },
+  "en": {
+   "titulo": "'The Nomadic Artists and Olé' (LÍBERA TEATRO)",
+   "resumen": "Theater and debate on gender and bullying, featuring Lola, a young actress who finds support from Maruja Mallo and Margarita Xirgu to highlight the role of women artists."
+  },
+  "temas": [
+   "cultura",
+   "ninos"
+  ],
+  "a_cubierto": true
+ },
+ "64fac7ff67": {
+  "id": "0f1625ef30",
+  "es": {
+   "titulo": "'Las artistas trashumantes y olé' (LÍBERA TEATRO)",
+   "resumen": "Teatro y debate sobre género y bullying, protagonizado por Lola, una joven actriz que encuentra apoyo en Maruja Mallo y Margarita Xirgu para visibilizar el papel de las mujeres artistas."
+  },
+  "en": {
+   "titulo": "'The Nomadic Artists and Olé' (LÍBERA TEATRO)",
+   "resumen": "Theater and debate on gender and bullying, featuring Lola, a young actress who finds support from Maruja Mallo and Margarita Xirgu to highlight the role of women artists."
+  },
+  "temas": [
+   "cultura",
+   "ninos"
+  ],
+  "a_cubierto": true
+ },
+ "d4f9ac608c": {
+  "id": "5a73de6d7b",
+  "es": {
+   "titulo": "'Monólogos Cabrillas' (ALBERTO CABRILLAS)",
+   "resumen": "Espectáculo de monólogos de humor de Alberto Cabrillas, ganador de concursos nacionales y finalista de Got Talent, basado en situaciones cotidianas reconocibles."
+  },
+  "en": {
+   "titulo": "'Cabrillas Monologues' (ALBERTO CABRILLAS)",
+   "resumen": "A stand-up comedy show by Alberto Cabrillas, a national contest winner and Got Talent finalist, based on relatable everyday situations."
+  },
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "6afe70c619": {
+  "id": "bfda208460",
+  "es": {
+   "titulo": "'Navidades Gospel y Gospel Fest' (MUNDO LÍRICO ARTE Y CULTURA)",
+   "resumen": "Concierto de Gospel tradicional y moderno, fusionando temas emblemáticos con villancicos populares. Dirigido por Raquel Soto, una destacada cantante de Gospel y Soul."
+  },
+  "en": {
+   "titulo": "'Christmas Gospel and Gospel Fest' (MUNDO LÍRICO ARTE Y CULTURA)",
+   "resumen": "A concert of traditional and modern Gospel music, blending iconic songs with popular Christmas carols. Directed by Raquel Soto, a prominent Gospel and Soul singer."
+  },
+  "temas": [
+   "musica",
+   "navidad"
+  ],
+  "a_cubierto": true
  }
 }

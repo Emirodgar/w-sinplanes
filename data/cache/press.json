@@ -34185,5 +34185,533 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
+ },
+ "e297452349": {
+  "url": "https://www.20minutos.es/cultura/muere-frank-miller-leyenda-comic-creador-sin-city-300-los-69-anos_7070863_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-08",
+  "es_plan": false
+ },
+ "473bf594ce": {
+  "url": "https://www.20minutos.es/musica/bad-bunny-icono-ano-2026-para-revista-time_7070829_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-08",
+  "es_plan": false
+ },
+ "6ed5cced0e": {
+  "url": "https://www.20minutos.es/musica/maluma-se-pone-salsero-junto-grupo-niche-una-version-loco-x-volver_7070798_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-08",
+  "es_plan": false
+ },
+ "bc7f5fa922": {
+  "url": "https://www.20minutos.es/cultura/por-que-decimos-mejor-pero-no-mejor-cuando-no-hay-un-sustantivo-detras_7067586_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-08",
+  "es_plan": false
+ },
+ "058e2327d7": {
+  "url": "https://elpais.com/cultura/2026-12-08/muere-a-los-69-anos-el-genio-del-comic-frank-miller-creador-de-batman-el-caballero-oscuro-regresa-sin-city-o-300.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-08",
+  "es_plan": false
+ },
+ "33844e6277": {
+  "url": "https://elpais.com/cultura/del-tirador-a-la-ciudad/2026-12-08/andre-ricard-lo-tiene-usted-en-su-casa.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-08",
+  "es_plan": false
+ },
+ "6b8d70ee7c": {
+  "url": "https://www.lavanguardia.com/cultura/20261208/11703316/martirio-fausto-tenebrosas-ensonaciones-castellucci.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-08",
+  "es_plan": false
+ },
+ "f660cdabf4": {
+  "url": "https://www.lavanguardia.com/cultura/20261208/11703302/junts-exigira-dimision-cese-concejal-xavier-marce-beca-narrar-barcelona.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-08",
+  "es_plan": false
+ },
+ "9709cbb905": {
+  "url": "https://www.lavanguardia.com/cultura/20261208/11703308/allau-tnc-senor-serrano.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-08",
+  "es_plan": true,
+  "titulo": "‘L’allau’, una sociedad afectada de gigantismo económico",
+  "resumen": "La Agrupación Señor Serrano estrena en el TNC de Barcelona 'L’allau', un espectáculo que reflexiona sobre el crecimiento económico ilimitado y sus consecuencias, y que luego irá a Madrid.",
+  "en": {
+   "titulo": "'L’allau', a society affected by economic gigantism",
+   "resumen": "Agrupación Señor Serrano premieres 'L’allau' at Barcelona's TNC, a show reflecting on unlimited economic growth and its consequences, which will later move to Madrid."
+  },
+  "inicio": "2026-12-08",
+  "fin": "2026-12-20",
+  "hora": null,
+  "lugar": "TNC",
+  "municipio": "Barcelona",
+  "provincia": "Barcelona",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "d061e7dd79": {
+  "url": "https://www.lavanguardia.com/cultura/20261208/11703280/bad-bunny-icono-ano-2026-revista-time.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-08",
+  "es_plan": false
+ },
+ "29782ef06d": {
+  "url": "https://www.lavanguardia.com/cultura/cine/20261208/11703274/vengadores-inspiran-primer-trailer-simpson-futuro-pelicula.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-08",
+  "es_plan": true,
+  "titulo": "'Los Simpson contra el futuro: la película' llega a cines en 2027",
+  "resumen": "La segunda película de 'Los Simpson', titulada 'The Simpsons vs. The Future: The Movie', se estrenará en cines el 3 de septiembre de 2027. La familia de Springfield se enfrentará a sus versiones futuras.",
+  "en": {
+   "titulo": "'The Simpsons vs. The Future: The Movie' arrives in cinemas in 2027",
+   "resumen": "The second 'The Simpsons' movie, titled 'The Simpsons vs. The Future: The Movie', will premiere in cinemas on September 3, 2027. The Springfield family will face their future selves."
+  },
+  "inicio": "2027-09-03",
+  "fin": "2027-09-03",
+  "hora": null,
+  "lugar": "Cines",
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "pantalla",
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "f4b6babcb2": {
+  "url": "https://www.lavanguardia.com/cultura/20261208/11703187/cantabria-exhibe-monaco-piezas-originales-cuevas-prehistoricas.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-08",
+  "es_plan": true,
+  "titulo": "Cantabria exhibe en Mónaco piezas originales de sus cuevas prehistóricas",
+  "resumen": "El Museo de Antropología Prehistórica de Mónaco acoge la exposición 'De Mónaco a Cantabria', que muestra por primera vez fuera de España piezas arqueológicas de las cuevas prehistóricas cántabras.",
+  "en": {
+   "titulo": "Cantabria exhibits original pieces from its prehistoric caves in Monaco",
+   "resumen": "The Museum of Prehistoric Anthropology in Monaco hosts the exhibition 'From Monaco to Cantabria', showcasing archaeological pieces from Cantabrian prehistoric caves for the first time outside of Spain."
+  },
+  "inicio": "2026-12-08",
+  "fin": "2026-12-08",
+  "hora": null,
+  "lugar": "Museo de Antropología Prehistórica",
+  "municipio": null,
+  "provincia": "Mónaco",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "museos",
+   "naturaleza"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.5
+ },
+ "660d9940ce": {
+  "url": "https://www.lavanguardia.com/cultura/20261208/11702931/parastoo-ahmadi-encarcelados-alzar-voz-iran-azotadas-cantar-velo.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-08",
+  "es_plan": false
+ },
+ "215dd60b17": {
+  "url": "https://llegim.ara.cat/comic/mor-frank-miller-dibuixant-creador-300-continuador-batman_1_5936738.html",
+  "fuente": "Ara (Cultura)",
+  "src": "prensa-ara-cultura",
+  "publicado": "2026-12-08",
+  "es_plan": false
+ },
+ "cc5b18a531": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/08/critica-cine-desposados-bodas-no-fueron-2075547.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-08",
+  "es_plan": false
+ },
+ "374294ffe2": {
+  "url": "https://www.ideal.es/culturas/jaen/artista-santistebeno-miguel-angel-mercado-gana-certamen-20261208130256-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-08",
+  "es_plan": false
+ },
+ "187e4ea780": {
+  "url": "https://www.ideal.es/culturas/almeria/almerienses-turistas-agotan-plazas-ruta-teatralizada-recuerdos-20261208113557-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-08",
+  "es_plan": true,
+  "titulo": "Ruta teatralizada 'Recuerdos de Navidad' en Almería",
+  "resumen": "Las plazas para la ruta teatralizada 'Recuerdos de Navidad' en el centro histórico de Almería se han agotado, atrayendo a vecinos y turistas.",
+  "en": {
+   "titulo": "'Recuerdos de Navidad' theatrical route in Almería",
+   "resumen": "Tickets for the 'Recuerdos de Navidad' theatrical route in Almería's historic center have sold out, attracting locals and tourists."
+  },
+  "inicio": "2026-12-08",
+  "fin": "2026-12-08",
+  "hora": null,
+  "lugar": "centro histórico",
+  "municipio": "Almería",
+  "provincia": "Almería",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "fiestas"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "55a45430e8": {
+  "url": "https://www.ideal.es/culturas/edificio-emblematico-centro-granada-tres-generaciones-familia-20261208000003-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-08",
+  "es_plan": false
+ },
+ "284d119ada": {
+  "url": "https://www.elcorreo.com/culturas/musica/katan-quintet-espana-musica-nunca-prioridad-20261208162607-nt.html",
+  "fuente": "El Correo (Culturas)",
+  "src": "prensa-elcorreo-culturas",
+  "publicado": "2026-12-08",
+  "es_plan": false
+ },
+ "56e03fd05c": {
+  "url": "https://www.elcorreo.com/culturas/musica/mocedades-agota-entradas-tres-conciertos-bilbao-20261208100253-nt.html",
+  "fuente": "El Correo (Culturas)",
+  "src": "prensa-elcorreo-culturas",
+  "publicado": "2026-12-08",
+  "es_plan": true,
+  "titulo": "Mocedades: Tres conciertos en Bilbao con Los Panchos",
+  "resumen": "Mocedades ha agotado las entradas para sus tres conciertos en el Teatro Campos Eliseos de Bilbao, donde actuarán junto a Los Panchos.",
+  "en": {
+   "titulo": "Mocedades: Three concerts in Bilbao with Los Panchos",
+   "resumen": "Mocedades has sold out tickets for their three concerts at the Teatro Campos Eliseos in Bilbao, where they will perform with Los Panchos."
+  },
+  "inicio": "2026-12-10",
+  "fin": "2026-12-17",
+  "hora": null,
+  "lugar": "Teatro Campos Eliseos",
+  "municipio": "Bilbao",
+  "provincia": "Vizcaya",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "24a7d25739": {
+  "url": "https://www.elcorreo.com/culturas/musica/maren-creo-enfado-cantado-euskera-duda-20261208002046-nt.html",
+  "fuente": "El Correo (Culturas)",
+  "src": "prensa-elcorreo-culturas",
+  "publicado": "2026-12-08",
+  "es_plan": false
+ },
+ "d6d4656a4d": {
+  "url": "https://www.diariovasco.com/culturas/musica/mocedades-agota-entradas-tres-fechas-teatro-campos-20261208112514-nt.html",
+  "fuente": "El Diario Vasco (Culturas)",
+  "src": "prensa-diariovasco-culturas",
+  "publicado": "2026-12-08",
+  "es_plan": true,
+  "titulo": "Mocedades agota entradas para tres fechas en Bilbao",
+  "resumen": "El conjunto vocal Mocedades ha agotado las entradas para sus tres conciertos programados en Bilbao, demostrando su vigencia artística.",
+  "en": {
+   "titulo": "Mocedades sells out tickets for three dates in Bilbao",
+   "resumen": "The vocal group Mocedades has sold out tickets for their three scheduled concerts in Bilbao, demonstrating their artistic relevance."
+  },
+  "inicio": "2026-12-10",
+  "fin": "2026-12-17",
+  "hora": null,
+  "lugar": null,
+  "municipio": "Bilbao",
+  "provincia": "Vizcaya",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "dfe44badb6": {
+  "url": "https://www.lasprovincias.es/culturas/tv/movistar-plus-anuncia-llegada-bola-negra-catalogo-20261207003035-nt.html",
+  "fuente": "Las Provincias (Culturas)",
+  "src": "prensa-lasprovincias-culturas",
+  "publicado": "2026-12-08",
+  "es_plan": false
+ },
+ "c6595d5a2c": {
+  "url": "https://www.lasprovincias.es/culturas/tv/vengadores-podra-ver-abierto-television-martes-20261207003128-nt.html",
+  "fuente": "Las Provincias (Culturas)",
+  "src": "prensa-lasprovincias-culturas",
+  "publicado": "2026-12-08",
+  "es_plan": true,
+  "titulo": "'Los Vengadores' se emite en abierto este martes",
+  "resumen": "La película 'Los Vengadores' se podrá ver en abierto por televisión este martes 8 de diciembre, aprovechando el festivo nacional.",
+  "en": {
+   "titulo": "'The Avengers' airs on free-to-air TV this Tuesday",
+   "resumen": "The movie 'The Avengers' will be available on free-to-air television this Tuesday, December 8th, taking advantage of the national holiday."
+  },
+  "inicio": "2026-12-08",
+  "fin": "2026-12-08",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": true,
+  "precio": null,
+  "temas": [
+   "pantalla"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "34c605f830": {
+  "url": "https://www.laverdad.es/culturas/musica/ganadora-2025-anuncia-concierto-murcia-20261208153233-nt.html",
+  "fuente": "La Verdad (Culturas)",
+  "src": "prensa-laverdad-culturas",
+  "publicado": "2026-12-08",
+  "es_plan": false
+ },
+ "e76b566963": {
+  "url": "https://www.laverdad.es/culturas/musica/musico-angel-calvo-imagina-plano-metro-murcia-20261208123924-nt.html",
+  "fuente": "La Verdad (Culturas)",
+  "src": "prensa-laverdad-culturas",
+  "publicado": "2026-12-08",
+  "es_plan": false
+ },
+ "ac0d658aa3": {
+  "url": "https://www.laverdad.es/culturas/musica/concierto-literariomusical-paraninfo-universidad-murcia-massotti-sax-20261208212147-nt.html",
+  "fuente": "La Verdad (Culturas)",
+  "src": "prensa-laverdad-culturas",
+  "publicado": "2026-12-08",
+  "es_plan": false
+ },
+ "36acc525f1": {
+  "url": "https://www.eldiariomontanes.es/culturas/retratos-indirectos-teresa-moro-asoman-galeria-siboney-20261208074733-nt.html",
+  "fuente": "El Diario Montañés (Culturas)",
+  "src": "prensa-diariomontanes-culturas",
+  "publicado": "2026-12-08",
+  "es_plan": false
+ },
+ "b0e8073dfb": {
+  "url": "https://www.eldiariomontanes.es/culturas/teatro-expres-afronta-recta-final-dos-estrenos-20261208074625-nt.html",
+  "fuente": "El Diario Montañés (Culturas)",
+  "src": "prensa-diariomontanes-culturas",
+  "publicado": "2026-12-08",
+  "es_plan": true,
+  "titulo": "Teatro Exprés: estrenos y sesión familiar en Santander",
+  "resumen": "La iniciativa Teatro Exprés en Santander presenta dos estrenos más los días 12 y 19, y una sesión especial familiar el 27 en Enclave Pronillo.",
+  "en": {
+   "titulo": "Teatro Exprés: new premieres and family session in Santander",
+   "resumen": "The Teatro Exprés initiative in Santander presents two more premieres on the 12th and 19th, and a special family session on the 27th at Enclave Pronillo."
+  },
+  "inicio": "2026-12-12",
+  "fin": "2026-12-27",
+  "hora": null,
+  "lugar": "Enclave Pronillo",
+  "municipio": "Santander",
+  "provincia": "Cantabria",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "ninos"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "6d193635a3": {
+  "url": "https://elpais.com/cultura/2026-12-07/banksy-rinde-homenaje-a-michael-caine-en-londres.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-07",
+  "es_plan": false
+ },
+ "7cfeed7520": {
+  "url": "https://www.lavanguardia.com/cultura/20261207/11702890/sirera-llevara-antifraude-beca-narrar-barcelona-adjudicarse-convocatoria-publica.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-07",
+  "es_plan": false
+ },
+ "c4e0e17062": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/07/claudia-ainhoa-rescatadoras-oficios-salvados-mujeres-podcast-entrelazadas-zaragoza-2074411.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-07",
+  "es_plan": true,
+  "titulo": "Podcast 'Entrelazadas' sobre oficios salvados por mujeres en Zaragoza",
+  "resumen": "El podcast 'Entrelazadas', que documenta oficios en extinción y a las mujeres que los mantienen vivos, lanza su tercer episodio el 10 de diciembre, centrado en pinturas decorativas de la discoteca Torreluna. Ha sido reconocido en los Premios CREAR 2026.",
+  "en": {
+   "titulo": "'Entrelazadas' podcast about crafts saved by women in Zaragoza",
+   "resumen": "The podcast 'Entrelazadas', which documents endangered crafts and the women who keep them alive, launches its third episode on December 10, focusing on decorative paintings in the Torreluna nightclub. It has been recognized at the CREAR 2026 Awards."
+  },
+  "inicio": "2026-12-10",
+  "fin": "2026-12-10",
+  "hora": null,
+  "lugar": "discoteca Torreluna",
+  "municipio": "Zaragoza",
+  "provincia": "Zaragoza",
+  "ambito": "local",
+  "gratis": true,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "libros",
+   "actividades"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "0c55384136": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/07/critica-cine-noche-paz-violencia-navidena-2075387.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-07",
+  "es_plan": false
+ },
+ "61c35d112c": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/07/monica-naranjo-52anos-desayuno-fruta-temporada-medio-litro-te-pan-avena-aceite-queso-blanco-2066000.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-07",
+  "es_plan": true,
+  "titulo": "Mónica Naranjo: Conciertos de despedida en Madrid y Ciudad de México",
+  "resumen": "Mónica Naranjo celebra 30 años de carrera con una gira de despedida. Ofrecerá conciertos el 7 de diciembre en Madrid y el 30 de enero en Ciudad de México.",
+  "en": {
+   "titulo": "Mónica Naranjo: Farewell concerts in Madrid and Mexico City",
+   "resumen": "Mónica Naranjo celebrates 30 years in her career with a farewell tour. She will perform concerts on December 7 in Madrid and January 30 in Mexico City."
+  },
+  "inicio": "2026-12-07",
+  "fin": "2027-01-30",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "965bd0a3a0": {
+  "url": "https://www.diariosur.es/culturas/vivio-eclipse-total-sol-1870-malaga-terror-20261207184135-nt.html",
+  "fuente": "Diario Sur (Culturas)",
+  "src": "prensa-diariosur-culturas",
+  "publicado": "2026-12-07",
+  "es_plan": false
+ },
+ "1bb3558e9e": {
+  "url": "https://www.diariovasco.com/culturas/musica/oreja-van-gogh-dara-once-conciertos-puerto-20261207185059-nt.html",
+  "fuente": "El Diario Vasco (Culturas)",
+  "src": "prensa-diariovasco-culturas",
+  "publicado": "2026-12-07",
+  "es_plan": true,
+  "titulo": "La Oreja de Van Gogh: Once conciertos en EE UU, Puerto Rico y Canadá",
+  "resumen": "La Oreja de Van Gogh realizará once conciertos en Estados Unidos, Puerto Rico y Canadá entre septiembre y octubre de 2027, extendiendo su gira al otro lado del Atlántico.",
+  "en": {
+   "titulo": "La Oreja de Van Gogh: Eleven concerts in the US, Puerto Rico, and Canada",
+   "resumen": "La Oreja de Van Gogh will perform eleven concerts in the United States, Puerto Rico, and Canada between September and October 2027, extending their tour across the Atlantic."
+  },
+  "inicio": "2027-09-01",
+  "fin": "2027-10-31",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": null,
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.5
+ },
+ "634c71d936": {
+  "url": "https://www.lasprovincias.es/culturas/tv/lionel-corral-lionel-corral-bernal-pelicula-20261207204501-nt.html",
+  "fuente": "Las Provincias (Culturas)",
+  "src": "prensa-lasprovincias-culturas",
+  "publicado": "2026-12-07",
+  "es_plan": false
+ },
+ "c075d5e669": {
+  "url": "https://www.lasprovincias.es/culturas/musica/cuantos-anos-javier-pedro-pecos-20250121182918-nt.html",
+  "fuente": "Las Provincias (Culturas)",
+  "src": "prensa-lasprovincias-culturas",
+  "publicado": "2026-12-07",
+  "es_plan": false
+ },
+ "87ef5c73e9": {
+  "url": "https://www.laverdad.es/culturas/catorce-saxofones-massotti-sax-ensemble-lanzan-actos-20261207190139-nt.html",
+  "fuente": "La Verdad (Culturas)",
+  "src": "prensa-laverdad-culturas",
+  "publicado": "2026-12-07",
+  "es_plan": true,
+  "titulo": "Massotti Sax Ensemble conmemora el centenario de la Generación del 27",
+  "resumen": "El Massotti Sax Ensemble interpretará obras de Falla y Guridi en el Paraninfo de la Universidad de Murcia el próximo viernes 11 de diciembre, iniciando los actos del centenario de la Generación del 27.",
+  "en": {
+   "titulo": "Massotti Sax Ensemble commemorates the centenary of the Generation of '27",
+   "resumen": "The Massotti Sax Ensemble will perform works by Falla and Guridi at the Paraninfo of the University of Murcia next Friday, December 11, launching the centenary events of the Generation of '27."
+  },
+  "inicio": "2026-12-11",
+  "fin": "2026-12-11",
+  "hora": null,
+  "lugar": "Paraninfo de la Universidad de Murcia",
+  "municipio": "Murcia",
+  "provincia": "Murcia",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
  }
 }
