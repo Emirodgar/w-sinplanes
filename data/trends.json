@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "terms": [
+  {
+   "term": "como fc",
+   "traffic": 50000,
+   "lastSeen": "2026-12-09",
+   "news": [
+    "Real Betis vs Como: UEFA Champions League stats & head-to-head",
+    "Champions League Liveblog: Betis vs. Como, B Dortmund vs. Inter",
+    "'I'd rather win 6-5!' Manuel Pellegrini laughs off generational gap with Cesc Fabregas and takes swipe at Italian football ahead of Como clash"
+   ]
+  },
   {
    "term": "real betis - rayo vallecano",
    "traffic": 20000,
@@ -32,13 +42,13 @@
    ]
   },
   {
-   "term": "ampliacion permiso nacimiento",
-   "traffic": 10000,
-   "lastSeen": "2026-11-24",
+   "term": "madrid arsenal",
+   "traffic": 20000,
+   "lastSeen": "2026-12-09",
    "news": [
-    "Claves del nuevo permiso de duelo por fallecimiento: cuánto crece y a qué familiares beneficia",
-    "Permiso por nacimiento de 20 semanas: a quién se aplica, qué pasa con los bebés ya nacidos y cuándo entra en vigor",
-    "Gabinete de Comunicación"
+    "Arsenal - Real Madrid hoy, en directo: partido de Champions League | Última hora en el Emirates, en vivo",
+    "El nuevo Madrid de Mourinho, ante su gran test europeo contra el Arsenal",
+    "Mikel Arteta: «La final de la Champions me provocó un daño irreparable»"
    ]
   },
   {
@@ -138,16 +148,6 @@
     "Amnistía Internacional premia a Bardem y Albanese con su máximo galardón por su defensa de Palestina",
     "Embajadores y embajadoras de conciencia: Wesam Hamada, Al-Haq —y, a través de esta organización, los grupos palestinos de derechos humanos—, Francesca Albanese y Javier Bardem reciben el máximo galardón de Amnistía Internacional",
     "Amnistía premia a Javier Bardem y Francesca Albanese con su máximo galardón por su defensa de Palestina"
-   ]
-  },
-  {
-   "term": "atentado coche bomba colombia",
-   "traffic": 2000,
-   "lastSeen": "2026-11-24",
-   "news": [
-    "Abelardo de la Espriella, ante el último atentado en Colombia: \"Juro que se lo haré pagar a los narcoterroristas\"",
-    "Un atentado con coche bomba en el centro de Colombia deja al menos 23 heridos",
-    "Un atentado en el centro de Colombia deja al menos 23 heridos y graves daños materiales"
    ]
   },
   {
@@ -371,23 +371,13 @@
    ]
   },
   {
-   "term": "airbnb",
-   "traffic": 1000,
-   "lastSeen": "2026-11-24",
+   "term": "acusación",
+   "traffic": 2000,
+   "lastSeen": "2026-12-09",
    "news": [
-    "Airbnb host catches dozens at party on smart doorbell",
-    "D.C. Council targets Airbnb squatters",
-    "Former Lynchburg Airbnb becomes Christian apparel store with a mission to give back"
-   ]
-  },
-  {
-   "term": "miguel ángel gil marín",
-   "traffic": 1000,
-   "lastSeen": "2026-11-24",
-   "news": [
-    "Gil Marín dimite como vicepresidente de LaLiga",
-    "Miguel Ángel Gil Marín dimite como vicepresidente de LaLiga",
-    "Miguel Ángel Gil Marín dimite como vicepresidente de LaLiga"
+    "El Supremo confirma la absolución de Dani Alves de la violación a una joven en 2022 por falta de prueba “suficiente”",
+    "El Tribunal Supremo confirma la absolución de Dani Alves por la agresión sexual a una joven en Barcelona",
+    "El Tribunal Supremo confirma la absolución de Dani Alves de un delito de agresión sexual"
    ]
   },
   {
@@ -601,23 +591,13 @@
    ]
   },
   {
-   "term": "armada de rusia",
-   "traffic": 500,
-   "lastSeen": "2026-11-24",
+   "term": "accidente",
+   "traffic": 1000,
+   "lastSeen": "2026-12-09",
    "news": [
-    "Guerras interconectadas y costes al alza: la guerra de Ucrania agita el Mediterráneo",
-    "El hundimiento de la corbeta ‘Merkury’ pone en evidencia las grietas de la defensa naval de Rusia",
-    "Otra corbeta rusa destruida por los ucranianos, ahora en Libia"
-   ]
-  },
-  {
-   "term": "repartidor",
-   "traffic": 500,
-   "lastSeen": "2026-11-24",
-   "news": [
-    "Muere un repartidor tras sufrir un accidente con un patinete en Sevilla",
-    "Fallece un trabajador de reparto a domicilio en Sevilla tras un atropello",
-    "Muere en Sevilla un repartidor tras chocar su patinete con un turismo"
+    "Un belén de una empresa de Granada desata la polémica al recrear los accidentes de Adamuz y Urda",
+    "Polémica por un belén en Granada que recrea los accidentes de tren en Urda y Adamuz",
+    "Indignación por el belén de una inmobiliaria de Granada que reproduce los accidentes ferroviarios de Adamuz y Urda"
    ]
   },
   {
@@ -1119,6 +1099,12 @@
    ]
   },
   {
+   "term": "ley del suelo de españa",
+   "traffic": 500,
+   "lastSeen": "2026-12-09",
+   "news": []
+  },
+  {
    "term": "binter",
    "traffic": 200,
    "lastSeen": "2026-12-02",
@@ -1136,102 +1122,6 @@
     "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
     "Opinion | The Fake A.I. Freakout We Fall for Every Time",
     "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems"
-   ]
-  },
-  {
-   "term": "iva autónomos",
-   "traffic": 200,
-   "lastSeen": "2026-11-24",
-   "news": [
-    "Hacienda rebaja el IRPF de los autónomos y elimina los pagos trimestrales del IVA para los pequeños negocios",
-    "El Gobierno rebaja el IRPF a 2,6 millones de autónomos y simplifica la declaración del IVA",
-    "El Gobierno aprueba que los autónomos declaren el IVA solo una vez al año si facturan menos de 85.000 euros"
-   ]
-  },
-  {
-   "term": "el coletas",
-   "traffic": 200,
-   "lastSeen": "2026-11-24",
-   "news": [
-    "Muere El Coletas, el narco tiroteado en Valdebebas, que Marlaska trajo a España desde Colombia",
-    "Muere el Coletas, el narcotraficante tiroteado en Madrid que servía de enlace entre clanes colombianos y gallegos",
-    "Tiroteado en la cabeza El Coleta, un narcotraficante colombiano establecido en Madrid"
-   ]
-  },
-  {
-   "term": "tribunal superior de justicia del país vasco",
-   "traffic": 200,
-   "lastSeen": "2026-11-24",
-   "news": []
-  },
-  {
-   "term": "demanda judicial",
-   "traffic": 200,
-   "lastSeen": "2026-11-24",
-   "news": [
-    "Choi Dong-seok parcialmente absuelto»: la demanda por adulterio llega al Tribunal Supremo… La amiga masculina de Park Ji-yoon presenta recurso de casación",
-    "Park Ji-yoon: \"Sentencia de pago de 1.500 millones a Choi Dong-seok... apelo por el bien de mis hijos\"... \"La mayor parte de los gastos de manutención los cubrí yo\"",
-    "Choi Dong-seok busca retirar su demanda para proteger a sus hijos"
-   ]
-  },
-  {
-   "term": "zack snyder",
-   "traffic": 200,
-   "lastSeen": "2026-11-24",
-   "news": [
-    "'Escape From New York' Remake: Robert Rodriguez Is 'Backup' for Zack Snyder",
-    "'Escape From New York': John Carpenter Says He \"Demanded\" to Do the Score to Zack Snyder Reboot",
-    "Is Zack Snyder’s Escape from New York Getting a Backup Director? John Carpenter Has Robert Rodriguez on Standby"
-   ]
-  },
-  {
-   "term": "partidos de champions league",
-   "traffic": 200,
-   "lastSeen": "2026-11-24",
-   "news": [
-    "Champions League: horario y dónde ver los partidos de la Jornada 5",
-    "Previa de la jornada 5 de la Champions League",
-    "Horarios de la quinta jornada de la Champions"
-   ]
-  },
-  {
-   "term": "michael olise",
-   "traffic": 200,
-   "lastSeen": "2026-11-24",
-   "news": [
-    "Jamal Musiala controversy the nadir of Bayern Munich’s turbulent week",
-    "Musiala wanted privacy and support over health issues. Some Bayern legends aren’t giving him that",
-    "Michael Olise sends message to Bayern Munich over Jamal Musiala dispute"
-   ]
-  },
-  {
-   "term": "hielo",
-   "traffic": 200,
-   "lastSeen": "2026-11-24",
-   "news": [
-    "La pista de hielo de Bilbao no abre a tiempo por las fuertes rachas de viento",
-    "Los Pirineos se quedan sin glaciares: \"No solo pierden hielo, también han dejado de moverse\"",
-    "Los expertos advierten: los glaciares pirenaicos no solo están perdiendo hielo, sino que además algunos han..."
-   ]
-  },
-  {
-   "term": "youth league",
-   "traffic": 200,
-   "lastSeen": "2026-11-24",
-   "news": [
-    "McCallion: Under-19s Ready For UEFA Youth League Test",
-    "Is Rangers vs AZ on TV? Live stream and channel for the UEFA Youth League showdown",
-    "UEFA Youth League Third Round Tickets On Sale Now!"
-   ]
-  },
-  {
-   "term": "cementerio",
-   "traffic": 200,
-   "lastSeen": "2026-11-24",
-   "news": [
-    "Calpe exhumó irregularmente los cadáveres de 20 extranjeros de su cementerio para enterrar a españoles",
-    "Macabros privilegios en el cementerio: Calp descubre que se desenterraron ilegalmente a 20 fallecidos extranjeros para enterrar a vecinos",
-    "Calp acredita una veintena de exhuminaciones ilegales de residentes extranjeros para enterrar a españoles"
    ]
   },
   {
@@ -2171,6 +2061,36 @@
    ]
   },
   {
+   "term": "aborto",
+   "traffic": 200,
+   "lastSeen": "2026-12-09",
+   "news": [
+    "Extremadura externaliza los abortos, pagará 3,2 millones y lo justifica con la objeción de conciencia de profesionales en la sanidad pública",
+    "Extremadura Informativos 9/12/26 RNE | RNE Audio",
+    "No, el PP y Vox no han prohibido el aborto en Extremadura: votaron en contra de una iniciativa en la Asamblea que exigía que este se realizara de forma efectiva en los hospitales públicos"
+   ]
+  },
+  {
+   "term": "palmeiras x toluca",
+   "traffic": 200,
+   "lastSeen": "2026-12-09",
+   "news": [
+    "Palmeiras x Toluca AO VIVO: placar, lances e onde assistir ao jogo do Intercontinental",
+    "Como Turco Mohamed, técnico do Toluca, se tornou um dos treinadores mais vitoriosos do México",
+    "Palmeiras encara Toluca sem Piquerez e com Sosa no ataque; veja escalações"
+   ]
+  },
+  {
+   "term": "doctor doom",
+   "traffic": 200,
+   "lastSeen": "2026-12-09",
+   "news": [
+    "Russo Brothers Urge Fans Not to Spoil ‘Avengers: Doomsday’: “Doom Demands Your Silence”",
+    "The Russos ask fans to keep Avengers: Doomsday big death spoilers off the internet as Doctor Doom \"doesn't f*** around\"",
+    "'Avengers: Doomsday' Directors Urge Marvel Fans to Remember 'Endgame' Magic and Keep Spoilers Secret"
+   ]
+  },
+  {
    "term": "melania trump",
    "traffic": 100,
    "lastSeen": "2026-12-08",
@@ -2178,36 +2098,6 @@
     "Melania Trump cambia radicalmente de estilo para desfilar en los premios Kennedy",
     "El espectacular traje dorado de 5.700 euros con el que Melania Trump se adelanta a la Nochevieja y ha dividido a la crítica",
     "Melania Trump cambia el vestido de gala por un traje dorado de Dolce & Gabbana perfecto para las fiestas de Navidad"
-   ]
-  },
-  {
-   "term": "azerbaijan",
-   "traffic": 100,
-   "lastSeen": "2026-11-24",
-   "news": [
-    "Factoring accounts for less than 1% of Azerbaijan's GDP versus 12–13% in Europe",
-    "Azerbaijan's factoring share below 1% of GDP versus 12–13% in Europe – IFC",
-    "Azerbaijan brings its flavours to Paris at La Liste 2026"
-   ]
-  },
-  {
-   "term": "gisele pelicot",
-   "traffic": 100,
-   "lastSeen": "2026-11-24",
-   "news": [
-    "Gisèle Pelicot \"en shock\" por el uso de fotos suyas desnuda para promocionar un libro",
-    "Gisèle Pelicot denunciará a una editorial por hacer públicas fotos de las violaciones que sufrió",
-    "Gisèle Pelicot denuncia a una editorial por el uso de imágenes privadas sin su autorización"
-   ]
-  },
-  {
-   "term": "manolo gonzález",
-   "traffic": 100,
-   "lastSeen": "2026-11-24",
-   "news": [
-    "Manolo González: “Sin mí, los jugadores se han liberado y al Espanyol le ha ido bien”",
-    "Manolo González, sobre el desgaste de su Espanyol: \"Imagínate si tu coche puede ir a 100 y lo pones a 120 siempre...\"",
-    "Manolo González rompe su silencio: \"Hace un año iba a ser el Ferguson del Espanyol...\""
    ]
   },
   {
@@ -2702,6 +2592,26 @@
     "Cuatro conquenses apuntan al Dakar 2027, una cifra inédita en la historia reciente de la provincia",
     "El villalpardeño José Vicente Fernández llevará el dorsal 133 en el Rally Dakar 2027",
     "Cuatro pilotos de Cuenca competirán en el Dakar 2027"
+   ]
+  },
+  {
+   "term": "club deportivo castellón",
+   "traffic": 100,
+   "lastSeen": "2026-12-09",
+   "news": [
+    "El CD Castellón abre la venta de entradas para los abonados de cara a los dieciseisavos de Copa del Rey ante el Albacete BP | CD Castellón | Web Oficial",
+    "Entradas para el duelo copero en Castellón",
+    "Lluís López: “Queremos resarcirnos del partido de Liga en Castalia”"
+   ]
+  },
+  {
+   "term": "información",
+   "traffic": 100,
+   "lastSeen": "2026-12-09",
+   "news": [
+    "Santander y los sindicatos concluyen sin avances la segunda reunión del ERE de las filiales tecnológicas",
+    "El Santander atribuye a la IA y la reducción de proyectos el ERE en la filial tecnológica",
+    "Los sindicatos reclaman a Santander más información para reducir el alcance de su ERE de 2.308 despidos"
    ]
   }
  ]

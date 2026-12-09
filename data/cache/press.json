@@ -90,33 +90,6 @@
   "a_cubierto": true,
   "confianza": 0.93
  },
- "decfa809e3": {
-  "url": "https://elpais.com/suscripciones/elpaismas/experiencias/2026-10-19/tus-entradas-para-la-nueva-temporada-de-ibermusica.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-10-19",
-  "es_plan": true,
-  "titulo": "London Philharmonic Orchestra en el Auditorio Nacional",
-  "resumen": "El jueves 29 de octubre, la orquesta británica, dirigida por Edward Gardner y con Julia Fischer al violín, interpreta Brahms y Chaikovski dentro de la temporada de Ibermúsica.",
-  "en": {
-   "titulo": "London Philharmonic Orchestra at the Auditorio Nacional",
-   "resumen": "On Thursday 29 October the British orchestra, conducted by Edward Gardner with Julia Fischer on violin, plays Brahms and Tchaikovsky in the Ibermúsica season."
-  },
-  "inicio": "2026-10-29",
-  "fin": "2026-10-29",
-  "hora": null,
-  "lugar": "Auditorio Nacional de Música",
-  "municipio": "Madrid",
-  "provincia": "Madrid",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.93
- },
  "cdd3da13f6": {
   "url": "https://elpais.com/suscripciones/elpaismas/2026-10-19/gana-dos-entradas-para-ver-a-morat-en-los40-basico.html",
   "fuente": "El País (Cultura)",
@@ -306,33 +279,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.87
- },
- "16ed03c155": {
-  "url": "https://www.elprogreso.es/articulo/deporte-local-lugo/lugo-acogera-miercoles-dia-29-entrega-premios-deporte-galego-2025/202610191847132007420.html",
-  "fuente": "El Progreso (Lugo)",
-  "src": "prensa-elprogreso",
-  "publicado": "2026-10-19",
-  "es_plan": true,
-  "titulo": "Premios Deporte Galego 2025 en Lugo",
-  "resumen": "El jueves 29 de octubre Lugo acoge la entrega de los Premios Deporte Galego 2025.",
-  "en": {
-   "titulo": "Galician Sport Awards 2025 in Lugo",
-   "resumen": "On Thursday 29 October Lugo hosts the Galician Sport Awards 2025 ceremony."
-  },
-  "inicio": "2026-10-29",
-  "fin": "2026-10-29",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Lugo",
-  "provincia": "Lugo",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "deporte"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.6
  },
  "557c73d538": {
   "url": "https://www.20minutos.es/musica/solo-casa-llega-madrid-con-un-concierto-sinfonico-para-revivir-clasico-navideno-pantalla-gigante_7050915_0.html",
@@ -919,34 +865,6 @@
   "temas": [
    "cultura",
    "musica"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
- "5c5cd58195": {
-  "url": "https://www.ideal.es/culturas/almeria/ruta-ciencia-encara-recta-final-llega-berja-20261022112935-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-10-22",
-  "es_plan": true,
-  "titulo": "La 'Ruta de la Ciencia' llega a Berja",
-  "resumen": "La muestra itinerante 'Ruta de la Ciencia', que acerca la investigación de la UAL, estará disponible en la Biblioteca Municipal Miguel de Cervantes de Berja hasta el 29 de octubre.",
-  "en": {
-   "titulo": "'Science Route' arrives in Berja",
-   "resumen": "The traveling exhibition 'Science Route', which showcases research from the UAL, will be available at the Miguel de Cervantes Municipal Library in Berja until October 29th."
-  },
-  "inicio": "2026-10-22",
-  "fin": "2026-10-29",
-  "hora": null,
-  "lugar": "Biblioteca Municipal Miguel de Cervantes",
-  "municipio": "Berja",
-  "provincia": "Almería",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "actividades"
   ],
   "a_cubierto": true,
   "confianza": 0.9
@@ -1822,34 +1740,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "cfec70238f": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/26/segunda-temporada-serie-exitosa-megan-montaner-fecha-estreno-television-2062817.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-10-26",
-  "es_plan": true,
-  "titulo": "Estreno 2ª temporada de 'Entre tierras' el 29 de octubre",
-  "resumen": "La segunda temporada de la serie 'Entre tierras', protagonizada por Megan Montaner, se estrena en abierto el jueves 29 de octubre en Antena 3. La ficción cuenta con diez capítulos.",
-  "en": {
-   "titulo": "2nd season of 'Entre tierras' premieres October 29th",
-   "resumen": "The second season of the series 'Entre tierras', starring Megan Montaner, premieres on free-to-air television on Thursday, October 29th on Antena 3. The fiction has ten episodes."
-  },
-  "inicio": "2026-10-29",
-  "fin": "2026-10-29",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": true,
-  "precio": null,
-  "temas": [
-   "pantalla",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
  "d0576b8b11": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/26/eva-amaral-vivo-aldea-rio-maravilloso-entrenar-2062820.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -2356,34 +2246,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "a3535852e5": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/28/enrique-bunbury-naci-viviamos-piso-pequeno-zaragoza-padres-hermanos-abuelos-2063541.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-10-28",
-  "es_plan": true,
-  "titulo": "Enrique Bunbury continúa su gira 'Nuevas Mutaciones Tour'",
-  "resumen": "Enrique Bunbury prosigue su gira 'Nuevas Mutaciones Tour' con conciertos en Bogotá y Cali (Colombia) este jueves y sábado, antes de viajar a Argentina y otros países.",
-  "en": {
-   "titulo": "Enrique Bunbury Continues His 'Nuevas Mutaciones Tour'",
-   "resumen": "Enrique Bunbury continues his 'Nuevas Mutaciones Tour' with concerts in Bogotá and Cali (Colombia) this Thursday and Saturday, before traveling to Argentina and other countries."
-  },
-  "inicio": "2026-10-29",
-  "fin": "2026-10-29",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.5
- },
  "4f51378be3": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/28/monegros-desert-vende-25000-entradas-nombre-cartel-2027-2063221.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -2522,34 +2384,6 @@
   "temas": [
    "cultura",
    "museos"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
- "d1a96241a1": {
-  "url": "https://www.lavanguardia.com/cultura/20261027/11669576/korsunovas-violencia-masclista-flaix-de-tardor.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-10-27",
-  "es_plan": true,
-  "titulo": "Estreno de 'Šventoji (La Santa)' en el festival Flaix de Tardor BCN",
-  "resumen": "La obra 'Šventoji (La Santa)', escrita y dirigida por Oskaras Koršunovas y Eglé Jackaité, se estrena hoy y mañana en el teatro La Biblioteca de Barcelona.",
-  "en": {
-   "titulo": "Premiere of 'Šventoji (The Saint)' at the Flaix de Tardor BCN festival",
-   "resumen": "The play 'Šventoji (The Saint)', written and directed by Oskaras Koršunovas and Eglé Jackaité, premieres today and tomorrow at the Teatre La Biblioteca in Barcelona."
-  },
-  "inicio": "2026-10-28",
-  "fin": "2026-10-29",
-  "hora": null,
-  "lugar": "Teatro La Biblioteca",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "actividades"
   ],
   "a_cubierto": true,
   "confianza": 0.85
@@ -2780,89 +2614,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "16832de5ec": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/29/eduardo-perez-bona-ciclo-bombo-platillo-estar-una-hora-escuchando-musica-sin-distracciones-me-parece-revolucionario-2062941.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-10-29",
-  "es_plan": true,
-  "titulo": "Eduardo Pérez Bona celebra 15 años del ciclo Bombo y Platillo",
-  "resumen": "El gestor cultural Eduardo Pérez Bona celebra el 15 aniversario del ciclo de conciertos Bombo y Platillo, que arranca este jueves con Las Lloronas en el Centro Cívico Delicias a las 19:30.",
-  "en": {
-   "titulo": "Eduardo Pérez Bona celebrates 15 years of the Bombo y Platillo cycle",
-   "resumen": "Cultural manager Eduardo Pérez Bona celebrates the 15th anniversary of the Bombo y Platillo concert series, which kicks off this Thursday with Las Lloronas at the Centro Cívico Delicias at 7:30 PM."
-  },
-  "inicio": "2026-10-29",
-  "fin": "2026-10-29",
-  "hora": "19:30",
-  "lugar": "Centro Cívico Delicias",
-  "municipio": "Zaragoza",
-  "provincia": "Zaragoza",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
- "90b75cd227": {
-  "url": "https://www.elnortedecastilla.es/culturas/seminci/programa/programa-completo-seminci-2026-jueves-octubre-20261029093336-nt.html",
-  "fuente": "El Norte de Castilla (Culturas)",
-  "src": "prensa-nortecastilla-culturas",
-  "publicado": "2026-10-29",
-  "es_plan": true,
-  "titulo": "Programa completo de la Seminci 2026: jueves 29 de octubre",
-  "resumen": "Consulta el programa completo de la séptima jornada de la Semana Internacional del Cine de Valladolid, que se celebra hoy, jueves 29 de octubre.",
-  "en": {
-   "titulo": "Full program of Seminci 2026: Thursday, October 29",
-   "resumen": "Consult the complete program for the seventh day of the Valladolid International Film Festival, taking place today, Thursday, October 29."
-  },
-  "inicio": "2026-10-29",
-  "fin": "2026-10-29",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Valladolid",
-  "provincia": "Valladolid",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
- "df362f1774": {
-  "url": "https://www.elnortedecastilla.es/culturas/tv/megan-montaner-puedo-permitirme-decir-proyecto-conciliar-20261029001011-ntrc.html",
-  "fuente": "El Norte de Castilla (Culturas)",
-  "src": "prensa-nortecastilla-culturas",
-  "publicado": "2026-10-29",
-  "es_plan": true,
-  "titulo": "Estreno de 'Entre tierras' con Megan Montaner este jueves",
-  "resumen": "La actriz Megan Montaner regresa en la piel de María en la segunda temporada de la serie 'Entre tierras', que Antena 3 estrena este jueves 29 de octubre a las 23:00 horas.",
-  "en": {
-   "titulo": "Premiere of 'Entre tierras' with Megan Montaner this Thursday",
-   "resumen": "Actress Megan Montaner returns as María in the second season of the series 'Entre tierras', which Antena 3 premieres this Thursday, October 29th at 11:00 PM."
-  },
-  "inicio": "2026-10-29",
-  "fin": "2026-10-29",
-  "hora": "23:00",
-  "lugar": null,
-  "municipio": null,
-  "provincia": "Valladolid",
-  "ambito": "nacional",
-  "gratis": true,
-  "precio": null,
-  "temas": [
-   "pantalla",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
  "83c838aeaa": {
   "url": "https://www.elcorreo.com/culturas/walkmans-camaras-analogicas-nuevos-carteles-azoka-20261028184912-nt.html",
   "fuente": "El Correo (Culturas)",
@@ -2947,34 +2698,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "d3d9b3728f": {
-  "url": "https://www.lasprovincias.es/culturas/tv/tve-emite-jueves-hora-bruja-concha-velasco-20261028003656-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-10-29",
-  "es_plan": true,
-  "titulo": "Emisión de 'La hora bruja' en TVE este jueves",
-  "resumen": "TVE emite este jueves 29 de octubre la película 'La hora bruja', protagonizada por Concha Velasco y Paco Rabal, como parte de la oferta de cine en abierto.",
-  "en": {
-   "titulo": "Broadcast of 'La hora bruja' on TVE this Thursday",
-   "resumen": "TVE broadcasts the film 'La hora bruja', starring Concha Velasco and Paco Rabal, this Thursday, October 29th, as part of its free-to-air cinema offering."
-  },
-  "inicio": "2026-10-29",
-  "fin": "2026-10-29",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": "València",
-  "ambito": "nacional",
-  "gratis": true,
-  "precio": null,
-  "temas": [
-   "pantalla",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
  "7d0e9f5f29": {
   "url": "https://www.larioja.com/culturas/maleta-alex-rodado-calahorra-estrenara-cines-noviembre-20261028090724-nt.html",
   "fuente": "La Rioja (Culturas)",
@@ -3026,62 +2749,6 @@
   "temas": [
    "musica",
    "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
- "05eb8d3ebe": {
-  "url": "https://www.lavanguardia.com/cultura/20261028/11670560/bach-pulsion-familiar-mano-mal-pelo-tres-hijos.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-10-28",
-  "es_plan": true,
-  "titulo": "Mal Pelo presenta 'Bach' en familia en Temporada Alta",
-  "resumen": "La compañía Mal Pelo presenta una nueva versión de su emblemático solo 'Bach', ahora con la participación de sus tres hijos, en el marco del festival Temporada Alta. La obra explora la transmisión en la danza.",
-  "en": {
-   "titulo": "Mal Pelo presents 'Bach' with family at Temporada Alta",
-   "resumen": "The company Mal Pelo presents a new version of its emblematic solo 'Bach', now with the participation of their three children, within the Temporada Alta festival. The work explores transmission in dance."
-  },
-  "inicio": "2026-10-29",
-  "fin": "2026-10-29",
-  "hora": null,
-  "lugar": "Canal de Salt",
-  "municipio": "Salt",
-  "provincia": "Girona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "actividades"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
- "0a36f70452": {
-  "url": "https://www.ara.cat/cultura/dansa/mal-pelo-ballar-familia-hit-teva-carrera_1_5892789.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-10-28",
-  "es_plan": true,
-  "titulo": "Mal Pelo presenta 'Bach en família' en el festival Temporada Alta",
-  "resumen": "La compañía Mal Pelo presenta 'Bach en família', una nueva versión de su obra 'Bach' con la participación de sus hijos, en el festival Temporada Alta de Salt. La pieza celebra la transmisión en la danza.",
-  "en": {
-   "titulo": "Mal Pelo presents 'Bach en família' at the Temporada Alta festival",
-   "resumen": "The company Mal Pelo presents 'Bach en família', a new version of their work 'Bach' with the participation of their children, at the Temporada Alta festival in Salt. The piece celebrates transmission in dance."
-  },
-  "inicio": "2026-10-29",
-  "fin": "2026-10-29",
-  "hora": null,
-  "lugar": "Canal de Salt",
-  "municipio": "Salt",
-  "provincia": "Girona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "actividades"
   ],
   "a_cubierto": null,
   "confianza": 0.9
@@ -3142,34 +2809,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "7df855762c": {
-  "url": "https://www.elnortedecastilla.es/culturas/seminci/dos-mil-kilometros-poner-musica-directo-proyeccion-20261028181018-nt.html",
-  "fuente": "El Norte de Castilla (Culturas)",
-  "src": "prensa-nortecastilla-culturas",
-  "publicado": "2026-10-28",
-  "es_plan": true,
-  "titulo": "Proyección de 'Los brujos inocentes' con música en vivo en Seminci",
-  "resumen": "El festival Seminci proyectará 'Los brujos inocentes' con música en directo del quinteto polaco Albert Karch, en conmemoración del centenario del director Adrzej Wajda.",
-  "en": {
-   "titulo": "Screening of 'The Innocent Sorcerers' with live music at Seminci",
-   "resumen": "The Seminci festival will screen 'The Innocent Sorcerers' with live music by the Polish quintet Albert Karch, commemorating the centenary of director Adrzej Wajda."
-  },
-  "inicio": "2026-10-29",
-  "fin": "2026-10-29",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
  },
  "8ddad9da77": {
   "url": "https://www.diariosur.es/culturas/hora-creacion-contemporanea-festival-moments-programa-cien-20261028220305-nt.html",
@@ -21913,20 +21552,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "3819fea3b2": {
-  "url": "https://www.20minutos.es/libros/alfred-lopez-presenta-su-nuevo-libro-haz-historia-haciendo-caca-100-curiosidades-para-leer-mientras-estas-bano_7065167_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
- "83954ca938": {
-  "url": "https://www.20minutos.es/musica/vetusta-morla-anuncia-su-nuevo-disco-importante-que-llegara-comienzos-2027_7065192_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
  "a46cab256f": {
   "url": "https://www.20minutos.es/artes/galder-varas-se-despide-esto-no-es-un-show-pero-anuncia-un-nuevo-espectaculo_7065176_0.html",
   "fuente": "20minutos (Cultura)",
@@ -21983,13 +21608,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "6ce7fd60c1": {
-  "url": "https://www.20minutos.es/musica/mad-cool-cambia-nombre-incorpora-una-gran-grada-para-los-conciertos_7065117_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
  "d8039bdb29": {
   "url": "https://www.20minutos.es/musica/mad-cool-2027-ya-tiene-fechas-aunque-aun-no-ha-dado-pistas-cartel_7065063_0.html",
   "fuente": "20minutos (Cultura)",
@@ -22017,20 +21635,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.9
- },
- "6f915c954c": {
-  "url": "https://www.20minutos.es/libros/santiago-lorenzo-autor-contenta-me-da-igual-que-mis-libros-se-vendan-no-normal-es-que-mi-no-me-haga-caso-nadie_7059844_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
- "8557d9f921": {
-  "url": "https://www.20minutos.es/libros/cumple-200-anos-padre-pinocho-no-es-geppetto_7065040_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-11-24",
-  "es_plan": false
  },
  "1b4b470946": {
   "url": "https://www.20minutos.es/musica/freestyle-vuelve-con-fuerza-espana-nace-royal-league-nueva-competicion-que-reune-leyendas-genero_7065028_0.html",
@@ -22090,34 +21694,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "c1ef571b98": {
-  "url": "https://www.20minutos.es/artes/miguele-mago-con-un-13-vision-que-desafia-los-sentidos-penumbra-magia-no-es-principal-sino-lenguaje_7064631_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
- "f64ee73f72": {
-  "url": "https://elpais.com/cultura/2026-11-24/mad-cool-cambia-de-nombre-y-tendra-gradas-en-su-proxima-edicion.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
- "472648a178": {
-  "url": "https://elpais.com/cultura/del-tirador-a-la-ciudad/2026-11-24/una-fabrica-de-coches-en-bruselas-reconvertida-en-el-mayor-museo-europeo-de-arte-contemporaneo.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
- "d1f66acb6f": {
-  "url": "https://elpais.com/cultura/2026-11-24/una-casa-2991-pesetas-y-una-obsesion-el-testamento-de-antoni-gaudi-ve-la-luz-100-anos-despues-de-su-muerte.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
  "b42b26c8c3": {
   "url": "https://elpais.com/cultura/2026-11-24/en-ningun-sitio-como-en-casa-de-miki-leal.html",
   "fuente": "El País (Cultura)",
@@ -22145,20 +21721,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "a6f1fe0c69": {
-  "url": "https://elpais.com/cultura/2026-11-24/la-compositora-cecilia-bercovich-dedica-su-primera-opera-a-las-trece-rosas-fusiladas-en-1939.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
- "e8ec46e646": {
-  "url": "https://elpais.com/cultura/2026-11-24/el-largo-camino-para-perdonar-a-un-hermano-asesino-es-una-forma-de-dolor-diferente-pero-aun-asi-atroz.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-24",
-  "es_plan": false
  },
  "0dde436ec0": {
   "url": "https://elpais.com/suscripciones/elpaismas/2026-11-24/ultraligera-en-los-encuentros-el-pais.html",
@@ -22244,13 +21806,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.85
- },
- "aaacbae6ea": {
-  "url": "https://www.lavanguardia.com/cultura/20261124/11692025/spielberg-dirigira-western-romantico-protagonizado-cillian-murphy-jessie-buckley.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-24",
-  "es_plan": false
  },
  "04af80e557": {
   "url": "https://www.lavanguardia.com/cultura/20261124/11691609/garriga-vela-detectivesco-regreso-muntaner-38.html",
@@ -22393,13 +21948,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "de09e0853c": {
-  "url": "https://www.lavanguardia.com/cultura/20261124/11680183/ethan-hawke-pensamos-placer-felices-verdadera-felicidad-cumplir-responsabilidades-oro-sin-ley.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
  "6a51609476": {
   "url": "https://llegim.ara.cat/entrevistes/lisa-tuttle-mestra-demanava-redaccio-nostre-millor-amic-li-entregava-altra-cosa_128_5905955.html",
   "fuente": "Ara (Cultura)",
@@ -22456,48 +22004,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "5e77ce042e": {
-  "url": "https://www.ara.cat/cultura/arquitectura/dues-obres-batlle-roig-premiades-world-architecture-festival-2026_25_5921402.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
- "6abd731a88": {
-  "url": "https://www.heraldo.es/ocio-y-cultura/video-brillo-varietes-emocion-una-velada-relevo-para-los-premios-artes-letras-2026-2071403-2.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
- "5d667a5b62": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/24/mad-cool-se-pone-comodo-tendra-una-gran-grada-para-los-conciertos-2071355.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
- "e2ceea3cdc": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/24/232-largometrajes-espanoles-optaran-premios-goya-2027premios-goya-2071344.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
- "8578f42533": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/24/spielberg-dirigira-western-protagonizado-cillian-murphy-jessie-buckley-2071342.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
- "918f13121a": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/24/critica-pelicula-director-david-jimenez-verdaguer-mundo-2071314.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
  "7c4d38eb06": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/24/olimpia-huesca-celebrara-navidad-con-cine-humor-rafa-maza-teatro-musical-2071293.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -22528,41 +22034,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "a2bcff5f0f": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/24/eduard-fernandez-limites-hija-alguna-vez-hecho-era-debil-2071283.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
- "3b50fbfd5b": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/24/lola-herrera-91anos-tengo-cadera-nueva-meses-rapidamente-vuelto-escenario-2069571.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
- "738d38b495": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/24/miguel-bose-70anos-estoy-orgulloso-ser-espanol-no-vamos-cansar-todo-venido-encima-espana-2064804.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
- "8584e0d09d": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/24/pancho-varona-giras-joaquin-sabina-presumia-persona-sobre-escenario-admiracion-joan-manuel-serrat-2063915.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
- "43e13e10d9": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/24/andres-roca-rey-30anos-vivo-solo-casa-campo-disfruto-mucho-necesito-concentrado-2066723.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
  "02686d7f6e": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/24/kaseo-46anos-dia-calle-alfonso-zaragoza-chico-dio-algo-conservo-emocionar-2071254.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -22590,48 +22061,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "52111e5d51": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/24/joan-manuel-serrat-82anos-proximas-elecciones-votar-favor-bien-comun-libertad-amplia-justicia-justa-2071075.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
- "c7324b608c": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/24/joaquin-sabina-77anos-noche-estabamos-pablo-milanes-perjudicados-whisky-calzoncillos-vinieron-policias-2071059.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
- "b2e9333452": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/24/sergio-hernandez-finalista-planeta-2026-isabel-allende-me-ha-dicho-que-no-me-ponga-nervioso-que-escriba-para-mi-2071245.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
- "567bfe55cc": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/24/luis-zahera-60-anos-desayunar-cuatro-huevos-fritos-pan-fruta-nueces-sandwich-jamon-queso-fundido-leche-avena-polen-2071117.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
- "a09b583b16": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/24/miguel-angel-revilla-padre-pesetas-mes-estudiar-bilbao-hecho-todo-vendido-trajes-veranos-recorria-espana-encuestas-2071061.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
- "9175ba6b84": {
-  "url": "https://www.elnortedecastilla.es/culturas/teatro/desvan-calderon-convierte-zoo-espectaculos-pequenos-20261124145320-nt.html",
-  "fuente": "El Norte de Castilla (Culturas)",
-  "src": "prensa-nortecastilla-culturas",
-  "publicado": "2026-11-24",
-  "es_plan": false
  },
  "9c9fe68b5f": {
   "url": "https://www.elnortedecastilla.es/culturas/libros/eva-orue-cronista-siglo-xxi-miercoles-circulo-20261124104733-nt.html",
@@ -22661,34 +22090,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "1a7b77e105": {
-  "url": "https://www.ideal.es/culturas/almeria/decena-ojeadores-ojean-futuro-flamenco-almeria-20261124141200-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
- "ec631d3fb1": {
-  "url": "https://www.ideal.es/culturas/almeria/encendido-almeria-fecha-millon-medio-luces-abrir-20261124134051-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
- "b0d87bf422": {
-  "url": "https://www.ideal.es/culturas/almeria/amigos-alcazaba-preside-xix-encuentro-asociaciones-defensa-20261124121108-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
- "f23a61bed2": {
-  "url": "https://www.ideal.es/culturas/almeria/buleria-guleria-david-bisbal-protagonista-anuncio-navidad-20261124111820-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
  "6f2ddd0d08": {
   "url": "https://www.hoy.es/culturas/toros/feria-taurina-olivenza-2027-fecha-oficial-20261124083350-nt.html",
   "fuente": "Hoy (Culturas)",
@@ -22716,27 +22117,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.9
- },
- "3df46e3b71": {
-  "url": "https://www.diariovasco.com/culturas/cine/cine-tabakalera-2027-20261124123240-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
- "025991f6c6": {
-  "url": "https://www.diariovasco.com/culturas/series/familia-panini-rescatar-lote-cromos-queria-vender-empresa-marvel-20261122182022-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
- "a9b7a3f946": {
-  "url": "https://www.diariovasco.com/culturas/dantzaz-cierra-etapa-compania-20261124001215-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-11-24",
-  "es_plan": false
  },
  "bb983d01a0": {
   "url": "https://www.diariovasco.com/culturas/obra-teatro-parpados-escenario-20261124000915-nt.html",
@@ -23504,27 +22884,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "fbcf9cf30f": {
-  "url": "https://www.20minutos.es/libros/los-libreros-piden-los-partidos-campana-que-se-les-reconozca-como-espacios-culturales_7065308_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
- "f217895870": {
-  "url": "https://www.20minutos.es/musica/plataforma-tidal-prohibira-musica-generada-completamente-por-inteligencia-artificial_7065264_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
- "58baa0064e": {
-  "url": "https://elpais.com/cultura/2026-11-24/kanal-mucho-mas-que-un-discipulo-del-centro-pompidou-en-el-corazon-de-europa.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
  "db416586e6": {
   "url": "https://elpais.com/cultura/2026-11-24/mariana-de-austria-la-reina-que-esgrimio-el-arte-como-arma-para-construir-y-consolidar-su-poder.html",
   "fuente": "El País (Cultura)",
@@ -23554,34 +22913,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "102657be67": {
-  "url": "https://elpais.com/cultura/2026-11-24/paco-cerda-gana-el-premio-del-libro-europeo-por-presentes.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
- "5dc7ce9167": {
-  "url": "https://www.lavanguardia.com/cultura/20261124/11692435/musica-directo-analisis-cultural-catalunya-eventos-artes.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
- "6691875991": {
-  "url": "https://www.lavanguardia.com/cultura/20261124/11692423/irene-escolar-messiez-duncan-macmillan-temporada-alta.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
- "aff74e9656": {
-  "url": "https://www.ara.cat/cultura/art/barcelona-inaugura-biennal-vol-explicar-segle-xxi-traves-l-art-digital_1_5921532.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
  "f0eee6b450": {
   "url": "https://www.ara.cat/cultura/musica/pol-batlle-obre-cicle-escenes-l-auditori-flor-deu-dies-28-29-novembre_25_5921711.html",
   "fuente": "Ara (Cultura)",
@@ -23610,48 +22941,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "5718610298": {
-  "url": "https://www.diariosur.es/culturas/cubana-cocina-malaga-disparatado-melodrama-culinario-20261124180113-nt.html",
-  "fuente": "Diario Sur (Culturas)",
-  "src": "prensa-diariosur-culturas",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
- "502b721401": {
-  "url": "https://www.lasprovincias.es/culturas/tv/tve-estrena-comedia-director-campeones-grabo-comunitat-20261123000313-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
- "dbf24acb9c": {
-  "url": "https://www.laverdad.es/culturas/musica/interpol-wilco-editors-primeros-conciertos-confirmados-noches-20261124170900-nt.html",
-  "fuente": "La Verdad (Culturas)",
-  "src": "prensa-laverdad-culturas",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
- "8c6f9b6ea6": {
-  "url": "https://www.eldiariomontanes.es/culturas/rebeca-saavedra-protagoniza-nueva-sesion-ciclo-alucinaciones-20261124074323-nt.html",
-  "fuente": "El Diario Montañés (Culturas)",
-  "src": "prensa-diariomontanes-culturas",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
- "71d53e4f12": {
-  "url": "https://www.eldiariomontanes.es/culturas/gorka-mohamed-completa-ano-luces-exposicion-burdeos-20261124072549-nt.html",
-  "fuente": "El Diario Montañés (Culturas)",
-  "src": "prensa-diariomontanes-culturas",
-  "publicado": "2026-11-24",
-  "es_plan": false
- },
- "f8aaf2bbcf": {
-  "url": "https://www.larioja.com/culturas/upl-conmemora-25n-exposicion-documental-mujeres-negro-20261124093816-nt.html",
-  "fuente": "La Rioja (Culturas)",
-  "src": "prensa-larioja-culturas",
-  "publicado": "2026-11-24",
-  "es_plan": false
  },
  "d0c7c1ee6a": {
   "url": "https://www.europapress.es/cultura/cine-00128/noticia-nuevas-desventuras-cliff-booth-oro-ley-hermanas-despediran-noviembre-cines-20261126122605.html",
