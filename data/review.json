@@ -138,5 +138,35 @@
   "confianza": 0.5,
   "fuente": "Ara (Cultura)",
   "url": "https://www.ara.cat/cultura/cinema/pel-licula-memorial-sergi-perez-seleccionada-festival-sundance_25_5937932.html"
+ },
+ {
+  "id": "a160c615b5",
+  "titulo": "Concurso de MrBeast en el Coliseo de Roma para Amazon Prime Video",
+  "inicio": "2026-12-16",
+  "municipio": "Roma",
+  "provincia": null,
+  "confianza": 0.5,
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/10/ayuntamiento-roma-critica-coliseo-concurso-youtuber-mrbeastitalia-patrimonio-2076195.html"
+ },
+ {
+  "id": "8760bcaec4",
+  "titulo": "Concurso de decoración navideña 2026 en Aragón",
+  "inicio": "2026-12-10",
+  "municipio": null,
+  "provincia": "Aragón",
+  "confianza": 0.5,
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/10/heraldo-aragon-buscamos-mejor-decoracion-navidena-2026-2075791.html"
+ },
+ {
+  "id": "35afcfd8b1",
+  "titulo": "Kase.O inicia gira de presentación de 'Camisa de fuerza'",
+  "inicio": "2027-01-01",
+  "municipio": null,
+  "provincia": null,
+  "confianza": 0.65,
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/10/kaseo-46anos-nino-pasaba-horas-calle-zaragoza-lagartijas-pelota-pared-2075696.html"
  }
 ]

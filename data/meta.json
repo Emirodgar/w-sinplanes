@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-10T19:43:08.321Z",
+  "generated": "2026-12-10T21:26:24.213Z",
   "today": "2026-12-10",
-  "events": 12811,
-  "review": 14,
+  "events": 12844,
+  "review": 17,
   "ai": {
-    "calls": 0,
-    "seconds": 35,
+    "calls": 14,
+    "seconds": 216,
     "tripped": false
   },
   "sources": [
@@ -17,7 +17,7 @@
     {
       "id": "jcyl-agenda",
       "status": "ok",
-      "count": 352
+      "count": 354
     },
     {
       "id": "euskadi-kulturklik",
@@ -48,7 +48,7 @@
     {
       "id": "prensa-20minutos-cultura",
       "status": "ok",
-      "count": 20,
+      "count": 21,
       "candidatos": true
     },
     {
@@ -126,7 +126,7 @@
     {
       "id": "prensa-laverdad-culturas",
       "status": "ok",
-      "count": 13,
+      "count": 14,
       "candidatos": true
     },
     {

@@ -74361,5 +74361,1108 @@
    "ninos"
   ],
   "a_cubierto": true
+ },
+ "f6e8000570": {
+  "id": "e2281c6bad",
+  "es": {
+   "titulo": "Audición de Navidad: concierto de usuarios",
+   "resumen": "Disfruta de un concierto navideño ofrecido por los usuarios de la Biblioteca Musical Víctor Espinós. Una audición especial para celebrar la temporada."
+  },
+  "en": {
+   "titulo": "Christmas Audition: User Concert",
+   "resumen": "Enjoy a Christmas concert performed by users of the Víctor Espinós Music Library. A special audition to celebrate the season."
+  },
+  "temas": [
+   "musica",
+   "navidad"
+  ],
+  "a_cubierto": null
+ },
+ "5e7291d6cd": {
+  "id": "60d6680eef",
+  "es": {
+   "titulo": "Belén de Navidad en el Centro Sociocultural Moratalaz",
+   "resumen": "Visita el tradicional Belén de Navidad en el Centro Sociocultural Moratalaz. Consulta los horarios detallados para visitarlo durante la temporada festiva."
+  },
+  "en": {
+   "titulo": "Christmas Nativity Scene in Moratalaz Cultural Center",
+   "resumen": "Visit the traditional Christmas Nativity scene at the Moratalaz Cultural Center. Check the detailed opening hours to visit during the festive season."
+  },
+  "temas": [
+   "navidad",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "ded0c9e539": {
+  "id": "4ccc76c578",
+  "es": {
+   "titulo": "Belén del edificio de la Junta de Distrito de Barajas",
+   "resumen": "Descubre el Belén instalado en el edificio de la Junta de Distrito de Barajas. Conoce los horarios de apertura para visitarlo."
+  },
+  "en": {
+   "titulo": "Nativity Scene at the Barajas District Board Building",
+   "resumen": "Discover the Nativity scene displayed at the Barajas District Board building. Find out the opening hours for your visit."
+  },
+  "temas": [
+   "navidad",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "da6b969870": {
+  "id": "726b7e553d",
+  "es": {
+   "titulo": "CANCELADA. Fragmentos - Tetuan",
+   "resumen": "Evento cancelado en el Centro Cultural Eduardo Úrculo (Tetuán)."
+  },
+  "en": {
+   "titulo": "CANCELLED. Fragments - Tetuan",
+   "resumen": "Event cancelled at the Eduardo Úrculo Cultural Center (Tetuán)."
+  },
+  "temas": [],
+  "a_cubierto": null
+ },
+ "fb6e4af13d": {
+  "id": "956078e383",
+  "es": {
+   "titulo": "Carabancheleros paleolíticos",
+   "resumen": "Explora la temática paleolítica en la Biblioteca Pública Municipal La Chata. Una actividad cultural en Carabanchel."
+  },
+  "en": {
+   "titulo": "Paleolithic Carabanchel Residents",
+   "resumen": "Explore the Paleolithic theme at the La Chata Municipal Public Library. A cultural activity in Carabanchel."
+  },
+  "temas": [
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": true
+ },
+ "f845ef3d16": {
+  "id": "20dbf9dc35",
+  "es": {
+   "titulo": "Cartografías de lo invisible: Música de Angélica Castelló",
+   "resumen": "Experimenta la música de Angélica Castelló en la Cineteca Madrid. Una propuesta sonora titulada 'Cartografías de lo invisible'."
+  },
+  "en": {
+   "titulo": "Cartographies of the Invisible: Music by Angélica Castelló",
+   "resumen": "Experience the music of Angélica Castelló at Cineteca Madrid. A sound proposal titled 'Cartographies of the Invisible'."
+  },
+  "temas": [
+   "musica",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "687ba2b488": {
+  "id": "ceabc4b721",
+  "es": {
+   "titulo": "Cibeles sobre hielo",
+   "resumen": "Disfruta de la experiencia de 'Cibeles sobre hielo' en el CentroCentro. Una actividad invernal en pleno corazón de Madrid."
+  },
+  "en": {
+   "titulo": "Cibeles on Ice",
+   "resumen": "Enjoy the 'Cibeles on Ice' experience at CentroCentro. A winter activity in the heart of Madrid."
+  },
+  "temas": [
+   "deporte",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "386b2af4fe": {
+  "id": "fa18f97cca",
+  "es": {
+   "titulo": "Club de lectura en inglés: 'A Christmas Carol'",
+   "resumen": "Únete al club de lectura en inglés en la Biblioteca Pública Municipal Iván de Vargas para comentar 'A Christmas Carol' de Charles Dickens."
+  },
+  "en": {
+   "titulo": "English Book Club: 'A Christmas Carol'",
+   "resumen": "Join the English book club at the Iván de Vargas Municipal Public Library to discuss Charles Dickens' 'A Christmas Carol'."
+  },
+  "temas": [
+   "libros",
+   "cultura",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "bdc4aba2c1": {
+  "id": "8f331bb98a",
+  "es": {
+   "titulo": "Coloreamos nuestro Belén",
+   "resumen": "Participa en la actividad 'Coloreamos nuestro Belén' en la Biblioteca Pública Municipal Canillejas. Una manualidad para crear tu propio belén."
+  },
+  "en": {
+   "titulo": "Let's Color Our Nativity Scene",
+   "resumen": "Participate in the 'Let's Color Our Nativity Scene' activity at the Canillejas Municipal Public Library. A craft to create your own nativity scene."
+  },
+  "temas": [
+   "ninos",
+   "navidad",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "3bb4e53245": {
+  "id": "0446a69267",
+  "es": {
+   "titulo": "Concierto grupo 'ARIMA'",
+   "resumen": "Asiste al concierto del grupo 'ARIMA' en la Biblioteca Pública Municipal Eugenio Trías, ubicada en la Casa de Fieras de El Retiro."
+  },
+  "en": {
+   "titulo": "Concert by 'ARIMA' Group",
+   "resumen": "Attend the concert by the group 'ARIMA' at the Eugenio Trías Municipal Public Library, located in the Casa de Fieras of El Retiro."
+  },
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "7c8149ec32": {
+  "id": "fb69685aa6",
+  "es": {
+   "titulo": "Concierto Verónica Romero en Plaza de Chamberí",
+   "resumen": "Disfruta del concierto de Verónica Romero ('Vero') en la Plaza de Chamberí. Una actuación musical para celebrar la Navidad."
+  },
+  "en": {
+   "titulo": "Verónica Romero Concert in Chamberí Square",
+   "resumen": "Enjoy the concert by Verónica Romero ('Vero') in Chamberí Square. A musical performance to celebrate Christmas."
+  },
+  "temas": [
+   "musica",
+   "navidad",
+   "fiestas"
+  ],
+  "a_cubierto": true
+ },
+ "e4c2ba32d0": {
+  "id": "9cf1607089",
+  "es": {
+   "titulo": "Conciertos de Navidad en las Iglesias de Villaverde",
+   "resumen": "Descubre una serie de conciertos navideños en diferentes iglesias de Villaverde, con repertorios variados como villancicos italianos y Gospel."
+  },
+  "en": {
+   "titulo": "Christmas Concerts in Villaverde Churches",
+   "resumen": "Discover a series of Christmas concerts in various churches in Villaverde, featuring diverse repertoires such as Italian carols and Gospel."
+  },
+  "temas": [
+   "musica",
+   "navidad",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "164efecdd5": {
+  "id": "03c936336e",
+  "es": {
+   "titulo": "Tuba Christmas en el Museo de Historia de Madrid",
+   "resumen": "Asiste a Tuba Christmas, un concierto al aire libre con una banda de tubas y bombardinos del Conservatorio Amaniel, interpretando repertorio navideño en el Museo de Historia de Madrid."
+  },
+  "en": {
+   "titulo": "Tuba Christmas at the Museum of History of Madrid",
+   "resumen": "Attend Tuba Christmas, an outdoor concert featuring a band of tubas and euphoniums from the Amaniel Conservatory, performing Christmas repertoire at the Museum of History of Madrid."
+  },
+  "temas": [
+   "musica",
+   "navidad",
+   "museos"
+  ],
+  "a_cubierto": false
+ },
+ "1924067d3d": {
+  "id": "8fb737d827",
+  "es": {
+   "titulo": "Construcción de artefactos narrativos",
+   "resumen": "Participa en la creación de artefactos narrativos en el Espacio Abierto Quinta de los Molinos. Una actividad para explorar la narrativa."
+  },
+  "en": {
+   "titulo": "Construction of Narrative Artifacts",
+   "resumen": "Participate in the creation of narrative artifacts at the Quinta de los Molinos Open Space. An activity to explore storytelling."
+  },
+  "temas": [
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "fd030f9e4b": {
+  "id": "27b3cc6520",
+  "es": {
+   "titulo": "Cuentos con bufanda en la Biblioteca María Lejárraga",
+   "resumen": "Disfruta de cuentacuentos y una manualidad inspirada en el invierno para niños a partir de 5 años en la Biblioteca Pública Municipal María Lejárraga."
+  },
+  "en": {
+   "titulo": "Stories with Scarves at María Lejárraga Library",
+   "resumen": "Enjoy storytelling and a winter-themed craft for children aged 5 and up at the María Lejárraga Municipal Public Library."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": true
+ },
+ "41b7fd6729": {
+  "id": "2a05586c29",
+  "es": {
+   "titulo": "Cuentos y villancicos en Navidad",
+   "resumen": "Celebra la Navidad con cuentos y villancicos en la Biblioteca Pública Municipal Pablo Neruda. Una actividad festiva para toda la familia."
+  },
+  "en": {
+   "titulo": "Stories and Carols at Christmas",
+   "resumen": "Celebrate Christmas with stories and carols at the Pablo Neruda Municipal Public Library. A festive activity for the whole family."
+  },
+  "temas": [
+   "ninos",
+   "navidad",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "53a29804b2": {
+  "id": "9fee8ef840",
+  "es": {
+   "titulo": "Días sin cole Navidad 2026 en Gimnasio Moscardó",
+   "resumen": "Campamento navideño para niños de 6 a 14 años en el Centro Deportivo Municipal Gimnasio Moscardó, con actividades deportivas y acuáticas."
+  },
+  "en": {
+   "titulo": "Christmas School Holidays 2026 at Gimnasio Moscardó",
+   "resumen": "Christmas camp for children aged 6 to 14 at the Gimnasio Moscardó Municipal Sports Center, offering sports and water activities."
+  },
+  "temas": [
+   "ninos",
+   "deporte",
+   "actividades",
+   "agua"
+  ],
+  "a_cubierto": true
+ },
+ "a2a2b2f59c": {
+  "id": "61c780d8aa",
+  "es": {
+   "titulo": "El Bistró de Julieta",
+   "resumen": "Asiste a la representación de 'El Bistró de Julieta' en el Teatro de Títeres de El Retiro. Una obra para disfrutar del teatro."
+  },
+  "en": {
+   "titulo": "Julieta's Bistro",
+   "resumen": "Attend the performance of 'Julieta's Bistro' at the El Retiro Puppet Theater. A play to enjoy."
+  },
+  "temas": [
+   "cultura",
+   "ninos"
+  ],
+  "a_cubierto": true
+ },
+ "a12b20f137": {
+  "id": "a2704388a7",
+  "es": {
+   "titulo": "El libro mágico de la Navidad",
+   "resumen": "Disfruta de teatro infantil con 'El libro mágico de la Navidad' en el Centro Cultural Casa de Vacas. Una obra para toda la familia."
+  },
+  "en": {
+   "titulo": "The Magical Christmas Book",
+   "resumen": "Enjoy children's theater with 'The Magical Christmas Book' at the Casa de Vacas Cultural Center. A play for the whole family."
+  },
+  "temas": [
+   "ninos",
+   "navidad",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "e535fb3e8e": {
+  "id": "d5d74aad35",
+  "es": {
+   "titulo": "Exposición Bosque y Patrimonio",
+   "resumen": "Visita la exposición 'Bosque y Patrimonio' en el Centro Sociocultural Bohemios. Una muestra sobre el paisaje, el pasado y el futuro."
+  },
+  "en": {
+   "titulo": "Forest and Heritage Exhibition",
+   "resumen": "Visit the 'Forest and Heritage' exhibition at the Bohemios Cultural Center. A display about landscape, the past, and the future."
+  },
+  "temas": [
+   "naturaleza",
+   "cultura",
+   "parques"
+  ],
+  "a_cubierto": true
+ },
+ "9484ef0812": {
+  "id": "d01a9dd2a4",
+  "es": {
+   "titulo": "Exposición de Trabajos en Madera: 'Madera Viva'",
+   "resumen": "Descubre la exposición 'Madera Viva' de José Antonio Pizarro en el Centro Sociocultural Bohemios, con trabajos artesanos en madera."
+  },
+  "en": {
+   "titulo": "Woodwork Exhibition: 'Living Wood'",
+   "resumen": "Discover the 'Living Wood' exhibition by José Antonio Pizarro at the Bohemios Cultural Center, featuring artisan woodwork."
+  },
+  "temas": [
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "8e9ef4fa08": {
+  "id": "54f0a441ed",
+  "es": {
+   "titulo": "Historias de Navidad: Lectura dramatizada",
+   "resumen": "Asiste a una lectura dramatizada de cuentos navideños por Liberteatro. Historias sobre amor, deseos y la magia de la Navidad."
+  },
+  "en": {
+   "titulo": "Christmas Stories: Dramatic Reading",
+   "resumen": "Attend a dramatic reading of Christmas stories by Liberteatro. Tales about love, wishes, and the magic of Christmas."
+  },
+  "temas": [
+   "navidad",
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": true
+ },
+ "4927b40c55": {
+  "id": "81e4782506",
+  "es": {
+   "titulo": "Jornadas en torno al Festival Relatos del ruido",
+   "resumen": "Participa en las jornadas sobre el Festival de sesiones musicales 'Relatos del ruido' en Matadero Madrid. Un evento centrado en la música."
+  },
+  "en": {
+   "titulo": "Days around the 'Relatos del ruido' Music Festival",
+   "resumen": "Participate in the days surrounding the 'Relatos del ruido' music festival sessions at Matadero Madrid. An event focused on music."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "7bf3306d60": {
+  "id": "6ba0cb13c5",
+  "es": {
+   "titulo": "Lírica Time en Mercado Chamartín",
+   "resumen": "Disfruta de 'Lírica Time' en el Mercado de Chamartín. Una actuación musical en un entorno cotidiano."
+  },
+  "en": {
+   "titulo": "Lyrical Time at Chamartín Market",
+   "resumen": "Enjoy 'Lyrical Time' at the Chamartín Market. A musical performance in an everyday setting."
+  },
+  "temas": [
+   "musica",
+   "gastronomia"
+  ],
+  "a_cubierto": true
+ },
+ "bd8bd13148": {
+  "id": "d9b7da9eef",
+  "es": {
+   "titulo": "Mesopotamia: la más antigua literatura",
+   "resumen": "Explora la literatura mesopotámica en la Biblioteca Pública Municipal Benjamín Palencia. Un viaje a los orígenes de la escritura."
+  },
+  "en": {
+   "titulo": "Mesopotamia: The Oldest Literature",
+   "resumen": "Explore Mesopotamian literature at the Benjamín Palencia Municipal Public Library. A journey to the origins of writing."
+  },
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "701276008c": {
+  "id": "025b8ecf34",
+  "es": {
+   "titulo": "Navidad de cuentos y poemas",
+   "resumen": "Asiste a la bebeteca el 16 de diciembre para conocer la historia de Centella, una rena valiente que ayudó a Papá Noel. Una actividad gratuita para descubrir cómo los renos se convirtieron en guías de su trineo."
+  },
+  "en": {
+   "titulo": "Christmas of tales and poems",
+   "resumen": "Attend the baby library on December 16th to hear the story of Centella, a brave reindeer who helped Santa Claus. A free activity to discover how reindeer became sleigh guides."
+  },
+  "temas": [
+   "ninos",
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "2e80fe2e8b": {
+  "id": "53c144e2d4",
+  "es": {
+   "titulo": "Pequeños artistas en Navidad",
+   "resumen": "¡Crea, imagina y diviértete en este taller navideño para niños en la Biblioteca Pública Municipal Miguel Delibes! Una actividad para fomentar la creatividad durante las fiestas."
+  },
+  "en": {
+   "titulo": "Little artists at Christmas",
+   "resumen": "Create, imagine, and have fun in this Christmas workshop for children at the Miguel Delibes Municipal Public Library! An activity to foster creativity during the holidays."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "74322b200b": {
+  "id": "1b1d21d075",
+  "es": {
+   "titulo": "Presentación del libro 'Arquitectura de Madrid. Siglo XXI'",
+   "resumen": "Se presenta el libro 'Arquitectura de Madrid. Siglo XXI'. Un evento para conocer las últimas tendencias arquitectónicas de la capital española."
+  },
+  "en": {
+   "titulo": "Presentation of the book 'Architecture of Madrid. 21st Century'",
+   "resumen": "The book 'Architecture of Madrid. 21st Century' is presented. An event to learn about the latest architectural trends in the Spanish capital."
+  },
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "91267e5e11": {
+  "id": "f0feae235a",
+  "es": {
+   "titulo": "Presentación del libro: 'Rosa conductora de autobús'",
+   "resumen": "Descubre Madrid a través de los ojos de Rosa, una conductora de autobús, en esta presentación de libro. Ideal para niños y adultos, narra la historia y anécdotas de la ciudad."
+  },
+  "en": {
+   "titulo": "Book presentation: 'Rosa the bus driver'",
+   "resumen": "Discover Madrid through the eyes of Rosa, a bus driver, in this book presentation. Ideal for children and adults, it narrates the city's history and anecdotes."
+  },
+  "temas": [
+   "libros",
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "5a3db1a35d": {
+  "id": "f6992b248a",
+  "es": {
+   "titulo": "Preuvas en la Plaza de Olavide",
+   "resumen": "Celebra las Preuvas el 31 de diciembre en la Plaza de Olavide con música del Coro Góspel Flame. Disfruta de uvas, cotillón y un ambiente festivo para recibir el año nuevo."
+  },
+  "en": {
+   "titulo": "Pre-New Year's Eve in Plaza de Olavide",
+   "resumen": "Celebrate Pre-New Year's Eve on December 31st in Plaza de Olavide with music from the Góspel Flame Choir. Enjoy grapes, party favors, and a festive atmosphere to welcome the new year."
+  },
+  "temas": [
+   "fiestas",
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": false
+ },
+ "ea154ccc12": {
+  "id": "046759dfc5",
+  "es": {
+   "titulo": "Proyecciones Luz de invierno",
+   "resumen": "Disfruta de las 'Proyecciones Luz de invierno' en el Espacio Abierto Quinta de los Molinos. Una experiencia visual para disfrutar del invierno."
+  },
+  "en": {
+   "titulo": "Winter Light Projections",
+   "resumen": "Enjoy the 'Winter Light Projections' at Espacio Abierto Quinta de los Molinos. A visual experience to enjoy the winter season."
+  },
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": null
+ },
+ "03cab44c52": {
+  "id": "9ec6b816cf",
+  "es": {
+   "titulo": "Que suenen las voces, que llega Papá Noel",
+   "resumen": "Papá Noel visita Chamberí para encontrarse con los más pequeños. Una jornada llena de ilusión y música donde los niños podrán entregarle sus cartas."
+  },
+  "en": {
+   "titulo": "Let the voices sound, Santa Claus is coming",
+   "resumen": "Santa Claus visits Chamberí to meet the little ones. A day full of excitement and music where children can hand him their letters."
+  },
+  "temas": [
+   "ninos",
+   "fiestas",
+   "cultura"
+  ],
+  "a_cubierto": false
+ },
+ "a1d960b734": {
+  "id": "a5bdbff938",
+  "es": {
+   "titulo": "Charla sobre el Belén Napolitano",
+   "resumen": "Asiste a una charla en el Museo de Historia de Madrid sobre el Belén Napolitano y su iconografía. Al finalizar, se visitará el belén para observar sus detalles."
+  },
+  "en": {
+   "titulo": "Talk about the Neapolitan Nativity Scene",
+   "resumen": "Attend a talk at the Museum of History of Madrid about the Neapolitan Nativity Scene and its iconography. Afterwards, a visit to the nativity scene will allow for observation of its details."
+  },
+  "temas": [
+   "cultura",
+   "ninos",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "0b2a12bf35": {
+  "id": "2e417d203b",
+  "es": {
+   "titulo": "Taller de poda en el Huerto Urbano Comunitario Batán",
+   "resumen": "Participa en un taller de poda en el Huerto Urbano Comunitario Batán. Aprende técnicas de cuidado de plantas en un entorno natural y comunitario."
+  },
+  "en": {
+   "titulo": "Pruning workshop at Batán Community Urban Garden",
+   "resumen": "Participate in a pruning workshop at the Batán Community Urban Garden. Learn plant care techniques in a natural and community setting."
+  },
+  "temas": [
+   "naturaleza",
+   "actividades",
+   "parques"
+  ],
+  "a_cubierto": false
+ },
+ "c5c221226a": {
+  "id": "c73630d083",
+  "es": {
+   "titulo": "Taller familiar de creación de adorno navideño",
+   "resumen": "Crea adornos navideños en familia en el Museo de Arte Contemporáneo de Madrid. Una actividad creativa para disfrutar de las fiestas."
+  },
+  "en": {
+   "titulo": "Family workshop: Christmas ornament creation",
+   "resumen": "Create Christmas ornaments as a family at the Museum of Contemporary Art of Madrid. A creative activity to enjoy the holidays."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "de98e22646": {
+  "id": "98b36b09a6",
+  "es": {
+   "titulo": "Taller Infantil: Mi Muñeco de Jengibre",
+   "resumen": "Taller infantil 'Mi Muñeco de Jengibre' en el C.C Nicolás Salmerón. Una actividad divertida para los más pequeños donde crear su propio muñeco."
+  },
+  "en": {
+   "titulo": "Children's Workshop: My Gingerbread Man",
+   "resumen": "Children's workshop 'My Gingerbread Man' at the Nicolás Salmerón Cultural Center. A fun activity for the little ones to create their own gingerbread man."
+  },
+  "temas": [
+   "ninos",
+   "actividades",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "25c309d056": {
+  "id": "a7c7b542ec",
+  "es": {
+   "titulo": "Tertulias Poéticas y Literarias. ASEAPO y UNEE",
+   "resumen": "Participa en las Tertulias Poéticas y Literarias organizadas por ASEAPO y UNEE en la Biblioteca Pública Municipal Mario Vargas Llosa. Un encuentro para amantes de la poesía y la literatura."
+  },
+  "en": {
+   "titulo": "Poetic and Literary Gatherings. ASEAPO and UNEE",
+   "resumen": "Join the Poetic and Literary Gatherings organized by ASEAPO and UNEE at the Mario Vargas Llosa Municipal Public Library. A meeting for lovers of poetry and literature."
+  },
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "633e7f204d": {
+  "id": "7a78349bed",
+  "es": {
+   "titulo": "Tren de la Navidad",
+   "resumen": "Disfruta del Tren de la Navidad de Chamberí, un recorrido mágico por el distrito con luces, música y color. Un viaje lleno de fantasía para todas las edades."
+  },
+  "en": {
+   "titulo": "Christmas Train",
+   "resumen": "Enjoy the Chamberí Christmas Train, a magical tour through the district with lights, music, and color. A journey full of fantasy for all ages."
+  },
+  "temas": [
+   "ninos",
+   "fiestas",
+   "cultura"
+  ],
+  "a_cubierto": false
+ },
+ "1c4fbba72c": {
+  "id": "ddd804678c",
+  "es": {
+   "titulo": "User Agreement. Álvaro Soto López",
+   "resumen": "Asiste a 'User Agreement' con Álvaro Soto López en Matadero Madrid. Un evento para explorar temas contemporáneos a través de una perspectiva artística."
+  },
+  "en": {
+   "titulo": "User Agreement. Álvaro Soto López",
+   "resumen": "Attend 'User Agreement' with Álvaro Soto López at Matadero Madrid. An event to explore contemporary themes through an artistic perspective."
+  },
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "fedd641749": {
+  "id": "0d51c351dc",
+  "es": {
+   "titulo": "X Concurso fotográfico 'Clic Clac. Mujer en su día a día'",
+   "resumen": "Asiste a la entrega de premios del X Concurso fotográfico 'Clic Clac. Mujer en su día a día' en el Centro Cultural Casa de Vacas. Un evento para celebrar la fotografía y la perspectiva femenina."
+  },
+  "en": {
+   "titulo": "10th Photography Contest 'Click Clack. Woman in her daily life'",
+   "resumen": "Attend the awards ceremony for the 10th Photography Contest 'Click Clack. Woman in her daily life' at the Casa de Vacas Cultural Center. An event to celebrate photography and the female perspective."
+  },
+  "temas": [
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "c145affc0b": {
+  "id": "c5e325e577",
+  "es": {
+   "titulo": "'A caballitos' con Roberto Mezquita",
+   "resumen": "Sesión de bebecuentos para bebés de 0 a 24 meses con Roberto Mezquita en la Biblioteca Pública Municipal Mario Vargas Llosa. Fomenta el vínculo afectivo y el amor por la lectura."
+  },
+  "en": {
+   "titulo": "'A caballitos' with Roberto Mezquita",
+   "resumen": "Baby storytelling session for babies aged 0 to 24 months with Roberto Mezquita at the Mario Vargas Llosa Municipal Public Library. Fosters emotional bonding and a love for reading."
+  },
+  "temas": [
+   "ninos",
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "c14313b7b1": {
+  "id": "b4fd0efb83",
+  "es": {
+   "titulo": "'Con Lorcura Teatro' - Biblioteca Gerardo Diego",
+   "resumen": "Disfruta de lecturas dramatizadas a cargo de 'Con Lorcura Teatro' en la Biblioteca Pública Municipal Gerardo Diego. Un ciclo de representaciones teatrales con diversas temáticas."
+  },
+  "en": {
+   "titulo": "'Con Lorcura Teatro' - Gerardo Diego Library",
+   "resumen": "Enjoy dramatized readings by 'Con Lorcura Teatro' at the Gerardo Diego Municipal Public Library. A cycle of theatrical performances with various themes."
+  },
+  "temas": [
+   "cultura",
+   "libros",
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "91ba12ef55": {
+  "id": "9fcdeb5537",
+  "es": {
+   "titulo": "'De niñas a leyendas' de Amaya Barrena García",
+   "resumen": "Presentación del libro 'De niñas a leyendas' de Amaya Barrena García en la Biblioteca Pública Municipal Gerardo Diego. Un evento literario para descubrir nuevas historias."
+  },
+  "en": {
+   "titulo": "'From girls to legends' by Amaya Barrena García",
+   "resumen": "Presentation of the book 'From girls to legends' by Amaya Barrena García at the Gerardo Diego Municipal Public Library. A literary event to discover new stories."
+  },
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "bf22f5df59": {
+  "id": "3f4cc35c6b",
+  "es": {
+   "titulo": "El país invisible de Vladimir Cruz",
+   "resumen": "Vladimir Cruz presenta su obra en la Biblioteca Pública Municipal Eugenio Trías, ubicada en la Casa de Fieras del Retiro."
+  },
+  "en": {
+   "titulo": "The Invisible Country by Vladimir Cruz",
+   "resumen": "Vladimir Cruz presents his work at the Eugenio Trías Municipal Public Library, located in the Casa de Fieras of El Retiro."
+  },
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "1c027311d0": {
+  "id": "7aeb5c0d3c",
+  "es": {
+   "titulo": "Sombras en la Corte de Pablo Díez Santos",
+   "resumen": "Pablo Díez Santos presenta su obra en la Biblioteca Pública Municipal Benito Pérez Galdós, en el centro de la ciudad."
+  },
+  "en": {
+   "titulo": "Shadows in the Court by Pablo Díez Santos",
+   "resumen": "Pablo Díez Santos presents his work at the Benito Pérez Galdós Municipal Public Library, located in the city center."
+  },
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "59b4e24252": {
+  "id": "fabeb9085e",
+  "es": {
+   "titulo": "Templo de Salomón: parte V con Maribel Moreno",
+   "resumen": "Maribel Moreno presenta la quinta parte de 'Templo de Salomón' en la Biblioteca Pública Municipal Ana María Matute, en el distrito de Carabanchel."
+  },
+  "en": {
+   "titulo": "Temple of Solomon: Part V with Maribel Moreno",
+   "resumen": "Maribel Moreno presents the fifth part of 'Temple of Solomon' at the Ana María Matute Municipal Public Library, in the Carabanchel district."
+  },
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "0f8efab983": {
+  "id": "7fb8c6bb56",
+  "es": {
+   "titulo": "Un árbol para Marcos y Lucía",
+   "resumen": "Isabel Silva Cano y Begoña Mardones Gómez narrarán cinco cuentos dedicados a la naturaleza y la vida rural del Valle de Los Pedroches. Dirigido a niños y niñas de hasta 8 años."
+  },
+  "en": {
+   "titulo": "A Tree for Marcos and Lucia",
+   "resumen": "Isabel Silva Cano and Begoña Mardones Gómez will narrate five stories dedicated to nature and rural life in the Valle de Los Pedroches. Aimed at children up to 8 years old."
+  },
+  "temas": [
+   "naturaleza",
+   "ninos"
+  ],
+  "a_cubierto": true
+ },
+ "117d3dfbe2": {
+  "id": "06e8aaa674",
+  "es": {
+   "titulo": "Magik Bubble Show (Navidad 2026)",
+   "resumen": "Un espectáculo infantil de teatro y burbujas de jabón que combina narración y magia para estimular la imaginación. Requiere carné de biblioteca y recogida de invitación previa."
+  },
+  "en": {
+   "titulo": "Magik Bubble Show (Christmas 2026)",
+   "resumen": "A children's show of theater and soap bubbles combining narration and magic to stimulate imagination. Requires a library card and prior ticket collection."
+  },
+  "temas": [
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "8b76fbf3f1": {
+  "id": "fb4c6fec89",
+  "es": {
+   "titulo": "Se necesitan superhéroes (Navidad 2026)",
+   "resumen": "Taller de teatro para niños de 3 a 12 años centrado en el desarrollo de la creatividad y el mundo de los superhéroes. Requiere inscripción previa."
+  },
+  "en": {
+   "titulo": "Superheroes Needed (Christmas 2026)",
+   "resumen": "A theater workshop for children aged 3 to 12, focusing on creativity development and the world of superheroes. Prior registration is required."
+  },
+  "temas": [
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "a22635d461": {
+  "id": "2c22438168",
+  "es": {
+   "titulo": "El último destino: sangre inmortal (presentación)",
+   "resumen": "Presentación de la saga de fantasía oscura 'El Último Destino' de Alfonso Zález. Entrada libre hasta completar aforo."
+  },
+  "en": {
+   "titulo": "The Last Destination: Immortal Blood (presentation)",
+   "resumen": "Presentation of Alfonso Zález's dark fantasy saga 'The Last Destination'. Free entry until capacity is reached."
+  },
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "fc1c40b641": {
+  "id": "48be12069d",
+  "es": {
+   "titulo": "Presentación de 'El inventario de las sombras'",
+   "resumen": "Óscar Gonzalo Prieto presenta su libro de relatos 'El inventario de las sombras', ambientado en diversas ciudades y épocas. Entrada libre."
+  },
+  "en": {
+   "titulo": "Presentation of 'The Inventory of Shadows'",
+   "resumen": "Óscar Gonzalo Prieto presents his collection of short stories 'The Inventory of Shadows', set in various cities and eras. Free entry."
+  },
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "971d9cd382": {
+  "id": "dacddc95bc",
+  "es": {
+   "titulo": "Club Virtual de Cómic: encuentro con Julia C. Gómez Sáez",
+   "resumen": "Tertulia virtual con Julia C. Gómez Sáez, traductora de la novela gráfica 'No me da la vida'. Abierto a todos los interesados en el cómic actual."
+  },
+  "en": {
+   "titulo": "Virtual Comic Club: meeting with Julia C. Gómez Sáez",
+   "resumen": "Virtual discussion with Julia C. Gómez Sáez, translator of the graphic novel 'No me da la vida'. Open to all interested in contemporary comics."
+  },
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "d1dcc1c8de": {
+  "id": "75af5c7d77",
+  "es": {
+   "titulo": "Barreras de la Denuncia: Discriminación Racial",
+   "resumen": "Coloquio sobre el informe 'Barreras de la Denuncia: Discriminación Racial y racismo en el acceso a derechos en España'. Participan expertas y se compartirán testimonios."
+  },
+  "en": {
+   "titulo": "Barriers to Reporting: Racial Discrimination",
+   "resumen": "Discussion about the report 'Barriers to Reporting: Racial Discrimination and racism in access to rights in Spain'. Experts will participate and testimonies will be shared."
+  },
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "051c22e72e": {
+  "id": "4d74f0a490",
+  "es": {
+   "titulo": "Presentación del libro 'Perfidia', de Concha Pelayo",
+   "resumen": "Presentación del poemario 'Perfidia' de Concha Pelayo, un recorrido lírico por las estaciones del desamor y la traición. Acompaña Benito Pascual."
+  },
+  "en": {
+   "titulo": "Presentation of the book 'Perfidia' by Concha Pelayo",
+   "resumen": "Presentation of Concha Pelayo's poetry collection 'Perfidia', a lyrical journey through the seasons of heartbreak and betrayal. Accompanied by Benito Pascual."
+  },
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "4e9f4878f3": {
+  "id": "ef349cefa7",
+  "es": {
+   "titulo": "Exposición y visita guiada sobre George Santayana",
+   "resumen": "Exposición antológica sobre el filósofo George Santayana, con obras, cartas y estudios. Se creará la primera Biblioteca Santayana."
+  },
+  "en": {
+   "titulo": "Exhibition and guided tour on George Santayana",
+   "resumen": "Anthological exhibition on the philosopher George Santayana, featuring works, letters, and studies. The first Santayana Library will be established."
+  },
+  "temas": [
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": true
+ },
+ "0c12c09a0c": {
+  "id": "d001130871",
+  "es": {
+   "titulo": "Bichejos/ Bambalúa Teatro. Infantil",
+   "resumen": "Espectáculo infantil de Bambalúa Teatro sobre la aventura de una cigarra y su tránsito a la madurez. A partir de 5 años. Entrada libre."
+  },
+  "en": {
+   "titulo": "Bichejos/ Bambalúa Teatro. Children's show",
+   "resumen": "Children's show by Bambalúa Teatro about a cicada's adventure and its transition to maturity. For ages 5 and up. Free entry."
+  },
+  "temas": [
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "d02f34555a": {
+  "id": "1a255265c8",
+  "es": {
+   "titulo": "Pintura abulense 1950-1970/ Leonor Veredas Ugarte. Exposición acuarelas",
+   "resumen": "Exposición de acuarelas de Leonor Veredas Ugarte, destacada artista abulense del siglo XX, centrada en paisajes naturales y urbanos de Ávila."
+  },
+  "en": {
+   "titulo": "Ávila Painting 1950-1970/ Leonor Veredas Ugarte. Watercolor exhibition",
+   "resumen": "Exhibition of watercolors by Leonor Veredas Ugarte, a prominent 20th-century artist from Ávila, focusing on natural and urban landscapes of the region."
+  },
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "c44d9f9b32": {
+  "id": "e27c59e1b4",
+  "es": {
+   "titulo": "Salamanca abandonada. Exposición fotográfica",
+   "resumen": "Exposición fotográfica de Miguel Penasánchez que explora la interacción entre el paisaje y el ser humano en la provincia de Salamanca, documentando el olvido."
+  },
+  "en": {
+   "titulo": "Abandoned Salamanca. Photographic exhibition",
+   "resumen": "Photographic exhibition by Miguel Penasánchez exploring the interaction between landscape and humans in the province of Salamanca, documenting neglect."
+  },
+  "temas": [
+   "cultura",
+   "rutas"
+  ],
+  "a_cubierto": true
+ },
+ "bc6bd02ce5": {
+  "id": "5d53f26d76",
+  "es": {
+   "titulo": "Exposición: 'Terra Ignota de Marina Núñez'",
+   "resumen": "Exposición de la artista Marina Núñez en el Museo de Palencia, con obras inspiradas en la mitología griega y su colección arqueológica. Incluye audiovisuales y escultura."
+  },
+  "en": {
+   "titulo": "Exhibition: 'Terra Ignota by Marina Núñez'",
+   "resumen": "Exhibition by artist Marina Núñez at the Museum of Palencia, featuring works inspired by Greek mythology and its archaeological collection. Includes audiovisuals and sculpture."
+  },
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true
+ },
+ "641bb1240d": {
+  "id": "39f31502e5",
+  "es": {
+   "titulo": "Talleres didácticos en el Museo de Palencia",
+   "resumen": "El Museo de Palencia ofrece talleres didácticos para público infantil y familiar en diciembre, sobre pintura, joyas antiguas, el oso cavernario y juegos romanos."
+  },
+  "en": {
+   "titulo": "Educational workshops at the Museum of Palencia",
+   "resumen": "The Museum of Palencia offers educational workshops for children and families in December, covering painting, ancient jewelry, cave bears, and Roman games."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true
+ },
+ "d3a8491780": {
+  "id": "4effcfa041",
+  "es": {
+   "titulo": "Exposición 'Manos con historia' en el Archivo Histórico Provincial de Ávila",
+   "resumen": "Exposición homenaje a Concepción Grande por su 90 cumpleaños, mostrando sus creaciones textiles, pinturas y cerámicas. Del 4 al 18 de diciembre."
+  },
+  "en": {
+   "titulo": "Exhibition 'Hands with History' at the Provincial Historical Archive of Ávila",
+   "resumen": "Exhibition honoring Concepción Grande on her 90th birthday, showcasing her textile creations, paintings, and ceramics. From December 4th to 18th."
+  },
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "8e0c2c2708": {
+  "id": "3cf256cad8",
+  "es": {
+   "titulo": "I Concurso nacional de Ollas Ferroviarias",
+   "resumen": "Concurso de Ollas Ferroviarias con patatas y costillas de cerdo, y 900 euros en premios. Incluye degustación. Requiere inscripción previa."
+  },
+  "en": {
+   "titulo": "1st National Railway Pot Contest",
+   "resumen": "Railway Pot Contest featuring pork ribs and potatoes, with 900 euros in prizes. Includes tasting. Prior registration required."
+  },
+  "temas": [
+   "gastronomia",
+   "fiestas"
+  ],
+  "a_cubierto": null
+ },
+ "ef070800ee": {
+  "id": "1d0f245fea",
+  "es": {
+   "titulo": "'La princesa que no quería comer perdices'",
+   "resumen": "Espectáculo de cuentos familiar y teatral con Charo Jaular, que cuestiona los roles tradicionales de las princesas. Incluido en Circuitos Escénicos de Castilla y León."
+  },
+  "en": {
+   "titulo": "'The Princess Who Didn't Want to Eat Partridges'",
+   "resumen": "Family storytelling and theater show by Charo Jaular, questioning traditional princess roles. Part of the Castilla y León Scenic Circuits program."
+  },
+  "temas": [
+   "cultura",
+   "ninos"
+  ],
+  "a_cubierto": null
+ },
+ "476d2d3bf2": {
+  "id": "64fe1642c9",
+  "es": {
+   "titulo": "VI Feria de la Trufa Negra",
+   "resumen": "Feria de la trufa negra en Cogeces del Monte con diversas actividades. Más información disponible por teléfono y correo electrónico."
+  },
+  "en": {
+   "titulo": "VI Black Truffle Fair",
+   "resumen": "Black truffle fair in Cogeces del Monte with various activities. More information available by phone and email."
+  },
+  "temas": [
+   "gastronomia",
+   "fiestas",
+   "naturaleza"
+  ],
+  "a_cubierto": null
+ },
+ "b35cb83536": {
+  "id": "3e550d1d7d",
+  "es": {
+   "titulo": "Merino (10 de diciembre - Bilbao)",
+   "resumen": "Concierto de Merino, banda madrileña de pop alternativo, presentando su nuevo trabajo \"El Bosque\" en la sala Cotton Club."
+  },
+  "en": {
+   "titulo": "Merino (December 10 - Bilbao)",
+   "resumen": "Concert by Merino, a Madrid-based alternative pop band, presenting their new work \"El Bosque\" at the Cotton Club venue."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "dbc8b1d7d0": {
+  "id": "7af48564ce",
+  "es": {
+   "titulo": "Etzatik (10 de diciembre - Bilbao)",
+   "resumen": "Etzakit regresa a los escenarios para ofrecer una serie de conciertos especiales tras casi 25 años de ausencia. Actuación en el Bilboko Kafe Antzokia."
+  },
+  "en": {
+   "titulo": "Etzatik (December 10 - Bilbao)",
+   "resumen": "Etzakit returns to the stage for a series of special concerts after almost 25 years of absence. Performance at Bilboko Kafe Antzokia."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "04566941b0": {
+  "id": "8920a1b7d2",
+  "es": {
+   "titulo": "\"53 domingos\"",
+   "resumen": "Comedia de Cesc Gay sobre las dinámicas familiares modernas y la difícil decisión de qué hacer con un padre mayor. Reflexión sobre lazos familiares y responsabilidad."
+  },
+  "en": {
+   "titulo": "\"53 Sundays\"",
+   "resumen": "A comedy by Cesc Gay about modern family dynamics and the difficult decision of what to do with an elderly father. A reflection on family ties and responsibility."
+  },
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "81c16f8435": {
+  "id": "cd4b0df573",
+  "es": {
+   "titulo": "Løse (nueva banda de Diego Vasallo)",
+   "resumen": "Presentación de Løse, la nueva banda de rock crepuscular liderada por Diego Vasallo, en la sala Dabadaba."
+  },
+  "en": {
+   "titulo": "Løse (Diego Vasallo's new band)",
+   "resumen": "Presentation of Løse, the new twilight rock band led by Diego Vasallo, at the Dabadaba venue."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
  }
 }
