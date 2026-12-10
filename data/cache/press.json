@@ -253,33 +253,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "a3a8cff4d8": {
-  "url": "https://www.elcomercio.es/culturas/arte/tempestad-avelino-sala-instala-laboral-centro-arte-20261017215302-nt.html",
-  "fuente": "El Comercio (Culturas)",
-  "src": "prensa-elcomercio-culturas",
-  "publicado": "2026-10-17",
-  "es_plan": true,
-  "titulo": "'La tempestad' de Avelino Sala en Laboral Centro de Arte",
-  "resumen": "El día 30 de octubre llega a Gijón una versión ampliada, con quince instalaciones, de la exposición que pudo verse en Centro Centro de Madrid.",
-  "en": {
-   "titulo": "Avelino Sala's 'La tempestad' at Laboral Centro de Arte",
-   "resumen": "On 30 October an expanded version with fifteen installations of the exhibition shown at Centro Centro in Madrid opens in Gijón."
-  },
-  "inicio": "2026-10-30",
-  "fin": "2026-10-30",
-  "hora": null,
-  "lugar": "Laboral Centro de Arte",
-  "municipio": "Gijón",
-  "provincia": "Asturias",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.87
- },
  "557c73d538": {
   "url": "https://www.20minutos.es/musica/solo-casa-llega-madrid-con-un-concierto-sinfonico-para-revivir-clasico-navideno-pantalla-gigante_7050915_0.html",
   "fuente": "20minutos (Cultura)",
@@ -584,34 +557,6 @@
   "temas": [
    "pantalla",
    "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
- "00115670a3": {
-  "url": "https://www.larioja.com/culturas/congreso-ecos-sagasta-centro-cultura-rioja-20261021202036-nt.html",
-  "fuente": "La Rioja (Culturas)",
-  "src": "prensa-larioja-culturas",
-  "publicado": "2026-10-21",
-  "es_plan": true,
-  "titulo": "Congreso 'Ecos de Sagasta' en Logroño",
-  "resumen": "El Centro de la Cultura del Rioja en Logroño acoge el congreso 'Ecos de Sagasta' los días 29 y 30 de octubre.",
-  "en": {
-   "titulo": "'Ecos de Sagasta' Congress in Logroño",
-   "resumen": "The Rioja Culture Center in Logroño hosts the 'Ecos de Sagasta' congress on October 29th and 30th."
-  },
-  "inicio": "2026-10-29",
-  "fin": "2026-10-30",
-  "hora": null,
-  "lugar": "Centro de la Cultura del Rioja",
-  "municipio": "Logroño",
-  "provincia": "La Rioja",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "libros"
   ],
   "a_cubierto": true,
   "confianza": 0.9
@@ -1008,34 +953,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "6fcfe59213": {
-  "url": "https://www.20minutos.es/libros/real-academia-avanza-sus-proyectos-edicion-24-su-diccionario-60-aniversario-cien-anos-soledad-generacion-27_7051708_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-10-21",
-  "es_plan": true,
-  "titulo": "Presentación de la 24ª edición del Diccionario de la Lengua Española en Madrid",
-  "resumen": "La Real Academia Española presenta la 24ª edición de su Diccionario de la Lengua Española y una versión accesible. El evento tendrá lugar en la sede de la institución en Madrid.",
-  "en": {
-   "titulo": "Presentation of the 24th edition of the Dictionary of the Spanish Language in Madrid",
-   "resumen": "The Royal Spanish Academy presents the 24th edition of its Dictionary of the Spanish Language and an accessible version. The event will take place at the institution's headquarters in Madrid."
-  },
-  "inicio": "2026-10-30",
-  "fin": "2026-10-30",
-  "hora": null,
-  "lugar": "Sede institucional",
-  "municipio": "Madrid",
-  "provincia": "Madrid",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "libros"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
  },
  "35718e5aef": {
   "url": "https://www.20minutos.es/libros/influencer-natalia-jimenez-relata-su-lucha-contra-cancer-su-libro-amor-plena-guerra_7051584_0.html",
@@ -1768,62 +1685,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "39455b4c47": {
-  "url": "https://www.diariovasco.com/culturas/musica/orfeon-donostiarra-concierto-ivan-terrible-prokofiev-inaki-gabilondo-kursaal-20261026111857-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-10-26",
-  "es_plan": true,
-  "titulo": "Orfeón Donostiarra interpreta Iván el Terrible con Iñaki Gabilondo",
-  "resumen": "El Orfeón Donostiarra interpretará 'Iván el Terrible' de Prokófiev el 30 de octubre en el Kursaal, con Iñaki Gabilondo como narrador.",
-  "en": {
-   "titulo": "Orfeón Donostiarra performs Ivan the Terrible with Iñaki Gabilondo",
-   "resumen": "The Orfeón Donostiarra will perform Prokofiev's 'Ivan the Terrible' on October 30th at the Kursaal, with Iñaki Gabilondo as narrator."
-  },
-  "inicio": "2026-10-30",
-  "fin": "2026-10-30",
-  "hora": null,
-  "lugar": "Kursaal",
-  "municipio": null,
-  "provincia": "Gipuzkoa",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "musica"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
- "8a13b3e73c": {
-  "url": "https://www.eldiariomontanes.es/culturas/lucia-lacarra-danza-tulipanes-amor-horrores-guerra-20261026071320-nt.html",
-  "fuente": "El Diario Montañés (Culturas)",
-  "src": "prensa-diariomontanes-culturas",
-  "publicado": "2026-10-26",
-  "es_plan": true,
-  "titulo": "Lucía Lacarra presenta 'Lost Letters' este viernes",
-  "resumen": "La bailarina Lucía Lacarra presenta este viernes en el Palacio de Festivales 'Lost Letters', una obra inspirada en una carta de la Primera Guerra Mundial.",
-  "en": {
-   "titulo": "Lucía Lacarra presents 'Lost Letters' this Friday",
-   "resumen": "Dancer Lucía Lacarra presents 'Lost Letters' this Friday at the Palacio de Festivales, a work inspired by a letter from World War I."
-  },
-  "inicio": "2026-10-30",
-  "fin": "2026-10-30",
-  "hora": null,
-  "lugar": "Palacio de Festivales",
-  "municipio": null,
-  "provincia": "Cantabria",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "musica"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
  "b7f0ca7147": {
   "url": "https://www.20minutos.es/musica/rapero-jay-z-protagonizara-intermedio-super-bowl-los-angeles_7053762_0.html",
   "fuente": "20minutos (Cultura)",
@@ -2218,34 +2079,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "2465b38c27": {
-  "url": "https://www.lavanguardia.com/cultura/20261028/11669207/oriol-pla-vivimos-sociedad-niveles-depresion-soledad-patologicos.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-10-28",
-  "es_plan": true,
-  "titulo": "Estreno de 'Esta soledad' con Oriol Pla",
-  "resumen": "El actor Oriol Pla estrena este viernes la película 'Esta soledad', un drama que explora la inestabilidad de una expareja en una sociedad marcada por la precariedad.",
-  "en": {
-   "titulo": "Premiere of 'Esta soledad' with Oriol Pla",
-   "resumen": "Actor Oriol Pla premieres the film 'Esta soledad' this Friday, a drama exploring a former couple's instability in a society marked by precariousness."
-  },
-  "inicio": "2026-10-30",
-  "fin": "2026-10-30",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
  "4f51378be3": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/28/monegros-desert-vende-25000-entradas-nombre-cartel-2027-2063221.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -2471,34 +2304,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "e1021ed632": {
-  "url": "https://www.lavanguardia.com/cultura/20261029/11670571/na-hong-jin-queria-llevar-accion-limite.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-10-29",
-  "es_plan": true,
-  "titulo": "Estreno de 'Hope', la nueva película de Na Hong-jin",
-  "resumen": "El cineasta surcoreano Na Hong-jin estrena su nueva superproducción de ciencia ficción, 'Hope', este viernes en cines. La película ya ha pasado por Cannes y Sitges.",
-  "en": {
-   "titulo": "Premiere of 'Hope', Na Hong-jin's new film",
-   "resumen": "South Korean filmmaker Na Hong-jin premieres his new science fiction blockbuster, 'Hope', this Friday in cinemas. The film has already been shown at Cannes and Sitges."
-  },
-  "inicio": "2026-10-30",
-  "fin": "2026-10-30",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "pantalla",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.7
  },
  "1c6e71e8d0": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/29/pancho-varona-giras-joaquin-sabina-jactaba-persona-escenario-admiraba-serrat-2063915.html",
@@ -2867,34 +2672,6 @@
   "a_cubierto": null,
   "confianza": 0.5
  },
- "7f3c8b06d9": {
-  "url": "https://www.ideal.es/culturas/jaen/mujeres-hogar-cruda-realidad-llegara-escenario-teatro-20261028170943-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-10-28",
-  "es_plan": true,
-  "titulo": "Estreno de 'Callejones sin Estrellas' en Jaén",
-  "resumen": "La obra 'Callejones sin Estrellas', que aborda la realidad de las mujeres sin hogar, se estrena el 30 de octubre a las 20:30 horas dentro del Festival de Otoño de Jaén.",
-  "en": {
-   "titulo": "Premiere of 'Callejones sin Estrellas' in Jaén",
-   "resumen": "The play 'Callejones sin Estrellas', addressing the reality of homeless women, premieres on October 30th at 8:30 PM as part of the Jaén Autumn Festival."
-  },
-  "inicio": "2026-10-30",
-  "fin": "2026-10-30",
-  "hora": "20:30",
-  "lugar": "Teatro Darymelia",
-  "municipio": "Jaén",
-  "provincia": "Jaén",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "actividades"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
  "20bbc64a1a": {
   "url": "https://www.ideal.es/culturas/cleopatra-frida-kahlo-mujeres-hicieron-historia-toman-20261028131838-nt.html",
   "fuente": "Ideal (Culturas)",
@@ -2980,34 +2757,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "7dab6b06a1": {
-  "url": "https://elpais.com/cultura/cine/2026-10-30/hope-hay-esperanza-para-el-cine-de-accion-con-monstruos.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-10-30",
-  "es_plan": true,
-  "titulo": "Estreno de 'Hope', cine de acción con monstruos",
-  "resumen": "Se estrena el 30 de octubre 'Hope', una producción surcoreana de ciencia ficción y acción con monstruos. La película, la más cara de la historia de Corea del Sur, dura 160 minutos y promete una aventura trepidante.",
-  "en": {
-   "titulo": "Premiere of 'Hope', action film with monsters",
-   "resumen": "'Hope', a South Korean science fiction and action film with monsters, premieres on October 30th. The film, the most expensive in South Korean history, runs for 160 minutes and promises a thrilling adventure."
-  },
-  "inicio": "2026-10-30",
-  "fin": "2026-10-30",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
  "5a45df69b8": {
   "url": "https://elpais.com/cultura/cine/2026-10-30/esta-soledad-el-autor-de-yo-adicto-debuta-con-una-honda-cronica-del-desamparo.html",
   "fuente": "El País (Cultura)",
@@ -3022,62 +2771,6 @@
   },
   "inicio": "2026-11-30",
   "fin": "2026-11-30",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "e8ac56eba3": {
-  "url": "https://elpais.com/cultura/cine/2026-10-30/colision-sanchez-arevalo-da-un-volantazo-a-su-estilo-con-un-creativo-thriller-de-atracos.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-10-30",
-  "es_plan": true,
-  "titulo": "Estreno de 'Colisión', thriller de atracos de Sánchez Arévalo",
-  "resumen": "El 30 de octubre se estrena 'Colisión', un thriller de atracos dirigido por Daniel Sánchez Arévalo. La película, de 122 minutos, se podrá ver en Netflix y destaca por su creativa estructura narrativa.",
-  "en": {
-   "titulo": "Premiere of 'Colisión', heist thriller by Sánchez Arévalo",
-   "resumen": "'Colisión', a heist thriller directed by Daniel Sánchez Arévalo, premieres on October 30th. The 122-minute film will be available on Netflix and stands out for its creative narrative structure."
-  },
-  "inicio": "2026-10-30",
-  "fin": "2026-10-30",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "c7927bfe6d": {
-  "url": "https://elpais.com/cultura/cine/2026-10-30/wicker-una-empanada-de-necesario-feminismo-sociologia-y-sexualidad-de-tres-al-cuarto.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-10-30",
-  "es_plan": true,
-  "titulo": "Estreno de 'Wicker', fantasía con Olivia Colman",
-  "resumen": "El 30 de octubre llega a las pantallas 'Wicker', una película de fantasía del Reino Unido dirigida por Alex Huston Fischer y Eleanor Wilson. Con Olivia Colman y Alexander Skarsgard, dura 105 minutos.",
-  "en": {
-   "titulo": "Premiere of 'Wicker', fantasy film with Olivia Colman",
-   "resumen": "'Wicker', a fantasy film from the United Kingdom directed by Alex Huston Fischer and Eleanor Wilson, premieres on October 30th. Starring Olivia Colman and Alexander Skarsgard, it runs for 105 minutes."
-  },
-  "inicio": "2026-10-30",
-  "fin": "2026-10-30",
   "hora": null,
   "lugar": null,
   "municipio": null,
@@ -3116,34 +2809,6 @@
   "temas": [
    "musica",
    "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "e1876be19e": {
-  "url": "https://www.lavanguardia.com/cultura/20261030/11669570/directores-intocable-viajan-adolescencia-ochenta-epoca-posible-tiempos-de-ilusion.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-10-30",
-  "es_plan": true,
-  "titulo": "Estreno de 'Tiempos de ilusión', comedia de los directores de 'Intocable'",
-  "resumen": "Los directores de 'Intocable', Olivier Nakache y Eric Toledano, estrenan 'Tiempos de ilusión', una comedia sobre la adolescencia en los ochenta. La película se centra en una familia de clase media en un suburbio parisino.",
-  "en": {
-   "titulo": "Premiere of 'Tiempos de ilusión', comedy by the directors of 'The Intouchables'",
-   "resumen": "The directors of 'The Intouchables', Olivier Nakache and Eric Toledano, premiere 'Tiempos de ilusión', a comedy about adolescence in the eighties. The film focuses on a middle-class family in a Parisian suburb."
-  },
-  "inicio": "2026-10-30",
-  "fin": "2026-10-30",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": "Barcelona",
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
   ],
   "a_cubierto": null,
   "confianza": 0.85
@@ -3232,174 +2897,6 @@
   "a_cubierto": null,
   "confianza": 0.8
  },
- "4624b7104d": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/30/rafa-sanchez-trae-zaragoza-su-personal-repaso-36-anos-historia-union-2064181.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-10-30",
-  "es_plan": true,
-  "titulo": "Rafa Sánchez en Zaragoza: 36 años de La Unión",
-  "resumen": "Rafa Sánchez, exvocalista de La Unión, presenta un espectáculo retrospectivo este viernes a las 20:00 en el Teatro de las Esquinas de Zaragoza.",
-  "en": {
-   "titulo": "Rafa Sánchez in Zaragoza: 36 years of La Unión",
-   "resumen": "Rafa Sánchez, former vocalist of La Unión, presents a retrospective show this Friday at 8:00 PM at the Teatro de las Esquinas in Zaragoza."
-  },
-  "inicio": "2026-10-30",
-  "fin": "2026-10-30",
-  "hora": "20:00",
-  "lugar": "Teatro de las Esquinas",
-  "municipio": "Zaragoza",
-  "provincia": "Zaragoza",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
- "42d6f6a6f2": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/30/carlos-sobera-necesito-contacto-directo-con-publico-como-aire-para-respirar-2064173.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-10-30",
-  "es_plan": true,
-  "titulo": "Carlos Sobera estrena 'La comedia de la olla' en Zaragoza",
-  "resumen": "Carlos Sobera protagoniza 'La comedia de la olla', de Plauto, que se estrena este viernes a las 20:00 en el Teatro Principal de Zaragoza.",
-  "en": {
-   "titulo": "Carlos Sobera premieres 'La comedia de la olla' in Zaragoza",
-   "resumen": "Carlos Sobera stars in 'La comedia de la olla', by Plautus, which premieres this Friday at 8:00 PM at the Teatro Principal in Zaragoza."
-  },
-  "inicio": "2026-10-30",
-  "fin": "2026-10-30",
-  "hora": "20:00",
-  "lugar": "Teatro Principal",
-  "municipio": "Zaragoza",
-  "provincia": "Zaragoza",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "actividades"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
- "ffdb8b0c3c": {
-  "url": "https://www.elnortedecastilla.es/culturas/seminci/programa/programa-completo-seminci-2026-viernes-octubre-20261030071920-nt.html",
-  "fuente": "El Norte de Castilla (Culturas)",
-  "src": "prensa-nortecastilla-culturas",
-  "publicado": "2026-10-30",
-  "es_plan": true,
-  "titulo": "Programa Seminci 2026: Viernes 30 de octubre",
-  "resumen": "Consulta el programa completo de la octava jornada de la Semana Internacional de Cine de Valladolid (Seminci) para este viernes 30 de octubre.",
-  "en": {
-   "titulo": "Seminci 2026 Program: Friday, October 30",
-   "resumen": "Check the complete program for the eighth day of the Valladolid International Film Week (Seminci) for this Friday, October 30."
-  },
-  "inicio": "2026-10-30",
-  "fin": "2026-10-30",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Valladolid",
-  "provincia": "Valladolid",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
- "3410fdf8c4": {
-  "url": "https://www.diariosur.es/culturas/charlie-pee-cuento-espectaculo-cancelarian-cien-cien-20261030102326-nt.html",
-  "fuente": "Diario Sur (Culturas)",
-  "src": "prensa-diariosur-culturas",
-  "publicado": "2026-10-30",
-  "es_plan": true,
-  "titulo": "Charlie Pee estrena 'MariCarmen' en Málaga",
-  "resumen": "La humorista Charlie Pee estrena su nuevo espectáculo 'MariCarmen' este viernes a las 20:00 en La Cochera Cabaret de Málaga.",
-  "en": {
-   "titulo": "Charlie Pee premieres 'MariCarmen' in Malaga",
-   "resumen": "Comedian Charlie Pee premieres her new show 'MariCarmen' this Friday at 8:00 PM at La Cochera Cabaret in Malaga."
-  },
-  "inicio": "2026-10-30",
-  "fin": "2026-10-30",
-  "hora": "20:00",
-  "lugar": "La Cochera Cabaret",
-  "municipio": "Málaga",
-  "provincia": "Málaga",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "actividades"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
- "bde4327582": {
-  "url": "https://www.ideal.es/culturas/almeria/empaque-convence-equilibrio-malabares-poesia-rigor-flamenco-20261030121214-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-10-30",
-  "es_plan": true,
-  "titulo": "Espectáculo 'Empaque' de Chicharrón Circo Flamenco en el Teatro Apolo",
-  "resumen": "La compañía cordobesa Chicharrón Circo Flamenco presenta su espectáculo 'Empaque', una fusión de malabares, poesía y flamenco, en el Teatro Apolo.",
-  "en": {
-   "titulo": "'Empaque' Show by Chicharrón Circo Flamenco at Teatro Apolo",
-   "resumen": "The Cordoban company Chicharrón Circo Flamenco presents its show 'Empaque', a fusion of juggling, poetry, and flamenco, at the Teatro Apolo."
-  },
-  "inicio": "2026-10-30",
-  "fin": "2026-10-30",
-  "hora": null,
-  "lugar": "Teatro Apolo",
-  "municipio": null,
-  "provincia": null,
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "musica"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.5
- },
- "648e308699": {
-  "url": "https://www.ideal.es/culturas/zapatos-crecer-abren-festival-tif-granada-20261029002819-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-10-30",
-  "es_plan": true,
-  "titulo": "Festival TIF de Granada: 'Unos zapatos para crecer'",
-  "resumen": "La compañía L'Home Dibuixat estrena el espectáculo infantil 'Unos zapatos para crecer' en el Festival TIF de Granada, dirigido a escolares.",
-  "en": {
-   "titulo": "TIF Festival Granada: 'Shoes to Grow'",
-   "resumen": "The company L'Home Dibuixat premieres the children's show 'Shoes to Grow' at the TIF Festival in Granada, aimed at schoolchildren."
-  },
-  "inicio": "2026-10-30",
-  "fin": "2026-10-30",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Granada",
-  "provincia": "Granada",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "ninos"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
  "d5eb1dc34a": {
   "url": "https://www.elcorreo.com/culturas/musica/sala-bbk-acoge-sabado-concierto-beneficio-investigacion-20261030113452-nt.html",
   "fuente": "El Correo (Culturas)",
@@ -3456,34 +2953,6 @@
   "a_cubierto": true,
   "confianza": 0.95
  },
- "dca410b5ca": {
-  "url": "https://www.diariovasco.com/buruntzaldea/andoain/musica-permite-expresar-veces-palabras-alcanzan-20261029134728-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-10-30",
-  "es_plan": true,
-  "titulo": "Concierto de Karena en la Casa de Cultura de Andoain",
-  "resumen": "El grupo Karena actúa este viernes en formato 'Bastero-Café' en la Casa de Cultura de Andoain, ofreciendo un espacio para la expresión musical.",
-  "en": {
-   "titulo": "Karena Concert at the Andoain Cultural Center",
-   "resumen": "The group Karena performs this Friday in a 'Bastero-Café' format at the Andoain Cultural Center, offering a space for musical expression."
-  },
-  "inicio": "2026-10-30",
-  "fin": "2026-10-30",
-  "hora": "18:00",
-  "lugar": "Casa de Cultura",
-  "municipio": "Andoain",
-  "provincia": "Gipuzkoa",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
  "a002cd69ce": {
   "url": "https://www.diariovasco.com/bidasoa/irun/bodas-figaro-vuelven-amaia-dos-decadas-despues-20261029201117-nt.html",
   "fuente": "El Diario Vasco (Culturas)",
@@ -3512,34 +2981,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "48ba3fe3ca": {
-  "url": "https://www.diariovasco.com/culturas/musica/sonidos-urbanos-sara-hebe-neni-recalan-viernes-20261030072907-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-10-30",
-  "es_plan": true,
-  "titulo": "Sara Hebe y La Neni en Dabadaba",
-  "resumen": "Los sonidos urbanos de Sara Hebe y La Neni llegan este viernes a la sala Dabadaba.",
-  "en": {
-   "titulo": "Sara Hebe and La Neni at Dabadaba",
-   "resumen": "The urban sounds of Sara Hebe and La Neni arrive this Friday at the Dabadaba venue."
-  },
-  "inicio": "2026-10-30",
-  "fin": "2026-10-30",
-  "hora": null,
-  "lugar": "Dabadaba",
-  "municipio": null,
-  "provincia": "Gipuzkoa",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
  "8ff8ed83c8": {
   "url": "https://www.diariovasco.com/culturas/musica/desierto-amapolas-nuevo-pop-donostiarra-20261030002036-nt.html",
   "fuente": "El Diario Vasco (Culturas)",
@@ -3567,62 +3008,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "4a90499214": {
-  "url": "https://www.diariovasco.com/culturas/cine/josemi-beltran-semana-terror-donostia-cine-vasco-20261030193110-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-10-30",
-  "es_plan": true,
-  "titulo": "Inicio del 37 Festival de Cine de Donostia",
-  "resumen": "El festival de cine de Donostia arranca este viernes su 37ª edición, destacando el auge del género y la respuesta del público.",
-  "en": {
-   "titulo": "Start of the 37th Donostia Film Festival",
-   "resumen": "The Donostia film festival kicks off its 37th edition this Friday, highlighting the genre's rise and audience response."
-  },
-  "inicio": "2026-10-30",
-  "fin": "2026-10-30",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Donostia",
-  "provincia": "Gipuzkoa",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "294987bd9e": {
-  "url": "https://www.diariovasco.com/culturas/certamen-coral-tolosa-lujo-juzgado-mejores-20261030002047-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-10-30",
-  "es_plan": true,
-  "titulo": "Certamen Coral de Tolosa: segunda jornada",
-  "resumen": "El certamen coral de Tolosa celebra este viernes su segunda jornada, con un jurado internacional de prestigio.",
-  "en": {
-   "titulo": "Tolosa Choral Competition: Second Day",
-   "resumen": "The Tolosa choral competition celebrates its second day this Friday, with a prestigious international jury."
-  },
-  "inicio": "2026-10-30",
-  "fin": "2026-10-30",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Tolosa",
-  "provincia": "Gipuzkoa",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
  },
  "d3895108b2": {
   "url": "https://www.diariovasco.com/culturas/goyo-jimenez-umore-comico-terapeuta-20261030190844-nt.html",
@@ -3678,62 +3063,6 @@
    "libros"
   ],
   "a_cubierto": true,
-  "confianza": 0.9
- },
- "2334529d5c": {
-  "url": "https://www.lasprovincias.es/culturas/tv/tve-emite-viernes-pelicula-paul-newman-ava-20261029002715-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-10-30",
-  "es_plan": true,
-  "titulo": "TVE emite película de Paul Newman y Ava Gardner",
-  "resumen": "Este viernes, TVE proyectará un western de 1972 dirigido por John Huston y escrito por John Milius, protagonizado por Paul Newman y Ava Gardner.",
-  "en": {
-   "titulo": "TVE airs Paul Newman and Ava Gardner film",
-   "resumen": "This Friday, TVE will broadcast a 1972 western directed by John Huston and written by John Milius, starring Paul Newman and Ava Gardner."
-  },
-  "inicio": "2026-10-30",
-  "fin": "2026-10-30",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
- "ba6d5e4d40": {
-  "url": "https://www.lasprovincias.es/culturas/tv/voz-estrena-mayor-novedad-historia-20261028171111-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-10-30",
-  "es_plan": true,
-  "titulo": "La Voz estrena novedades en su nueva temporada",
-  "resumen": "El programa de Antena 3, 'La Voz', arranca una nueva etapa con importantes novedades como tarjetas rojas, robos y la incorporación de un quinto coach.",
-  "en": {
-   "titulo": "La Voz premieres novelties in its new season",
-   "resumen": "The Antena 3 program, 'La Voz', begins a new stage with important novelties such as red cards, steals, and the incorporation of a fifth coach."
-  },
-  "inicio": "2026-10-30",
-  "fin": "2026-10-30",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "pantalla",
-   "musica"
-  ],
-  "a_cubierto": null,
   "confianza": 0.9
  },
  "8202dea2b4": {
@@ -4402,34 +3731,6 @@
   "gratis": null,
   "precio": null,
   "temas": [
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "92cbc0662b": {
-  "url": "https://www.20minutos.es/musica/metrika-publica-su-disco-orden-con-terror-provocacion-como-claves_7055632_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-10-30",
-  "es_plan": true,
-  "titulo": "Metrika publica su disco 'La orden'",
-  "resumen": "Lanzamiento del nuevo álbum de Metrika, 'La orden', con influencias urbanas y un sonido oscuro. Incluye colaboraciones y un cortometraje.",
-  "en": {
-   "titulo": "Metrika releases their album 'La orden'",
-   "resumen": "Release of Metrika's new album, 'La orden', with urban influences and a dark sound. Includes collaborations and a short film."
-  },
-  "inicio": "2026-10-30",
-  "fin": "2026-10-30",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
    "cultura"
   ],
   "a_cubierto": null,
@@ -5340,34 +4641,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "d3c1e2c3c3": {
-  "url": "https://www.elcorreo.com/culturas/musica/bime-despide-musica-directo-paseo-uribitarte-20261030184434-nt.html",
-  "fuente": "El Correo (Culturas)",
-  "src": "prensa-elcorreo-culturas",
-  "publicado": "2026-10-30",
-  "es_plan": true,
-  "titulo": "El BIME se despide con música en directo en el paseo de Uribitarte",
-  "resumen": "El festival BIME concluye este viernes con conciertos gratuitos en el paseo de Uribitarte (Bilbao), incluyendo actuaciones de Alcalá Norte, Jimena Amarillo y Sedientos de Cumbia.",
-  "en": {
-   "titulo": "BIME says goodbye with live music on Uribitarte promenade",
-   "resumen": "The BIME festival concludes this Friday with free concerts on the Uribitarte promenade (Bilbao), including performances by Alcalá Norte, Jimena Amarillo, and Sedientos de Cumbia."
-  },
-  "inicio": "2026-10-30",
-  "fin": "2026-10-30",
-  "hora": null,
-  "lugar": "Paseo de Uribitarte",
-  "municipio": "Bilbao",
-  "provincia": "Vizcaya",
-  "ambito": "local",
-  "gratis": true,
-  "precio": "Gratis",
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
  "6147d2b7ea": {
   "url": "https://www.europapress.es/cultura/libros-00132/noticia-goncalo-tavares-recibe-premio-formentor-2026-cuesta-respirar-noticias-vienen-monoxido-carbono-20261102082305.html",
   "fuente": "Europa Press (Cultura)",
@@ -6001,34 +5274,6 @@
   "temas": [
    "pantalla",
    "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
- "0c669070ba": {
-  "url": "https://www.elcorreo.com/culturas/arte/memoria-nutre-retrospectiva-alejandra-icaza-sala-rekalde-20261030200215-nt.html",
-  "fuente": "El Correo (Culturas)",
-  "src": "prensa-elcorreo-culturas",
-  "publicado": "2026-10-30",
-  "es_plan": true,
-  "titulo": "Exposición 'Circus' de Alejandra Icaza en Sala Rekalde",
-  "resumen": "La Sala Rekalde de Bilbao presenta 'Circus', una exposición de Alejandra Icaza que recorre cuarenta años de su obra, desde la pintura flamenca a la tradición oriental.",
-  "en": {
-   "titulo": "Alejandra Icaza's 'Circus' Exhibition at Sala Rekalde",
-   "resumen": "Sala Rekalde in Bilbao presents 'Circus', an exhibition by Alejandra Icaza spanning forty years of her work, from Flemish painting to Eastern traditions."
-  },
-  "inicio": "2026-10-30",
-  "fin": "2026-10-30",
-  "hora": null,
-  "lugar": "Sala Rekalde",
-  "municipio": "Bilbao",
-  "provincia": "Vizcaya",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "museos"
   ],
   "a_cubierto": true,
   "confianza": 0.85
@@ -22174,13 +21419,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "c66da3ba3b": {
-  "url": "https://www.20minutos.es/libros/rosendo-72-se-abre-canal-sus-memorias-ni-gozo-ni-calvario-tengo-conciencia-barrio-currante_7065666_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-11-25",
-  "es_plan": false
- },
  "e2bdea14c2": {
   "url": "https://www.20minutos.es/cultura/los-reyes-presidente-austriaco-inauguran-prado-una-muestra-sobre-mariana-austria-madre-regente-tiempos-crisis_7065642_0.html",
   "fuente": "20minutos (Cultura)",
@@ -22208,20 +21446,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "04cf34e343": {
-  "url": "https://elpais.com/cultura/2026-11-25/y-si-todo-ha-sido-un-sueno-la-visibilidad-de-las-mujeres-en-la-cultura-se-estanca.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-25",
-  "es_plan": false
- },
- "9ef9cf7850": {
-  "url": "https://elpais.com/cultura/cine/2026-11-25/david-fincher-cineasta-el-debate-de-la-ia-esconde-una-guerra-de-culturas-no-tiene-nada-que-ver-con-las-peliculas.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-25",
-  "es_plan": false
  },
  "bb90398009": {
   "url": "https://elpais.com/cultura/cine/2026-11-25/las-nuevas-desventuras-de-cliff-booth-extrana-e-inutil-colaboracion-entre-fincher-y-tarantino.html",
@@ -22251,27 +21475,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "1654c9889e": {
-  "url": "https://www.lavanguardia.com/cultura/20261125/11692536/jazz-sinfonia-barcelona-ethan-festival.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-25",
-  "es_plan": false
- },
- "1d1e631291": {
-  "url": "https://www.lavanguardia.com/cultura/20261125/11692727/derechos-mas-humanos.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-25",
-  "es_plan": false
- },
- "4a288d89a9": {
-  "url": "https://www.ara.cat/cultura/cinema/critiques/sanguine-feina-malalta_1_5922519.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-11-25",
-  "es_plan": false
- },
  "476dd00f80": {
   "url": "https://www.ara.cat/cultura/teatre/xavier-bobes-proces-dol-mes-important-paraula_1_5922399.html",
   "fuente": "Ara (Cultura)",
@@ -22299,20 +21502,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "d4f19885ee": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/25/rosendo-vuelve-8-anos-despues-con-sus-memorias-me-han-hecho-leyenda-no-pretendia-2071691.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-25",
-  "es_plan": false
- },
- "273234c338": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/25/raices-separadas-alaska-63-anos-mario-vaquerizo-52-miles-kilometros-distancia-2067997.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-25",
-  "es_plan": false
  },
  "5d2a057332": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/25/calatayud-su-comarca-respaldan-celebracion-los-25-anos-mudejar-como-patrimonio-mundial-2071721.html",
@@ -22343,13 +21532,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "3020e28f6b": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/25/verdeliss-atleta-madre-ocho-hijos-mayor-combustible-saco-fuerza-voluntad-ganas-2071483.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-25",
-  "es_plan": false
- },
  "2216518cd4": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/25/eva-amaral-54anos-padre-vivio-posguerra-dura-extremadura-familia-pobre-cosas-tremendas-2071699.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -22377,27 +21559,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "6a3d097564": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/25/javier-castillo-39-anos-escritor-murieron-mis-padres-estuve-practicamente-dos-meses-sin-escribir-sentia-acababa-mi-carrera-2071679.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-25",
-  "es_plan": false
- },
- "327610da08": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/25/loles-leon-derechos-son-nosotras-abuelas-tenemos-defender-nuestros-nietos-dejarles-como-legado-pais-democratico-2071627.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-25",
-  "es_plan": false
- },
- "bcc93fabe8": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/25/luto-mundo-jota-aragonesa-por-muerte-cantador-academico-mariano-julve-2071606.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-25",
-  "es_plan": false
  },
  "82a08c9b6c": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/25/auditorio-zaragoza-disfrutara-12conciertos-ciclo-introduccion-musica-2071620.html",
@@ -22427,41 +21588,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "6c62dccc50": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/25/israel-amo-experto-musical-sobre-rosalia-falta-vocalizacion-rollo-punto-diferencial-2070301.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-25",
-  "es_plan": false
- },
- "b7dee8165e": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/25/david-bisbal-desayuno-huevos-rancheros-arepas-pieza-fruta-zumo-buen-cafe-comenzar-manana-comida-importante-2070353.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-25",
-  "es_plan": false
- },
- "777fb1cea0": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/25/ana-belen-75anos-izquierda-mucho-ego-incapaz-aglutinarse-elecciones-2071591.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-25",
-  "es_plan": false
- },
- "fe7fbfff76": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/25/raphael-83-anos-cantante-no-hay-necesidad-llevar-bandera-espana-calle-ni-exhibirla-para-ser-buen-espanol-2068991.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-25",
-  "es_plan": false
- },
- "8da79dc281": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/25/joan-manuel-serrat-82anos-todos-votar-perder-derecho-sangre-vida-2071585.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-25",
-  "es_plan": false
  },
  "02d895479b": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/25/victor-manuel-79anos-felipe-gonzalez-patetico-horrible-desfachatez-juzgar-pedro-sanchez-2071368.html",
@@ -22519,20 +21645,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "4e5e0fa071": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/25/lola-herrera-91anos-admirado-felipe-gonzalez-ultimamente-entiendo-2066570.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-25",
-  "es_plan": false
- },
- "0942df2eed": {
-  "url": "https://www.diariosur.es/culturas/malaga-toros-empresario-jorge-buendia-nuevo-apoderado-saul-jimenez-20261125161101-nt.html",
-  "fuente": "Diario Sur (Culturas)",
-  "src": "prensa-diariosur-culturas",
-  "publicado": "2026-11-25",
-  "es_plan": false
- },
  "0d8e67d692": {
   "url": "https://www.diariosur.es/culturas/musica/raphael-confirma-concierto-malaga-tras-suspender-anterior-20261125123714-nt.html",
   "fuente": "Diario Sur (Culturas)",
@@ -22561,20 +21673,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "64608b468d": {
-  "url": "https://www.diariosur.es/culturas/premios-relatos-concurso-pablo-aranda-20261123230135-nt.html",
-  "fuente": "Diario Sur (Culturas)",
-  "src": "prensa-diariosur-culturas",
-  "publicado": "2026-11-25",
-  "es_plan": false
- },
- "e5f601269d": {
-  "url": "https://www.diariosur.es/culturas/musica/alberto-miss-caffeina-carrera-solitario-concierto-malaga-20261124054501-nt.html",
-  "fuente": "Diario Sur (Culturas)",
-  "src": "prensa-diariosur-culturas",
-  "publicado": "2026-11-25",
-  "es_plan": false
- },
  "89f2114a50": {
   "url": "https://www.ideal.es/culturas/almeria/sara-baras-trae-viernes-sabado-auditorio-maestro-20261125134240-nt.html",
   "fuente": "Ideal (Culturas)",
@@ -22602,13 +21700,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.95
- },
- "2343a26ddb": {
-  "url": "https://www.ideal.es/culturas/alcaldesa-califica-satisfactoria-ilusionante-visita-comisarios-europeos-20261125133647-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-25",
-  "es_plan": false
  },
  "fca39d36d0": {
   "url": "https://www.ideal.es/culturas/almeria/melendi-pondra-broche-final-feria-almeria-2027-20261125133536-nt.html",
@@ -22693,27 +21784,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.95
- },
- "c88061aaab": {
-  "url": "https://www.lasprovincias.es/culturas/the-book-mormon-humor-salvaje-blasfemia-visten-20261125135640-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-25",
-  "es_plan": false
- },
- "492b24731c": {
-  "url": "https://www.lasprovincias.es/culturas/fallece-fotografo-francisco-caparros-20261125105934-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-25",
-  "es_plan": false
- },
- "5a495eac03": {
-  "url": "https://www.lasprovincias.es/culturas/lectores-provincias-eligen-valenciano-ano-20261124233551-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-25",
-  "es_plan": false
  },
  "d1c88c0d9e": {
   "url": "https://www.lasprovincias.es/culturas/cuadros-mejores-trazos-20261124005640-nt.html",
