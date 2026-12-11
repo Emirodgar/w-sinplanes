@@ -505,34 +505,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "af8c480d34": {
-  "url": "https://www.elnortedecastilla.es/culturas/seminci/programa/programacion-completa-seminci-2025-20261020160155-nt.html",
-  "fuente": "El Norte de Castilla (Culturas)",
-  "src": "prensa-nortecastilla-culturas",
-  "publicado": "2026-10-21",
-  "es_plan": true,
-  "titulo": "Festival de Cine de Valladolid - Seminci 2026",
-  "resumen": "La 71ª edición del Festival de Cine de Valladolid, la Seminci, se celebrará del 23 al 31 de octubre. Consulta la programación completa del evento.",
-  "en": {
-   "titulo": "Valladolid Film Festival - Seminci 2026",
-   "resumen": "The 71st edition of the Valladolid Film Festival, Seminci, will take place from October 23rd to 31st. Check the complete program of the event."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-10-31",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Valladolid",
-  "provincia": "Valladolid",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
  "273ed92375": {
   "url": "https://www.lasprovincias.es/culturas/tv/thriller-psicologico-basado-reales-llega-movistar-plus-20261015000808-nt.html",
   "fuente": "Las Provincias (Culturas)",
@@ -700,34 +672,6 @@
    "cultura"
   ],
   "a_cubierto": null,
-  "confianza": 0.9
- },
- "3d620d961c": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/20/cines-palafox-zaragoza-celebran-halloween-maraton-cinco-peliculas-terror-precio-horario-2061129.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-10-20",
-  "es_plan": true,
-  "titulo": "Maratón de cine de terror de Halloween en Zaragoza",
-  "resumen": "Los Cines Palafox de Zaragoza celebran Halloween con una maratón de cinco películas de terror, incluyendo 'La cosa', el 31 de octubre a las 23:59.",
-  "en": {
-   "titulo": "Halloween Horror Film Marathon in Zaragoza",
-   "resumen": "Zaragoza's Palafox Cinemas celebrate Halloween with a marathon of five horror films, including 'The Thing', on October 31st at 11:59 PM."
-  },
-  "inicio": "2026-10-31",
-  "fin": "2026-10-31",
-  "hora": "23:59",
-  "lugar": "Cines Palafox, Sala 4",
-  "municipio": "Zaragoza",
-  "provincia": "Zaragoza",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": true,
   "confianza": 0.9
  },
  "6e0e6ac81d": {
@@ -1629,34 +1573,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "fd27d88751": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/26/ben-sims-dj-pepo-estella-boersma-halloween-florida-135-2062854.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-10-26",
-  "es_plan": true,
-  "titulo": "Halloween en Florida 135 con Ben Sims, DJ Pepo y Estella Boersma",
-  "resumen": "Florida 135 celebra Halloween con una noche de techno el sábado 31 de octubre, con Ben Sims, DJ Pepo, Estella Boersma y MAURER. La Boîte ofrecerá un All Night Long con Rabent.",
-  "en": {
-   "titulo": "Halloween at Florida 135 with Ben Sims, DJ Pepo, and Estella Boersma",
-   "resumen": "Florida 135 celebrates Halloween with a techno night on Saturday, October 31st, featuring Ben Sims, DJ Pepo, Estella Boersma, and MAURER. La Boîte will host an All Night Long set by Rabent."
-  },
-  "inicio": "2026-10-31",
-  "fin": "2026-10-31",
-  "hora": null,
-  "lugar": "Florida 135",
-  "municipio": null,
-  "provincia": "Huesca",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica",
-   "fiestas"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
  "d0576b8b11": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/26/eva-amaral-vivo-aldea-rio-maravilloso-entrenar-2062820.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -1797,34 +1713,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "27c7eb57ad": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/27/leticia-sabater-noche-halloween-pueblo-zaragoza-ateca-2062918.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-10-27",
-  "es_plan": true,
-  "titulo": "Leticia Sabater en Halloween en Ateca (Zaragoza)",
-  "resumen": "Leticia Sabater actuará la noche de Halloween, este sábado 31 de octubre, en el pabellón municipal de Ateca (Zaragoza). El evento gratuito incluirá concierto, DJs y más sorpresas.",
-  "en": {
-   "titulo": "Leticia Sabater on Halloween in Ateca (Zaragoza)",
-   "resumen": "Leticia Sabater will perform on Halloween night, this Saturday, October 31, at the municipal pavilion in Ateca (Zaragoza). The free event will include a concert, DJs, and more surprises."
-  },
-  "inicio": "2026-10-31",
-  "fin": "2026-10-31",
-  "hora": "23:00",
-  "lugar": "Pabellón municipal",
-  "municipio": "Ateca",
-  "provincia": "Zaragoza",
-  "ambito": "local",
-  "gratis": true,
-  "precio": null,
-  "temas": [
-   "musica",
-   "fiestas"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
  },
  "f5282604df": {
   "url": "https://www.laverdad.es/culturas/cine/abre-casting-pelicula-rodar-murcia-noviembre-perfil-20261027085503-nt.html",
@@ -2021,35 +1909,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.85
- },
- "821c63c59a": {
-  "url": "https://www.ideal.es/culturas/almeria/terror-centro-almeria-20261026191215-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-10-26",
-  "es_plan": true,
-  "titulo": "Noche en Negro: Celebración de Halloween en Almería",
-  "resumen": "Almería celebrará el 31 de octubre la Noche en Negro, una edición con más de una treintena de actividades de Halloween para todos los públicos.",
-  "en": {
-   "titulo": "Noche en Negro: Halloween Celebration in Almería",
-   "resumen": "Almería will celebrate the Noche en Negro on October 31st, an event featuring over thirty Halloween activities for all ages."
-  },
-  "inicio": "2026-10-31",
-  "fin": "2026-10-31",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Almería",
-  "provincia": "Almería",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "fiestas",
-   "actividades",
-   "ninos"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
  },
  "f34dfe0130": {
   "url": "https://www.lavanguardia.com/cultura/20261028/11669675/sonar-planea-trasladar-port-vell-playa-edicion-dia-d-2027.html",
@@ -2276,34 +2135,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.85
- },
- "bab9337541": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/27/discoteca-zaragoza-transformara-hotel-maldito-halloween-bajo-responsabilidad-2063336.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-10-27",
-  "es_plan": true,
-  "titulo": "Fiesta temática 'Hotel 666' en discoteca de Zaragoza por Halloween",
-  "resumen": "La discoteca Supernova Club en Zaragoza se transforma en el \"Hotel 666\" para una fiesta de Halloween el 31 de octubre, con personajes terroríficos y música.",
-  "en": {
-   "titulo": "'Hotel 666' themed party at Zaragoza nightclub for Halloween",
-   "resumen": "Supernova Club in Zaragoza transforms into 'Hotel 666' for a Halloween party on October 31st, featuring terrifying characters and music."
-  },
-  "inicio": "2026-10-31",
-  "fin": "2026-10-31",
-  "hora": "23:59",
-  "lugar": "Supernova Club",
-  "municipio": "Zaragoza",
-  "provincia": "Zaragoza",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "fiestas",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
  },
  "1c6e71e8d0": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/29/pancho-varona-giras-joaquin-sabina-jactaba-persona-escenario-admiraba-serrat-2063915.html",
@@ -2558,35 +2389,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "6786fed549": {
-  "url": "https://www.ara.cat/cultura/musica/4a-edicio-festival-boca-porta-musica-urbana-talent-jove-paral-lel-62_25_5893396.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-10-28",
-  "es_plan": true,
-  "titulo": "Festival BOCA 2026 en Paral·lel 62, Barcelona",
-  "resumen": "La sala Paral·lel 62 acoge la 4ª edición del Festival BOCA el 31 de octubre, un evento para adolescentes con música urbana, electrónica e indie. Las entradas tienen un precio de 5 euros.",
-  "en": {
-   "titulo": "BOCA Festival 2026 at Paral·lel 62, Barcelona",
-   "resumen": "Paral·lel 62 hosts the 4th edition of the BOCA Festival on October 31, an event for teenagers featuring urban, electronic, and indie music. Tickets cost 5 euros."
-  },
-  "inicio": "2026-10-31",
-  "fin": "2026-10-31",
-  "hora": null,
-  "lugar": "Paral·lel 62",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": false,
-  "precio": "5 euros",
-  "temas": [
-   "musica",
-   "fiestas",
-   "actividades"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
  "ea0b363e57": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/28/diputacion-zaragoza-expone-fuendetodos-obra-grafica-femenino-maria-cruz-sarvise-2063680.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -2785,34 +2587,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "bfea071913": {
-  "url": "https://www.lavanguardia.com/qf/planes/20261030/11670468/jorge-drexler-esta-debuta-palau-sant-jordi.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-10-30",
-  "es_plan": true,
-  "titulo": "Jorge Drexler debuta en el Palau Sant Jordi de Barcelona",
-  "resumen": "El cantautor uruguayo Jorge Drexler presenta este sábado 31 de octubre su último disco, 'Taracá', en el Palau Sant Jordi de Barcelona. Drexler cuenta con una trayectoria de cuatro décadas y numerosos premios.",
-  "en": {
-   "titulo": "Jorge Drexler debuts at Palau Sant Jordi in Barcelona",
-   "resumen": "Uruguayan singer-songwriter Jorge Drexler will present his latest album, 'Taracá', this Saturday, October 31st, at the Palau Sant Jordi in Barcelona. Drexler has a four-decade career and numerous awards."
-  },
-  "inicio": "2026-10-31",
-  "fin": "2026-10-31",
-  "hora": null,
-  "lugar": "Palau Sant Jordi",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
  "3129da30d5": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/30/banda-mitica-rock-espanol-anuncia-concierto-zaragoza-entradas-2064275.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -2897,34 +2671,6 @@
   "a_cubierto": null,
   "confianza": 0.8
  },
- "d5eb1dc34a": {
-  "url": "https://www.elcorreo.com/culturas/musica/sala-bbk-acoge-sabado-concierto-beneficio-investigacion-20261030113452-nt.html",
-  "fuente": "El Correo (Culturas)",
-  "src": "prensa-elcorreo-culturas",
-  "publicado": "2026-10-30",
-  "es_plan": true,
-  "titulo": "Concierto benéfico en Sala BBK por la investigación del cáncer femenino",
-  "resumen": "La Sala BBK acoge este sábado un concierto a beneficio de la Fundación Contigo, con las actuaciones de Moses & the Tablets y MACFLY.",
-  "en": {
-   "titulo": "Charity Concert at Sala BBK for Women's Cancer Research",
-   "resumen": "Sala BBK hosts a concert this Saturday to benefit the Contigo Foundation, featuring performances by Moses & the Tablets and MACFLY."
-  },
-  "inicio": "2026-10-31",
-  "fin": "2026-10-31",
-  "hora": null,
-  "lugar": "Sala BBK",
-  "municipio": null,
-  "provincia": null,
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica",
-   "actividades"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.5
- },
  "dc921d473d": {
   "url": "https://www.diariovasco.com/culturas/musica/tindersticks-vuelve-donostia-2027-entradas-venta-noviembre-20261030113435-nt.html",
   "fuente": "El Diario Vasco (Culturas)",
@@ -2977,34 +2723,6 @@
   "temas": [
    "cultura",
    "musica"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
- "8ff8ed83c8": {
-  "url": "https://www.diariovasco.com/culturas/musica/desierto-amapolas-nuevo-pop-donostiarra-20261030002036-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-10-30",
-  "es_plan": true,
-  "titulo": "Debut de La Amenaza Constante en Kutxa Fundazioa",
-  "resumen": "La banda local La Amenaza Constante debuta este sábado en Kutxa Fundazioa de Donostia presentando su primer álbum.",
-  "en": {
-   "titulo": "La Amenaza Constante Debuts at Kutxa Fundazioa",
-   "resumen": "Local band La Amenaza Constante debuts this Saturday at Kutxa Fundazioa in Donostia, presenting their first album."
-  },
-  "inicio": "2026-10-31",
-  "fin": "2026-10-31",
-  "hora": null,
-  "lugar": "Kutxa Fundazioa",
-  "municipio": "Donostia",
-  "provincia": "Gipuzkoa",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
   ],
   "a_cubierto": true,
   "confianza": 0.9
@@ -3063,62 +2781,6 @@
    "libros"
   ],
   "a_cubierto": true,
-  "confianza": 0.9
- },
- "8202dea2b4": {
-  "url": "https://www.eldiariomontanes.es/culturas/ruido-interno-estrena-don-juan-familia-versos-20261030220700-nt.html",
-  "fuente": "El Diario Montañés (Culturas)",
-  "src": "prensa-diariomontanes-culturas",
-  "publicado": "2026-10-30",
-  "es_plan": true,
-  "titulo": "Estreno de 'Don Juan' en la Sala Pereda",
-  "resumen": "Este sábado se estrena en la Sala Pereda una nueva adaptación de 'Don Juan' dirigida por Juan Carlos Izquierdo, con cuatro de sus antiguos alumnos como protagonistas.",
-  "en": {
-   "titulo": "'Don Juan' premiere at Sala Pereda",
-   "resumen": "This Saturday, a new adaptation of 'Don Juan' directed by Juan Carlos Izquierdo, starring four of his former students, premieres at Sala Pereda."
-  },
-  "inicio": "2026-10-31",
-  "fin": "2026-10-31",
-  "hora": null,
-  "lugar": "Sala Pereda",
-  "municipio": null,
-  "provincia": "Cantabria",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "libros"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
- "438951789d": {
-  "url": "https://www.eldiariomontanes.es/culturas/mazario-juan-carlos-roman-trazan-relectura-iconografica-20261030080734-nt.html",
-  "fuente": "El Diario Montañés (Culturas)",
-  "src": "prensa-diariomontanes-culturas",
-  "publicado": "2026-10-30",
-  "es_plan": true,
-  "titulo": "Inauguración de 'Gratia Plena' de Mazarío y Juan Carlos Román",
-  "resumen": "Mañana se inaugura en Siboney la muestra 'Gratia Plena', con la relectura iconográfica de las Anunciaciones por Mazarío y Juan Carlos Román.",
-  "en": {
-   "titulo": "Opening of 'Gratia Plena' by Mazarío and Juan Carlos Román",
-   "resumen": "Tomorrow, the exhibition 'Gratia Plena', featuring the iconographic reinterpretation of the Annunciations by Mazarío and Juan Carlos Román, opens at Siboney."
-  },
-  "inicio": "2026-10-31",
-  "fin": "2026-10-31",
-  "hora": null,
-  "lugar": "Siboney",
-  "municipio": null,
-  "provincia": "Cantabria",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "museos"
-  ],
-  "a_cubierto": null,
   "confianza": 0.9
  },
  "98574017ba": {
@@ -3205,33 +2867,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "174b96b287": {
-  "url": "https://www.20minutos.es/musica/morat-se-solidariza-con-las-victimas-accidente-ferroviario-su-concierto-madrid-dolor-se-siente-muy-cerca_7055123_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-10-29",
-  "es_plan": true,
-  "titulo": "Morat en concierto en Madrid",
-  "resumen": "La banda colombiana Morat actúa en Madrid los días 30 y 31 de octubre dentro de su gira 'YEM World Tour'. Dedicaron palabras de solidaridad a las víctimas del accidente ferroviario.",
-  "en": {
-   "titulo": "Morat in concert in Madrid",
-   "resumen": "Colombian band Morat performs in Madrid on October 30th and 31st as part of their 'YEM World Tour'. They dedicated words of solidarity to the victims of the train accident."
-  },
-  "inicio": "2026-10-30",
-  "fin": "2026-10-31",
-  "hora": null,
-  "lugar": "Movistar Arena",
-  "municipio": "Madrid",
-  "provincia": "Madrid",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
  "0a9d432a67": {
   "url": "https://www.20minutos.es/artes/descubre-universo-freudiano-dali-thyssen-junto-hugaceo-crujiente-quizas-que-nos-caiga-mal-nos-hace-entender-su-obra_7054919_0.html",
   "fuente": "20minutos (Cultura)",
@@ -3260,34 +2895,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.9
- },
- "bccfb5e49a": {
-  "url": "https://elpais.com/cultura/2026-10-31/michel-houellebecq-escritor-es-agotador-que-te-llamen-escritor-facha-pero-uno-termina-por-resignarse.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-10-31",
-  "es_plan": true,
-  "titulo": "Michel Houellebecq en el Ja! Festival de Bilbao",
-  "resumen": "El controvertido escritor francés Michel Houellebecq visita el Ja! Festival de Literatura y Arte con Humor de Bilbao. El autor de 'Sumisión' hablará sobre literatura, creación y política en el evento.",
-  "en": {
-   "titulo": "Michel Houellebecq at the Ja! Festival in Bilbao",
-   "resumen": "The controversial French writer Michel Houellebecq visits the Ja! Festival of Literature and Humor in Bilbao. The author of 'Submission' will discuss literature, creation, and politics at the event."
-  },
-  "inicio": "2026-10-31",
-  "fin": "2026-10-31",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Bilbao",
-  "provincia": "Vizcaya",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "libros"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
  },
  "d2c2292ebb": {
   "url": "https://elpais.com/cultura/2026-10-31/lisette-oropesa-da-una-leccion-de-bel-canto-con-bellini-en-el-liceu.html",
@@ -3427,91 +3034,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "4956832dab": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/31/enrique-bunbury-nino-viviamos-pequeno-piso-zaragoza-abuelos-padres-hermanos-2063541.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-10-31",
-  "es_plan": true,
-  "titulo": "Enrique Bunbury en Cali (Colombia) con Nuevas Mutaciones Tour",
-  "resumen": "Enrique Bunbury continúa su gira 'Nuevas Mutaciones Tour' y actúa este sábado 31 de octubre en Cali, Colombia. La gira pasará también por Argentina, Perú, Chile, Estados Unidos y España.",
-  "en": {
-   "titulo": "Enrique Bunbury in Cali (Colombia) with Nuevas Mutaciones Tour",
-   "resumen": "Enrique Bunbury continues his 'Nuevas Mutaciones Tour' and performs this Saturday, October 31st, in Cali, Colombia. The tour will also visit Argentina, Peru, Chile, the United States, and Spain."
-  },
-  "inicio": "2026-10-31",
-  "fin": "2026-10-31",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Cali",
-  "provincia": null,
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.5
- },
- "fd5014cc34": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/31/lectura-tenorio-cine-terror-marcan-oferta-ocio-para-halloween-2064516.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-10-31",
-  "es_plan": true,
-  "titulo": "Oferta de ocio por Halloween en Zaragoza",
-  "resumen": "Zaragoza ofrece diversas actividades para Halloween, incluyendo la lectura del Tenorio en el cementerio de Torrero y maratones de cine de terror. La programación se extiende a los días posteriores.",
-  "en": {
-   "titulo": "Leisure offerings for Halloween in Zaragoza",
-   "resumen": "Zaragoza offers various activities for Halloween, including a reading of 'El Tenorio' in the Torrero cemetery and horror film marathons. The program extends to the following days."
-  },
-  "inicio": "2026-10-31",
-  "fin": "2026-10-31",
-  "hora": null,
-  "lugar": "Cementerio de Torrero",
-  "municipio": "Zaragoza",
-  "provincia": "Zaragoza",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "fiestas",
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "1f384cd9d1": {
-  "url": "https://www.elnortedecastilla.es/culturas/seminci/programa/programa-completo-seminci-2026-sabado-octubre-20261031083753-nt.html",
-  "fuente": "El Norte de Castilla (Culturas)",
-  "src": "prensa-nortecastilla-culturas",
-  "publicado": "2026-10-31",
-  "es_plan": true,
-  "titulo": "Programa completo de la Seminci 2026: sábado 31 de octubre",
-  "resumen": "Consulta el programa completo de la jornada de clausura de la Semana Internacional del Cine de Valladolid.",
-  "en": {
-   "titulo": "Full program of Seminci 2026: Saturday, October 31",
-   "resumen": "Check the complete program for the closing day of the Valladolid International Film Festival."
-  },
-  "inicio": "2026-10-31",
-  "fin": "2026-10-31",
-  "hora": null,
-  "lugar": "Seminci",
-  "municipio": "Valladolid",
-  "provincia": "Valladolid",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
  "b2d348c8ff": {
   "url": "https://www.ideal.es/culturas/francisco-carreno-recorre-camino-maravillas-escondida-20261031115056-nt.html",
   "fuente": "Ideal (Culturas)",
@@ -3624,34 +3146,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "2f3ef414bc": {
-  "url": "https://www.lasprovincias.es/culturas/tv/tve-emite-sabado-boda-mejor-amigo-comedia-20261030000707-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-10-31",
-  "es_plan": true,
-  "titulo": "TVE emite este sábado 'La boda de mi mejor amigo'",
-  "resumen": "La televisión pública emite este sábado la comedia romántica 'La boda de mi mejor amigo', protagonizada por Julia Roberts y Dermot Mulroney, para disfrutar durante el fin de semana.",
-  "en": {
-   "titulo": "TVE broadcasts 'My Best Friend's Wedding' this Saturday",
-   "resumen": "Public television broadcasts the romantic comedy 'My Best Friend's Wedding', starring Julia Roberts and Dermot Mulroney, for weekend enjoyment."
-  },
-  "inicio": "2026-10-31",
-  "fin": "2026-10-31",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "pantalla",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
  },
  "9ea44f6c4d": {
   "url": "https://www.eldiariomontanes.es/culturas/filmoteca-reedita-alianza-opera-oviedo-abrira-macbeth-20261031082800-nt.html",
@@ -3986,34 +3480,6 @@
   "temas": [
    "pantalla",
    "actividades"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
- "9c9a2c727d": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/30/cierra-sus-puertas-moliner-7-sala-zaragoza-vista-situacion-tuvimos-que-buscar-un-plan-b-2064518.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-10-30",
-  "es_plan": true,
-  "titulo": "Moliner 7 Sala en Zaragoza cierra sus puertas",
-  "resumen": "Moliner 7 Sala en Zaragoza cierra definitivamente sus puertas el 30 de octubre, pero su terraza en el Parque Palomar continúa con conciertos y eventos. Hay actuaciones programadas para el 30 y 31 de octubre.",
-  "en": {
-   "titulo": "Moliner 7 Sala in Zaragoza closes its doors",
-   "resumen": "Moliner 7 Sala in Zaragoza is definitively closing its doors on October 30th, but its terrace in Parque Palomar continues with concerts and events. Performances are scheduled for October 30th and 31st."
-  },
-  "inicio": "2026-10-30",
-  "fin": "2026-10-31",
-  "hora": null,
-  "lugar": "Moliner 7 Terraza",
-  "municipio": "Zaragoza",
-  "provincia": "Zaragoza",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica",
-   "fiestas"
   ],
   "a_cubierto": null,
   "confianza": 0.9
@@ -22069,34 +21535,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "173eab9950": {
-  "url": "https://www.20minutos.es/cultura/gran-simbolica-biblioteca-umberto-eco-se-muda-bolonia-mas-33-000-volumenes-ordenados-como-un-tetris_7066262_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-11-26",
-  "es_plan": false
- },
- "8db9212971": {
-  "url": "https://www.20minutos.es/musica/ana-torroja-sidonie-jorge-drexler-sanguijuelas-guadiana-encabezan-cartel-30-aniversario-sonorama_7066060_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-11-26",
-  "es_plan": false
- },
- "0112709ba8": {
-  "url": "https://www.20minutos.es/libros/fuego-raiz-reune-las-letras-gata-cattana-rescata-siete-canciones-ineditas-artista_7066046_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-11-26",
-  "es_plan": false
- },
- "2a2b6a5797": {
-  "url": "https://www.20minutos.es/cultura/blogs/yaestaellistoquetodolosabe/curioso-origen-seis-terminos-relacionados-con-las-elecciones_7056263_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-11-26",
-  "es_plan": false
- },
  "ae6d2019f8": {
   "url": "https://elpais.com/cultura/cine/2026-11-26/you-can-see-everything-la-pelicula-de-la-que-todo-el-mundo-habla-llega-a-espana-por-un-solo-dia.html",
   "fuente": "El País (Cultura)",
@@ -22124,13 +21562,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "722989476d": {
-  "url": "https://elpais.com/cultura/2026-11-26/alumnos-de-teatro-de-zaragoza-denuncian-en-el-defensor-del-pueblo-aragones-que-el-ayuntamiento-pp-le-ha-vetado-una-obra.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-26",
-  "es_plan": false
  },
  "7e4816819f": {
   "url": "https://elpais.com/cultura/cine/2026-11-26/pawel-pawlikowski-director-de-cine-el-mundo-digital-ha-entrado-en-nuestros-cerebros-y-esta-haciendo-ruidos-terribles.html",
@@ -22160,13 +21591,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "68c12b0636": {
-  "url": "https://elpais.com/cultura/2026-11-26/la-cultura-en-los-programas-electorales-medidas-ausencias-posibles-acuerdos-y-choques.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-26",
-  "es_plan": false
- },
  "9fe168431f": {
   "url": "https://elpais.com/cultura/musica/2026-11-26/marianne-crebassa-se-corona-en-la-clemenza-di-tito-de-jordi-savall-en-el-liceu.html",
   "fuente": "El País (Cultura)",
@@ -22194,13 +21618,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "236d9811ee": {
-  "url": "https://elpais.com/espana/catalunya/2026-11-26/el-mago-pop-compra-el-teatro-regina-su-tercera-sala-en-barcelona.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-26",
-  "es_plan": false
  },
  "ccb78bbca6": {
   "url": "https://elpais.com/cultura/2026-11-26/la-era-atomica-en-el-cccb-es-la-bomba.html",
@@ -22231,27 +21648,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "e9d34c4528": {
-  "url": "https://elpais.com/cultura/2026-11-26/a-la-conquista-teatral-de-la-espana-vaciada.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-26",
-  "es_plan": false
- },
- "368a945642": {
-  "url": "https://www.lavanguardia.com/cultura/20261126/11694035/karla-sofia-gascon-regresa-emilia-perez-convertida-villana-western-feminista.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-26",
-  "es_plan": false
- },
- "ae1764d02d": {
-  "url": "https://www.lavanguardia.com/cultura/cine/20261126/11688060/que-parecen-juegos-hambre-realidad-politica-ee-uu.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-26",
-  "es_plan": false
- },
  "f723db23e5": {
   "url": "https://www.lavanguardia.com/cultura/20261126/11693810/joan-dausa-agota-hora-7-000-entradas-vendidas-paris.html",
   "fuente": "La Vanguardia (Cultura)",
@@ -22279,41 +21675,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "04441e741f": {
-  "url": "https://www.lavanguardia.com/cultura/20261126/11693734/mago-pop-adquiere-propiedad-teatro-regina-barcelona.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-26",
-  "es_plan": false
- },
- "043a2eac3d": {
-  "url": "https://www.lavanguardia.com/cultura/20261126/11693366/imparable-viaje-bola-negra-oscars.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-26",
-  "es_plan": false
- },
- "fb4611f1f0": {
-  "url": "https://www.lavanguardia.com/cultura/20261126/11693639/nuestra-civilizacion-emergencia.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-26",
-  "es_plan": false
- },
- "1d599578d9": {
-  "url": "https://www.lavanguardia.com/cultura/20261126/11693516/liceu-aplaude-piedad-tito-voz-sesto-maestria-savall.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-26",
-  "es_plan": false
- },
- "a5f6a2cbac": {
-  "url": "https://www.ara.cat/cultura/gerard-depardieu-anira-judici-acusat-violacio_1_5923953.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-11-26",
-  "es_plan": false
  },
  "c1416d669c": {
   "url": "https://www.ara.cat/media/he-tingut-etapes-molta-hipocondria-neixer-fill-marxar_128_5922796.html",
@@ -22344,34 +21705,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "c66b175880": {
-  "url": "https://www.ara.cat/cultura/opera/mozart-jordi-savall-bon-gust-elegancia-liceu_1_5923613.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-11-26",
-  "es_plan": false
- },
- "c15eb18865": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/26/ayuntamiento-zaragoza-defiuende-no-veto-censura-escuela-teatro-2072135.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-26",
-  "es_plan": false
- },
- "6e7bed60bb": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/26/critica-pelicula-nuevas-desventuras-cliff-booth-desproposito-2072101.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-26",
-  "es_plan": false
- },
- "c81b285358": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/26/pedro-sanchez-denuncia-censura-ayuntamiento-zaragoza-involucion-quieren-derecha-2072069.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-26",
-  "es_plan": false
- },
  "80360ccf98": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/26/eva-armisen-dibuja-huesca-un-inventario-las-pequenas-grandes-cosas-vida-2072055.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -22399,13 +21732,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.85
- },
- "d9f21db60c": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/26/raphael-83-anos-cantante-no-es-necesario-llevar-bandera-calle-ni-exhibirla-para-ser-buen-espanol-2068991.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-26",
-  "es_plan": false
  },
  "8ec6c24284": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/26/espiritu-circo-sol-llega-zaragoza-cuatro-funciones-2072026.html",
@@ -22463,34 +21789,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "d51056c58b": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/26/isabel-preysler-76anos-desayuno-agua-caliente-lima-semillas-lino-termino-vaso-agua-jamaica-2069461.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-26",
-  "es_plan": false
- },
- "0f9c1d2459": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/26/muere-veruschka-87-anos-primera-supermodelo-alemana-musa-dali-2071970.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-26",
-  "es_plan": false
- },
- "2ccd0bf5f1": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/26/luis-zahera-60-anos-desayunar-como-cuatro-huevos-fritos-pan-fruta-nueces-sandwich-jamon-queso-fundido-leche-avena-polen-2071117.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-26",
-  "es_plan": false
- },
- "358fdd9aad": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/26/karla-sofia-gascon-harta-maldad-gente-destruyendo-otros-cine-estrenos-2071968.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-26",
-  "es_plan": false
  },
  "6484dc7fbc": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/26/anna-saura-grabe-mi-padre-con-intencion-conservar-sus-historias-2071803.html",
@@ -22575,13 +21873,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "916e48d35e": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/26/pancho-varona-69anos-dio-pena-vi-ultimos-conciertos-joaquin-sabina-persona-conocia-2071951.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-26",
-  "es_plan": false
- },
  "2f63ea0b46": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/26/maximo-huerta-55anos-ocurrido-ceuta-pasado-otra-ciudad-peninsula-grave-2071950.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -22610,13 +21901,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "3496c487e1": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/26/miguel-bose-70anos-estoy-orgulloso-ser-espanol-no-cansaremos-encima-pais-2064804.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-26",
-  "es_plan": false
- },
  "c017a40d75": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/26/presente-futuro-coleccionismo-arte-analiza-museo-goya-zaragoza-2071930.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -22644,20 +21928,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "77217bb6c8": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/26/raices-separadas-enrique-bunbury-eva-amaral-6kilometros-distancia-zaragoza-2071870.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-26",
-  "es_plan": false
- },
- "398c811d1e": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/26/ecce-homo-borja-episodio-serie-futurama-2071716.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-26",
-  "es_plan": false
  },
  "970c00ffa2": {
   "url": "https://www.elnortedecastilla.es/culturas/teatro/josep-maria-pou-dejaria-escuchar-quinta-beethoven-20261126082331-nt.html",
@@ -22743,13 +22013,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "ef839d7fff": {
-  "url": "https://www.ideal.es/culturas/jaen/somion-ciudad-oficios-imposibles-pone-fin-ciclo-20261126132418-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-26",
-  "es_plan": false
- },
  "7bea5afdd9": {
   "url": "https://www.ideal.es/culturas/jaen/dos-luces-exhibe-martos-dos-etapas-artisticas-20261126131405-nt.html",
   "fuente": "Ideal (Culturas)",
@@ -22806,20 +22069,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.9
- },
- "29b6bf6817": {
-  "url": "https://www.ideal.es/culturas/granada-estrena-culturometro-medir-semana-pulso-artistico-20261126115650-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-26",
-  "es_plan": false
- },
- "d0a9a61a25": {
-  "url": "https://www.ideal.es/culturas/laurie-anderson-perdedores-vez-vida-20261126113827-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-26",
-  "es_plan": false
  },
  "581b19b544": {
   "url": "https://www.elcorreo.com/culturas/arte/peripecias-steve-mccurry-alla-fotografia-hizo-famoso-20261126164152-nt.html",
@@ -22989,13 +22238,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "9acb3bce96": {
-  "url": "https://www.lasprovincias.es/culturas/buenas-noches-estrena-hoy-cuarto-episodio-20261125010315-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-26",
-  "es_plan": false
  },
  "f4600f9078": {
   "url": "https://www.lasprovincias.es/culturas/tv/dos-clasicos-noventa-revolucionaron-cine-terror-emiten-20261125003817-nt.html",
