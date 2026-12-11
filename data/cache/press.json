@@ -34381,5 +34381,864 @@
   "src": "prensa-hoy-culturas",
   "publicado": "2026-12-10",
   "es_plan": false
+ },
+ "835093e704": {
+  "url": "https://www.europapress.es/cultura/noticia-torres-compara-fundacion-franco-hipotetica-fundacion-hitler-cree-an-no-llega-fondo-asunto-20261211215259.html",
+  "fuente": "Europa Press (Cultura)",
+  "src": "prensa-europapress-cultura",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "d43829186e": {
+  "url": "https://www.20minutos.es/musica/madrid-homenajea-robe-iniesta-con-una-placa-carabanchel-donde-estuvo-sala-sukursal-escenario-sus-conciertos_7072359_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "53bf0a3387": {
+  "url": "https://www.20minutos.es/libros/nuria-borras-premio-adonais-por-su-poemario-solsticio-mi-sobre-sus-cambios-vitales-los-sociales_7072353_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "3ab4efd297": {
+  "url": "https://www.20minutos.es/musica/arde-bogota-alcala-norte-entre-los-finalistas-premio-ruido-mejor-disco-ano_7072339_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "eb335d994a": {
+  "url": "https://www.20minutos.es/libros/rosa-lopez-anuncia-sus-memorias-rosa-que-las-que-cuenta-como-tras-exito-se-ha-caido-se-ha-levantado_7072259_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-11",
+  "es_plan": true,
+  "titulo": "Rosa López anuncia sus memorias 'Rosa de qué' para el 8 de abril",
+  "resumen": "La cantante Rosa López publicará sus memorias, tituladas 'Rosa de qué', el próximo 8 de abril, donde relata su trayectoria tras su paso por Operación Triunfo.",
+  "en": {
+   "titulo": "Rosa López announces her memoir 'Rosa de qué' for April 8th",
+   "resumen": "Singer Rosa López will publish her memoir, titled 'Rosa de qué', on April 8th, recounting her career after participating in Operación Triunfo."
+  },
+  "inicio": "2027-04-08",
+  "fin": "2027-04-08",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "2d9181f730": {
+  "url": "https://www.20minutos.es/musica/dabuti-adelanta-las-campanadas-vuelven-sus-preuvas-con-musica-directo-los-exitos-los-80-los-90_7072229_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-11",
+  "es_plan": true,
+  "titulo": "Dabuti adelanta las campanadas con Preuvas y música de los 80 y 90",
+  "resumen": "Dabuti organiza dos citas de Preuvas los días 18 y 26 de diciembre en La Sala del Movistar Arena de Madrid, con DJ, banda en directo y éxitos de los 80 y 90.",
+  "en": {
+   "titulo": "Dabuti brings forward New Year's Eve with 'Preuvas' and 80s/90s music",
+   "resumen": "Dabuti is organizing two 'Preuvas' events on December 18th and 26th at La Sala del Movistar Arena in Madrid, featuring DJs, a live band, and hits from the 80s and 90s."
+  },
+  "inicio": "2026-12-18",
+  "fin": "2026-12-26",
+  "hora": "18:30",
+  "lugar": "La Sala del Movistar Arena",
+  "municipio": "Madrid",
+  "provincia": "Madrid",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "fiestas",
+   "actividades"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "31a98502db": {
+  "url": "https://www.20minutos.es/musica/david-otero-cuenta-venganza-malevola-contra-unos-porteros-discoteca-que-inspiro-cancion-zapatillas_7072214_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "206857ca29": {
+  "url": "https://www.20minutos.es/musica/bisbal-olivia-rodrigo-hilary-duff-entre-otros-ponen-banda-sonora-navidad-con-ironia-mensajes-contra-guerra_7072145_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "15eb572a52": {
+  "url": "https://www.20minutos.es/cultura/juan-luis-cebrian-periodista-que-se-quedo-por-segunda-vez-arcen-carrera-por-dirigir-real-academia-lengua_7071837_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "b9decb5e92": {
+  "url": "https://www.20minutos.es/cultura/espana-acunara-monedas-dos-euros-dedicadas-conjunto-arqueologico-merida_7072124_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-11",
+  "es_plan": true,
+  "titulo": "España acuñará monedas de dos euros dedicadas al Templo de Diana de Mérida",
+  "resumen": "España emitirá una moneda conmemorativa de dos euros dedicada al conjunto arqueológico de Mérida, que reproducirá el Templo de Diana y se pondrá en circulación en el primer trimestre de 2027.",
+  "en": {
+   "titulo": "Spain will mint two-euro coins dedicated to the Temple of Diana in Mérida",
+   "resumen": "Spain will issue a commemorative two-euro coin dedicated to the archaeological site of Mérida, featuring the Temple of Diana, to be circulated in the first quarter of 2027."
+  },
+  "inicio": "2027-01-01",
+  "fin": "2027-03-31",
+  "hora": null,
+  "lugar": null,
+  "municipio": "Mérida",
+  "provincia": "Badajoz",
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": "2 euros",
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "8bc80447d8": {
+  "url": "https://www.20minutos.es/musica/accidente-que-paralizo-2016-carrera-supersubmarina-un-exito-interrumpido-forzosamente-que-resurge-proximo-ano_7072097_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-11",
+  "es_plan": true,
+  "titulo": "Supersubmarina anuncia concierto en Madrid el 2 de marzo de 2027",
+  "resumen": "La banda Supersubmarina dará un concierto el 2 de marzo de 2027 en el Movistar Arena de Madrid, reuniéndose una década después de su accidente de tráfico.",
+  "en": {
+   "titulo": "Supersubmarina announces concert in Madrid on March 2, 2027",
+   "resumen": "The band Supersubmarina will perform a concert on March 2, 2027, at the Movistar Arena in Madrid, reuniting a decade after their traffic accident."
+  },
+  "inicio": "2027-03-02",
+  "fin": "2027-03-02",
+  "hora": null,
+  "lugar": "Movistar Arena",
+  "municipio": "Madrid",
+  "provincia": "Madrid",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "396bd665b1": {
+  "url": "https://www.20minutos.es/cultura/isabel-ordaz-teatro-es-como-una-misa-que-hacemos-comunidad-todo-demas-se-vive-soledad-elites_7070963_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "87653e92e5": {
+  "url": "https://elpais.com/cultura/2026-12-11/ines-fernandez-ordonez-directora-de-la-rae-hay-que-averiguar-si-el-proximo-gobierno-sigue-considerando-a-la-rae-una-cuestion-de-estado.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "f4a8d8b77c": {
+  "url": "https://elpais.com/cultura/2026-12-11/la-paz-despues-de-la-tormenta-en-system-of-a-down-a-la-mierda-el-negocio-disfrutemos-de-estar-juntos.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "8039e0143a": {
+  "url": "https://elpais.com/cultura/cine/2026-12-11/en-nombre-de-otro-los-excesos-de-oriol-paulo-un-prestidigitador-del-juego-criminal.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-11",
+  "es_plan": true,
+  "titulo": "Estreno de 'En nombre de otro' en Netflix el 11 de diciembre",
+  "resumen": "La película 'En nombre de otro', dirigida por Oriol Paulo y protagonizada por Eduard Fernández y Mario Casas, se estrena en Netflix el 11 de diciembre.",
+  "en": {
+   "titulo": "Premiere of 'En nombre de otro' on Netflix on December 11th",
+   "resumen": "The film 'En nombre de otro', directed by Oriol Paulo and starring Eduard Fernández and Mario Casas, premieres on Netflix on December 11th."
+  },
+  "inicio": "2026-12-11",
+  "fin": "2026-12-11",
+  "hora": null,
+  "lugar": "Netflix",
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "0423b878fa": {
+  "url": "https://elpais.com/cultura/cine/2026-12-11/lejos-de-los-arboles-en-busca-de-un-tesoro-sonoro.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-11",
+  "es_plan": true,
+  "titulo": "Estreno de 'Lejos de los árboles' en cines",
+  "resumen": "La película de Meritxell Colell, 'Lejos de los árboles', se estrena el 11 de diciembre. Explora la memoria a través de sonidos y lenguas en la selva peruana.",
+  "en": {
+   "titulo": "'Lejos de los árboles' premieres in cinemas",
+   "resumen": "Meritxell Colell's film, 'Lejos de los árboles', premieres on December 11th. It explores memory through sounds and languages in the Peruvian jungle."
+  },
+  "inicio": "2026-12-11",
+  "fin": "2026-12-11",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": "España",
+  "ambito": "nacional",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "musica"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "9e288ac4c1": {
+  "url": "https://elpais.com/cultura/cine/2026-12-11/salen-las-lobas-gruesa-denuncia-del-sistema-de-internamiento-de-menores.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-11",
+  "es_plan": true,
+  "titulo": "Estreno de 'Salen las lobas' en cines",
+  "resumen": "El debut de Claudia Estrada Tarascó, 'Salen las lobas', se estrena el 11 de diciembre. La película aborda el sistema de internamiento de menores con un mensaje crítico.",
+  "en": {
+   "titulo": "'Salen las lobas' premieres in cinemas",
+   "resumen": "Claudia Estrada Tarascó's debut film, 'Salen las lobas', premieres on December 11th. The film addresses the juvenile detention system with a critical message."
+  },
+  "inicio": "2026-12-11",
+  "fin": "2026-12-11",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": "España",
+  "ambito": "nacional",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "1204c80cd4": {
+  "url": "https://elpais.com/cultura/cine/2026-12-11/el-dia-que-ella-volvio-el-cine-de-camara-de-hong-sangsoo-fluye-como-ninguno.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-11",
+  "es_plan": true,
+  "titulo": "Estreno de 'El día que ella volvió' en cines",
+  "resumen": "La nueva película de Hong Sangsoo, 'El día que ella volvió', se estrena el 11 de diciembre. Es un drama sobre una actriz retirada que regresa a su oficio.",
+  "en": {
+   "titulo": "'El día que ella volvió' premieres in cinemas",
+   "resumen": "Hong Sangsoo's new film, 'El día que ella volvió', premieres on December 11th. It is a drama about a retired actress returning to her profession."
+  },
+  "inicio": "2026-12-11",
+  "fin": "2026-12-11",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": "España",
+  "ambito": "nacional",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "8cb77152a8": {
+  "url": "https://elpais.com/suscripciones/elpaismas/2026-12-11/hazte-con-tu-tarjeta-de-amigo-premium-del-centro-botin-de-santander.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "4d4337bbef": {
+  "url": "https://elpais.com/suscripciones/elpaismas/experiencias/2026-12-11/salta-conmigo-el-show-musical-a-un-precio-unico.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "3e413269e7": {
+  "url": "https://elpais.com/cultura/el-toro-por-los-cuernos/2026-12-11/curro-diaz-de-la-perdida-de-la-zona-de-confort-a-un-gran-reserva-del-toreo.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "7e681add72": {
+  "url": "https://www.lavanguardia.com/cultura/20261211/11706425/obc-reactiva-huelga-cancela-cascanueces-semana.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "986494f6a5": {
+  "url": "https://www.lavanguardia.com/cultura/20261211/11706395/carmen-iglesias-deja-direccion-real-academia-historia-doce-anos-frente.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "c243edf8c9": {
+  "url": "https://www.lavanguardia.com/cultura/20261211/11706210/institut-teatre-abre-expediente-aparta-profesor-denuncia-once-alumnos-acoso-sexual.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "cd7fe7e5f5": {
+  "url": "https://www.lavanguardia.com/cultura/20261211/11706203/bibliotecarios-huelga-reparten-carbon-navidad.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "44c5d872a3": {
+  "url": "https://www.lavanguardia.com/cultura/musica/20261211/11706182/bruno-mars-anuncia-tercer-concierto-barcelona-altisima-demanda.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-11",
+  "es_plan": true,
+  "titulo": "Tercer concierto de Bruno Mars en Barcelona",
+  "resumen": "Bruno Mars añade un tercer concierto en Barcelona el 11 de agosto de 2027 en el Estadi Olímpic Lluís Companys, debido a la alta demanda.",
+  "en": {
+   "titulo": "Bruno Mars announces a third concert in Barcelona",
+   "resumen": "Bruno Mars adds a third concert in Barcelona on August 11, 2027, at the Estadi Olímpic Lluís Companys, due to high demand."
+  },
+  "inicio": "2027-08-11",
+  "fin": "2027-08-11",
+  "hora": null,
+  "lugar": "Estadi Olímpic Lluís Companys",
+  "municipio": "Barcelona",
+  "provincia": "Barcelona",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "976d341af5": {
+  "url": "https://www.lavanguardia.com/cultura/20261211/11681872/space-opera-arabofuturista-mahmud-sayed.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "0654e2c26d": {
+  "url": "https://www.lavanguardia.com/encatala/20261211/11681871/space-opera-arabfuturista-mahmud-sayed.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "7d88c32a17": {
+  "url": "https://www.lavanguardia.com/cultura/20261211/11705732/viaje-manton-manila-flamenco-queer.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "d3beee9738": {
+  "url": "https://www.lavanguardia.com/cultura/20261211/11705736/guggenheim-abu-dabi-museo-mas-grande-fundacion-abre-puertas.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-11",
+  "es_plan": true,
+  "titulo": "Apertura del Guggenheim Abu Dabi",
+  "resumen": "El Guggenheim Abu Dabi, el museo más grande de la fundación, abre sus puertas al público este viernes. Albergará arte moderno y contemporáneo de más de 500 artistas.",
+  "en": {
+   "titulo": "Guggenheim Abu Dhabi opens its doors",
+   "resumen": "The Guggenheim Abu Dhabi, the foundation's largest museum, opens its doors to the public this Friday. It will house modern and contemporary art from over 500 artists."
+  },
+  "inicio": "2026-12-11",
+  "fin": "2026-12-11",
+  "hora": null,
+  "lugar": "Guggenheim Abu Dhabi",
+  "municipio": "Abu Dabi",
+  "provincia": "Abu Dabi",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.5
+ },
+ "1aae71f3b6": {
+  "url": "https://www.lavanguardia.com/cultura/20261211/11705324/democracia-lololocracia.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "a700a5caa6": {
+  "url": "https://www.lavanguardia.com/qf/planes/20261211/11705263/joan-dausa-mishima-musica-navidad-cogidas-mano.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "0dd0b04d87": {
+  "url": "https://www.lavanguardia.com/qf/planes/20261211/11705250/tomasa-despedida-duele.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "54edb7db52": {
+  "url": "https://www.lavanguardia.com/cultura/20261211/11705189/lejos-arboles-quipu-cinematografico-otros-estrenos-semana.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-11",
+  "es_plan": true,
+  "titulo": "Estrenos de cine del 11 de diciembre",
+  "resumen": "Se estrenan varias películas en cines este 11 de diciembre, incluyendo 'Lejos de los árboles' y otras obras analizadas por críticos.",
+  "en": {
+   "titulo": "Cinema Premieres of December 11th",
+   "resumen": "Several films premiere in cinemas this December 11th, including 'Lejos de los árboles' and other works analyzed by critics."
+  },
+  "inicio": "2026-12-11",
+  "fin": "2026-12-11",
+  "hora": null,
+  "lugar": "Cines",
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "6e65530aed": {
+  "url": "https://www.lavanguardia.com/cultura/teatro/20261211/11704160/compania-els-pirates-instala-espai-texas-navidad-l-estiueig.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-11",
+  "es_plan": true,
+  "titulo": "Els Pirates Teatre en Espai Texas por Navidad",
+  "resumen": "La compañía Els Pirates Teatre presenta su adaptación de 'L’estiueig' en el Espai Texas de Barcelona del 16 de diciembre al 14 de enero.",
+  "en": {
+   "titulo": "Els Pirates Teatre at Espai Texas for Christmas",
+   "resumen": "The company Els Pirates Teatre presents its adaptation of 'L’estiueig' at Espai Texas in Barcelona from December 16th to January 14th."
+  },
+  "inicio": "2026-12-16",
+  "fin": "2027-01-14",
+  "hora": null,
+  "lugar": "Espai Texas",
+  "municipio": "Barcelona",
+  "provincia": "Barcelona",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "c9f2f1e9b6": {
+  "url": "https://www.lavanguardia.com/qf/20261211/11704126/dos-dos-comedia-intercambio-parejas.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-11",
+  "es_plan": true,
+  "titulo": "'Dos + Dos', comedia sobre crisis de los 40",
+  "resumen": "Gracia Querejeta dirige 'Dos + Dos', una comedia sobre la crisis de los 40 que explora el intercambio de parejas, estrenada el 11 de diciembre.",
+  "en": {
+   "titulo": "'Dos + Dos', a Comedy About Midlife Crisis",
+   "resumen": "Gracia Querejeta directs 'Dos + Dos', a comedy about midlife crisis exploring partner swapping, premiering on December 11th."
+  },
+  "inicio": "2026-12-11",
+  "fin": "2026-12-11",
+  "hora": null,
+  "lugar": "Cines",
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "af04afaee7": {
+  "url": "https://www.lavanguardia.com/cultura/20261211/11702824/kohei-kadowaki-me-gustaria-espectador-saliera-cine-ganas-vivir-mas-valentia.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "b1aff79265": {
+  "url": "https://www.lavanguardia.com/qf/20261211/11702327/super-mesias-cascanueces-guia-clasica-navidad.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "29fe27472b": {
+  "url": "https://www.lavanguardia.com/cultura/cine/20261211/11701264/cartas-precio-plantar-cara.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-11",
+  "es_plan": true,
+  "titulo": "'Cartas de Estado', drama premiado en Berlinale",
+  "resumen": "El drama 'Cartas de Estado', ganador del Oso de Oro en la Berlinale, se estrena el 11 de diciembre, abordando el precio de disentir.",
+  "en": {
+   "titulo": "'Cartas de Estado', Drama Awarded at Berlinale",
+   "resumen": "The drama 'Cartas de Estado', winner of the Golden Bear at Berlinale, premieres on December 11th, addressing the cost of dissent."
+  },
+  "inicio": "2026-12-11",
+  "fin": "2026-12-11",
+  "hora": null,
+  "lugar": "Cines",
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "a4ff375702": {
+  "url": "https://www.ara.cat/cultura/teatre/institut-teatre-investiga-professor-assetjament-sexual_1_5939650.html",
+  "fuente": "Ara (Cultura)",
+  "src": "prensa-ara-cultura",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "1a7f8cda12": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/11/corto-argentino-que-estas-haciendo-gana-primer-premio-mirada-tabu-2026-palmares-completo-2076585.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "46f8b2635a": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/11/leon-xiv-saluda-clooney-susan-sarandon-invitados-concierto-solidario-vaticano-2076556.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-11",
+  "es_plan": true,
+  "titulo": "Concierto solidario en el Vaticano",
+  "resumen": "El Papa León XIV saluda a invitados de un concierto solidario en el Vaticano este sábado, con artistas como Joan Baez y Tony Hadley, para recaudar fondos.",
+  "en": {
+   "titulo": "Charity Concert in the Vatican",
+   "resumen": "Pope Leo XIV greets guests at a charity concert in the Vatican this Saturday, featuring artists like Joan Baez and Tony Hadley, to raise funds."
+  },
+  "inicio": "2026-12-12",
+  "fin": "2026-12-12",
+  "hora": null,
+  "lugar": "Vaticano",
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "bb6bbb63c6": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/11/muere-luis-calvo-impulsor-los-principales-festivales-huesca-2076524.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "e6ec83a91f": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/11/ines-fernandez-ordonez-directora-rae-academia-no-es-una-gran-empresa-es-una-gran-institucion-cultural-2076492.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "18bb2b0388": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/11/institut-teatre-abre-expediente-disciplinario-aparta-profesor-acoso-sexual-2076498.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "c53403c809": {
+  "url": "https://www.heraldo.es/ocio-y-cultura/institut-teatre-abre-expediente-profesor-acoso-sexual-2076496-2.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "77dc743e22": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/11/alec-baldwin-sobre-santiago-segura-es-como-un-pequeno-diablo-2076491.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "5a8852d0c6": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/11/critica-pelicula-dos-dos-intercambio-parejas-sentimientos-2076386.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "770a0267e4": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/11/sonsoles-onega-49anos-desayuno-cafe-avena-hidrato-absorcion-lenta-permite-llegar-almuerzo-tranquila-2076420.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "218641fb61": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/11/alberto-chicote-nochevieja-padres-hermano-dan-casa-mujer-queda-restaurante-termino-campanadas-cambio-voy-currar-2076405.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "dc9ec14b2b": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/11/museo-huesca-invita-retroceder-1-000-anos-hasta-origen-reino-aragon-con-piezas-ineditas-espana-2076312.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-11",
+  "es_plan": true,
+  "titulo": "Exposición 'Hace mil años' en el Museo de Huesca",
+  "resumen": "El Museo de Huesca presenta la exposición 'Hace mil años. La formación del reino de los aragoneses', que muestra 42 piezas originales, maquetas y reproducciones sobre el nacimiento del Reino de Aragón. Algunas piezas son inéditas en España.",
+  "en": {
+   "titulo": "'A Thousand Years Ago' exhibition at the Huesca Museum",
+   "resumen": "The Huesca Museum presents the exhibition 'A Thousand Years Ago. The Formation of the Kingdom of the Aragonese', featuring 42 original pieces, models, and reproductions about the birth of the Kingdom of Aragon. Some pieces are exhibited in Spain for the first time."
+  },
+  "inicio": "2026-12-11",
+  "fin": "2026-12-11",
+  "hora": null,
+  "lugar": "Museo de Huesca",
+  "municipio": "Huesca",
+  "provincia": "Huesca",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "244cde0f8a": {
+  "url": "https://www.heraldo.es/ocio-y-cultura/fotos-exposicion-huesca-sobre-origen-reino-aragon-2076375-1.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-11",
+  "es_plan": true,
+  "titulo": "Exposición sobre el origen del Reino de Aragón en Huesca",
+  "resumen": "Una exposición en Huesca, visitable hasta el 2 de marzo, detalla la etapa de formación de Aragón entre los siglos XI y XII. Permite conocer la historia del nacimiento del reino.",
+  "en": {
+   "titulo": "Exhibition on the origin of the Kingdom of Aragon in Huesca",
+   "resumen": "An exhibition in Huesca, open until March 2nd, details the formation period of Aragon between the 11th and 12th centuries. It allows visitors to learn about the history of the kingdom's birth."
+  },
+  "inicio": "2026-12-11",
+  "fin": "2027-03-02",
+  "hora": null,
+  "lugar": null,
+  "municipio": "Huesca",
+  "provincia": "Huesca",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "232feb2f8a": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/11/asi-avanza-excavacion-cabaneta-ciudad-romana-oculta-junto-zaragoza-2076371.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-11",
+  "es_plan": true,
+  "titulo": "Visita guiada a la excavación de la ciudad romana La Cabañeta",
+  "resumen": "Se organiza una visita guiada el 20 de diciembre a las 11:00 al yacimiento arqueológico de La Cabañeta, cerca de Zaragoza. El objetivo es acercar el patrimonio romano a los ciudadanos.",
+  "en": {
+   "titulo": "Guided tour of the Roman city excavation at La Cabañeta",
+   "resumen": "A guided tour is organized for December 20th at 11:00 AM to the archaeological site of La Cabañeta, near Zaragoza. The aim is to bring Roman heritage closer to citizens."
+  },
+  "inicio": "2026-12-20",
+  "fin": "2026-12-20",
+  "hora": "11:00",
+  "lugar": "Yacimiento arqueológico de La Cabañeta",
+  "municipio": "El Burgo de Ebro",
+  "provincia": "Zaragoza",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "rutas"
+  ],
+  "a_cubierto": false,
+  "confianza": 0.9
+ },
+ "d02da80574": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/11/ramon-arcusa-duo-dinamico-manolo-yo-conocimos-fabrica-motores-aviacion-familias-humildes-currantes-2076338.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "ad28212fa8": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/11/famoso-mercadillo-armas-celebra-navidad-zaragoza-artesania-papa-noel-food-truck-iniciativas-solidarias-2076288.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-11",
+  "es_plan": true,
+  "titulo": "Navidad en Las Armas: mercadillo, Papá Noel y actividades solidarias",
+  "resumen": "La Plaza de Las Armas en Zaragoza celebra 'Navidad en Las Armas' los domingos 13 y 20 de diciembre. Habrá mercadillo de artesanía, actividades infantiles, Papá Noel y siete iniciativas solidarias.",
+  "en": {
+   "titulo": "Christmas in Las Armas: market, Santa Claus, and solidarity initiatives",
+   "resumen": "Plaza de Las Armas in Zaragoza hosts 'Christmas in Las Armas' on Sundays, December 13th and 20th. There will be an artisan market, children's activities, Santa Claus, and seven solidarity initiatives."
+  },
+  "inicio": "2026-12-13",
+  "fin": "2026-12-20",
+  "hora": "10:30",
+  "lugar": "Plaza de Las Armas",
+  "municipio": "Zaragoza",
+  "provincia": "Zaragoza",
+  "ambito": "local",
+  "gratis": true,
+  "precio": null,
+  "temas": [
+   "fiestas",
+   "ninos"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "d5b05c63ab": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/11/muere-merengue-cordoba-mundo-flamenco-pierde-hoy-grandes-maestros-2076302.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "d294bf5f43": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/11/alumnos-fp-disenaran-traje-presidenta-navarra-llevara-premios-goya-2076300.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "efa9fcd689": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/11/muere-urvashi-prajapati-infuencer-hallada-enterrada-parque-londres-investigacion-compleja-lagunas-estancia-reino-unido-2076283.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "74ed61d3ad": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/11/javier-espada-presenta-zaragoza-memoria-los-olvidados-un-documental-que-revisita-obra-maestra-luis-bunuel-2076285.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-11",
+  "es_plan": true,
+  "titulo": "Estreno de 'Memoria de los olvidados' en Zaragoza",
+  "resumen": "El documental 'Memoria de los olvidados', dirigido por Javier Espada y que revisita la obra de Luis Buñuel, se estrena en Cines Aragonia (Zaragoza) los días 15, 16 y 17 de diciembre. Habrá coloquio con el director.",
+  "en": {
+   "titulo": "Premiere of 'Memoria de los olvidados' in Zaragoza",
+   "resumen": "The documentary 'Memoria de los olvidados', directed by Javier Espada and revisiting the work of Luis Buñuel, premieres at Cines Aragonia (Zaragoza) on December 15th, 16th, and 17th. A Q&A with the director will follow."
+  },
+  "inicio": "2026-12-15",
+  "fin": "2026-12-17",
+  "hora": null,
+  "lugar": "Cines Aragonia",
+  "municipio": "Zaragoza",
+  "provincia": "Zaragoza",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "b74dceb106": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/11/supersubmarina-vuelve-escena-diez-anos-despues-su-grave-accidente-con-nuevo-disco-que-presentara-movistar-arena-d-emadrid-2076265.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-11",
+  "es_plan": true,
+  "titulo": "Supersubmarina: concierto 'El despertar de los bichos' en Madrid",
+  "resumen": "La banda Supersubmarina celebra su regreso con el concierto 'El despertar de los bichos' el 2 de marzo en el Movistar Arena de Madrid, presentando su nuevo disco.",
+  "en": {
+   "titulo": "Supersubmarina: 'El despertar de los bichos' concert in Madrid",
+   "resumen": "The band Supersubmarina celebrates its return with the concert 'El despertar de los bichos' on March 2nd at the Movistar Arena in Madrid, presenting their new album."
+  },
+  "inicio": "2027-03-02",
+  "fin": "2027-03-02",
+  "hora": null,
+  "lugar": "Movistar Arena",
+  "municipio": "Madrid",
+  "provincia": "Madrid",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
  }
 }

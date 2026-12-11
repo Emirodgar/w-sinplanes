@@ -1,19 +1,18 @@
 {
-  "generated": "2026-12-11T20:54:09.077Z",
+  "generated": "2026-12-11T22:29:34.405Z",
   "today": "2026-12-11",
-  "events": 12953,
-  "review": 16,
+  "events": 13005,
+  "review": 17,
   "ai": {
-    "calls": 0,
-    "seconds": 48,
+    "calls": 13,
+    "seconds": 183,
     "tripped": false
   },
   "sources": [
     {
       "id": "madrid-agenda",
-      "nombre": "Agenda de actividades del Ayuntamiento de Madrid",
-      "status": "error",
-      "detail": "fetch failed"
+      "status": "ok",
+      "count": 1456
     },
     {
       "id": "jcyl-agenda",
@@ -43,7 +42,7 @@
     {
       "id": "prensa-europapress-cultura",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "candidatos": true
     },
     {
@@ -73,7 +72,7 @@
     {
       "id": "prensa-heraldo-ocio",
       "status": "ok",
-      "count": 23,
+      "count": 22,
       "candidatos": true
     },
     {
