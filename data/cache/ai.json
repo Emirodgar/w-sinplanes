@@ -77081,5 +77081,1620 @@
    "cultura"
   ],
   "a_cubierto": null
+ },
+ "658967be93": {
+  "id": "46811e943e",
+  "es": {
+   "titulo": "Alianza Coral Madrileña",
+   "resumen": "Un coro con más de cien cantantes, uno de los más grandes de España, con experiencia en escenarios nacionales. Se presenta en la Parroquia San Basilio el Grande."
+  },
+  "en": {
+   "titulo": "Alianza Coral Madrileña",
+   "resumen": "A choir with over a hundred singers, one of the largest in Spain, with experience on national stages. It will perform at the Parroquia San Basilio el Grande."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "b4a63c5b07": {
+  "id": "b1b2c54bf0",
+  "es": {
+   "titulo": "Cabalgata en Valdebebas",
+   "resumen": "Recorrido de la cabalgata de Reyes Magos por las calles de Valdebebas, finalizando con la recepción de Sus Majestades y reparto de roscón en el Centro Cultural Alfonso Ussía."
+  },
+  "en": {
+   "titulo": "Parade in Valdebebas",
+   "resumen": "The Three Kings' Day parade route through the streets of Valdebebas, concluding with a reception by Their Majesties and the distribution of 'roscón' cake at the Alfonso Ussía Cultural Center."
+  },
+  "temas": [
+   "fiestas",
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": false
+ },
+ "48195d6400": {
+  "id": "76e93ba027",
+  "es": {
+   "titulo": "CircOland",
+   "resumen": "Una función de teatro de títeres que se celebra en el Parque de El Retiro."
+  },
+  "en": {
+   "titulo": "CircOland",
+   "resumen": "A puppet theater performance taking place in El Retiro Park."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "parques"
+  ],
+  "a_cubierto": false
+ },
+ "2ccd4cc96f": {
+  "id": "c8deb46d58",
+  "es": {
+   "titulo": "Concierto de Año Nuevo",
+   "resumen": "El Coro Iris, dirigido por Felipe Bel, celebra el inicio del año 2027 con un concierto de música coral, interpretando canciones clásicas y villancicos. Apto para mayores de 6 años."
+  },
+  "en": {
+   "titulo": "New Year's Concert",
+   "resumen": "The Iris Choir, conducted by Felipe Bel, celebrates the start of 2027 with a choral music concert, performing classical songs and carols. Suitable for ages 6 and up."
+  },
+  "temas": [
+   "musica",
+   "cultura",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "917c4abbd1": {
+  "id": "8ea6be05f3",
+  "es": {
+   "titulo": "Concierto de Año Nuevo. Cuarteto Black Bird",
+   "resumen": "El cuarteto de cuerda Black Bird ofrece un concierto de Año Nuevo con valses y polcas de Strauss, además de villancicos. Se celebra en el Centro Cultural Carril del Conde."
+  },
+  "en": {
+   "titulo": "New Year's Concert. Black Bird Quartet",
+   "resumen": "The Black Bird string quartet presents a New Year's concert featuring Strauss waltzes and polkas, along with carols. Held at the Carril del Conde Cultural Center."
+  },
+  "temas": [
+   "musica",
+   "cultura",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "877076d290": {
+  "id": "a0c5780fc9",
+  "es": {
+   "titulo": "Concierto Nuria Fergó",
+   "resumen": "La cantante Nuria Fergó ofrece un concierto especial para recibir el Año Nuevo en la Iglesia de San Fermín de los Navarros, con un repertorio lleno de emoción y espíritu navideño."
+  },
+  "en": {
+   "titulo": "Nuria Fergó Concert",
+   "resumen": "Singer Nuria Fergó offers a special concert to welcome the New Year at the Iglesia de San Fermín de los Navarros, with a repertoire full of emotion and Christmas spirit."
+  },
+  "temas": [
+   "musica",
+   "navidad",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "d5e5dc821d": {
+  "id": "521bc3ca36",
+  "es": {
+   "titulo": "Concierto Pre-Reyes",
+   "resumen": "Concierto de música clásica a cargo de Alas de Canto, con obras de Mozart y Chopin, para celebrar la llegada de los Reyes Magos. Entrada libre hasta completar aforo."
+  },
+  "en": {
+   "titulo": "Pre-Three Kings' Day Concert",
+   "resumen": "A classical music concert by Alas de Canto, featuring works by Mozart and Chopin, to celebrate the arrival of the Three Wise Men. Free entry until capacity is reached."
+  },
+  "temas": [
+   "musica",
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "c1f6fe8d55": {
+  "id": "306f5c911a",
+  "es": {
+   "titulo": "El Cascanueces",
+   "resumen": "La Compañía Danza Las Artes presenta 'El Cascanueces', un ballet para todos los públicos que narra el sueño de Clara con el príncipe Cascanueces. Duración: 65 minutos."
+  },
+  "en": {
+   "titulo": "The Nutcracker",
+   "resumen": "The Danza Las Artes Company presents 'The Nutcracker', a ballet for all audiences telling Clara's dream with the Nutcracker prince. Duration: 65 minutes."
+  },
+  "temas": [
+   "cultura",
+   "ninos",
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "655fcc6240": {
+  "id": "84e752f0f0",
+  "es": {
+   "titulo": "Ensemble de Voces Stell en Mercado Prosperidad",
+   "resumen": "Actuación del Ensemble de Voces Stell en el Mercado de Prosperidad."
+  },
+  "en": {
+   "titulo": "Ensemble de Voces Stell at Mercado Prosperidad",
+   "resumen": "Performance by the Ensemble de Voces Stell at the Mercado de Prosperidad."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "6be23669ef": {
+  "id": "15b630a809",
+  "es": {
+   "titulo": "Escuela de pequeños artesanos navideños",
+   "resumen": "Talleres navideños para niños de 3 a 10 años, incluyendo manualidades de Reyes Magos, cuentacuentos y bingo navideño. Se celebra en el Centro Cultural Galileo."
+  },
+  "en": {
+   "titulo": "Little Christmas Artisans School",
+   "resumen": "Christmas workshops for children aged 3 to 10, including Three Kings crafts, storytelling, and Christmas bingo. Held at the Galileo Cultural Center."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "e35abfa36a": {
+  "id": "6963699ff3",
+  "es": {
+   "titulo": "Fanny y Alexander",
+   "resumen": "Proyección de la película 'Fanny y Alexander' en la Cineteca Madrid. La historia de dos hermanos en la Suecia de principios del siglo XX. No recomendada para menores de 12 años."
+  },
+  "en": {
+   "titulo": "Fanny and Alexander",
+   "resumen": "Screening of the film 'Fanny and Alexander' at Cineteca Madrid. The story of two siblings in early 20th-century Sweden. Not recommended for children under 12."
+  },
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "842b2a5f5d": {
+  "id": "849fec66a2",
+  "es": {
+   "titulo": "Imaginando las cuatro estaciones",
+   "resumen": "Evento en el Centro Cultural Casa de Vacas (Retiro)."
+  },
+  "en": {
+   "titulo": "Imagining the Four Seasons",
+   "resumen": "Event at the Casa de Vacas Cultural Center (Retiro)."
+  },
+  "temas": [
+   "cultura",
+   "parques"
+  ],
+  "a_cubierto": true
+ },
+ "daa2482ae6": {
+  "id": "77884858e6",
+  "es": {
+   "titulo": "Los Muppets",
+   "resumen": "Proyección de la película 'Los Muppets' en la Cineteca Madrid. Walter y sus amigos buscan a los Teleñecos para salvar su teatro. Apta para todos los públicos."
+  },
+  "en": {
+   "titulo": "The Muppets",
+   "resumen": "Screening of the film 'The Muppets' at Cineteca Madrid. Walter and his friends seek out the Muppets to save their theater. Suitable for all audiences."
+  },
+  "temas": [
+   "pantalla",
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "55cc49b353": {
+  "id": "e8f2830601",
+  "es": {
+   "titulo": "Mad City Singers",
+   "resumen": "Concierto de góspel con el grupo Mad City Singers, que mezcla estilos clásico, contemporáneo y blues para ofrecer un repertorio lleno de alegría y emoción."
+  },
+  "en": {
+   "titulo": "Mad City Singers",
+   "resumen": "Gospel concert by the group Mad City Singers, blending classic, contemporary, and blues styles for a repertoire full of joy and emotion."
+  },
+  "temas": [
+   "musica",
+   "navidad",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "27d034ee6b": {
+  "id": "a5cdc1bdec",
+  "es": {
+   "titulo": "Magia y Humor: La Magia de la Navidad",
+   "resumen": "Espectáculo de magia y humor con temática navideña en el Centro Cultural Nicolás Salmerón."
+  },
+  "en": {
+   "titulo": "Magic and Humor: The Magic of Christmas",
+   "resumen": "A magic and humor show with a Christmas theme at the Nicolás Salmerón Cultural Center."
+  },
+  "temas": [
+   "cultura",
+   "ninos",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "6b64e3cea1": {
+  "id": "dc2853832a",
+  "es": {
+   "titulo": "Música del mundo en Año Nuevo",
+   "resumen": "El Coro Matritum Cantat ofrece un concierto de Año Nuevo con espirituales afroamericanos y góspel a capela, un viaje musical lleno de historia y armonías vocales."
+  },
+  "en": {
+   "titulo": "World Music on New Year's",
+   "resumen": "The Matritum Cantat Choir presents a New Year's concert featuring African-American spirituals and a cappella gospel, a musical journey rich in history and vocal harmonies."
+  },
+  "temas": [
+   "musica",
+   "cultura",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "dbcb2047bc": {
+  "id": "8471d4bc9a",
+  "es": {
+   "titulo": "Olivia y el terremoto invisible",
+   "resumen": "Evento en el Centro Cultural Carril del Conde (Hortaleza)."
+  },
+  "en": {
+   "titulo": "Olivia and the Invisible Earthquake",
+   "resumen": "Event at the Carril del Conde Cultural Center (Hortaleza)."
+  },
+  "temas": [
+   "cultura",
+   "ninos"
+  ],
+  "a_cubierto": true
+ },
+ "277aa056b5": {
+  "id": "be5b97b17b",
+  "es": {
+   "titulo": "Pajes Reales",
+   "resumen": "Actividad de animación infantil con entrada libre hasta completar aforo en el Centro Cultural Las Californias."
+  },
+  "en": {
+   "titulo": "Royal Pages",
+   "resumen": "Children's entertainment activity with free entry until capacity is reached at the Las Californias Cultural Center."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "fiestas"
+  ],
+  "a_cubierto": true
+ },
+ "ddddd1bbf4": {
+  "id": "4926dddfcb",
+  "es": {
+   "titulo": "Pasacalles",
+   "resumen": "Pasacalles que recorrerán diferentes zonas de Madrid los días 2, 3 y 4 de enero, con motivo de las celebraciones previas a Reyes."
+  },
+  "en": {
+   "titulo": "Street Parade",
+   "resumen": "Street parades will take place in different areas of Madrid on January 2nd, 3rd, and 4th, as part of the pre-Epiphany celebrations."
+  },
+  "temas": [
+   "fiestas",
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": false
+ },
+ "0ad514feca": {
+  "id": "e2b0abed66",
+  "es": {
+   "titulo": "Soul woman góspel",
+   "resumen": "Concierto de góspel con la actuación 'Soul Woman Gospel' en el Centro Cultural Buenavista."
+  },
+  "en": {
+   "titulo": "Soul Woman Gospel",
+   "resumen": "Gospel concert featuring 'Soul Woman Gospel' at the Buenavista Cultural Center."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "bd5226154b": {
+  "id": "4ce5bfbe61",
+  "es": {
+   "titulo": "Taller cero desperdicio en casa: pequeños gestos, grandes cambios",
+   "resumen": "Taller familiar para aprender trucos sencillos para reducir el desperdicio de alimentos en casa, con un concurso y premio final. A partir de 8 años."
+  },
+  "en": {
+   "titulo": "Zero Waste at Home Workshop: Small Gestures, Big Changes",
+   "resumen": "Family workshop to learn simple tips for reducing food waste at home, including a contest with a prize. For ages 8 and up."
+  },
+  "temas": [
+   "actividades",
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "fddbc57326": {
+  "id": "96b0dc6cad",
+  "es": {
+   "titulo": "Taller de cajas mágicas",
+   "resumen": "Taller creativo en el Espacio Abierto Quinta de los Molinos."
+  },
+  "en": {
+   "titulo": "Magic Boxes Workshop",
+   "resumen": "Creative workshop at the Espacio Abierto Quinta de los Molinos."
+  },
+  "temas": [
+   "actividades",
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "e8449d1e53": {
+  "id": "8a12ee6fd5",
+  "es": {
+   "titulo": "Taller de Circo",
+   "resumen": "Taller de circo para mayores de 5 años impartido por la Compañía JoacoShowman, enfocado en el autoconocimiento y la relación con los demás."
+  },
+  "en": {
+   "titulo": "Circus Workshop",
+   "resumen": "Circus workshop for ages 5 and up, led by the JoacoShowman Company, focusing on self-discovery and social interaction."
+  },
+  "temas": [
+   "actividades",
+   "ninos",
+   "deporte"
+  ],
+  "a_cubierto": true
+ },
+ "ce83be96dd": {
+  "id": "7724ca4c69",
+  "es": {
+   "titulo": "Taller eco-collage: cortar, pegar, transformar",
+   "resumen": "Taller para público infantil (a partir de 5 años) donde se enseña a crear arte a partir de materiales reciclados. Imprescindible reserva previa."
+  },
+  "en": {
+   "titulo": "Eco-Collage Workshop: Cut, Paste, Transform",
+   "resumen": "Workshop for children (ages 5 and up) teaching how to create art from recycled materials. Advance booking is essential."
+  },
+  "temas": [
+   "actividades",
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "db32d4f6fe": {
+  "id": "4600d7a6b5",
+  "es": {
+   "titulo": "Taller historias en movimiento",
+   "resumen": "Taller creativo en el Espacio Abierto Quinta de los Molinos."
+  },
+  "en": {
+   "titulo": "Stories in Motion Workshop",
+   "resumen": "Creative workshop at the Espacio Abierto Quinta de los Molinos."
+  },
+  "temas": [
+   "actividades",
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "4dbff263d6": {
+  "id": "73755a0980",
+  "es": {
+   "titulo": "Taller Infantil: Diademas de Reno",
+   "resumen": "Los más pequeños podrán crear sus propias diademas de reno en este divertido taller. Se realizará en el Centro Cultural Nicolás Salmerón de Madrid."
+  },
+  "en": {
+   "titulo": "Children's Workshop: Reindeer Headbands",
+   "resumen": "Little ones can create their own reindeer headbands in this fun workshop. It will take place at the Nicolás Salmerón Cultural Center in Madrid."
+  },
+  "temas": [
+   "ninos",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "3471cb8966": {
+  "id": "c5bbf1e962",
+  "es": {
+   "titulo": "Taller Micropoemario Gráfico",
+   "resumen": "Participa en un taller de micropoemario gráfico en el Espacio Abierto Quinta de los Molinos en Madrid."
+  },
+  "en": {
+   "titulo": "Graphic Micro-poem Workshop",
+   "resumen": "Take part in a graphic micro-poem workshop at the Quinta de los Molinos Open Space in Madrid."
+  },
+  "temas": [
+   "cultura",
+   "libros",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "d02e615a22": {
+  "id": "ce4c7da51f",
+  "es": {
+   "titulo": "Taller Una Larga Historia",
+   "resumen": "Únete a un taller de narración llamado 'Una Larga Historia' en el Espacio Abierto Quinta de los Molinos en Madrid."
+  },
+  "en": {
+   "titulo": "A Long Story Workshop",
+   "resumen": "Join a storytelling workshop called 'A Long Story' at the Quinta de los Molinos Open Space in Madrid."
+  },
+  "temas": [
+   "cultura",
+   "libros",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "7978e1d62b": {
+  "id": "1fb7f3ee30",
+  "es": {
+   "titulo": "Cuentacuentos Infantil: Jugamos con Colores",
+   "resumen": "Bebés de 9 meses a 3 años disfrutarán de un cuentacuentos interactivo lleno de colores y canciones. Se realizará en la Sala Infantil de la Biblioteca Pública de Soria."
+  },
+  "en": {
+   "titulo": "Children's Storytelling: We Play with Colors",
+   "resumen": "Babies aged 9 months to 3 years will enjoy an interactive storytelling session full of colors and songs. It will take place in the Children's Room of the Soria Public Library."
+  },
+  "temas": [
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "cc95c8ac24": {
+  "id": "d125fcc83f",
+  "es": {
+   "titulo": "Cuentos Fantabulosos para Niños",
+   "resumen": "Niños a partir de 4 años se divertirán con cuentos llenos de duendes y personajes divertidos. La actividad tendrá lugar en la Sala Infantil de la Biblioteca Pública de Soria."
+  },
+  "en": {
+   "titulo": "Fantabulous Stories for Children",
+   "resumen": "Children aged 4 and up will have fun with stories full of mischievous goblins and quirky characters. The activity will take place in the Children's Room of the Soria Public Library."
+  },
+  "temas": [
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "bb840d65bd": {
+  "id": "b3b81eb2d1",
+  "es": {
+   "titulo": "Teatro de Objetos: 'Vulgarcito'",
+   "resumen": "Disfruta de un divertido espectáculo de teatro de objetos para todos los públicos que narra la vida de un joven en un reino triste. Se presenta en el Auditorio MIHACALE."
+  },
+  "en": {
+   "titulo": "Object Theatre: 'Vulgarcito'",
+   "resumen": "Enjoy a fun object theatre show for all audiences, telling the story of a young boy in a sad kingdom. It is presented at the MIHACALE Auditorium."
+  },
+  "temas": [
+   "cultura",
+   "ninos"
+  ],
+  "a_cubierto": true
+ },
+ "0570d940ce": {
+  "id": "5a1904aedd",
+  "es": {
+   "titulo": "Presentación del libro 'Cuarteto Inacabado'",
+   "resumen": "Alberto Moreno presentará su primera novela, 'Cuarteto Inacabado', que narra la historia de cuatro jóvenes músicos. El evento tendrá lugar en León."
+  },
+  "en": {
+   "titulo": "Book Presentation: 'Unfinished Quartet'",
+   "resumen": "Alberto Moreno will present his debut novel, 'Unfinished Quartet', which tells the story of four young musicians. The event will take place in León."
+  },
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "b60016cff5": {
+  "id": "bde964d909",
+  "es": {
+   "titulo": "Música Navideña: 'Entre Nochebuena y Reyes'",
+   "resumen": "Un espectáculo musical que recupera tradiciones navideñas rurales, combinando música contemporánea y folk. Se celebrará en el Teatro Municipal de Renedo de Esgueva."
+  },
+  "en": {
+   "titulo": "Christmas Music: 'Between Christmas Eve and Epiphany'",
+   "resumen": "A musical show that revives rural Christmas traditions, blending contemporary and folk music. It will be held at the Municipal Theatre of Renedo de Esgueva."
+  },
+  "temas": [
+   "musica",
+   "fiestas",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "68515acdab": {
+  "id": "8be9aab2ed",
+  "es": {
+   "titulo": "Concierto de Sergio Dalma en Bilbao",
+   "resumen": "Sergio Dalma ofrecerá un repaso de sus éxitos italianos en su gira 'Ritorno a Via Dalma'. El concierto tendrá lugar en el Bilbao Arena."
+  },
+  "en": {
+   "titulo": "Sergio Dalma Concert in Bilbao",
+   "resumen": "Sergio Dalma will perform a review of his Italian hits on his 'Ritorno a Via Dalma' tour. The concert will take place at the Bilbao Arena."
+  },
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "82d0edfe56": {
+  "id": "c5b63709be",
+  "es": {
+   "titulo": "Ciclo de Conciertos 'Sábados Musicales' en Álava",
+   "resumen": "Un ciclo de conciertos de pequeño formato que abarca diversos géneros musicales, con el Museo de Bellas Artes como escenario principal. Incluye espectáculos para público infantil."
+  },
+  "en": {
+   "titulo": "'Musical Saturdays' Concert Series in Álava",
+   "resumen": "A series of small-format concerts covering various musical genres, with the Museum of Fine Arts as the main venue. It includes shows for children."
+  },
+  "temas": [
+   "musica",
+   "cultura",
+   "ninos"
+  ],
+  "a_cubierto": true
+ },
+ "89b54601f6": {
+  "id": "60e77db338",
+  "es": {
+   "titulo": "Concierto 'Herri ahotsak' con Elkaar Ensemble",
+   "resumen": "Disfruta de un concierto de pequeño formato con repertorios variados, incluyendo música antigua, clásica y de otras culturas. Entrada libre con invitación en el Museo de Bellas Artes de Álava."
+  },
+  "en": {
+   "titulo": "'Herri ahotsak' Concert with Elkaar Ensemble",
+   "resumen": "Enjoy a small-format concert with varied repertoires, including early music, classical, and music from other cultures. Free entry with invitation at the Museum of Fine Arts of Álava."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "4bf26b7a8f": {
+  "id": "af1820e535",
+  "es": {
+   "titulo": "Tributo a Roxette: ROX7 EXPERIENCE",
+   "resumen": "Revive los grandes éxitos de la icónica banda sueca Roxette en esta noche de tributo. El concierto se celebra en el Kafe Antzokia de Bilbao."
+  },
+  "en": {
+   "titulo": "Roxette Tribute: ROX7 EXPERIENCE",
+   "resumen": "Relive the greatest hits of the iconic Swedish band Roxette in this tribute night. The concert takes place at the Kafe Antzokia in Bilbao."
+  },
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "c78b921a56": {
+  "id": "7f9abe8ef7",
+  "es": {
+   "titulo": "Concierto Candlelight: Tributo a Hans Zimmer",
+   "resumen": "Disfruta de una velada musical a la luz de las velas con las bandas sonoras más icónicas de Hans Zimmer. Apto para mayores de 8 años. Se celebra en Bilbao."
+  },
+  "en": {
+   "titulo": "Candlelight Concert: Tribute to Hans Zimmer",
+   "resumen": "Enjoy an evening of music by candlelight featuring the most iconic soundtracks by Hans Zimmer. Suitable for ages 8 and up. Held in Bilbao."
+  },
+  "temas": [
+   "musica",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "6fb58ee5ac": {
+  "id": "802f5eb8a4",
+  "es": {
+   "titulo": "Concierto Candlelight: Tributo a Queen y The Beatles",
+   "resumen": "Un concierto íntimo a la luz de las velas interpretado por un cuarteto de cuerdas, rindiendo homenaje a los éxitos de Queen y The Beatles. Apto para mayores de 8 años. Se celebra en Bilbao."
+  },
+  "en": {
+   "titulo": "Candlelight Concert: Tribute to Queen and The Beatles",
+   "resumen": "An intimate candlelight concert performed by a string quartet, paying tribute to the hits of Queen and The Beatles. Suitable for ages 8 and up. Held in Bilbao."
+  },
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "6938673255": {
+  "id": "3fa5c4c5a0",
+  "es": {
+   "titulo": "Espectáculo 'Forever - The Best Show about the King of Pop'",
+   "resumen": "Un aclamado espectáculo internacional que rinde homenaje a Michael Jackson con bailarines, músicos y cantantes en directo. Se presenta en Euskalduna, Bilbao."
+  },
+  "en": {
+   "titulo": "Show 'Forever - The Best Show about the King of Pop'",
+   "resumen": "An acclaimed international show paying tribute to Michael Jackson with live dancers, musicians, and singers. Presented at Euskalduna, Bilbao."
+  },
+  "temas": [
+   "musica",
+   "fiestas"
+  ],
+  "a_cubierto": true
+ },
+ "39a5b48c0a": {
+  "id": "71f6ddaaa9",
+  "es": {
+   "titulo": "Ruper Ordorika & Mugalariak en Baluarte",
+   "resumen": "Presentación del nuevo disco de Ruper Ordorika, 'Lurra ikutu barik', acompañado por músicos de renombre internacional. El concierto tendrá lugar en el Auditorio Baluarte."
+  },
+  "en": {
+   "titulo": "Ruper Ordorika & Mugalariak at Baluarte",
+   "resumen": "Presentation of Ruper Ordorika's new album, 'Lurra ikutu barik', accompanied by internationally renowned musicians. The concert will take place at the Baluarte Auditorium."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "d7d8b34b97": {
+  "id": "2ee961d8f4",
+  "es": {
+   "titulo": "Festival de Tributos 'Maneras de Vivir'",
+   "resumen": "Un recorrido por el rock y pop de los 80 y 90 con grandes éxitos de bandas nacionales. El festival se celebra en el Social Antzokia."
+  },
+  "en": {
+   "titulo": "Tribute Festival 'Maneras de Vivir'",
+   "resumen": "A journey through the rock and pop of the 80s and 90s featuring great hits from national bands. The festival takes place at the Social Antzokia."
+  },
+  "temas": [
+   "musica",
+   "fiestas"
+  ],
+  "a_cubierto": true
+ },
+ "436cf96db3": {
+  "id": "627652c5b5",
+  "es": {
+   "titulo": "Concierto de AIKO El Grupo en Dabadaba",
+   "resumen": "La banda AIKO EL GRUPO actuará en la sala Dabadaba de Donostia / San Sebastián."
+  },
+  "en": {
+   "titulo": "AIKO El Grupo Concert at Dabadaba",
+   "resumen": "The band AIKO EL GRUPO will perform at the Dabadaba venue in Donostia / San Sebastián."
+  },
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "aa5e8a17dc": {
+  "id": "863fc0d615",
+  "es": {
+   "titulo": "Ópera: 'La Traviata'",
+   "resumen": "Disfruta de la aclamada ópera de Giuseppe Verdi, 'La Traviata', interpretada por la Excelentia Vocal Ensemble y la Orquesta Clásica Santa Cecilia. Se celebra en el Kursaal."
+  },
+  "en": {
+   "titulo": "Opera: 'La Traviata'",
+   "resumen": "Enjoy Giuseppe Verdi's acclaimed opera, 'La Traviata', performed by the Excelentia Vocal Ensemble and the Santa Cecilia Classical Orchestra. It takes place at the Kursaal."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "80577d65a6": {
+  "id": "1b90c26e98",
+  "es": {
+   "titulo": "Sinfonía de 'El Señor de los Anillos'",
+   "resumen": "La Orquesta Sinfónica de Navarra y el Orfeón Pamplonés interpretarán la épica banda sonora de 'El Señor de los Anillos: El Retorno del Rey'. Un concierto inmersivo en Baluarte."
+  },
+  "en": {
+   "titulo": "Symphony of 'The Lord of the Rings'",
+   "resumen": "The Navarre Symphony Orchestra and the Pamplonés Choir will perform the epic soundtrack of 'The Lord of the Rings: The Return of the King'. An immersive concert at Baluarte."
+  },
+  "temas": [
+   "musica",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "e6be708ab8": {
+  "id": "9fabb81e52",
+  "es": {
+   "titulo": "Concierto de Ke No Falte en Santana 27",
+   "resumen": "La joven banda Ke No Falte, que fusiona ritmos festivos, rumba y pop, actuará en Santana 27, Bilbao. Prepárate para una noche de diversión."
+  },
+  "en": {
+   "titulo": "Ke No Falte Concert at Santana 27",
+   "resumen": "The young band Ke No Falte, blending festive rhythms, rumba, and pop, will perform at Santana 27, Bilbao. Get ready for a night of fun."
+  },
+  "temas": [
+   "musica",
+   "fiestas"
+  ],
+  "a_cubierto": true
+ },
+ "92d97fef23": {
+  "id": "8f0d529732",
+  "es": {
+   "titulo": "Fangoria en Navarra Arena",
+   "resumen": "Fangoria presenta su nuevo disco 'La verdad o la imaginación' en una noche de fiesta y baile que incluirá una sesión de DJ. El concierto será en Navarra Arena."
+  },
+  "en": {
+   "titulo": "Fangoria at Navarra Arena",
+   "resumen": "Fangoria presents their new album 'La verdad o la imaginación' in a night of party and dancing, including a DJ set. The concert will be at Navarra Arena."
+  },
+  "temas": [
+   "musica",
+   "fiestas"
+  ],
+  "a_cubierto": true
+ },
+ "d46c7eb1d8": {
+  "id": "e2c1709e00",
+  "es": {
+   "titulo": "Actuación de Argazki bat behelainoan + Geminiss",
+   "resumen": "Descubre el talento emergente local con las actuaciones de Argazki bat behelainoan y Geminiss, seleccionados por el programa Katapulta Tour Gipuzkoa. Se celebra en Donostia / San Sebastián."
+  },
+  "en": {
+   "titulo": "Performance by Argazki bat behelainoan + Geminiss",
+   "resumen": "Discover local emerging talent with performances by Argazki bat behelainoan and Geminiss, selected by the Katapulta Tour Gipuzkoa program. Held in Donostia / San Sebastián."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "818a268ac5": {
+  "id": "09a63a1698",
+  "es": {
+   "titulo": "Teatro: 'El Tigre'",
+   "resumen": "Una obra de teatro que explora el desarrollo personal y la resiliencia ante la adversidad. Un coach motivacional se enfrenta a situaciones inesperadas. Se representa en Zalla."
+  },
+  "en": {
+   "titulo": "Theatre: 'The Tiger'",
+   "resumen": "A play exploring personal development and resilience in the face of adversity. A motivational coach confronts unexpected situations. Performed in Zalla."
+  },
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "a20c1af381": {
+  "id": "2df87aff47",
+  "es": {
+   "titulo": "Ballet Cómico: 'La Prodigiosa Zapatera'",
+   "resumen": "Una reinterpretación del clásico de Lorca a través de la danza escénica española, combinando tradición e innovación. Se presenta en Muxikebarri, Getxo."
+  },
+  "en": {
+   "titulo": "Comic Ballet: 'The Prodigious Shoemaker'",
+   "resumen": "A reinterpretation of Lorca's classic through Spanish stage dance, combining tradition and innovation. Presented at Muxikebarri, Getxo."
+  },
+  "temas": [
+   "cultura",
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "768f071e3c": {
+  "id": "e366d21ba2",
+  "es": {
+   "titulo": "Festival Internacional de Teatro de Vitoria-Gasteiz 2026: \"Leonora\"",
+   "resumen": "Una obra poética y libre sobre la pintora Leonora Carrington, centrada en su juventud y su paso por España. Explora su espíritu rebelde y su imaginación como resistencia en tiempos difíciles."
+  },
+  "en": {
+   "titulo": "Vitoria-Gasteiz International Theatre Festival 2026: \"Leonora\"",
+   "resumen": "A poetic and free play about the painter Leonora Carrington, focusing on her youth and time in Spain. It explores her rebellious spirit and imagination as resistance in difficult times."
+  },
+  "temas": [
+   "cultura",
+   "musica"
+  ],
+  "a_cubierto": null
+ },
+ "2506746a28": {
+  "id": "de36f8b893",
+  "es": {
+   "titulo": "Bolo-Bolo Weekend 2026",
+   "resumen": "Festival de música en directo que celebra el rock, pop-rock, psych-rock y electro-punk. Presenta bandas consolidadas, grupos locales y jóvenes promesas, con especial atención a formaciones femeninas."
+  },
+  "en": {
+   "titulo": "Bolo-Bolo Weekend 2026",
+   "resumen": "A live music festival celebrating rock, pop-rock, psych-rock, and electro-punk. It features established bands, local groups, and emerging artists, with a focus on female-led acts."
+  },
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "f8cf59aa5c": {
+  "id": "4c3793c0f2",
+  "es": {
+   "titulo": "Concurso de Cante Flamenco 2026",
+   "resumen": "Nueva edición del Concurso de Cante Flamenco en el Teatro Principal, organizado por la Asociación Camelamos Adiquerar. Contará con la actuación de un artista invitado."
+  },
+  "en": {
+   "titulo": "Flamenco Singing Contest 2026",
+   "resumen": "A new edition of the Flamenco Singing Contest at the Teatro Principal, organized by the Asociación Camelamos Adiquerar. It will feature a performance by a guest artist."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "a6ee5b7dea": {
+  "id": "79d6a5a188",
+  "es": {
+   "titulo": "\"La Reina del Arga\"",
+   "resumen": "La historia de Remigia Echarren, funambulista pamplonesa del siglo XIX y XX, conocida como \"La Reina del Arga\". La obra explora su vida y su deseo de desafiar las alturas en una época restrictiva."
+  },
+  "en": {
+   "titulo": "\"The Queen of the Arga\"",
+   "resumen": "The story of Remigia Echarren, a 19th and 20th-century Pamplona tightrope walker known as \"The Queen of the Arga.\" The play explores her life and her desire to defy heights in a restrictive era."
+  },
+  "temas": [
+   "cultura",
+   "deporte"
+  ],
+  "a_cubierto": true
+ },
+ "f973255715": {
+  "id": "babe24cc5e",
+  "es": {
+   "titulo": "Oskarbi: \"60 urte kantuan\" (12 de diciembre)",
+   "resumen": "Concierto de Oskarbi celebrando 60 años en la canción vasca. El grupo, testimonio del Renacimiento Vasco, combina música popular y creaciones propias en euskera."
+  },
+  "en": {
+   "titulo": "Oskarbi: \"60 years singing\" (December 12)",
+   "resumen": "Oskarbi concert celebrating 60 years in Basque song. The group, a testament to the Basque Renaissance, combines popular music and original compositions in Basque."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "d61484bbd4": {
+  "id": "5b55f159c4",
+  "es": {
+   "titulo": "Zombie Jaialdia 2026: Tierra Santa + Hijos de Overón + Lordwitch",
+   "resumen": "Festival de heavy metal con las bandas Tierra Santa, Hijos de Overón y Lordwitch. Una cita imprescindible para los amantes del género con un cartel de lujo."
+  },
+  "en": {
+   "titulo": "Zombie Jaialdia 2026: Tierra Santa + Hijos de Overón + Lordwitch",
+   "resumen": "Heavy metal festival featuring bands Tierra Santa, Hijos de Overón, and Lordwitch. An essential event for genre fans with a stellar lineup."
+  },
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "d3f96236ea": {
+  "id": "cdb40bea93",
+  "es": {
+   "titulo": "Ene Kantak: \"AMAGOIA DRAGOIA\" (Tolosa)",
+   "resumen": "Obra de teatro infantil en euskera donde unos amigos viajan a la Edad Media y ayudan a un pueblo a superar la injusticia. Incluye música y la Comparsa de Gigantes."
+  },
+  "en": {
+   "titulo": "Ene Kantak: \"AMAGOIA DRAGOIA\" (Tolosa)",
+   "resumen": "Children's play in Basque where friends travel to the Middle Ages and help a village overcome injustice. Includes music and a parade of giants."
+  },
+  "temas": [
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "bec5076020": {
+  "id": "f4509fa8e7",
+  "es": {
+   "titulo": "CANDLELIGHT Donostia/San Sebastián: \"Clásicos de Navidad\"",
+   "resumen": "Concierto de música clásica navideña interpretado por un cuarteto de cuerda. Incluye temas populares de películas y villancicos clásicos."
+  },
+  "en": {
+   "titulo": "CANDLELIGHT San Sebastián: \"Christmas Classics\"",
+   "resumen": "Christmas classical music concert performed by a string quartet. Features popular film themes and classic carols."
+  },
+  "temas": [
+   "musica",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "be228c69fd": {
+  "id": "7f9948bf3d",
+  "es": {
+   "titulo": "Presentación de libro: \"Mi medio pomelo\" (Elisabeth Candina Laka)",
+   "resumen": "Presentación de la novela \"Mi medio pomelo\", una historia de ambición, misterio y sueños premonitorios sobre la búsqueda de un tesoro familiar."
+  },
+  "en": {
+   "titulo": "Book Presentation: \"Mi medio pomelo\" (Elisabeth Candina Laka)",
+   "resumen": "Presentation of the novel \"Mi medio pomelo,\" a story of ambition, mystery, and premonitory dreams about searching for a family treasure."
+  },
+  "temas": [
+   "libros"
+  ],
+  "a_cubierto": true
+ },
+ "1572dae367": {
+  "id": "79a128bb01",
+  "es": {
+   "titulo": "\"Oh-pera\"",
+   "resumen": "Espectáculo que combina circo, música y acrobacias en un escenario vacío. Dos personajes llenan el espacio con amor, humor y riesgo, creando situaciones únicas."
+  },
+  "en": {
+   "titulo": "\"Oh-Pera!\"",
+   "resumen": "A show combining circus, music, and acrobatics on an empty stage. Two characters fill the space with love, humor, and risk, creating unique situations."
+  },
+  "temas": [
+   "cultura",
+   "deporte"
+  ],
+  "a_cubierto": true
+ },
+ "a083645472": {
+  "id": "045fa7b838",
+  "es": {
+   "titulo": "Metalskala Fest 2026: ANY GIVEN DAY + PROMKINKS + NAME",
+   "resumen": "Festival de metalcore y rock festivo con las bandas Any Given Day, Promkinks y Name Off. Presentaciones de trabajos recientes y energía desbordante."
+  },
+  "en": {
+   "titulo": "Metalskala Fest 2026: ANY GIVEN DAY + PROMKINKS + NAME",
+   "resumen": "Metalcore and festive rock festival featuring bands Any Given Day, Promkinks, and Name Off. Showcasing recent releases and overflowing energy."
+  },
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "3e818d14a5": {
+  "id": "2362ab3733",
+  "es": {
+   "titulo": "\"El lago\"",
+   "resumen": "Reinterpretación de \"El lago\" de ballet ruso por LaMov. Explora la dualidad entre la apariencia y la verdad, la sociedad y la libertad individual."
+  },
+  "en": {
+   "titulo": "\"The Lake\"",
+   "resumen": "LaMov's reinterpretation of the Russian ballet \"The Lake.\" It explores the duality between appearance and truth, society, and individual freedom."
+  },
+  "temas": [
+   "cultura",
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "b6141ecdfb": {
+  "id": "191619178e",
+  "es": {
+   "titulo": "Herdoil + chuleria, joder! + the clayton",
+   "resumen": "Concierto de rock con las bandas Herdoil, Chulería, Joder! y The Clayton en la Sala Totem."
+  },
+  "en": {
+   "titulo": "Herdoil + chuleria, joder! + the clayton",
+   "resumen": "Rock concert featuring bands Herdoil, Chulería, Joder!, and The Clayton at Sala Totem."
+  },
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "fa159a9fe7": {
+  "id": "c689698c50",
+  "es": {
+   "titulo": "FUET! (12 de diciembre - Sala Totem)",
+   "resumen": "Concierto de la banda FUET! en la Sala Totem."
+  },
+  "en": {
+   "titulo": "FUET! (December 12 - Sala Totem)",
+   "resumen": "Concert by the band FUET! at Sala Totem."
+  },
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "3e386ec549": {
+  "id": "34402ca4a0",
+  "es": {
+   "titulo": "Andhrea & the black cats",
+   "resumen": "Banda de blues que fusiona clásicos con un repertorio propio. Ganadores del concurso de blues de Barcelona en 2015."
+  },
+  "en": {
+   "titulo": "Andhrea & the Black Cats",
+   "resumen": "Blues band blending classics with their own repertoire. Winners of the Barcelona Blues Contest in 2015."
+  },
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "e31c438bca": {
+  "id": "52e2b8c1d1",
+  "es": {
+   "titulo": "\"Sidari\"",
+   "resumen": "Una pareja en viaje por Europa se encuentra con una pareja de ancianos que les recomienda visitar el canal de Sidari para jurarse amor eterno. ¿Podrían ser ellos mismos en el futuro?"
+  },
+  "en": {
+   "titulo": "\"Sidari\"",
+   "resumen": "A couple traveling through Europe meets an elderly pair who recommend visiting the Sidari canal to swear eternal love. Could they be themselves in the future?"
+  },
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "41b0f86c4c": {
+  "id": "06ecdbaba6",
+  "es": {
+   "titulo": "\"Paraíso blanco\"",
+   "resumen": "Teatro que narra la travesía de los \"Eneas\" de hoy, comparando sus viajes arriesgados y agónicos con la épica de Eneas. Reflexiona sobre la migración y la búsqueda de un nuevo hogar."
+  },
+  "en": {
+   "titulo": "\"White Paradise\"",
+   "resumen": "A play narrating the journey of today's \"Aeneases,\" comparing their risky and agonizing travels to the epic of Aeneas. It reflects on migration and the search for a new home."
+  },
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "bd18d9ace3": {
+  "id": "f90c163d23",
+  "es": {
+   "titulo": "Dirdir 2026: Amorante: \"Los Pájaros\"",
+   "resumen": "Amorante, proyecto de Iban Urizar, presenta una reinterpretación sonora de \"Los Pájaros\" de Hitchcock, utilizando sonidos electrónicos y experimentación."
+  },
+  "en": {
+   "titulo": "Dirdir 2026: Amorante: \"The Birds\"",
+   "resumen": "Amorante, Iban Urizar's project, presents a sonic reinterpretation of Hitchcock's \"The Birds,\" using electronic sounds and experimentation."
+  },
+  "temas": [
+   "musica",
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "eda07727bb": {
+  "id": "faa1945087",
+  "es": {
+   "titulo": "Día Internacional del Euskera 2026 en Berango: Ainhoa Juaniz: \"Beroa dago... eta gu gara!\"",
+   "resumen": "Espectáculo de Ainhoa Juaniz que promueve la igualdad y el feminismo con humor y amor. Una actuación única y diferente cada vez."
+  },
+  "en": {
+   "titulo": "International Euskera Day 2026 in Berango: Ainhoa Juaniz: \"It's Hot... And We Are!\"",
+   "resumen": "A show by Ainhoa Juaniz promoting equality and feminism with humor and love. A unique performance that is different each time."
+  },
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "3ac0d0e7f5": {
+  "id": "2d88c03eaf",
+  "es": {
+   "titulo": "\"Teoría de la fatiga\", exposición de Puntu Gu",
+   "resumen": "Exposición fotográfica que explora el límite crítico entre la resistencia y el colapso, nombrando la fatiga para rechazar la naturalización del agotamiento."
+  },
+  "en": {
+   "titulo": "\"Theory of Fatigue\", Puntu Gu exhibition",
+   "resumen": "Photographic exhibition exploring the critical threshold between endurance and collapse, naming fatigue to reject the normalization of exhaustion."
+  },
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "05bebc35fb": {
+  "id": "ee1aa103f8",
+  "es": {
+   "titulo": "(suspendido) A Metal Gaua Festibala 2026: Retador + The Kraven + Wojtyla",
+   "resumen": "Festival de metal con las bandas Retador, The Kraven y Wojtyla. Cancelado."
+  },
+  "en": {
+   "titulo": "(suspended) A Metal Gaua Festibala 2026: Retador + The Kraven + Wojtyla",
+   "resumen": "Metal festival featuring bands Retador, The Kraven, and Wojtyla. Cancelled."
+  },
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "7a9cdd6d42": {
+  "id": "31265e7904",
+  "es": {
+   "titulo": "\"Tretatxu\"",
+   "resumen": "Espectáculo de títeres sobre un niño travieso que se convierte en bandolero. Combina humor, emoción y ternura con una estética cuidada."
+  },
+  "en": {
+   "titulo": "\"Tretatxu\"",
+   "resumen": "Puppet show about a mischievous boy who becomes a bandit. It combines humor, emotion, and tenderness with careful aesthetics."
+  },
+  "temas": [
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "eeef5a7497": {
+  "id": "3be31de3c4",
+  "es": {
+   "titulo": "Euskadiko Orkestra 2026/2027: \"Matinée de Miramon 6: Camerata Iberia\"",
+   "resumen": "Concierto de música de cámara de la temporada 2026/27 de Euskadiko Orkestra. Incluye un recorrido por diversos estilos y épocas."
+  },
+  "en": {
+   "titulo": "Euskadiko Orkestra 2026/2027: \"Miramon Matinée 6: Camerata Iberia\"",
+   "resumen": "Chamber music concert from the 2026/27 season of Euskadiko Orkestra. It includes a journey through various styles and eras."
+  },
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "d4bd334304": {
+  "id": "fc0d5db893",
+  "es": {
+   "titulo": "Musikagileak 2026: DUO SIGNAL",
+   "resumen": "Concierto del dúo de saxofón y trombón, Duo Signal, dentro del circuito Musikagileak. Presentan obras contemporáneas, incluyendo una reflexión sobre la memoria."
+  },
+  "en": {
+   "titulo": "Musikagileak 2026: DUO SIGNAL",
+   "resumen": "Concert by the saxophone and trombone duo, Duo Signal, as part of the Musikagileak circuit. They present contemporary works, including a reflection on memory."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "03080da3c1": {
+  "id": "69803a5a23",
+  "es": {
+   "titulo": "\"Entrañas\"",
+   "resumen": "Teatro de objetos y narración que explora el interior del cuerpo humano, planteando preguntas sobre nuestra existencia y los misterios que albergamos."
+  },
+  "en": {
+   "titulo": "\"Entrails\"",
+   "resumen": "Object theater and narration exploring the inside of the human body, posing questions about our existence and the mysteries we hold."
+  },
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "68de634704": {
+  "id": "5df8374b15",
+  "es": {
+   "titulo": "Jon Plazaola: \"AA Aita\"",
+   "resumen": "Jon Plazaola presenta su monólogo cómico \"AA Aita\", donde comparte sus experiencias sobre la paternidad. El espectáculo, que surge tras dos años de gira, aborda tanto las alegrías como las dificultades de ser padre, con un enfoque humorístico sobre el patetismo propio y ajeno."
+  },
+  "en": {
+   "titulo": "Jon Plazaola: \"AA Aita\"",
+   "resumen": "Jon Plazaola presents his comedy show \"AA Aita\", sharing his experiences with fatherhood. The performance, born after two years of touring, humorously tackles both the joys and challenges of being a dad, reflecting on personal and shared human foibles."
+  },
+  "temas": [
+   "cultura",
+   "fiestas"
+  ],
+  "a_cubierto": null
+ },
+ "05435527e8": {
+  "id": "7510b163ba",
+  "es": {
+   "titulo": "\"Fronteras\"",
+   "resumen": "La obra teatral \"Fronteras\" narra las historias entrelazadas de un fotógrafo occidental y una grafitera siria, explorando el idealismo, la ética y el choque cultural entre Oriente y Occidente en el contexto del conflicto sirio y la crisis migratoria."
+  },
+  "en": {
+   "titulo": "\"Fronteras\"",
+   "resumen": "The play \"Fronteras\" intertwines the stories of a Western photojournalist and a Syrian graffiti artist, exploring idealism, ethics, and the East-West cultural clash amidst the Syrian conflict and the migrant crisis."
+  },
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "133c1ccfab": {
+  "id": "412c6d2d2f",
+  "es": {
+   "titulo": "Taller: \"Con madera reutilizada\"",
+   "resumen": "Aprende técnicas decorativas y de protección para madera reutilizada en este taller práctico. Se explorarán métodos como el decapado y la brocha seca, y se aplicarán acabados con cera o aguada."
+  },
+  "en": {
+   "titulo": "Workshop: \"With Reused Wood\"",
+   "resumen": "Learn decorative and protective techniques for reused wood in this hands-on workshop. Methods like distressing and dry brushing will be explored, along with finishes using wax or washes."
+  },
+  "temas": [
+   "actividades",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "f89ecf8f79": {
+  "id": "ea5cda65fd",
+  "es": {
+   "titulo": "La hora del cuento",
+   "resumen": "Sesiones de cuentacuentos en euskera para niños de 2 a 5 años, diseñadas para despertar su imaginación y fomentar el amor por la lectura. Se requiere el acompañamiento de un adulto."
+  },
+  "en": {
+   "titulo": "Story Time",
+   "resumen": "Storytelling sessions in Basque for children aged 2-5, aimed at sparking their imagination and fostering a love for reading. Adult accompaniment is required."
+  },
+  "temas": [
+   "ninos",
+   "libros"
+  ],
+  "a_cubierto": true
+ },
+ "b5b71729c0": {
+  "id": "204accf7c8",
+  "es": {
+   "titulo": "\"Pulcinella Txio-Txinela\"",
+   "resumen": "Una adaptación teatral de la tradición napolitana de Pulcinella, que explora la vida de este personaje rebelde, sensible y original a través de sus experiencias ante las dificultades."
+  },
+  "en": {
+   "titulo": "\"Pulcinella Txio-Txinela\"",
+   "resumen": "A theatrical adaptation of the Neapolitan tradition of Pulcinella, exploring the life of this rebellious, sensitive, and original character as he navigates life's challenges."
+  },
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "9532d3b20d": {
+  "id": "855c91073c",
+  "es": {
+   "titulo": "Klasikoak 2026: \"Voldtekt (Violación)\"",
+   "resumen": "Proyección de la película noruega \"Voldtekt\" (Violación) de 1971, que examina un caso de violación y el funcionamiento del sistema judicial a través de la duda y la certeza."
+  },
+  "en": {
+   "titulo": "Klasikoak 2026: \"Voldtekt (Rape)\"",
+   "resumen": "Screening of the 1971 Norwegian film \"Voldtekt\" (Rape), which examines a rape case and the workings of the judicial system through doubt and certainty."
+  },
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "cbb0fb27d2": {
+  "id": "c38c42df6c",
+  "es": {
+   "titulo": "Kuraia 2026-2027: Synchresis & Paula Palencia",
+   "resumen": "Participa en los Encuentros de Música Contemporánea Kuraia 2026-2027 con la presentación de Synchresis y Paula Palencia."
+  },
+  "en": {
+   "titulo": "Kuraia 2026-2027: Synchresis & Paula Palencia",
+   "resumen": "Attend the Kuraia 2026-2027 Contemporary Music Encounters featuring Synchresis and Paula Palencia."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "a28ed97f74": {
+  "id": "e888fc593c",
+  "es": {
+   "titulo": "\"Cultura Seitai, Katsugen undo y Esquema Osei\"",
+   "resumen": "Introducción a la cultura japonesa Seitai, incluyendo prácticas de movimiento como Katsugen Undo y Yuki. El taller se enfoca en la observación de la persona y su vida cotidiana."
+  },
+  "en": {
+   "titulo": "\"Seitai Culture, Katsugen undo, and Osei Scheme\"",
+   "resumen": "An introduction to Japanese Seitai culture, including movement practices like Katsugen Undo and Yuki. The workshop focuses on observing individuals and their daily lives."
+  },
+  "temas": [
+   "actividades",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "0928dc2aa7": {
+  "id": "353f13ee90",
+  "es": {
+   "titulo": "Visita guiada: Conexiones colonialistas y exclavistas km 0",
+   "resumen": "Recorrido guiado por el legado material colonial y esclavista en Vitoria-Gasteiz, cuestionando la amnesia histórica a través de figuras como el monumento a Manuel Iradier y los palacios Zulueta."
+  },
+  "en": {
+   "titulo": "Guided Tour: Colonialist and Slaver Connections km 0",
+   "resumen": "A guided tour exploring the colonial and slavery material legacy in Vitoria-Gasteiz, questioning historical amnesia through figures like the Manuel Iradier monument and Zulueta palaces."
+  },
+  "temas": [
+   "cultura",
+   "museos",
+   "rutas"
+  ],
+  "a_cubierto": true
+ },
+ "454366a81b": {
+  "id": "88a1830c1c",
+  "es": {
+   "titulo": "Musi+meet",
+   "resumen": "Jornadas de reflexión y debate sobre la música actual, con la participación de agentes del sector. Incluye la presentación de un libro y un concierto del Duo Signal."
+  },
+  "en": {
+   "titulo": "Musi+meet",
+   "resumen": "Conferences to reflect on and share experiences regarding contemporary music creation, involving industry professionals. Features a book presentation and a concert by Duo Signal."
+  },
+  "temas": [
+   "musica",
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": true
+ },
+ "45b4ff1356": {
+  "id": "07bd5e458a",
+  "es": {
+   "titulo": "Duo Signal",
+   "resumen": "Concierto del dúo de saxofón y trombón Duo Signal, presentando obras contemporáneas y el estreno absoluto de \"Azpian\" de Pedro González."
+  },
+  "en": {
+   "titulo": "Duo Signal",
+   "resumen": "Concert by the saxophone and trombone duo Duo Signal, performing contemporary works and the world premiere of Pedro González's \"Azpian.\""
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "59640de0b5": {
+  "id": "daee8fae45",
+  "es": {
+   "titulo": "Diego Sánchez: \"Perdido en los 80\"",
+   "resumen": "Espectáculo de humor y nostalgia que revive la década de los 80 a través de anécdotas y recuerdos, invitando al público a un viaje divertido y emotivo al pasado."
+  },
+  "en": {
+   "titulo": "Diego Sánchez: \"Lost in the 80s\"",
+   "resumen": "A comedy and nostalgia show that relives the 1980s through anecdotes and memories, taking the audience on a fun and emotional journey back in time."
+  },
+  "temas": [
+   "cultura",
+   "fiestas"
+  ],
+  "a_cubierto": true
+ },
+ "d78e86991a": {
+  "id": "6d659b458f",
+  "es": {
+   "titulo": "Iker Piris & His dual Electras",
+   "resumen": "Concierto de blues y rock a cargo de Iker Piris & His dual Electras en el Altxerri Jazz Bar."
+  },
+  "en": {
+   "titulo": "Iker Piris & His dual Electras",
+   "resumen": "Blues and rock concert by Iker Piris & His dual Electras at the Altxerri Jazz Bar."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "6b06b4dbbc": {
+  "id": "a4d5236329",
+  "es": {
+   "titulo": "Korrontzi",
+   "resumen": "Concierto del grupo vasco de folk Korrontzi, que fusiona música tradicional vasca con sonidos modernos, destacando el uso de la trikitixa para difundir la cultura local."
+  },
+  "en": {
+   "titulo": "Korrontzi",
+   "resumen": "Concert by the Basque folk group Korrontzi, blending traditional Basque music with modern sounds, notably using the trikitixa to promote local culture."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "44561bffc6": {
+  "id": "7cf3dfa193",
+  "es": {
+   "titulo": "Taller de pintura para adultos",
+   "resumen": "Taller de pintura en euskera inspirado en las obras del Museo Bonnat-Helleu. Un espacio de creación libre para explorar formas, colores y temas artísticos."
+  },
+  "en": {
+   "titulo": "Painting Workshop for Adults",
+   "resumen": "Painting workshop in Basque inspired by the works in the Bonnat-Helleu Museum. A space for free creation to explore artistic forms, colors, and themes."
+  },
+  "temas": [
+   "actividades",
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true
+ },
+ "2718a8f0ff": {
+  "id": "d25b16854b",
+  "es": {
+   "titulo": "Kameleoiak gara! Taller de arte: \"KOOPERATIBA\"",
+   "resumen": "Taller de arte familiar donde se exploran las prácticas artísticas de Taxio Ardanaz y Carla Filipe. Se crearán lemas en gran formato inspirados en carteles y pancartas."
+  },
+  "en": {
+   "titulo": "We are Chameleons! Art Workshop: \"COOPERATIVE\"",
+   "resumen": "Family art workshop exploring the artistic practices of Taxio Ardanaz and Carla Filipe. Participants will create large-format slogans inspired by posters and banners."
+  },
+  "temas": [
+   "ninos",
+   "actividades",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "d115776fd5": {
+  "id": "4ffe79f375",
+  "es": {
+   "titulo": "FOKU 2026: \"Finissage\", exposición de Amaia Urra",
+   "resumen": "Exposición \"Finissage\" dedicada a la artista Amaia Urra, explorando la relevancia de las prácticas performativas lingüísticas y conceptuales en el arte vasco contemporáneo."
+  },
+  "en": {
+   "titulo": "FOKU 2026: \"Finissage\", Amaia Urra exhibition",
+   "resumen": "\"Finissage\" exhibition dedicated to artist Amaia Urra, exploring the significance of linguistic and conceptual performative practices in contemporary Basque art."
+  },
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true
+ },
+ "568e4db6bc": {
+  "id": "475de1b585",
+  "es": {
+   "titulo": "amiliak elkARTzen 2026",
+   "resumen": "Actividades lúdicas y talleres para acercar la creación contemporánea a familias con niños de 3 a 6 años, fomentando la interacción a través de instalaciones artísticas."
+  },
+  "en": {
+   "titulo": "Families elkARTzen 2026",
+   "resumen": "Playful activities and workshops to introduce contemporary creation to families with children aged 3 to 6, fostering interaction through artistic installations."
+  },
+  "temas": [
+   "ninos",
+   "actividades",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "75cf9912b5": {
+  "id": "5f814d2fda",
+  "es": {
+   "titulo": "Arratsaldean kontu kontari: \"Zer daukazu patriketan?\"",
+   "resumen": "Programa de cuentacuentos infantiles en la biblioteca municipal para niños de 2018-2023, enfocado en despertar la imaginación y el gusto por la lectura a través de la narración oral."
+  },
+  "en": {
+   "titulo": "Afternoon Storytelling: \"What do you have in your pocket?\"",
+   "resumen": "Children's storytelling program at the municipal library for kids born between 2018-2023, aimed at sparking imagination and a love for reading through oral narration."
+  },
+  "temas": [
+   "ninos",
+   "libros"
+  ],
+  "a_cubierto": true
+ },
+ "6d9b362553": {
+  "id": "3f9a5ae7c0",
+  "es": {
+   "titulo": "Programa de Artes Escénicas para Público Familiar 2026",
+   "resumen": "Programación de espectáculos de teatro, títeres, objetos y multimedia para público familiar, que se desarrollará desde finales de octubre hasta principios de diciembre."
+  },
+  "en": {
+   "titulo": "Performing Arts Program for Family Audiences 2026",
+   "resumen": "A series of performances including theater, puppetry, object theater, and multimedia for family audiences, running from late October to early December."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "3400ee48ba": {
+  "id": "0f8ddab857",
+  "es": {
+   "titulo": "Gure Zirkua 2026 (Vitoria-Gasteiz)",
+   "resumen": "El primer circo itinerante en euskera, Gure Zirkua, regresa a Vitoria-Gasteiz con funciones para todos los públicos en su carpa."
+  },
+  "en": {
+   "titulo": "Gure Zirkua 2026 (Vitoria-Gasteiz)",
+   "resumen": "Gure Zirkua, the first traveling circus in Basque, returns to Vitoria-Gasteiz with performances for all audiences in its tent."
+  },
+  "temas": [
+   "actividades",
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "7286f30482": {
+  "id": "fd0dc963b7",
+  "es": {
+   "titulo": "Programa de Artes Escénicas para Público Familiar 2026: \"Agur Peter Pan\"",
+   "resumen": "Espectáculo de títeres y actrices basado en \"Peter Pan\", que narra las aventuras de una niña en el País de Nunca Jamás, buscando la complicidad del público infantil y adulto."
+  },
+  "en": {
+   "titulo": "Performing Arts Program for Family Audiences 2026: \"Goodbye Peter Pan\"",
+   "resumen": "A puppet and actress show based on \"Peter Pan,\" telling the story of a girl's adventures in Neverland, aiming for engagement with both children and adults."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "52decc05c8": {
+  "id": "5cd7277eeb",
+  "es": {
+   "titulo": "\"Salvemos los cuentos\"",
+   "resumen": "Una aventura teatral para salvar el mundo de los cuentos, donde los personajes desaparecen si los niños dejan de leer. Gretel, detective de cuentos, buscará resolver el misterio."
+  },
+  "en": {
+   "titulo": "\"Let's Save the Stories\"",
+   "resumen": "A theatrical adventure to save the world of stories, where characters vanish if children stop reading. Gretel, the story detective, will try to solve the mystery."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "acfc6dc308": {
+  "id": "1898150513",
+  "es": {
+   "titulo": "\"Dantzari, euskal dantzari, luzaroan inbidiagarria eta inbidiagarria den estatus soziala\"",
+   "resumen": "Charla de Beñat Zintzo-Garmendia sobre el estatus social del dantzari (bailarín vasco) a lo largo del tiempo."
+  },
+  "en": {
+   "titulo": "\"Dantzari, Basque Dancer, a Social Status Envied for a Long Time\"",
+   "resumen": "Talk by Beñat Zintzo-Garmendia on the social status of the dantzari (Basque dancer) throughout history."
+  },
+  "temas": [
+   "cultura",
+   "fiestas"
+  ],
+  "a_cubierto": true
+ },
+ "d8a7657d24": {
+  "id": "49dbd0e083",
+  "es": {
+   "titulo": "Visita comentada: Xabier Morrás (euskera)",
+   "resumen": "Visitas guiadas a la exposición de Xabier Morrás, artista navarro cuya obra reflexiona sobre la preservación de lo efímero y la identidad en el contexto vasco."
+  },
+  "en": {
+   "titulo": "Commented Tour: Xabier Morrás (Basque)",
+   "resumen": "Guided tours of the Xabier Morrás exhibition, featuring the Navarrese artist whose work reflects on the preservation of the ephemeral and identity within the Basque context."
+  },
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true
  }
 }

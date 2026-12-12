@@ -34490,5 +34490,785 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
+ },
+ "859639be8a": {
+  "url": "https://www.europapress.es/cultura/noticia-alex-grijelmo-ingresa-manana-rae-quiero-ser-academico-cumplidor-disciplinado-20261212133818.html",
+  "fuente": "Europa Press (Cultura)",
+  "src": "prensa-europapress-cultura",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "6140bd7393": {
+  "url": "https://www.europapress.es/cultura/musica-00129/noticia-compositor-damian-mahler-dirige-solo-casa-concierto-john-williams-mozart-beethoven-futuro-20261212114451.html",
+  "fuente": "Europa Press (Cultura)",
+  "src": "prensa-europapress-cultura",
+  "publicado": "2026-12-12",
+  "es_plan": true,
+  "titulo": "Damián Mahler dirige 'Solo en casa en Concierto' en Madrid",
+  "resumen": "El compositor Damián Mahler dirigirá la proyección sinfónica de la película 'Solo en casa' el próximo 20 de diciembre en el Palacio Vistalegre de Madrid, al frente de más de 120 músicos.",
+  "en": {
+   "titulo": "Damián Mahler conducts 'Home Alone in Concert' in Madrid",
+   "resumen": "Composer Damián Mahler will conduct the symphonic screening of the film 'Home Alone' on December 20th at the Palacio Vistalegre in Madrid, leading over 120 musicians."
+  },
+  "inicio": "2026-12-20",
+  "fin": "2026-12-20",
+  "hora": null,
+  "lugar": "Palacio Vistalegre",
+  "municipio": "Madrid",
+  "provincia": "Madrid",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "96341aba56": {
+  "url": "https://www.20minutos.es/cultura/rae-limpia-fija-da-poco-esplendor-sus-mujeres-pionera-carmen-conde-su-primera-directora-ines-fernandez-ordonez_7072369_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "4922a6fb18": {
+  "url": "https://elpais.com/us/entretenimiento/2026-12-12/el-musico-gotye-demanda-a-doechii-por-10-millones-de-dolares-por-usar-su-somebody-that-i-used-to-know-para-crear-anxiety-sin-pagarle.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "6c8cffbcba": {
+  "url": "https://elpais.com/cultura/cine/2026-12-12/inde-navarrete-estrella-de-obsession-quiero-escribir-producir-dirigir-y-que-me-dejen-equivocarme-y-aprender-de-los-errores.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "4c78877c7c": {
+  "url": "https://elpais.com/cultura/2026-12-12/hallado-en-madrid-un-asentamiento-alano-del-siglo-v-el-primero-de-la-peninsula-iberica.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "726ab027bd": {
+  "url": "https://elpais.com/podcasts/la-culturra/2026-12-12/la-navidad-una-fabrica-de-nostalgia-y-felicidad.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "5470a3b217": {
+  "url": "https://www.lavanguardia.com/local/valencia/20261212/11706816/gestores-olympia-programaran-teatre-micalet-contrato-10-anos.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-12",
+  "es_plan": true,
+  "titulo": "Olympia programará en el Teatre Micalet de València por 10 años",
+  "resumen": "La entidad Olympia Metropolitana gestionará la programación del Teatre Micalet de València durante una década a partir de finales de marzo o principios de abril de 2027, con el objetivo de \"poner en valor\" la sala.",
+  "en": {
+   "titulo": "Olympia to program at Teatre Micalet in Valencia for 10 years",
+   "resumen": "The Olympia Metropolitana entity will manage the programming of the Teatre Micalet in Valencia for a decade starting in late March or early April 2027, aiming to \"enhance\" the venue."
+  },
+  "inicio": "2027-03-31",
+  "fin": "2027-03-31",
+  "hora": null,
+  "lugar": "Teatre Micalet",
+  "municipio": "València",
+  "provincia": "València",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "2a0eb407ef": {
+  "url": "https://www.lavanguardia.com/local/valencia/20261212/11706760/fans-john-boy-dicen-adios-love-of-lesbian-valencia-hizo-milagro.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "6a10da8069": {
+  "url": "https://www.lavanguardia.com/local/valencia/20261212/11706740/joven-escritor-borja-segura-ix-premio-lletraferit-novela-parpella-tres-ulls.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "c40370d29b": {
+  "url": "https://www.lavanguardia.com/cultura/culturas/20261212/11704015/leyenda-rasputin-zar-cornudo.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "7e65997b5f": {
+  "url": "https://www.lavanguardia.com/cultura/20261212/11706431/mandarines-ballet-dicta-tendencias-mundo-danza-directores.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "20e4ec9aa0": {
+  "url": "https://www.lavanguardia.com/cultura/20261212/11706374/ines-fernandez-ordonez-espero-nuevo-gobierno-mantenga-subvencion-rae.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "d6474e5d46": {
+  "url": "https://www.lavanguardia.com/cultura/culturas/20261212/11704875/carta-nuevo-ministro.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "677530fd87": {
+  "url": "https://www.lavanguardia.com/cultura/culturas/20261212/11704868/cultura-hay-futuro.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "b7af3194c6": {
+  "url": "https://www.ara.cat/cultura/musica/superestrelles-pop-representen-mercaderia-perfecta_1_5936582.html",
+  "fuente": "Ara (Cultura)",
+  "src": "prensa-ara-cultura",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "c66524d888": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/12/concurso-navidad-auditorio-zaragoza-villancicos-asociacion-cantal-premiados-2076663.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-12",
+  "es_plan": true,
+  "titulo": "Concurso de Villancicos de la Asociación Cantal en Zaragoza",
+  "resumen": "La Asociación Cantal organiza la XXXIII edición de su Concurso de Villancicos en la sala Mozart del Auditorio de Zaragoza, con la participación de más de 500 niños y jóvenes.",
+  "en": {
+   "titulo": "Cantal Association's Carol Contest in Zaragoza",
+   "resumen": "The Cantal Association organizes the XXXIII edition of its Carol Contest in the Mozart Hall of the Zaragoza Auditorium, with the participation of over 500 children and young people."
+  },
+  "inicio": "2026-12-12",
+  "fin": "2026-12-12",
+  "hora": null,
+  "lugar": "Sala Mozart del Auditorio de Zaragoza",
+  "municipio": "Zaragoza",
+  "provincia": "Zaragoza",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "musica",
+   "ninos",
+   "navidad"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "35ba5be2c3": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/12/30personas-duermen-calle-ver-bunbury-concierto-zaragoza-2076627.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-12",
+  "es_plan": true,
+  "titulo": "Concierto de Bunbury en Zaragoza",
+  "resumen": "Enrique Bunbury cierra su gira 'Nuevas Mutaciones Tour' en el pabellón Príncipe Felipe de Zaragoza, un evento esperado por más de 8.000 personas.",
+  "en": {
+   "titulo": "Bunbury Concert in Zaragoza",
+   "resumen": "Enrique Bunbury closes his 'Nuevas Mutaciones Tour' at the Príncipe Felipe pavilion in Zaragoza, an event expected by over 8,000 people."
+  },
+  "inicio": "2026-12-12",
+  "fin": "2026-12-12",
+  "hora": null,
+  "lugar": "Pabellón Príncipe Felipe",
+  "municipio": "Zaragoza",
+  "provincia": "Zaragoza",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "a33fba6a8d": {
+  "url": "https://www.heraldo.es/ocio-y-cultura/video-roberto-azael-mexicano-que-ha-hecho-10-000-kilometros-para-ver-bunbury-su-concierto-zaragoza-2076642-2.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-12",
+  "es_plan": true,
+  "titulo": "Fan mexicano viaja 10.000 km para ver a Bunbury en Zaragoza",
+  "resumen": "Roberto Azael, un fan mexicano, ha recorrido 10.000 kilómetros para asistir al concierto de Bunbury en Zaragoza, parte de la gira 'Nuevas Mutaciones Tour'.",
+  "en": {
+   "titulo": "Mexican fan travels 10,000 km to see Bunbury in Zaragoza",
+   "resumen": "Roberto Azael, a Mexican fan, has traveled 10,000 kilometers to attend Bunbury's concert in Zaragoza, part of the 'Nuevas Mutaciones Tour'."
+  },
+  "inicio": "2026-12-12",
+  "fin": "2026-12-12",
+  "hora": null,
+  "lugar": "Pabellón Príncipe Felipe",
+  "municipio": "Zaragoza",
+  "provincia": "Zaragoza",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "da104739c5": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/12/roberto-azael-martinez-mexicano-10000kilometros-bunbury-concierto-zaragoza-2076631.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-12",
+  "es_plan": true,
+  "titulo": "Fan mexicano viaja 10.000 km para ver a Bunbury en Zaragoza",
+  "resumen": "Roberto Azael, un fan mexicano, ha recorrido 10.000 kilómetros para asistir al concierto de Bunbury en Zaragoza, parte de la gira 'Nuevas Mutaciones Tour'.",
+  "en": {
+   "titulo": "Mexican fan travels 10,000 km to see Bunbury in Zaragoza",
+   "resumen": "Roberto Azael, a Mexican fan, has traveled 10,000 kilometers to attend Bunbury's concert in Zaragoza, part of the 'Nuevas Mutaciones Tour'."
+  },
+  "inicio": "2026-12-12",
+  "fin": "2026-12-12",
+  "hora": null,
+  "lugar": "Pabellón Príncipe Felipe",
+  "municipio": "Zaragoza",
+  "provincia": "Zaragoza",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "c041f4bc47": {
+  "url": "https://www.heraldo.es/ocio-y-cultura/video-unas-30-personas-duermen-calle-para-ver-bunbury-su-concierto-zaragoza-2076644-2.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-12",
+  "es_plan": true,
+  "titulo": "Personas duermen en la calle para ver a Bunbury en Zaragoza",
+  "resumen": "Decenas de fans acampan a las puertas del pabellón Príncipe Felipe de Zaragoza para asegurar su entrada al concierto de despedida de la gira 'Nuevas Mutaciones Tour' de Bunbury.",
+  "en": {
+   "titulo": "People sleep on the street to see Bunbury in Zaragoza",
+   "resumen": "Dozens of fans camp outside the Príncipe Felipe pavilion in Zaragoza to secure their tickets for Bunbury's farewell concert of the 'Nuevas Mutaciones Tour'."
+  },
+  "inicio": "2026-12-12",
+  "fin": "2026-12-12",
+  "hora": null,
+  "lugar": "Pabellón Príncipe Felipe",
+  "municipio": "Zaragoza",
+  "provincia": "Zaragoza",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "edf2c48c6a": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/12/critica-concierto-auditorio-zaragoza-banda-coro-academia-general-militar-2076636.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "c0fbb5fa4a": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/12/kaseo-46anos-dia-iba-calle-alfonso-zaragoza-chico-dio-algo-conservo-emocionar-2071254.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "10bfdb7869": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/12/melendi-47anos-tengo-cinco-hijos-extraescolares-colegio-gimnasia-vago-musica-2076592.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "e2a3a41f35": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/12/andres-roca-rey-30anos-vivo-continua-monotonia-corridas-diarias-2076590.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "030f5a1d3e": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/12/victor-manuel-79anos-acabo-harto-hoteles-todos-iguales-cansa-final-gira-2063549.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-12",
+  "es_plan": true,
+  "titulo": "Últimos conciertos de la gira de Víctor Manuel",
+  "resumen": "Víctor Manuel ofrece los últimos conciertos de su gira 'Solo a solas conmigo' en diciembre de 2026, con paradas en La Coruña, Almería y Albacete.",
+  "en": {
+   "titulo": "Last concerts of Víctor Manuel's tour",
+   "resumen": "Víctor Manuel is performing the final concerts of his 'Solo a solas conmigo' tour in December 2026, with stops in La Coruña, Almería, and Albacete."
+  },
+  "inicio": "2026-12-12",
+  "fin": "2026-12-12",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "bfcd489681": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/12/frase-fernando-savater-educacion-ninos-profesores-deben-ejercer-autoridad-educar-frustrar-2072097.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "5a6afface2": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/12/loquillo-65anos-abuelo-valentin-buen-aragones-noble-honrado-rudo-seco-mejor-parte-2075723.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "41de410d4f": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/12/morante-puebla-47anos-sufro-enfermedad-dificil-curar-tratamientos-agresivos-fuertes-2075999.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "471be8c3ea": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/12/gran-wyoming-19-viviendas-si-suben-impuestos-patrimonio-me-perjudica-acuerdo-ello-2065127.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "fed1cd0d91": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/12/jordi-giol-eslabon-debil-queria-reflejar-fuerza-espiritu-luchador-mis-yayas-2076546.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-12",
+  "es_plan": true,
+  "titulo": "Jordi Giol firma ejemplares en el Salón del Cómic de Zaragoza",
+  "resumen": "El ilustrador Jordi Giol estará este sábado en el Salón del Cómic de Zaragoza para firmar ejemplares de su obra 'Eslabón débil'. El evento celebra su 25 aniversario y reúne a cerca de 70 autores.",
+  "en": {
+   "titulo": "Jordi Giol signs copies at the Zaragoza Comic Fair",
+   "resumen": "Illustrator Jordi Giol will be at the Zaragoza Comic Fair this Saturday to sign copies of his work 'Eslabón débil'. The event celebrates its 25th anniversary and brings together around 70 authors."
+  },
+  "inicio": "2026-12-12",
+  "fin": "2026-12-12",
+  "hora": "11:00",
+  "lugar": "Sala Multiusos del Auditorio",
+  "municipio": "Zaragoza",
+  "provincia": "Zaragoza",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "1089dee594": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/12/zaragoza-ya-espera-enrique-bunbury-2076543.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-12",
+  "es_plan": true,
+  "titulo": "Enrique Bunbury concluye su gira en Zaragoza",
+  "resumen": "Enrique Bunbury finaliza su gira 'Nuevas Mutaciones Tour' este sábado en Zaragoza, en el pabellón Príncipe Felipe. Las entradas para el concierto, que comienza a las 20:30, están agotadas.",
+  "en": {
+   "titulo": "Enrique Bunbury concludes his tour in Zaragoza",
+   "resumen": "Enrique Bunbury concludes his 'Nuevas Mutaciones Tour' this Saturday in Zaragoza, at the Príncipe Felipe pavilion. Tickets for the concert, which starts at 8:30 PM, are sold out."
+  },
+  "inicio": "2026-12-12",
+  "fin": "2026-12-12",
+  "hora": "20:30",
+  "lugar": "Pabellón Príncipe Felipe",
+  "municipio": "Zaragoza",
+  "provincia": "Zaragoza",
+  "ambito": "local",
+  "gratis": false,
+  "precio": "agotadas",
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "857da0d17f": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/12/luis-tosar-javier-gutierrez-regresan-11-m-una-pelicula-que-reivindica-periodismo-veraz-2076505.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "333d43e351": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/12/alba-carrillo-dulce-siempre-gustado-mucho-tipico-desayuno-espanol-churros-2076018.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "ae19e4cdee": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/12/macarena-garcia-desayuno-dos-tostadas-pan-espelta-cereales-tomate-aceite-sal-aguacate-lonchas-pavo-2075989.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "0641617f5f": {
+  "url": "https://www.elnortedecastilla.es/culturas/todos-somos-todos/premia-palabra-ensalza-participacion-social-rural-20261212084558-nt.html",
+  "fuente": "El Norte de Castilla (Culturas)",
+  "src": "prensa-nortecastilla-culturas",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "6c6623c93b": {
+  "url": "https://www.elnortedecastilla.es/culturas/musica/mesias-record-20261212100837-nt.html",
+  "fuente": "El Norte de Castilla (Culturas)",
+  "src": "prensa-nortecastilla-culturas",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "98ff5fc8c5": {
+  "url": "https://www.diariosur.es/culturas/increible-historia-luli-pampin-estrella-infantil-militar-20261211214643-nt.html",
+  "fuente": "Diario Sur (Culturas)",
+  "src": "prensa-diariosur-culturas",
+  "publicado": "2026-12-12",
+  "es_plan": true,
+  "titulo": "Luli Pampín actúa en Málaga el 18 de diciembre",
+  "resumen": "La estrella infantil Luli Pampín celebra su trayectoria de diez años con un concierto en Málaga el próximo 18 de diciembre en el Martín Carpena, ante millones de seguidores.",
+  "en": {
+   "titulo": "Luli Pampín performs in Málaga on December 18th",
+   "resumen": "Children's star Luli Pampín celebrates her ten-year career with a concert in Málaga on December 18th at the Martín Carpena, in front of millions of followers."
+  },
+  "inicio": "2026-12-18",
+  "fin": "2026-12-18",
+  "hora": null,
+  "lugar": "Martín Carpena",
+  "municipio": "Málaga",
+  "provincia": "Málaga",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "ninos",
+   "actividades"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "ee9d3334f2": {
+  "url": "https://www.diariosur.es/culturas/bendodo-invita-dimitir-cargos-entorno-gobierno-igual-20261212163622-nt.html",
+  "fuente": "Diario Sur (Culturas)",
+  "src": "prensa-diariosur-culturas",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "5e46d0993c": {
+  "url": "https://www.ideal.es/culturas/jaen/huelma-inaugura-centro-interpretacion-santuario-pajarillo-mostrar-20261212131707-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "1e1fb10f12": {
+  "url": "https://www.ideal.es/culturas/almeria/ara-malikian-conquista-partida-doble-auditorio-viaje-20261212120808-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "b354055cf2": {
+  "url": "https://www.ideal.es/culturas/jaen/museo-jaen-reune-arte-andaluz-contemporaneo-exposicion-20261211105334-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "57059f4385": {
+  "url": "https://www.elcorreo.com/culturas/musica/buble-christmas-tribute-reivindica-navidad-pleyade-exitos-20261212012953-nt.html",
+  "fuente": "El Correo (Culturas)",
+  "src": "prensa-elcorreo-culturas",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "fd463f45fb": {
+  "url": "https://www.elcorreo.com/culturas/arte/juan-ignacio-vidarte-intercambio-presencia-obras-guggenheim-20261211005347-nt.html",
+  "fuente": "El Correo (Culturas)",
+  "src": "prensa-elcorreo-culturas",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "03d1948ee8": {
+  "url": "https://www.diariovasco.com/culturas/peiremans-reaparece-sorpresa-concierto-peiremans-azpeitia-20261212113055-nt.html",
+  "fuente": "El Diario Vasco (Culturas)",
+  "src": "prensa-diariovasco-culturas",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "1a5a70fed5": {
+  "url": "https://www.diariovasco.com/culturas/musica/trio-indabe-reabrio-escenario-doka-antiguo-donostia-20261211181036-nt.html",
+  "fuente": "El Diario Vasco (Culturas)",
+  "src": "prensa-diariovasco-culturas",
+  "publicado": "2026-12-12",
+  "es_plan": true,
+  "titulo": "Reapertura del Doka con el trío Indabe y Pedro Pastor",
+  "resumen": "La sala Doka en Gipuzkoa reabre sus puertas tras tres años de cierre con un concierto del trío Indabe y la actuación de Pedro Pastor este sábado.",
+  "en": {
+   "titulo": "Doka Reopens with Indabe Trio and Pedro Pastor",
+   "resumen": "The Doka venue in Gipuzkoa reopens its doors after three years of closure with a concert by the Indabe trio and a performance by Pedro Pastor this Saturday."
+  },
+  "inicio": "2026-12-12",
+  "fin": "2026-12-12",
+  "hora": null,
+  "lugar": "Doka",
+  "municipio": null,
+  "provincia": "Gipuzkoa",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "9705184a0e": {
+  "url": "https://www.diariovasco.com/culturas/cine/donostia-pelicula-daniel-cummings-paseos-san-sebastian-20261212160304-nt.html",
+  "fuente": "El Diario Vasco (Culturas)",
+  "src": "prensa-diariovasco-culturas",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "7bd7e9f678": {
+  "url": "https://www.lasprovincias.es/culturas/teatro/empresario-enrique-fayos-reabrira-abril-teatro-micalet-20261212124119-nt.html",
+  "fuente": "Las Provincias (Culturas)",
+  "src": "prensa-lasprovincias-culturas",
+  "publicado": "2026-12-12",
+  "es_plan": true,
+  "titulo": "Reapertura del Teatro Micalet en abril",
+  "resumen": "El empresario Enrique Fayos reabrirá el teatro Micalet en abril y lo gestionará durante 10 años, con el objetivo de atraer 100.000 espectadores anuales.",
+  "en": {
+   "titulo": "Reopening of the Micalet Theater in April",
+   "resumen": "Businessman Enrique Fayos will reopen the Micalet theater in April and manage it for 10 years, aiming to attract 100,000 spectators annually."
+  },
+  "inicio": "2027-04-01",
+  "fin": "2027-04-01",
+  "hora": null,
+  "lugar": "Teatro Micalet",
+  "municipio": null,
+  "provincia": "Comunitat Valenciana",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "musica"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.5
+ },
+ "20e54a9661": {
+  "url": "https://www.lasprovincias.es/culturas/musica/nuevo-hito-dani-martin-roig-arena-valencia-20261212153542-nt.html",
+  "fuente": "Las Provincias (Culturas)",
+  "src": "prensa-lasprovincias-culturas",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "ca0d6728b4": {
+  "url": "https://www.lasprovincias.es/culturas/tv/voz-lasexta-columna-programa-visto-viernes-television-20261212115210-nt.html",
+  "fuente": "Las Provincias (Culturas)",
+  "src": "prensa-lasprovincias-culturas",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "49ae1606b8": {
+  "url": "https://www.lasprovincias.es/culturas/musica/milagro-love-lesbian-roig-arena-20261211005729-nt.html",
+  "fuente": "Las Provincias (Culturas)",
+  "src": "prensa-lasprovincias-culturas",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "68f0176d3e": {
+  "url": "https://www.lasprovincias.es/culturas/tv/pelicula-taquillera-historia-cine-emite-sabado-diciembre-20261211003613-nt.html",
+  "fuente": "Las Provincias (Culturas)",
+  "src": "prensa-lasprovincias-culturas",
+  "publicado": "2026-12-12",
+  "es_plan": true,
+  "titulo": "Emisión de 'Avengers: Endgame' en televisión",
+  "resumen": "La película 'Avengers: Endgame', estrenada en 2019, se emitirá este sábado, 12 de diciembre, en Telecinco.",
+  "en": {
+   "titulo": "Broadcast of 'Avengers: Endgame' on Television",
+   "resumen": "The movie 'Avengers: Endgame', released in 2019, will be broadcast this Saturday, December 12th, on Telecinco."
+  },
+  "inicio": "2026-12-12",
+  "fin": "2026-12-12",
+  "hora": null,
+  "lugar": "Telecinco",
+  "municipio": null,
+  "provincia": "Comunitat Valenciana",
+  "ambito": "nacional",
+  "gratis": true,
+  "precio": null,
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "7126b500b1": {
+  "url": "https://www.laverdad.es/culturas/asaari-bibang-lucha-feminista-debe-antirracista-sufrimos-20261212132613-nt.html",
+  "fuente": "La Verdad (Culturas)",
+  "src": "prensa-laverdad-culturas",
+  "publicado": "2026-12-12",
+  "es_plan": true,
+  "titulo": "Asaari Bibang en el V Congreso de Artes y Diversidad",
+  "resumen": "La cómica Asaari Bibang participará este domingo en el V Congreso de Artes y Diversidad, organizado por Fundación Cepaim en Murcia.",
+  "en": {
+   "titulo": "Asaari Bibang at the V Congress of Arts and Diversity",
+   "resumen": "Comedian Asaari Bibang will participate this Sunday in the V Congress of Arts and Diversity, organized by Fundación Cepaim in Murcia."
+  },
+  "inicio": "2026-12-13",
+  "fin": "2026-12-13",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": "Región de Murcia",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.5
+ },
+ "85a8d72661": {
+  "url": "https://www.eldiariomontanes.es/culturas/cine/mercadeo-emocional-20261212104105-nt.html",
+  "fuente": "El Diario Montañés (Culturas)",
+  "src": "prensa-diariomontanes-culturas",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "8d747de1cb": {
+  "url": "https://www.eldiariomontanes.es/culturas/muestra-trashumanteees-llega-santander-fruto-proyecto-cerca-20261212075659-nt.html",
+  "fuente": "El Diario Montañés (Culturas)",
+  "src": "prensa-diariomontanes-culturas",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "d1ead81255": {
+  "url": "https://www.elcomercio.es/oviedo/opera-manon-lescaut-solida-manon-voz-vanessa-20261212100307-nt.html",
+  "fuente": "El Comercio (Culturas)",
+  "src": "prensa-elcomercio-culturas",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "bb45efc714": {
+  "url": "https://www.larioja.com/culturas/ciclo-nacional-zarzuela-cla-pepe-eizaga-breton-logrono-20261212182541-nt.html",
+  "fuente": "La Rioja (Culturas)",
+  "src": "prensa-larioja-culturas",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "050f6e8194": {
+  "url": "https://www.larioja.com/culturas/edama-presentara-masters-the-imposible-diciembre-auditorio-20261212092416-nt.html",
+  "fuente": "La Rioja (Culturas)",
+  "src": "prensa-larioja-culturas",
+  "publicado": "2026-12-12",
+  "es_plan": true,
+  "titulo": "Espectáculo de ilusionismo 'Masters of the Imposible'",
+  "resumen": "Edama presentará su espectáculo de ilusionismo 'Masters of the Imposible' el 28 de diciembre en el Auditorio de Logroño a las 20:00 horas.",
+  "en": {
+   "titulo": "Illusionism Show 'Masters of the Imposible'",
+   "resumen": "Edama will present its illusionism show 'Masters of the Imposible' on December 28th at the Logroño Auditorium at 8:00 PM."
+  },
+  "inicio": "2026-12-28",
+  "fin": "2026-12-28",
+  "hora": "20:00",
+  "lugar": "Auditorio de Logroño",
+  "municipio": "Logroño",
+  "provincia": "La Rioja",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "e3b30f8953": {
+  "url": "https://www.larioja.com/culturas/festival-cine-trabajos-noches-rioja-20261212175738-nt.html",
+  "fuente": "La Rioja (Culturas)",
+  "src": "prensa-larioja-culturas",
+  "publicado": "2026-12-12",
+  "es_plan": true,
+  "titulo": "Festival de cine y procesos artísticos 'Los Trabajos y las Noches'",
+  "resumen": "El festival de cine y procesos artísticos 'Los Trabajos y las Noches' llega a su recta final este fin de semana con proyecciones, cursos y premios.",
+  "en": {
+   "titulo": "Film and Artistic Processes Festival 'Los Trabajos y las Noches'",
+   "resumen": "The film and artistic processes festival 'Los Trabajos y las Noches' reaches its final stretch this weekend with screenings, courses, and awards."
+  },
+  "inicio": "2026-12-12",
+  "fin": "2026-12-13",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": "La Rioja",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "1ef860e95b": {
+  "url": "https://www.larioja.com/culturas/txema-munoz-protagoniza-the-postman-magia-infantil-20261212092342-nt.html",
+  "fuente": "La Rioja (Culturas)",
+  "src": "prensa-larioja-culturas",
+  "publicado": "2026-12-12",
+  "es_plan": false
  }
 }

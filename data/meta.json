@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-12T19:40:54.562Z",
+  "generated": "2026-12-12T21:07:22.337Z",
   "today": "2026-12-12",
-  "events": 13145,
-  "review": 16,
+  "events": 13165,
+  "review": 18,
   "ai": {
-    "calls": 0,
-    "seconds": 53,
+    "calls": 13,
+    "seconds": 208,
     "tripped": false
   },
   "sources": [
     {
       "id": "madrid-agenda",
       "status": "ok",
-      "count": 1456
+      "count": 1379
     },
     {
       "id": "jcyl-agenda",
@@ -90,7 +90,7 @@
     {
       "id": "prensa-diariosur-culturas",
       "status": "ok",
-      "count": 9,
+      "count": 10,
       "candidatos": true
     },
     {
