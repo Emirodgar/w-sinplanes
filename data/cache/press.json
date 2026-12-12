@@ -90,33 +90,6 @@
   "a_cubierto": true,
   "confianza": 0.93
  },
- "cdd3da13f6": {
-  "url": "https://elpais.com/suscripciones/elpaismas/2026-10-19/gana-dos-entradas-para-ver-a-morat-en-los40-basico.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-10-19",
-  "es_plan": true,
-  "titulo": "Morat en concierto en el Teatro Eslava",
-  "resumen": "El grupo colombiano actúa el domingo 1 de noviembre en el Teatro Eslava de Madrid, en un concierto de LOS40 Básico.",
-  "en": {
-   "titulo": "Morat live at the Teatro Eslava",
-   "resumen": "The Colombian band plays on Sunday 1 November at the Teatro Eslava in Madrid, in a LOS40 Básico concert."
-  },
-  "inicio": "2026-11-01",
-  "fin": "2026-11-01",
-  "hora": null,
-  "lugar": "Teatro Eslava",
-  "municipio": "Madrid",
-  "provincia": "Madrid",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.82
- },
  "504e47ceda": {
   "url": "https://www.lavanguardia.com/cultura/20261019/11663031/premios-oda-celebraran-primera-vez-barcelona.html",
   "fuente": "La Vanguardia (Cultura)",
@@ -955,34 +928,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "b350fa259c": {
-  "url": "https://www.lavanguardia.com/cultura/20261021/11664600/preocupacion-vivienda-acoso-sexual-tematica-lgtbi-sacudiran-asian-film-festival-barcelona.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-10-21",
-  "es_plan": true,
-  "titulo": "Asian Film Festival Barcelona: foco en la India",
-  "resumen": "La 14ª edición del Asian Film Festival Barcelona proyectará más de 120 títulos, con una retrospectiva dedicada a la India, coincidiendo con el Año Dual España-India 2026.",
-  "en": {
-   "titulo": "Asian Film Festival Barcelona: focus on India",
-   "resumen": "The 14th edition of the Asian Film Festival Barcelona will screen over 120 titles, with a retrospective dedicated to India, coinciding with the Spain-India Dual Year 2026."
-  },
-  "inicio": "2026-10-22",
-  "fin": "2026-11-01",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
  "ace36ca2bc": {
   "url": "https://www.ara.cat/cultura/teatre/veles-s-inflaran-llegat-dagoll-dagom-torna-als-escenaris_1_5885729.html",
   "fuente": "Ara (Cultura)",
@@ -1395,33 +1340,6 @@
   "lugar": "Teatro Borràs",
   "municipio": "Barcelona",
   "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
- "abe350c0db": {
-  "url": "https://www.lavanguardia.com/cultura/20261023/11666558/teatro-documental-politico-cultura-i-conflicte-regresa-madrid-mires.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "El teatro documental 'No mires' regresa a Madrid",
-  "resumen": "El colectivo Cultura i Conflicte presenta la obra de teatro documental 'No mires' en el Teatro de la Abadía de Madrid hasta el 1 de noviembre, abordando la memoria histórica en Chile.",
-  "en": {
-   "titulo": "Documentary theater play 'No mires' returns to Madrid",
-   "resumen": "The collective Cultura i Conflicte presents the documentary theater play 'No mires' at Madrid's Teatro de la Abadía until November 1, addressing historical memory in Chile."
-  },
-  "inicio": "2026-10-23",
-  "fin": "2026-11-01",
-  "hora": null,
-  "lugar": "Teatro de la Abadía",
-  "municipio": "Madrid",
-  "provincia": "Madrid",
   "ambito": "local",
   "gratis": null,
   "precio": null,
@@ -1965,35 +1883,6 @@
    "actividades"
   ],
   "a_cubierto": false,
-  "confianza": 0.85
- },
- "a7ff22c87a": {
-  "url": "https://www.elcorreo.com/culturas/mejores-planes-culturales-fin-semana-bizkaia-20261028113009-nt.html",
-  "fuente": "El Correo (Culturas)",
-  "src": "prensa-elcorreo-culturas",
-  "publicado": "2026-10-28",
-  "es_plan": true,
-  "titulo": "Planes culturales para el fin de semana en Bizkaia",
-  "resumen": "Descubre los mejores planes culturales recomendados por EL CORREO para este fin de semana en Bizkaia, incluyendo teatro, danza y artes plásticas.",
-  "en": {
-   "titulo": "Best Cultural Plans for the Weekend in Bizkaia",
-   "resumen": "Discover the best cultural plans recommended by EL CORREO for this weekend in Bizkaia, including theater, dance, and visual arts."
-  },
-  "inicio": "2026-10-30",
-  "fin": "2026-11-01",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": "Bizkaia",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "musica",
-   "museos"
-  ],
-  "a_cubierto": null,
   "confianza": 0.85
  },
  "56a7e3f050": {
@@ -2783,35 +2672,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "98574017ba": {
-  "url": "https://www.larioja.com/culturas/agenda-cultural-rioja-octubre-noviembre-20261029125728-nt.html",
-  "fuente": "La Rioja (Culturas)",
-  "src": "prensa-larioja-culturas",
-  "publicado": "2026-10-30",
-  "es_plan": true,
-  "titulo": "Agenda cultural de La Rioja: Julio Iglesias Jr., José Sacristán y Shado el mago",
-  "resumen": "La Rioja celebra eventos del 29 de octubre al 1 de noviembre: Julio Iglesias Jr. canta el viernes, José Sacristán actúa viernes y sábado, y Shado el mago el domingo.",
-  "en": {
-   "titulo": "La Rioja cultural agenda: Julio Iglesias Jr., José Sacristán, and Shado the magician",
-   "resumen": "La Rioja celebrates events from October 29th to November 1st: Julio Iglesias Jr. sings on Friday, José Sacristán performs Friday and Saturday, and Shado the magician on Sunday."
-  },
-  "inicio": "2026-10-30",
-  "fin": "2026-11-01",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": "La Rioja",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
  "f9d179b347": {
   "url": "https://www.larioja.com/culturas/teatro-pobre-lleva-tenorio-bene-santos-20261030085108-nt.html",
   "fuente": "La Rioja (Culturas)",
@@ -2980,33 +2840,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "001893309b": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/31/torero-roca-rey-30anos-mucho-miedo-motivado-2064585.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-10-31",
-  "es_plan": true,
-  "titulo": "Andrés Roca Rey en la Plaza de Acho de Lima",
-  "resumen": "El torero Andrés Roca Rey regresa a los ruedos en Perú este fin de semana, participando en dos corridas en la Plaza de Acho de Lima los días 31 de octubre y 1 de noviembre.",
-  "en": {
-   "titulo": "Andrés Roca Rey at the Plaza de Acho in Lima",
-   "resumen": "The bullfighter Andrés Roca Rey returns to the bullrings in Peru this weekend, participating in two bullfights at the Plaza de Acho in Lima on October 31st and November 1st."
-  },
-  "inicio": "2026-10-31",
-  "fin": "2026-11-01",
-  "hora": null,
-  "lugar": "Plaza de Acho",
-  "municipio": "Lima",
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "deporte"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
  "11dba22871": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/31/jose-sacristan-89anos-detestables-actitudes-miserables-santiago-abascal-accidente-ferroviario-2064584.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -3062,34 +2895,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.9
- },
- "c4bebffdee": {
-  "url": "https://www.ideal.es/culturas/sesion-doble-festival-jazz-domingo-20261031115011-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-10-31",
-  "es_plan": true,
-  "titulo": "Sesión doble del Festival de Jazz para el domingo",
-  "resumen": "El Festival de Jazz ofrecerá una sesión doble este domingo.",
-  "en": {
-   "titulo": "Double session of the Jazz Festival for Sunday",
-   "resumen": "The Jazz Festival will offer a double session this Sunday."
-  },
-  "inicio": "2026-11-01",
-  "fin": "2026-11-01",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": "Granada",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.7
  },
  "124221ef8c": {
   "url": "https://www.ideal.es/culturas/paulina-carmen-voz-granadina-conquisto-miguel-rios-20261031000355-nt.html",
@@ -3202,33 +3007,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.9
- },
- "df991cd55e": {
-  "url": "https://www.larioja.com/culturas/funcion-don-juan-tenorio-teatro-pobre-circulo-logrones-20261031220411-nt.html",
-  "fuente": "La Rioja (Culturas)",
-  "src": "prensa-larioja-culturas",
-  "publicado": "2026-10-31",
-  "es_plan": true,
-  "titulo": "Don Juan en La Bene",
-  "resumen": "Representación teatral de 'Don Juan' de Zorrilla en la sede de Cultura, adaptando la tradición de Todos los Santos.",
-  "en": {
-   "titulo": "Don Juan at La Bene",
-   "resumen": "Theatrical performance of Zorrilla's 'Don Juan' at the Culture headquarters, adapting the tradition of All Saints' Day."
-  },
-  "inicio": "2026-11-01",
-  "fin": "2026-11-01",
-  "hora": null,
-  "lugar": "Sede de Cultura",
-  "municipio": null,
-  "provincia": "La Rioja",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
  },
  "a0e821cc5c": {
   "url": "https://www.20minutos.es/musica/leticia-sabater-se-pone-recatada-protagoniza-videoclip-pelicula-me-entiendes-te-explico_7055455_0.html",
@@ -3540,62 +3318,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "612ca6f931": {
-  "url": "https://www.ideal.es/culturas/jaen/iglesia-santa-catalina-estrena-nueva-vida-cultural-20261030130037-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-10-30",
-  "es_plan": true,
-  "titulo": "Don Juan Tenorio en la Iglesia de Santa Catalina",
-  "resumen": "La Iglesia de Santa Catalina en Granada estrena su nueva vida cultural con la representación de 'Don Juan Tenorio' los días 31 de octubre y 1 de noviembre. El aforo máximo es de 100 personas.",
-  "en": {
-   "titulo": "'Don Juan Tenorio' at Santa Catalina Church",
-   "resumen": "Santa Catalina Church in Granada inaugurates its new cultural life with a performance of 'Don Juan Tenorio' on October 31st and November 1st. The maximum capacity is 100 people."
-  },
-  "inicio": "2026-10-31",
-  "fin": "2026-11-01",
-  "hora": null,
-  "lugar": "Iglesia de Santa Catalina",
-  "municipio": null,
-  "provincia": "Granada",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "fiestas"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
- "8382776fb3": {
-  "url": "https://www.20minutos.es/musica/morat-recuerda-madrid-que-hoy-ya-es-manana_7054826_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-11-01",
-  "es_plan": true,
-  "titulo": "Morat cierra su gira 'Ya es Mañana Tour' en Madrid",
-  "resumen": "La banda colombiana Morat concluyó su exitosa gira 'Ya es Mañana Tour' con cuatro conciertos en Madrid, atrayendo a más de 60.000 personas al Movistar Arena. El concierto repasó sus éxitos y recuerdos de su trayectoria.",
-  "en": {
-   "titulo": "Morat concludes 'Ya es Mañana Tour' in Madrid",
-   "resumen": "Colombian band Morat concluded their successful 'Ya es Mañana Tour' with four concerts in Madrid, attracting over 60,000 people to the Movistar Arena. The concert revisited their hits and memories from their career."
-  },
-  "inicio": "2026-11-01",
-  "fin": "2026-11-01",
-  "hora": null,
-  "lugar": "Movistar Arena",
-  "municipio": "Madrid",
-  "provincia": "Madrid",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
  "a608d07085": {
   "url": "https://www.lavanguardia.com/neo/20261101/11673337/videojuegos-esperados-noviembre-2026-calendario-lanzamientos-ps5-xbox-nintendo-switch-2-pc.html",
   "fuente": "La Vanguardia (Cultura)",
@@ -3681,64 +3403,6 @@
    "actividades"
   ],
   "a_cubierto": true,
-  "confianza": 0.9
- },
- "54d38b48e3": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/01/festival-cine-fuentes-celebra-su-30a-edicion-con-entrega-los-premios-panorama-2064843.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-01",
-  "es_plan": true,
-  "titulo": "Festival de Cine de Fuentes celebra su 30ª edición",
-  "resumen": "El Festival de Cine de Fuentes de Ebro celebra su 30ª edición con la entrega de los Premios Panorama, reconociendo la película 'Caminando con el diablo'. El certamen acerca el cine español y aragonés al público.",
-  "en": {
-   "titulo": "Fuentes Film Festival celebrates its 30th edition",
-   "resumen": "The Fuentes de Ebro Film Festival celebrates its 30th edition with the Panorama Awards, recognizing the film 'Caminando con el diablo.' The event brings Spanish and Aragonese cinema to the public."
-  },
-  "inicio": "2026-11-01",
-  "fin": "2026-11-01",
-  "hora": null,
-  "lugar": "Cine de Fuentes",
-  "municipio": "Fuentes de Ebro",
-  "provincia": "Zaragoza",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla",
-   "actividades"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
- "0dee981659": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/01/horario-donde-ver-hoy-gratis-corrida-final-liga-nacional-novilladas-television-2064801.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-01",
-  "es_plan": true,
-  "titulo": "Final Liga Nacional de Novilladas en Sanlúcar de Barrameda",
-  "resumen": "La plaza de toros de Sanlúcar de Barrameda acoge la final de la Liga Nacional de Novilladas 2026 el 1 de noviembre a las 17:00, con toros de Fuente Ymbro y retransmisión televisiva.",
-  "en": {
-   "titulo": "National Novillada League Final in Sanlúcar de Barrameda",
-   "resumen": "The Sanlúcar de Barrameda bullring hosts the final of the National Novillada League 2026 on November 1st at 5:00 PM, featuring bulls from Fuente Ymbro and televised broadcast."
-  },
-  "inicio": "2026-11-01",
-  "fin": "2026-11-01",
-  "hora": "17:00",
-  "lugar": "Plaza de toros de Sanlúcar de Barrameda",
-  "municipio": "Sanlúcar de Barrameda",
-  "provincia": "Cádiz",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "deporte",
-   "cultura",
-   "actividades"
-  ],
-  "a_cubierto": null,
   "confianza": 0.9
  },
  "17777ef92a": {
@@ -3965,34 +3629,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "994b0118dc": {
-  "url": "https://www.europapress.es/cultura/libros-00132/noticia-goncalo-tavares-recibe-domingo-premio-formentor-letras-regresa-origenes-mallorca-20261031134104.html",
-  "fuente": "Europa Press (Cultura)",
-  "src": "prensa-europapress-cultura",
-  "publicado": "2026-10-31",
-  "es_plan": true,
-  "titulo": "Premio Formentor de las Letras en Mallorca",
-  "resumen": "El escritor Gonçalo M. Tavares recibe el Premio Formentor de las Letras 2026 este domingo 1 de noviembre en el Cabo de Formentor, Mallorca, en un acto que regresa a los orígenes del galardón.",
-  "en": {
-   "titulo": "Formentor Prize for Literature in Mallorca",
-   "resumen": "Writer Gonçalo M. Tavares receives the 2026 Formentor Prize for Literature this Sunday, November 1st, at Cape Formentor, Mallorca, in an event returning to the award's origins."
-  },
-  "inicio": "2026-11-01",
-  "fin": "2026-11-01",
-  "hora": null,
-  "lugar": "Cabo de Formentor",
-  "municipio": null,
-  "provincia": "Baleares",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "libros"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
  "a309d4dcc5": {
   "url": "https://www.elnortedecastilla.es/culturas/seminci/hora-ver-manana-peliculas-premiadas-seminci-20261031180822-nt.html",
   "fuente": "El Norte de Castilla (Culturas)",
@@ -4017,63 +3653,6 @@
   "temas": [
    "cultura",
    "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "a14cbef27a": {
-  "url": "https://www.elcorreo.com/culturas/libros/german-coppini-trajo-malos-tiempos-lirica-dijimos-20261027121216-nt.html",
-  "fuente": "El Correo (Culturas)",
-  "src": "prensa-elcorreo-culturas",
-  "publicado": "2026-10-31",
-  "es_plan": true,
-  "titulo": "Miguel Costas actúa este fin de semana en el Crazy Horse",
-  "resumen": "Miguel Costas, leyenda del punk español y miembro de Siniestro Total, actúa con su banda este sábado y domingo en el Crazy Horse, presentando su autobiografía.",
-  "en": {
-   "titulo": "Miguel Costas performs this weekend at Crazy Horse",
-   "resumen": "Miguel Costas, Spanish punk legend and member of Siniestro Total, performs with his band this Saturday and Sunday at Crazy Horse, presenting his autobiography."
-  },
-  "inicio": "2026-11-01",
-  "fin": "2026-11-01",
-  "hora": null,
-  "lugar": "Crazy Horse",
-  "municipio": null,
-  "provincia": "Vizcaya",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
- "aa52a3fb1a": {
-  "url": "https://www.diariovasco.com/culturas/pequenas-voces-grandes-conquistan-tolosa-20261031181044-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-10-31",
-  "es_plan": true,
-  "titulo": "Concurso infantil de coros en Tolosa",
-  "resumen": "Cuatro coros infantiles participan este sábado en el concurso del Certamen Coral de Tolosa. El certamen concluye el domingo con la entrega de premios.",
-  "en": {
-   "titulo": "Children's choir competition in Tolosa",
-   "resumen": "Four children's choirs participate this Saturday in the Tolosa Coral Contest. The contest concludes on Sunday with the awards ceremony."
-  },
-  "inicio": "2026-11-01",
-  "fin": "2026-11-01",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Tolosa",
-  "provincia": "Gipuzkoa",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "musica",
-   "ninos"
   ],
   "a_cubierto": null,
   "confianza": 0.85
@@ -22381,20 +21960,6 @@
   "a_cubierto": null,
   "confianza": 0.8
  },
- "97486863c5": {
-  "url": "https://www.20minutos.es/musica/milo-j-latin-mafia-se-imponen-segunda-noche-los-premios-rolling-stone-espanol_7066505_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-11-27",
-  "es_plan": false
- },
- "55d5ac1c23": {
-  "url": "https://www.20minutos.es/cultura/retablo-gante-se-abre-tras-catorce-anos-restauracion-para-desvelar-sus-misterios_7066079_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-11-27",
-  "es_plan": false
- },
  "99a7baeac7": {
   "url": "https://elpais.com/cultura/cine/2026-11-27/doce-anos-sin-alex-angulo-el-actor-al-que-todo-el-mundo-quiso.html",
   "fuente": "El País (Cultura)",
@@ -22422,20 +21987,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.85
- },
- "f98ebf3789": {
-  "url": "https://elpais.com/cultura/cine/2026-11-27/ethan-hawke-cuando-conoces-a-un-hombre-en-su-punto-mas-bajo-sabes-que-hay-una-buena-historia.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-27",
-  "es_plan": false
- },
- "ab59acc6d2": {
-  "url": "https://elpais.com/cultura/2026-11-27/muere-manuel-ramirez-el-editor-discreto-del-prestigioso-sello-pre-textos.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-27",
-  "es_plan": false
  },
  "f415233ed6": {
   "url": "https://elpais.com/cultura/cine/2026-11-27/oro-sin-ley-tibio-reflejo-de-la-generacion-estadounidense-de-la-violencia.html",
@@ -22549,41 +22100,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.9
- },
- "e9ffc4c25e": {
-  "url": "https://elpais.com/cultura/2026-11-27/lluis-pasqual-ante-el-aniversario-del-teatro-lliure-en-el-que-no-participa-no-lo-he-decidido-yo-y-no-entiendo-el-encono.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-27",
-  "es_plan": false
- },
- "5475e25091": {
-  "url": "https://elpais.com/cultura/el-toro-por-los-cuernos/2026-11-27/toros-y-politica-los-partidos-deciden-no-vestirse-de-luces-y-mejor-que-no-lo-hagan.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-27",
-  "es_plan": false
- },
- "46b46d494b": {
-  "url": "https://www.lavanguardia.com/cultura/20261127/11694867/muere-actriz-teresa-cunille.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-27",
-  "es_plan": false
- },
- "f0e6a34a50": {
-  "url": "https://www.lavanguardia.com/cultura/20261127/11694617/mago-pop-compra-teatro-regina-cuenta-tres-salas-barcelona.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-27",
-  "es_plan": false
- },
- "f3fe637941": {
-  "url": "https://www.lavanguardia.com/cultura/20261127/11694421/jazzsi-anade-luz-musical-raval.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-27",
-  "es_plan": false
  },
  "26ed3e0d58": {
   "url": "https://www.lavanguardia.com/cultura/20261127/11694276/ruben-seca-me-parece-triste-tengamos-derecha-entienda-importancia-sanar-heridas-guerra-civil.html",
@@ -22725,13 +22241,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "4626eb12cc": {
-  "url": "https://www.lavanguardia.com/qf/planes/20261127/11693313/fiesta-decima-edicion-terrer-priorat-marina-herlop-astrio-sara-dowling.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-27",
-  "es_plan": false
- },
  "0cbf43c4dc": {
   "url": "https://www.lavanguardia.com/qf/20261127/11693272/jhoanna-sierralta-dudamel-femenino.html",
   "fuente": "La Vanguardia (Cultura)",
@@ -22759,27 +22268,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "cd95fe969a": {
-  "url": "https://www.lavanguardia.com/cultura/teatro/20261127/11693250/chicos-coro-vuelve-barcelona-teatro-apolo.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-27",
-  "es_plan": false
- },
- "0967162171": {
-  "url": "https://www.lavanguardia.com/cultura/cine/20261127/11692501/epidemia-agotamiento-laboral-desangra-jovenes-sanguine.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-27",
-  "es_plan": false
- },
- "e5d1939aa8": {
-  "url": "https://www.ara.cat/cultura/barcelona-atorga-medalla-d-or-merit-cultural-antoni-ros-marba-fundadors-sonar_25_5924877.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-11-27",
-  "es_plan": false
  },
  "0de03f2a11": {
   "url": "https://www.ara.cat/ara-cat/meteo/quin-temps-fara-pont-purissima-aixo-diuen-mapes_1_5923870.html",
@@ -22865,13 +22353,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "31c8c4fe0f": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/27/lola-herrera-91anos-domingo-votar-tromba-elecciones-importantes-debiles-2072323.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-27",
-  "es_plan": false
- },
  "ce1db9cd20": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/27/lola-herrera-91-anos-como-mujer-no-puedo-entender-otra-mujer-pueda-votar-santiago-abascal-no-tiene-ningun-sentido-2069273.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -22927,20 +22408,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "18b5e00803": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/27/critica-recital-cecilia-bartoli-lang-lang-gestos-giros-2072382.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-27",
-  "es_plan": false
- },
- "45154e0dc5": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/27/isabel-gemio-infancia-silencios-calles-casa-no-libros-padres-campesinos-trabajaban-sin-descanso-2072356.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-27",
-  "es_plan": false
- },
  "59ef5b068a": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/27/monica-naranjo-52anos-siempre-tenido-buen-saque-desayuno-algo-fruta-temporada-tostada-avena-queso-aceite-2066000.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -22967,41 +22434,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.85
- },
- "1f70df55a9": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/27/muere-61anos-picador-despedido-morante-puebla-tres-decadas-juntos-2072328.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-27",
-  "es_plan": false
- },
- "5088b64262": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/27/frase-maria-montessori-educacion-hijos-unica-manera-poder-conseguir-disciplina-ninos-libertad-2043640.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-27",
-  "es_plan": false
- },
- "dee8b0e73f": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/27/joan-manuel-serrat-82anos-madre-aragonesa-trabajaba-mula-labores-2072324.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-27",
-  "es_plan": false
- },
- "3b0beb17b2": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/27/santiago-abascal-50anos-siento-realizado-friego-casa-limpio-ordenado-2072322.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-27",
-  "es_plan": false
- },
- "2e68016b3c": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/27/gran-wyoming-propietario-19-viviendas-si-suben-impuestos-patrimonio-me-perjudican-aunque-pueda-estar-deacuerdo-2065127.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-27",
-  "es_plan": false
  },
  "15ff2f9094": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/27/gisela-hada-navidad-zaragoza-actuar-los-oscar-2020-fue-un-gozo-maximo-2072267.html",
@@ -23086,34 +22518,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "6c0aaedb60": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/27/mova-z60-ultra-roller-complete-un-robot-aspirador-premium-precio-gama-media-2072240.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-27",
-  "es_plan": false
- },
- "3e1a050da9": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/27/luis-merlo-actor-sociedad-conquistado-libertad-sentido-pequeno-gracias-farandula-2072168.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-27",
-  "es_plan": false
- },
- "72de803069": {
-  "url": "https://www.elnortedecastilla.es/culturas/arte/galeria-samuel-acoge-antologia-felix-cuadrado-lomas-20261127113823-nt.html",
-  "fuente": "El Norte de Castilla (Culturas)",
-  "src": "prensa-nortecastilla-culturas",
-  "publicado": "2026-11-27",
-  "es_plan": false
- },
- "5253276e6f": {
-  "url": "https://www.diariosur.es/culturas/adelfa-calvo-antonio-torre-candidatos-premios-feroz-20261127130528-nt.html",
-  "fuente": "Diario Sur (Culturas)",
-  "src": "prensa-diariosur-culturas",
-  "publicado": "2026-11-27",
-  "es_plan": false
- },
  "d7050ffc08": {
   "url": "https://www.ideal.es/culturas/almeria/ocal-celebra-domingo-25o-aniversario-titan-mahler-20261127121835-nt.html",
   "fuente": "Ideal (Culturas)",
@@ -23169,13 +22573,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "5358f467e3": {
-  "url": "https://www.diariovasco.com/culturas/musica/lengua-afilada-vuelve-desatarse-rolling-stones-editan-20261127144541-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-11-27",
-  "es_plan": false
  },
  "9cbb344431": {
   "url": "https://www.diariovasco.com/culturas/musica/peiremans-fechas-iniciar-gira-20261127174340-nt.html",
@@ -23289,27 +22686,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "fcfc252eb6": {
-  "url": "https://www.lasprovincias.es/culturas/keanu-reeves-visita-ivam-mundial-motogp-20261127154908-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-27",
-  "es_plan": false
- },
- "f6c37a01ca": {
-  "url": "https://www.lasprovincias.es/culturas/cine/pelicula-valenciana-violinista-carrera-oscar-20261127093720-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-27",
-  "es_plan": false
- },
- "07b216d18d": {
-  "url": "https://www.lasprovincias.es/culturas/musica/carolina-revoluciona-roig-arena-20261127002942-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-27",
-  "es_plan": false
  },
  "6a3c5a56c8": {
   "url": "https://www.lasprovincias.es/culturas/tv/frenetico-thriller-david-fincher-michael-douglas-penn-20261126012324-nt.html",
@@ -23873,34 +23249,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "ca821056d2": {
-  "url": "https://elpais.com/cultura/2026-11-27/morante-firma-ante-el-coliseo-de-roma-que-estara-tres-tardes-en-las-ventas-en-2027.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-27",
-  "es_plan": false
- },
- "1bffda8f37": {
-  "url": "https://www.lavanguardia.com/cultura/20261127/11695032/david-ucles-votad-votad-malditos-elecciones.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-27",
-  "es_plan": false
- },
- "d0cdfce536": {
-  "url": "https://www.lavanguardia.com/cultura/20261127/11695261/muere-editor-manuel-ramirez.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-27",
-  "es_plan": false
- },
- "bfddb90630": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/27/arturo-perez-reverte-santiago-abascal-parece-tipo-no-demasiado-brillante-tiene-maquinaria-potente-gente-vote-2067553.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-27",
-  "es_plan": false
- },
  "708e575d9b": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/27/fito-los-fitipaldis-bordan-telegrafia-sin-hilos-zaragoza-con-un-concierto-para-recuerdo-2072724.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -23928,41 +23276,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.9
- },
- "e20461b444": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/27/festival-cine-zaragoza-baja-telon-premiando-fernando-cayo-2072538.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-27",
-  "es_plan": false
- },
- "577ebd222a": {
-  "url": "https://www.heraldo.es/ocio-y-cultura/fotografias-festival-cine-zaragoza-2026-2072690-1.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-27",
-  "es_plan": false
- },
- "4ab903c28a": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/27/miguel-rios-82anos-ganan-derechas-pp-vox-elecciones-domingo-espera-censura-tiempo-oscuro-2070952.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-27",
-  "es_plan": false
- },
- "18807e471b": {
-  "url": "https://www.ideal.es/culturas/almeria/nuevas-voces-visiones-protagonizan-flamencoene-almeria-20261127182508-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-27",
-  "es_plan": false
- },
- "32f1831f1d": {
-  "url": "https://www.ideal.es/culturas/almeria/tres-piezas-conquista-publico-apolo-fusion-flamenco-20261127181652-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-27",
-  "es_plan": false
  },
  "043721898d": {
   "url": "https://www.elcorreo.com/culturas/fair-saturday-propone-cien-actividades-culturales-bilbao-20261127202421-nt.html",
@@ -23993,13 +23306,6 @@
   "a_cubierto": false,
   "confianza": 0.9
  },
- "44e58ccadf": {
-  "url": "https://www.elcorreo.com/culturas/territorios/maite-lopez-las-heras-feria-agorafobicos-20261128192820-nt.html",
-  "fuente": "El Correo (Culturas)",
-  "src": "prensa-elcorreo-culturas",
-  "publicado": "2026-11-27",
-  "es_plan": false
- },
  "d849a72285": {
   "url": "https://www.elcorreo.com/culturas/territorios/azoka-ofrece-ano-horas-vivir-cultura-vasca-20261128192804-nt.html",
   "fuente": "El Correo (Culturas)",
@@ -24028,13 +23334,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.9
- },
- "988b51859f": {
-  "url": "https://www.elcorreo.com/culturas/musica/faith-more-abrira-mad-cool-ofrece-the-20261127173745-nt.html",
-  "fuente": "El Correo (Culturas)",
-  "src": "prensa-elcorreo-culturas",
-  "publicado": "2026-11-27",
-  "es_plan": false
  },
  "e10c28ffb0": {
   "url": "https://www.diariovasco.com/culturas/musica/etzakit-despedira-definitivamente-proximo-enero-20261127194833-nt.html",
@@ -24092,13 +23391,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "4acb17b975": {
-  "url": "https://www.laverdad.es/culturas/murcia-sonrie-bate-records-festival-humor-espectadores-20261127224714-nt.html",
-  "fuente": "La Verdad (Culturas)",
-  "src": "prensa-laverdad-culturas",
-  "publicado": "2026-11-27",
-  "es_plan": false
- },
  "e446b0b401": {
   "url": "https://www.laverdad.es/culturas/petite-lorena-comedia-hecha-mujer-abarrota-teatros-20261127223956-nt.html",
   "fuente": "La Verdad (Culturas)",
@@ -24127,13 +23419,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "d753f3b3f6": {
-  "url": "https://www.laverdad.es/culturas/musica/huracan-identidad-propia-llamado-rata-20261127090845-nt.html",
-  "fuente": "La Verdad (Culturas)",
-  "src": "prensa-laverdad-culturas",
-  "publicado": "2026-11-27",
-  "es_plan": false
- },
  "f84c421bed": {
   "url": "https://www.laverdad.es/culturas/galeria-espacio-minimo-celebra-anos-historia-mubam-20261127143701-nt.html",
   "fuente": "La Verdad (Culturas)",
@@ -24161,13 +23446,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "234fe87ab5": {
-  "url": "https://www.eldiariomontanes.es/culturas/alegria-aterriza-magia-santander-20261127223350-nt.html",
-  "fuente": "El Diario Montañés (Culturas)",
-  "src": "prensa-diariomontanes-culturas",
-  "publicado": "2026-11-27",
-  "es_plan": false
  },
  "1986c08687": {
   "url": "https://www.eldiariomontanes.es/culturas/festival-invierno-torrelavega-celebrara-anos-concha-espina-20261127123316-nt.html",
@@ -25002,13 +24280,6 @@
   "publicado": "2026-11-28",
   "es_plan": false
  },
- "2d540f313d": {
-  "url": "https://www.eldiariomontanes.es/culturas/obra-alii-artista-juan-diazfaes-imagen-fis-20261127071824-nt.html",
-  "fuente": "El Diario Montañés (Culturas)",
-  "src": "prensa-diariomontanes-culturas",
-  "publicado": "2026-11-27",
-  "es_plan": false
- },
  "6af1f9bee1": {
   "url": "https://www.eldiariomontanes.es/culturas/voragine-propone-talleres-creacion-documental-preservar-memoria-20261127072330-nt.html",
   "fuente": "El Diario Montañés (Culturas)",
@@ -25065,27 +24336,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "e7a21539ec": {
-  "url": "https://www.elcomercio.es/culturas/arte/jose-sacristan-blanca-portilo-alex-ubago-suben-20261127161411-nt.html",
-  "fuente": "El Comercio (Culturas)",
-  "src": "prensa-elcomercio-culturas",
-  "publicado": "2026-11-27",
-  "es_plan": false
- },
- "2ecf04e9a0": {
-  "url": "https://www.elcomercio.es/culturas/arte/arte-fotografia-despliega-gijon-20261127172028-nt.html",
-  "fuente": "El Comercio (Culturas)",
-  "src": "prensa-elcomercio-culturas",
-  "publicado": "2026-11-27",
-  "es_plan": false
- },
- "4779a54a41": {
-  "url": "https://www.larioja.com/culturas/muestra-arte-joven-lucas-marcos-esdir-20261127160149-nt.html",
-  "fuente": "La Rioja (Culturas)",
-  "src": "prensa-larioja-culturas",
-  "publicado": "2026-11-27",
-  "es_plan": false
  },
  "da5f75e2b5": {
   "url": "https://www.larioja.com/culturas/aitana-sanchezgijon-cierra-festival-teatro-malquerida-logrono-20261127180239-nt.html",
