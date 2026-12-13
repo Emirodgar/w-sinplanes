@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-13T19:06:17.586Z",
+  "generated": "2026-12-13T20:27:05.429Z",
   "today": "2026-12-13",
-  "events": 13362,
+  "events": 13383,
   "review": 18,
   "ai": {
-    "calls": 0,
-    "seconds": 39,
+    "calls": 13,
+    "seconds": 197,
     "tripped": false
   },
   "sources": [
     {
       "id": "madrid-agenda",
       "status": "ok",
-      "count": 1379
+      "count": 1253
     },
     {
       "id": "jcyl-agenda",
@@ -54,7 +54,7 @@
     {
       "id": "prensa-elpais-cultura",
       "status": "ok",
-      "count": 16,
+      "count": 15,
       "candidatos": true
     },
     {
@@ -66,13 +66,13 @@
     {
       "id": "prensa-ara-cultura",
       "status": "ok",
-      "count": 2,
+      "count": 3,
       "candidatos": true
     },
     {
       "id": "prensa-heraldo-ocio",
       "status": "ok",
-      "count": 20,
+      "count": 21,
       "candidatos": true
     },
     {

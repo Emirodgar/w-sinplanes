@@ -34,6 +34,13 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
+ "2296757622": {
+  "url": "https://www.lasprovincias.es/culturas/musica/cientos-personas-estafadas-entradas-falsas-concierto-melendi-20261213091949-nt.html",
+  "fuente": "Las Provincias (Culturas)",
+  "src": "prensa-lasprovincias-culturas",
+  "publicado": "2026-12-13",
+  "es_plan": false
+ },
  "2959590595": {
   "url": "https://www.20minutos.es/musica/emotiva-historia-detras-tema-mente-bolboreta-cancion-que-explica-como-es-vivir-con-ela_7055178_0.html",
   "fuente": "20minutos (Cultura)",
@@ -34787,6 +34794,801 @@
   "fuente": "La Rioja (Culturas)",
   "src": "prensa-larioja-culturas",
   "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "5f3ac20a4e": {
+  "url": "https://www.20minutos.es/cultura/huevo-mistico-verdad-cegadora-una-estilizada-version-lohengrin-les-arts_7072741_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-13",
+  "es_plan": true,
+  "titulo": "Lohengrin en el Palau de Les Arts de Valencia",
+  "resumen": "La ópera 'Lohengrin' de Richard Wagner se presenta en el Palau de Les Arts de Valencia hasta el 22 de diciembre. La producción de Damiano Michieletto destaca por su depuración estilística y su enfoque místico, acompañada por la Orquesta de Les Arts y coros reforzados.",
+  "en": {
+   "titulo": "Lohengrin at the Palau de Les Arts in Valencia",
+   "resumen": "Richard Wagner's opera 'Lohengrin' is being performed at the Palau de Les Arts in Valencia until December 22nd. Damiano Michieletto's production is noted for its stylistic refinement and mystical approach, accompanied by the Les Arts Orchestra and reinforced choirs."
+  },
+  "inicio": "2026-12-13",
+  "fin": "2026-12-22",
+  "hora": null,
+  "lugar": "Palau de Les Arts",
+  "municipio": "Valencia",
+  "provincia": "Valencia",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "musica"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "52598f5248": {
+  "url": "https://www.20minutos.es/musica/bunbury-culmina-casa-su-nueva-mutacion-ante-casi-9-000-almas-entregadas_7072732_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-13",
+  "es_plan": true,
+  "titulo": "Concierto de Enrique Bunbury en Zaragoza",
+  "resumen": "Enrique Bunbury concluye su gira 'Nuevas mutaciones' en Zaragoza este sábado, 13 de diciembre, en el pabellón Príncipe Felipe. El concierto repasará su trayectoria, incluyendo éxitos de Héroes del Silencio, ante casi 9.000 espectadores.",
+  "en": {
+   "titulo": "Enrique Bunbury Concert in Zaragoza",
+   "resumen": "Enrique Bunbury concludes his 'Nuevas mutaciones' tour this Saturday, December 13th, in Zaragoza at the Príncipe Felipe pavilion. The concert will review his career, including hits from Héroes del Silencio, for nearly 9,000 attendees."
+  },
+  "inicio": "2026-12-13",
+  "fin": "2026-12-13",
+  "hora": null,
+  "lugar": "Pabellón Príncipe Felipe",
+  "municipio": "Zaragoza",
+  "provincia": "Zaragoza",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "0aa79837a9": {
+  "url": "https://elpais.com/cultura/2026-12-13/alex-grijelmo-ante-su-ingreso-en-la-rae-el-lenguaje-es-un-termometro-de-la-sociedad-nos-dice-si-esta-mas-o-menos-enferma.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-13",
+  "es_plan": false
+ },
+ "c6bfb73055": {
+  "url": "https://elpais.com/cultura/2026-12-13/las-cartas-de-amor-de-chopin-a-otros-hombres-desmienten-al-mujeriego-de-su-nuevo-biopic.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-13",
+  "es_plan": false
+ },
+ "994f3e8050": {
+  "url": "https://elpais.com/cultura/2026-12-13/marta-robles-dicen-que-soy-estirada-pero-lo-mio-es-puro-miedo.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-13",
+  "es_plan": false
+ },
+ "1975d74536": {
+  "url": "https://www.lavanguardia.com/gente/20261213/11707437/j-k-rowling-asistira-preestreno-harry-potter-motivos-familiares.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-13",
+  "es_plan": false
+ },
+ "d2eb97776e": {
+  "url": "https://www.lavanguardia.com/cultura/20261213/11705084/barca-gana-partido-mas-solidario.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-13",
+  "es_plan": true,
+  "titulo": "Primera Gala Solidària Blaugrana en Barcelona",
+  "resumen": "El FC Barcelona celebra su primera Gala Solidària Blaugrana en Barcelona para recaudar fondos destinados a cuidados paliativos pediátricos. El evento, con un precio de 1899 euros por cubierto, busca ser un compromiso continuo del club.",
+  "en": {
+   "titulo": "First Blaugrana Charity Gala in Barcelona",
+   "resumen": "FC Barcelona is holding its first Blaugrana Charity Gala in Barcelona to raise funds for pediatric palliative care. The event, priced at 1899 euros per person, aims to be a continuous commitment from the club."
+  },
+  "inicio": "2026-12-13",
+  "fin": "2026-12-13",
+  "hora": null,
+  "lugar": "Llotja de Mar",
+  "municipio": "Barcelona",
+  "provincia": "Barcelona",
+  "ambito": "local",
+  "gratis": false,
+  "precio": "1899 euros el cubierto",
+  "temas": [
+   "actividades",
+   "ninos"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "bb51a056eb": {
+  "url": "https://www.lavanguardia.com/local/madrid/20261213/11707239/escolania-escorial-lleva-voces-blancas-fernan-gomez-tradicional-concierto-navidad.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-13",
+  "es_plan": true,
+  "titulo": "Concierto de Navidad de la Escolanía de El Escorial en Madrid",
+  "resumen": "La Escolanía de El Escorial ofrecerá su tradicional Gran Concierto de Navidad este domingo en el teatro Fernán Gómez. Centro Cultural de la Villa de Madrid. 51 niños de entre 9 y 17 años interpretarán un repertorio bajo la dirección de José María Abad Bolufer.",
+  "en": {
+   "titulo": "Christmas Concert by the Escolanía de El Escorial in Madrid",
+   "resumen": "The Escolanía de El Escorial will perform its traditional Grand Christmas Concert this Sunday at the Fernán Gómez. Centro Cultural de la Villa in Madrid. 51 children aged 9 to 17 will perform a repertoire under the direction of José María Abad Bolufer."
+  },
+  "inicio": "2026-12-13",
+  "fin": "2026-12-13",
+  "hora": null,
+  "lugar": "Teatro Fernán Gómez. Centro Cultural de la Villa",
+  "municipio": "Madrid",
+  "provincia": "Madrid",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "navidad",
+   "ninos"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "188bfbc67a": {
+  "url": "https://www.lavanguardia.com/cultura/20261213/11706919/mundo-mercado-londres-smithfield.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-13",
+  "es_plan": false
+ },
+ "083d32d182": {
+  "url": "https://www.lavanguardia.com/cultura/20261213/11706918/como-entrenar-estrella-rosalia-vetro-tacones-mar-aranda-jonbi-belategia.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-13",
+  "es_plan": false
+ },
+ "14932f413d": {
+  "url": "https://www.lavanguardia.com/cultura/20261213/11704009/jubilo-mesias-devocion-bach-navidad-mas-espiritual-palau-musica-catalana-brl.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-13",
+  "es_plan": true,
+  "titulo": "Conciertos de Navidad espirituales en el Palau de la Música Catalana",
+  "resumen": "El Palau de la Música Catalana ofrece una serie de conciertos navideños dedicados a los grandes oratorios de Bach y Händel, explorando la vertiente más espiritual de la música. Ambos compositores nacieron en 1685.",
+  "en": {
+   "titulo": "Spiritual Christmas Concerts at the Palau de la Música Catalana",
+   "resumen": "The Palau de la Música Catalana is presenting a series of Christmas concerts dedicated to the great oratorios of Bach and Handel, exploring the more spiritual side of music. Both composers were born in 1685."
+  },
+  "inicio": "2026-12-13",
+  "fin": "2026-12-13",
+  "hora": null,
+  "lugar": "Palau de la Música Catalana",
+  "municipio": "Barcelona",
+  "provincia": "Barcelona",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "navidad",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "408a03356b": {
+  "url": "https://www.lavanguardia.com/local/valencia/20261213/11705178/albena-11-000-noches-libro-celebrar-30-anos-gran-familia-teatral.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-13",
+  "es_plan": false
+ },
+ "0d69776894": {
+  "url": "https://www.lavanguardia.com/cultura/20261213/11707151/arte-inteligente-suma.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-13",
+  "es_plan": true,
+  "titulo": "Biennal d’Arts Digitals en el DHUB de Barcelona",
+  "resumen": "El DHUB de Barcelona acoge el arranque de la Biennal d’Arts Digitals, que destaca la comunidad de artistas, productores y gestores de arte digital comprometidos con la inteligencia artificial al servicio de las personas.",
+  "en": {
+   "titulo": "Biennial of Digital Arts at DHUB in Barcelona",
+   "resumen": "The DHUB in Barcelona hosts the start of the Biennial of Digital Arts, highlighting the community of digital artists, producers, and managers committed to artificial intelligence serving people."
+  },
+  "inicio": "2026-12-13",
+  "fin": "2026-12-13",
+  "hora": null,
+  "lugar": "DHUB",
+  "municipio": "Barcelona",
+  "provincia": "Barcelona",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "676a9835c1": {
+  "url": "https://www.ara.cat/cultura/musica/ludwig-band-s-afegeix-cartell-canetrock-2027_25_5942286.html",
+  "fuente": "Ara (Cultura)",
+  "src": "prensa-ara-cultura",
+  "publicado": "2026-12-13",
+  "es_plan": true,
+  "titulo": "La Ludwig Band en CanetRock 2027",
+  "resumen": "La Ludwig Band se une al cartel del festival CanetRock 2027, que se celebrará el 3 de julio en el Pla d’en Sala. Actuará junto a Mushka, 31FAM y Figa Flawas. El festival ya ha vendido más de la mitad de su aforo.",
+  "en": {
+   "titulo": "La Ludwig Band at CanetRock 2027",
+   "resumen": "La Ludwig Band joins the lineup for the CanetRock 2027 festival, taking place on July 3rd at Pla d’en Sala. They will perform alongside Mushka, 31FAM, and Figa Flawas. The festival has already sold over half of its capacity."
+  },
+  "inicio": "2027-07-03",
+  "fin": "2027-07-03",
+  "hora": null,
+  "lugar": "Pla d’en Sala",
+  "municipio": "Canet de Mar",
+  "provincia": "Barcelona",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "fiestas"
+  ],
+  "a_cubierto": false,
+  "confianza": 0.9
+ },
+ "85d611f188": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/13/jota-suena-vanguardia-barbastro-vez-que-reivindica-sus-raices-2076890.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-13",
+  "es_plan": true,
+  "titulo": "Espectáculo 'Aragón, tierra de jota' en Barbastro",
+  "resumen": "El espectáculo 'Aragón, tierra de jota' se presenta en el Centro de Congresos de Barbastro, rindiendo homenaje a Elita Davias tras la declaración de la Unesco. La gala celebra las raíces, el presente y el futuro de la jota.",
+  "en": {
+   "titulo": "'Aragón, tierra de jota' Show in Barbastro",
+   "resumen": "The show 'Aragón, tierra de jota' is presented at the Barbastro Congress Center, paying tribute to Elita Davias following its UNESCO declaration. The gala celebrates the roots, present, and future of the jota."
+  },
+  "inicio": "2026-12-13",
+  "fin": "2026-12-13",
+  "hora": null,
+  "lugar": "Centro de Congresos",
+  "municipio": "Barbastro",
+  "provincia": "Huesca",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "musica",
+   "fiestas"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "2e6b8a93b0": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/13/hallan-muerto-jose-hernandez-cantante-calis-canada-real-madrid-2076887.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-13",
+  "es_plan": false
+ },
+ "a41dfb21a4": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/13/alex-grijelmo-ingresa-rae-discurso-libro-estilo-aristoteles-2076882.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-13",
+  "es_plan": false
+ },
+ "f675c4bc94": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/13/critica-concierto-enrique-bunbury-zaragoza-mutacion-2076837.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-13",
+  "es_plan": false
+ },
+ "090d127f81": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/13/muere-lee-majors-actor-icono-hombre-los-seis-millones-dolares-2076833.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-13",
+  "es_plan": false
+ },
+ "76ca1f31ff": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/13/angelina-jolie-luce-cuento-con-un-caftan-seda-tejido-mano-gala-time-100-next-india-2076825.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-13",
+  "es_plan": false
+ },
+ "6dc05ce212": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/13/isabel-gemio-raices-rurales-padres-campesinos-trabajaban-sin-descanso-infancia-silencios-calles-tierra-2072356.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-13",
+  "es_plan": false
+ },
+ "6a1e4f6842": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/13/cara-cona-senuelo-triunfan-certamen-cortometrajes-bujaraloz-2076779.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-13",
+  "es_plan": false
+ },
+ "eafadd3141": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/13/lagrimas-locura-bunbury-concierto-zaragoza-2076766.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-13",
+  "es_plan": false
+ },
+ "54ad530a2b": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/13/joan-manuel-serrat-82anos-madre-aragonesa-trabajaba-mula-eso-oficialmente-llama-sus-labores-2072324.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-13",
+  "es_plan": false
+ },
+ "b0e7f987c2": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/13/joaquin-sabina-77anos-auge-nacionalismos-patria-muchisimo-grande-lengua-espanola-2073630.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-13",
+  "es_plan": false
+ },
+ "6160557592": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/13/frase-maria-montessori-educacion-hijos-unica-forma-conseguir-disciplina-ninos-mediante-libertad-2043640.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-13",
+  "es_plan": false
+ },
+ "6a19527556": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/13/eva-amaral-juan-aguirre-bastante-timidos-vida-hubieramos-podido-ponernos-casco-habriamos-hecho-2075800.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-13",
+  "es_plan": true,
+  "titulo": "Amaral finaliza su gira 'Dolce Vita' en Barcelona y Madrid",
+  "resumen": "Eva Amaral y Juan Aguirre de Amaral darán los dos últimos conciertos de su gira 'Dolce Vita' el 18 de diciembre en Barcelona y diez días después en Madrid, mostrando su timidez ante la fama.",
+  "en": {
+   "titulo": "Amaral concludes 'Dolce Vita' tour in Barcelona and Madrid",
+   "resumen": "Eva Amaral and Juan Aguirre of Amaral will perform the last two concerts of their 'Dolce Vita' tour on December 18th in Barcelona and ten days later in Madrid, discussing their shyness about fame."
+  },
+  "inicio": "2026-12-18",
+  "fin": "2026-12-18",
+  "hora": null,
+  "lugar": "Palau Sant Jordi",
+  "municipio": "Barcelona",
+  "provincia": "Barcelona",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "4a065e5ded": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/13/ocio-vermu-domingo-maximo-huerta-mejor-tirita-viaje-2076694.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-13",
+  "es_plan": false
+ },
+ "ca44c1d7b5": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/13/musica-tenemos-once-doce-canciones-nuevas-esperamos-grabar-algun-momento-2076688.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-13",
+  "es_plan": true,
+  "titulo": "Supersubmarina publica disco y prepara concierto especial en Madrid",
+  "resumen": "Supersubmarina lanza 'De las canciones infinitas', un disco con reinterpretaciones de sus éxitos por otros artistas, y prepara un concierto especial en Madrid el 2 de marzo.",
+  "en": {
+   "titulo": "Supersubmarina releases album and prepares special concert in Madrid",
+   "resumen": "Supersubmarina releases 'De las canciones infinitas', an album featuring reinterpretations of their hits by other artists, and is preparing a special concert in Madrid on March 2nd."
+  },
+  "inicio": "2027-03-02",
+  "fin": "2027-03-02",
+  "hora": null,
+  "lugar": "Movistar Arena",
+  "municipio": "Madrid",
+  "provincia": "Madrid",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "6af5400459": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/13/manuela-carmena-pongo-arbol-navidad-cuelgan-riquisimas-galletas-forma-estrellas-inventamos-juegos-especiales-2076469.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-13",
+  "es_plan": false
+ },
+ "454b589d14": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/13/mario-casas-mejor-navidad-estar-familia-pata-jamon-asada-madre-peor-tener-salir-nochevieja-2076444.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-13",
+  "es_plan": false
+ },
+ "cc68055baf": {
+  "url": "https://www.elnortedecastilla.es/culturas/musica/once-doce-canciones-nuevas-esperamos-grabar-momento-20261213000107-ntrc.html",
+  "fuente": "El Norte de Castilla (Culturas)",
+  "src": "prensa-nortecastilla-culturas",
+  "publicado": "2026-12-13",
+  "es_plan": true,
+  "titulo": "Supersubmarina: Concierto especial en Madrid y nuevo disco",
+  "resumen": "Supersubmarina lanza 'De las canciones infinitas', un álbum con reinterpretaciones de sus éxitos por otros artistas. Además, anuncian un concierto especial en Madrid el próximo 2 de marzo.",
+  "en": {
+   "titulo": "Supersubmarina: Special concert in Madrid and new album",
+   "resumen": "Supersubmarina releases 'De las canciones infinitas', an album featuring reinterpretations of their hits by other artists. They also announce a special concert in Madrid for March 2nd."
+  },
+  "inicio": "2027-03-02",
+  "fin": "2027-03-02",
+  "hora": null,
+  "lugar": null,
+  "municipio": "Madrid",
+  "provincia": "Madrid",
+  "ambito": "nacional",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "23db0f93cd": {
+  "url": "https://www.diariosur.es/culturas/avalancha-actores-nominados-llamativas-ausencias-malaguenas-premios-carmen-cine-andaluz-20261212072937-nt.html",
+  "fuente": "Diario Sur (Culturas)",
+  "src": "prensa-diariosur-culturas",
+  "publicado": "2026-12-13",
+  "es_plan": true,
+  "titulo": "Premios Carmen del cine andaluz en Sevilla",
+  "resumen": "La gala de los Premios Carmen del cine andaluz se celebrará en Sevilla el próximo enero, reconociendo las producciones cinematográficas de la región con varias candidaturas destacadas.",
+  "en": {
+   "titulo": "Carmen Awards for Andalusian cinema in Seville",
+   "resumen": "The Carmen Awards gala for Andalusian cinema will be held in Seville next January, recognizing the region's film productions with several notable nominations."
+  },
+  "inicio": "2027-01-01",
+  "fin": "2027-01-31",
+  "hora": null,
+  "lugar": null,
+  "municipio": "Sevilla",
+  "provincia": "Sevilla",
+  "ambito": "nacional",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.7
+ },
+ "8ac6b9264b": {
+  "url": "https://www.ideal.es/culturas/jose-antonio-lacarcel-concepcion-fernandez-vivas-trompeta-alcaide-calvo-clausuro-20261213151337-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-13",
+  "es_plan": false
+ },
+ "3b98f2ed50": {
+  "url": "https://www.ideal.es/culturas/musica/personalidad-indiscutible-kiki-morente-20261213121006-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-13",
+  "es_plan": true,
+  "titulo": "Kiki Morente en concierto en La Platería",
+  "resumen": "Disfruta de la actuación de Kiki Morente en La Platería, acompañado por Miguel Ángel Cortés y Luis Habichuela a la guitarra, y Luis y Carlos Canela a las palmas y coros. Fecha: sábado, 12 de diciembre de 2026.",
+  "en": {
+   "titulo": "Kiki Morente concert at La Platería",
+   "resumen": "Enjoy the performance of Kiki Morente at La Platería, accompanied by Miguel Ángel Cortés and Luis Habichuela on guitar, and Luis and Carlos Canela on palmas and backing vocals. Date: Saturday, December 12, 2026."
+  },
+  "inicio": "2026-12-12",
+  "fin": "2026-12-12",
+  "hora": null,
+  "lugar": "La Platería",
+  "municipio": null,
+  "provincia": "Granada",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "30a5c88f63": {
+  "url": "https://www.elcorreo.com/culturas/arquitectos-dibujan-ria-20261212003546-nt.html",
+  "fuente": "El Correo (Culturas)",
+  "src": "prensa-elcorreo-culturas",
+  "publicado": "2026-12-13",
+  "es_plan": false
+ },
+ "56c8012713": {
+  "url": "https://www.elcorreo.com/culturas/arte/velazquez-vuelve-roma-gran-exposicion-20261212002259-nt.html",
+  "fuente": "El Correo (Culturas)",
+  "src": "prensa-elcorreo-culturas",
+  "publicado": "2026-12-13",
+  "es_plan": false
+ },
+ "392713c954": {
+  "url": "https://www.elcorreo.com/culturas/enrique-portocarrero-cine-espanol-euforia-matizada-20261212000134-nt.html",
+  "fuente": "El Correo (Culturas)",
+  "src": "prensa-elcorreo-culturas",
+  "publicado": "2026-12-13",
+  "es_plan": false
+ },
+ "a47ae64036": {
+  "url": "https://www.diariovasco.com/culturas/musica/concierto-navidad-mantiene-pese-huelga-euskadiko-orkestra-20261213000526-nt.html",
+  "fuente": "El Diario Vasco (Culturas)",
+  "src": "prensa-diariovasco-culturas",
+  "publicado": "2026-12-13",
+  "es_plan": false
+ },
+ "fff14f3ccd": {
+  "url": "https://www.diariovasco.com/culturas/musica/mundo-alucina-peiremans-20261213000532-nt.html",
+  "fuente": "El Diario Vasco (Culturas)",
+  "src": "prensa-diariovasco-culturas",
+  "publicado": "2026-12-13",
+  "es_plan": false
+ },
+ "7d014a49c4": {
+  "url": "https://www.lasprovincias.es/culturas/musica/coro-universitat-politecnica-canta-valencia-ninos-hospitalizados-20261213135236-nt.html",
+  "fuente": "Las Provincias (Culturas)",
+  "src": "prensa-lasprovincias-culturas",
+  "publicado": "2026-12-13",
+  "es_plan": false
+ },
+ "eafd3245a2": {
+  "url": "https://www.lasprovincias.es/culturas/tv/programa-visto-television-sabado-20261213120720-nt.html",
+  "fuente": "Las Provincias (Culturas)",
+  "src": "prensa-lasprovincias-culturas",
+  "publicado": "2026-12-13",
+  "es_plan": false
+ },
+ "f3a69be0d3": {
+  "url": "https://www.lasprovincias.es/culturas/musica/fuga-conmemorara-anos-trayectoria-concierto-roig-arena-20261213114934-nt.html",
+  "fuente": "Las Provincias (Culturas)",
+  "src": "prensa-lasprovincias-culturas",
+  "publicado": "2026-12-13",
+  "es_plan": true,
+  "titulo": "La Fuga: Concierto 30 aniversario en el Roig Arena",
+  "resumen": "La banda La Fuga celebrará sus 30 años de trayectoria con un concierto especial en la Sala Auditorio del Roig Arena el próximo 29 de octubre de 2027.",
+  "en": {
+   "titulo": "La Fuga: 30th anniversary concert at Roig Arena",
+   "resumen": "The band La Fuga will celebrate their 30-year career with a special concert at the Sala Auditorio of Roig Arena on October 29, 2027."
+  },
+  "inicio": "2027-10-29",
+  "fin": "2027-10-29",
+  "hora": null,
+  "lugar": "Sala Auditorio",
+  "municipio": "Valencia",
+  "provincia": "Valencia",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "f3e6b550b0": {
+  "url": "https://www.lasprovincias.es/culturas/musica/melendi-debuta-roig-arena-noche-grandes-exitos-20261212000613-nt.html",
+  "fuente": "Las Provincias (Culturas)",
+  "src": "prensa-lasprovincias-culturas",
+  "publicado": "2026-12-13",
+  "es_plan": false
+ },
+ "054a13f056": {
+  "url": "https://www.lasprovincias.es/culturas/cine/victor-erice-cine-practicamente-muerto-hoy-hablamos-20261212183432-nt.html",
+  "fuente": "Las Provincias (Culturas)",
+  "src": "prensa-lasprovincias-culturas",
+  "publicado": "2026-12-13",
+  "es_plan": false
+ },
+ "0bc871e343": {
+  "url": "https://www.lasprovincias.es/culturas/escenas-mejor-valencia-lideres-empresariales-20261204002636-nt.html",
+  "fuente": "Las Provincias (Culturas)",
+  "src": "prensa-lasprovincias-culturas",
+  "publicado": "2026-12-13",
+  "es_plan": false
+ },
+ "a75d7b2172": {
+  "url": "https://www.laverdad.es/culturas/abaran-convierte-fiesta-literaria-entrega-premios-dos-20261213124700-nt.html",
+  "fuente": "La Verdad (Culturas)",
+  "src": "prensa-laverdad-culturas",
+  "publicado": "2026-12-13",
+  "es_plan": false
+ },
+ "74f6a5ccb4": {
+  "url": "https://www.laverdad.es/culturas/musica/intima-despedida-murcia-gira-cercana-arde-bogota-20261213080701-nt.html",
+  "fuente": "La Verdad (Culturas)",
+  "src": "prensa-laverdad-culturas",
+  "publicado": "2026-12-13",
+  "es_plan": false
+ },
+ "a6ef39417f": {
+  "url": "https://www.eldiariomontanes.es/culturas/cine/disolucion-vidas-20261213111547-nt.html",
+  "fuente": "El Diario Montañés (Culturas)",
+  "src": "prensa-diariomontanes-culturas",
+  "publicado": "2026-12-13",
+  "es_plan": false
+ },
+ "93ff66e3f9": {
+  "url": "https://www.eldiariomontanes.es/culturas/obra-emma-meruelo-clausura-ciclo-expositivo-2026-20261213104527-nt.html",
+  "fuente": "El Diario Montañés (Culturas)",
+  "src": "prensa-diariomontanes-culturas",
+  "publicado": "2026-12-13",
+  "es_plan": true,
+  "titulo": "La obra de Emma Meruelo clausura el ciclo expositivo 2026 del MAS",
+  "resumen": "La exposición 'En la noche oscura, lo indómito' de Emma Meruelo clausurará el ciclo expositivo de 2026 en el Museo (MAS) de Santander, inaugurándose el próximo día 18.",
+  "en": {
+   "titulo": "Emma Meruelo's work closes the 2026 exhibition cycle at MAS",
+   "resumen": "The exhibition 'In the dark night, the untamed' by Emma Meruelo will close the 2026 exhibition cycle at the MAS Museum in Santander, opening on the 18th."
+  },
+  "inicio": "2026-12-18",
+  "fin": "2026-12-18",
+  "hora": null,
+  "lugar": "Museo",
+  "municipio": "Santander",
+  "provincia": "Cantabria",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "1f693e5fb8": {
+  "url": "https://www.eldiariomontanes.es/culturas/zugaza-director-bellas-artes-bilbao-cerrara-miradas-20261213074331-nt.html",
+  "fuente": "El Diario Montañés (Culturas)",
+  "src": "prensa-diariomontanes-culturas",
+  "publicado": "2026-12-13",
+  "es_plan": false
+ },
+ "bbf4a13183": {
+  "url": "https://www.larioja.com/culturas/exposicion-marta-munilla-esdir-muestra-arte-joven-rioja-20261212171730-nt.html",
+  "fuente": "La Rioja (Culturas)",
+  "src": "prensa-larioja-culturas",
+  "publicado": "2026-12-13",
+  "es_plan": false
+ },
+ "fdeae558a0": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/12/bunbury-muta-zaragoza-desata-entusiasmo-con-un-gran-concierto-2076751.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-12",
+  "es_plan": true,
+  "titulo": "Bunbury muta en Zaragoza y desata el entusiasmo con un gran concierto",
+  "resumen": "Enrique Bunbury ha concluido su 'Nuevas Mutaciones Tour' en Zaragoza con un espectacular concierto en el pabellón Príncipe Felipe, ante un público entusiasta que llenó el recinto.",
+  "en": {
+   "titulo": "Bunbury transforms in Zaragoza and unleashes enthusiasm with a great concert",
+   "resumen": "Enrique Bunbury concluded his 'Nuevas Mutaciones Tour' in Zaragoza with a spectacular concert at the Príncipe Felipe pavilion, to an enthusiastic audience that filled the venue."
+  },
+  "inicio": "2026-12-12",
+  "fin": "2026-12-12",
+  "hora": null,
+  "lugar": "Pabellón Príncipe Felipe",
+  "municipio": "Zaragoza",
+  "provincia": "Zaragoza",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "81f3a4c0c1": {
+  "url": "https://www.ideal.es/culturas/diez-obras-imprescindibles-exposiciones-lorquianas-granada-20261212230304-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-12",
+  "es_plan": false
+ },
+ "2151a5f524": {
+  "url": "https://www.elnortedecastilla.es/culturas/arte/librarte-primer-paso-despertar-coleccionismo-20261211180950-nt.html",
+  "fuente": "El Norte de Castilla (Culturas)",
+  "src": "prensa-nortecastilla-culturas",
+  "publicado": "2026-12-11",
+  "es_plan": true,
+  "titulo": "Librarte, décima edición de la feria de obra gráfica y libro de artista en el Patio Herreriano",
+  "resumen": "El Patio Herreriano de Valladolid acoge la décima edición de Librarte, una feria que reúne a 17 expositores de obra gráfica y libro de artista, celebrada este fin de semana.",
+  "en": {
+   "titulo": "Librarte, tenth edition of the graphic work and artist's book fair at Patio Herreriano",
+   "resumen": "The Patio Herreriano in Valladolid hosts the tenth edition of Librarte, a fair bringing together 17 exhibitors of graphic work and artist's books, held this weekend."
+  },
+  "inicio": "2026-12-11",
+  "fin": "2026-12-13",
+  "hora": null,
+  "lugar": "Patio Herreriano",
+  "municipio": "Valladolid",
+  "provincia": "Valladolid",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "libros",
+   "actividades"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "6feb797a86": {
+  "url": "https://www.elnortedecastilla.es/culturas/tv/carlos-amor-cultura-necesaria-aire-respiramos-20261211000819-ntrc.html",
+  "fuente": "El Norte de Castilla (Culturas)",
+  "src": "prensa-nortecastilla-culturas",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "4f821bbe23": {
+  "url": "https://www.elnortedecastilla.es/salamanca/nueva-gerente-hospital-salamanca-subraya-presentacion-preguntas-20261211122651-nt.html",
+  "fuente": "El Norte de Castilla (Salamanca)",
+  "src": "prensa-nortecastilla-salamanca",
+  "publicado": "2026-12-11",
+  "es_plan": false
+ },
+ "c05fd4044e": {
+  "url": "https://www.diariosur.es/costadelsol/museo-santa-cruz-toledo-traslada-estepona-seis-20261211155433-nt.html",
+  "fuente": "Diario Sur (Culturas)",
+  "src": "prensa-diariosur-culturas",
+  "publicado": "2026-12-11",
+  "es_plan": true,
+  "titulo": "El Museo de Santa Cruz de Toledo se traslada a Estepona con obras del Greco",
+  "resumen": "El Mirador del Carmen de Estepona inaugura este sábado 12 una muestra con seis obras del Greco y su taller, además de esculturas y artes decorativas, procedentes del Museo de Santa Cruz de Toledo.",
+  "en": {
+   "titulo": "The Santa Cruz Museum of Toledo moves to Estepona with works by El Greco",
+   "resumen": "El Mirador del Carmen in Estepona opens this Saturday the 12th an exhibition featuring six works by El Greco and his workshop, along with sculptures and decorative arts, from the Santa Cruz Museum of Toledo."
+  },
+  "inicio": "2026-12-12",
+  "fin": "2026-12-12",
+  "hora": null,
+  "lugar": "El Mirador del Carmen",
+  "municipio": "Estepona",
+  "provincia": "Málaga",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "db71e75889": {
+  "url": "https://www.diariosur.es/planes/exposicion-inmersiva-leyenda-titanic-amplia-estancia-malaga-20261211133739-nt.html",
+  "fuente": "Diario Sur (Culturas)",
+  "src": "prensa-diariosur-culturas",
+  "publicado": "2026-12-11",
   "es_plan": false
  }
 }
