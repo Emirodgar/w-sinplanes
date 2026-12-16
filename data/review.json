@@ -158,5 +158,35 @@
   "confianza": 0.5,
   "fuente": "Las Provincias (Culturas)",
   "url": "https://www.lasprovincias.es/culturas/teatro/empresario-enrique-fayos-reabrira-abril-teatro-micalet-20261212124119-nt.html"
+ },
+ {
+  "id": "9f9339cf2b",
+  "titulo": "Exposición sobre Raffaella Carrà en Roma",
+  "inicio": "2027-01-26",
+  "municipio": "Roma",
+  "provincia": "Roma",
+  "confianza": 0.5,
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/15/su-huella-espana-80-vestidos-roma-presenta-primera-gran-exposicion-sobre-raffaella-carra-2077402.html"
+ },
+ {
+  "id": "a79ad13d99",
+  "titulo": "Concierto 'Forma, fantasía y pasión' de Arderíus y Margarit en Calderón",
+  "inicio": "2026-12-20",
+  "municipio": null,
+  "provincia": null,
+  "confianza": 0.5,
+  "fuente": "El Norte de Castilla (Culturas)",
+  "url": "https://www.elnortedecastilla.es/culturas/musica/forma-fantasia-pasion-concierto-arderius-margarit-calderon-20261215175417-nt.html"
+ },
+ {
+  "id": "ac9db8a28d",
+  "titulo": "Concierto de Navidad de la OSCyL con Ravel, Ives y Skriabin",
+  "inicio": "2026-12-19",
+  "municipio": null,
+  "provincia": null,
+  "confianza": 0.5,
+  "fuente": "El Norte de Castilla (Culturas)",
+  "url": "https://www.elnortedecastilla.es/culturas/musica/oscyl-celebra-navidad-ravel-ives-skriabin-viernes-20261215131417-nt.html"
  }
 ]

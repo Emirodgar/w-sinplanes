@@ -34342,5 +34342,874 @@
   "src": "prensa-ideal-culturas",
   "publicado": "2026-12-14",
   "es_plan": false
+ },
+ "24cd82db4d": {
+  "url": "https://www.lasprovincias.es/culturas/tv/antena-revoluciona-campanadas-premio-100000-euros-empezar-20261214004634-nt.html",
+  "fuente": "Las Provincias (Culturas)",
+  "src": "prensa-lasprovincias-culturas",
+  "publicado": "2026-12-16",
+  "es_plan": true,
+  "titulo": "Concurso de Campanadas de Antena 3 con premio de 100.000 euros",
+  "resumen": "Antena 3 celebrará la Nochevieja con un concurso especial durante la retransmisión de las Campanadas. El evento, presentado por Cristina Pedroche y Alberto Chicote, sorteará un premio de 100.000 euros para empezar el año 2027.",
+  "en": {
+   "titulo": "Antena 3 New Year's Eve Contest with a 100,000 Euro Prize",
+   "resumen": "Antena 3 will celebrate New Year's Eve with a special contest during the broadcast of the Chimes. The event, hosted by Cristina Pedroche and Alberto Chicote, will raffle a 100,000 euro prize to kick off 2027."
+  },
+  "inicio": "2026-12-31",
+  "fin": "2026-12-31",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "fiestas",
+   "pantalla"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "2dfeb49211": {
+  "url": "https://www.laverdad.es/murcia/cartagena/perezreverte-ensalza-3000-anos-historia-cartagena-presentacion-20261215135018-nt.html",
+  "fuente": "La Verdad (Culturas)",
+  "src": "prensa-laverdad-culturas",
+  "publicado": "2026-12-16",
+  "es_plan": true,
+  "titulo": "Presentación de libro y exposición de Pérez-Reverte en Cartagena",
+  "resumen": "El escritor Arturo Pérez-Reverte presentará su libro 'La hipótesis más peligrosa' y se inaugurará una exposición sobre el capitán Alatriste en Cartagena. El evento se centra en la historia y el Mediterráneo.",
+  "en": {
+   "titulo": "Pérez-Reverte Book Presentation and Exhibition in Cartagena",
+   "resumen": "Writer Arturo Pérez-Reverte will present his book 'La hipótesis más peligrosa' and an exhibition about Captain Alatriste will be inaugurated in Cartagena. The event focuses on history and the Mediterranean."
+  },
+  "inicio": "2026-12-16",
+  "fin": "2026-12-16",
+  "hora": null,
+  "lugar": "Palacio Pedreño",
+  "municipio": "Cartagena",
+  "provincia": "Murcia",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "libros",
+   "museos"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "598702c931": {
+  "url": "https://www.laverdad.es/culturas/cartagena-mula-acogen-dos-exposiciones-simultaneas-pintor-20261215135701-nt.html",
+  "fuente": "La Verdad (Culturas)",
+  "src": "prensa-laverdad-culturas",
+  "publicado": "2026-12-16",
+  "es_plan": true,
+  "titulo": "Exposiciones de Eduardo Chillida Belzunce en Cartagena y Mula",
+  "resumen": "Cartagena y Mula acogen dos exposiciones simultáneas del pintor y escultor Eduardo Chillida Belzunce. Se exhiben 47 obras distribuidas entre el Museo del Teatro Romano y el Museo Cristóbal Gabarrón, además de una pieza en Cartagena.",
+  "en": {
+   "titulo": "Eduardo Chillida Belzunce Exhibitions in Cartagena and Mula",
+   "resumen": "Cartagena and Mula host two simultaneous exhibitions by painter and sculptor Eduardo Chillida Belzunce. 47 works are displayed between the Museo del Teatro Romano and the Museo Cristóbal Gabarrón, plus a piece in Cartagena."
+  },
+  "inicio": "2026-12-16",
+  "fin": "2026-12-16",
+  "hora": null,
+  "lugar": "Museo del Teatro Romano, Museo Cristóbal Gabarrón",
+  "municipio": "Cartagena, Mula",
+  "provincia": "Murcia",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "a38c6555f3": {
+  "url": "https://www.20minutos.es/musica/guitarricadelafuente-lady-gaga-taylor-swift-charlie-xcx-avanzan-preseleccion-premio-mejor-cancion-los-oscar_7073980_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-15",
+  "es_plan": false
+ },
+ "17133cbb27": {
+  "url": "https://www.20minutos.es/cultura/sale-subasta-una-coleccion-reunida-por-un-espanol-autografos-celebridades-marilyn-hitler-brad-pitt-james-dean_7073855_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-15",
+  "es_plan": false
+ },
+ "b618ecbdec": {
+  "url": "https://www.20minutos.es/cultura/los-premios-nacionales-cultura-reconocen-aplauden-compositora-fallecida-tren-urda-marisa-manchado_7073712_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-15",
+  "es_plan": false
+ },
+ "7928d4ebb8": {
+  "url": "https://www.20minutos.es/cultura/ines-fernandez-ordonez-directora-rae-no-me-dejare-presionar-por-ser-primera-mujer-pero-se-que-me-examinaran-con-lupa_7073088_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-15",
+  "es_plan": false
+ },
+ "64c0e15bd7": {
+  "url": "https://www.20minutos.es/musica/dionne-warwick-anuncia-su-retiro-oficial-los-escenarios-los-86-anos_7073584_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-15",
+  "es_plan": false
+ },
+ "c6acfaabfa": {
+  "url": "https://elpais.com/cultura/premios-goya/2026-12-15/las-nominaciones-a-los-41-premios-goya.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-15",
+  "es_plan": false
+ },
+ "9b603da1c3": {
+  "url": "https://elpais.com/us/entretenimiento/2026-12-15/la-bola-negra-allana-su-camino-hacia-los-oscar-al-ser-preseleccionada-en-cinco-categorias.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-15",
+  "es_plan": false
+ },
+ "4f29a1cacd": {
+  "url": "https://elpais.com/cultura/premios-goya/2026-12-15/todos-los-nominados-a-los-premios-goya-2027.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-15",
+  "es_plan": false
+ },
+ "06087f0a6b": {
+  "url": "https://elpais.com/cultura/2026-12-15/la-novela-de-anoche.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-15",
+  "es_plan": false
+ },
+ "067ce2e2d6": {
+  "url": "https://elpais.com/cultura/premios-goya/2026-12-15/donde-ver-las-peliculas-nominadas-a-los-goya-2027-de-la-bola-negra-a-el-ser-querido.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-15",
+  "es_plan": false
+ },
+ "90376dcf73": {
+  "url": "https://elpais.com/espana/2026-12-15/el-constitucional-suspende-la-orden-de-castilla-y-leon-que-vetaba-las-ayudas-al-cine-por-adoctrinamiento.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-15",
+  "es_plan": false
+ },
+ "803d59bcb0": {
+  "url": "https://elpais.com/cultura/cine/2026-12-15/la-bola-negra-puede-ganar-el-oscar-por-su-direccion-de-casting-pero-no-ganara-el-goya.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-15",
+  "es_plan": false
+ },
+ "4fb60bc03b": {
+  "url": "https://elpais.com/cultura/2026-12-15/gabi-martinez-escritor-gritar-es-euforia-placer-liberacion.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-15",
+  "es_plan": false
+ },
+ "455c872230": {
+  "url": "https://elpais.com/cultura/branded/faro-santander/2026-12-15/para-aprender-hay-que-jugar.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-15",
+  "es_plan": false
+ },
+ "4411c1bdde": {
+  "url": "https://www.lavanguardia.com/cultura/20261215/11709456/mario-santana-xxxv-premi-internacional-ramon-llull-catalanistica-impulso-estudios-catalanes-estados-unidos.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-15",
+  "es_plan": false
+ },
+ "198282356c": {
+  "url": "https://www.lavanguardia.com/cultura/20261215/11708979/els-artistes-proper-mapatge-casa-batllo-guardonats-els-primers-premis-l-academia-les-arts-digitals-catalunya.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-15",
+  "es_plan": false
+ },
+ "bed17bb656": {
+  "url": "https://www.lavanguardia.com/cultura/20261215/11709452/artistas-proximo-mapeo-casa-batllo-galardonados-primeros-premios-academia-les-arts-digitals-catalunya.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-15",
+  "es_plan": false
+ },
+ "095c4c5097": {
+  "url": "https://www.lavanguardia.com/cultura/20261215/11709424/bola-negra-pasa-primer-corte-oscar-cinco-categorias.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-15",
+  "es_plan": false
+ },
+ "825452f5d3": {
+  "url": "https://www.lavanguardia.com/cultura/20261215/11709331/eva-vines-debuta-comic-historico-conquista-sicilia-pere-gran.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-15",
+  "es_plan": false
+ },
+ "b050d537b5": {
+  "url": "https://www.lavanguardia.com/cultura/20261215/11709218/netflix-presenta-segundo-trailer-narnia-sobrino-mago-meryl-streep-aslan.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-15",
+  "es_plan": false
+ },
+ "76c08d39d8": {
+  "url": "https://www.lavanguardia.com/gente/20261215/11709104/backstreet-s-back-20-noches-backstreet-boys-anuncian-gira-verano-residencia-londres.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-15",
+  "es_plan": true,
+  "titulo": "Backstreet Boys anuncian gira de verano con residencia en Londres",
+  "resumen": "Los Backstreet Boys regresan a Europa con una gira de verano en 2027, que incluirá 20 conciertos en el O2 Arena de Londres entre junio y agosto. La gira se titula 'Into the Millennium – Homecoming'.",
+  "en": {
+   "titulo": "Backstreet Boys announce summer tour with London residency",
+   "resumen": "The Backstreet Boys are returning to Europe with a summer tour in 2027, including 20 concerts at London's O2 Arena between June and August. The tour is titled 'Into the Millennium – Homecoming'."
+  },
+  "inicio": "2027-06-01",
+  "fin": "2027-08-31",
+  "hora": null,
+  "lugar": "The O2 Arena",
+  "municipio": "Londres",
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "0f48ae4ace": {
+  "url": "https://www.lavanguardia.com/cultura/20261215/11709021/ovacion-reyes-marisa-manchado-premio-nacional-musica-fallecida-urda.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-15",
+  "es_plan": false
+ },
+ "04356be440": {
+  "url": "https://www.lavanguardia.com/cultura/20261215/11709043/constitucional-suspende-ayudas-cine-castilla-leon-impugnadas-gobierno.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-15",
+  "es_plan": false
+ },
+ "8b7bcaa005": {
+  "url": "https://www.lavanguardia.com/cultura/20261215/11708812/warner-bros-estrena-primer-trailer-senor-anillos-caza-gollum.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-15",
+  "es_plan": true,
+  "titulo": "Warner Bros estrena tráiler de 'El Señor de los Anillos: La caza de Gollum'",
+  "resumen": "Warner Bros lanza el primer tráiler de 'El Señor de los Anillos: La caza de Gollum', dirigida por Andy Serkis, que se estrenará en diciembre de 2027. La película competirá en la cartelera de grandes producciones.",
+  "en": {
+   "titulo": "Warner Bros releases trailer for 'The Lord of the Rings: The Hunt for Gollum'",
+   "resumen": "Warner Bros releases the first trailer for 'The Lord of the Rings: The Hunt for Gollum', directed by Andy Serkis, which will premiere in December 2027. The film will compete with major productions at the box office."
+  },
+  "inicio": "2027-12-01",
+  "fin": "2027-12-31",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "a2d2b7f674": {
+  "url": "https://www.lavanguardia.com/encatala/20261215/11708694/nit-gimnastica-editorial-premis-gremi-editors-catalunya-victoria-camps.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-15",
+  "es_plan": false
+ },
+ "9de27ba2c6": {
+  "url": "https://www.lavanguardia.com/cultura/20261215/11708632/noche-gimnasia-editorial-premios-gremi-editors-catalunya-victoria-camps.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-15",
+  "es_plan": false
+ },
+ "208d310110": {
+  "url": "https://www.lavanguardia.com/cultura/cine/20261215/11708291/premios-goya-nominados-fecha-horario.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-15",
+  "es_plan": true,
+  "titulo": "Anuncio de nominados a los Premios Goya 2027",
+  "resumen": "Los nominados a la 41ª edición de los Premios Goya 2027 se desvelarán el 15 de diciembre a las 11:00 horas en la sede de la Academia de Cine, presentados por Irene Escolar y Ricardo Gómez.",
+  "en": {
+   "titulo": "Announcement of nominees for the 2027 Goya Awards",
+   "resumen": "The nominees for the 41st edition of the 2027 Goya Awards will be revealed on December 15th at 11:00 AM at the Academy of Cinema headquarters, presented by Irene Escolar and Ricardo Gómez."
+  },
+  "inicio": "2026-12-15",
+  "fin": "2026-12-15",
+  "hora": "11:00",
+  "lugar": "Academia de Cine",
+  "municipio": "Madrid",
+  "provincia": "Madrid",
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "699a250738": {
+  "url": "https://www.lavanguardia.com/cultura/20261215/11698074/guille-milkyway-quiero-exista-salida-cosa-infantil.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-15",
+  "es_plan": true,
+  "titulo": "Guille Milkyway presenta su nuevo álbum en Barcelona y Madrid",
+  "resumen": "El creador de 'La revolución sexual' presenta su nuevo álbum con un concierto en Barcelona el 5 de marzo de 2027 en el Sant Jordi Club y en Madrid el 19 de marzo en el Movistar Arena.",
+  "en": {
+   "titulo": "Guille Milkyway presents his new album in Barcelona and Madrid",
+   "resumen": "The creator of 'La revolución sexual' will present his new album with a concert in Barcelona on March 5, 2027, at Sant Jordi Club, and in Madrid on March 19, at Movistar Arena."
+  },
+  "inicio": "2027-03-05",
+  "fin": "2027-03-05",
+  "hora": null,
+  "lugar": "Sant Jordi Club / Movistar Arena",
+  "municipio": "Barcelona / Madrid",
+  "provincia": "Barcelona / Madrid",
+  "ambito": "nacional",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "b1845adf02": {
+  "url": "https://www.lavanguardia.com/cultura/20261215/11708623/desenfundar-heidegger.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-15",
+  "es_plan": false
+ },
+ "8896f346b4": {
+  "url": "https://www.ara.cat/media/jose-luis-moreno-s-enfronta-possible-condemna-56-anys-mig-preso_1_5943904.html",
+  "fuente": "Ara (Cultura)",
+  "src": "prensa-ara-cultura",
+  "publicado": "2026-12-15",
+  "es_plan": false
+ },
+ "462146696c": {
+  "url": "https://www.heraldo.es/ocio-y-cultura/video-gran-recibimiento-alana-s-portero-presentacion-cosamala-zaragoza-2077552-2.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-15",
+  "es_plan": false
+ },
+ "7aac0c99c2": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/15/muere-historico-bailador-coreografo-jose-miguel-pamplona-renovador-jota-fundador-baluarte-aragones-2077503.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-15",
+  "es_plan": false
+ },
+ "9e02a3f0aa": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/15/bola-negra-pasa-primer-corte-oscar-cinco-categorias-incluyendo-mejor-pelicula-internacional-2077530.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-15",
+  "es_plan": false
+ },
+ "4a0ea7b10b": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/15/concha-lasso-su-academia-danza-llevan-una-bella-durmiente-tecnologica-teatro-alcaniz-2077473.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-15",
+  "es_plan": true,
+  "titulo": "La Academia de Danza de Concha Lasso presenta 'La Bella Durmiente' en Alcañiz",
+  "resumen": "La Academia de Danza de Concha Lasso presenta su nueva producción 'La Bella Durmiente… ¡despierta!' el sábado 19 de diciembre a las 18:00 en el Teatro Municipal de Alcañiz.",
+  "en": {
+   "titulo": "Concha Lasso Dance Academy presents 'Sleeping Beauty' in Alcañiz",
+   "resumen": "The Concha Lasso Dance Academy presents its new production 'Sleeping Beauty... Awakens!' on Saturday, December 19, at 6:00 PM at the Municipal Theater of Alcañiz."
+  },
+  "inicio": "2026-12-19",
+  "fin": "2026-12-19",
+  "hora": "18:00",
+  "lugar": "Teatro Municipal",
+  "municipio": "Alcañiz",
+  "provincia": "Teruel",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "actividades",
+   "ninos"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "374ec8244b": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/15/bola-negra-arrasa-20-nominaciones-goya-2027-2077311.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-15",
+  "es_plan": false
+ },
+ "51bf2ce343": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/15/critica-concierto-camerata-virtuosi-auditorio-zaragoza-dos-obras-renacidas-2077442.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-15",
+  "es_plan": false
+ },
+ "6c30259ade": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/15/alaska-63anos-dia-estaba-zaragoza-40000personas-tuve-sensacion-rara-todavia-faltase-algo-2072786.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-15",
+  "es_plan": false
+ },
+ "028c1bd642": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/15/las-tres-gracias-robo-una-comedia-enredos-humor-absurdo-teatro-mercado-2077435.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-15",
+  "es_plan": true,
+  "titulo": "'El robo. Las 3 Gracias' en el Teatro del Mercado de Zaragoza",
+  "resumen": "La comedia de humor absurdo 'El robo. Las 3 Gracias' se estrena en el Teatro del Mercado de Zaragoza del 17 al 20 de diciembre, protagonizada por Irene Alquézar, Yolanda Blanco y Minerva Arbués.",
+  "en": {
+   "titulo": "'El robo. Las 3 Gracias' at the Teatro del Mercado in Zaragoza",
+   "resumen": "The absurd comedy 'El robo. Las 3 Gracias' premieres at the Teatro del Mercado in Zaragoza from December 17 to 20, starring Irene Alquézar, Yolanda Blanco, and Minerva Arbués."
+  },
+  "inicio": "2026-12-17",
+  "fin": "2026-12-20",
+  "hora": null,
+  "lugar": "Teatro del Mercado",
+  "municipio": "Zaragoza",
+  "provincia": "Zaragoza",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "9f9339cf2b": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/15/su-huella-espana-80-vestidos-roma-presenta-primera-gran-exposicion-sobre-raffaella-carra-2077402.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-15",
+  "es_plan": true,
+  "titulo": "Exposición sobre Raffaella Carrà en Roma",
+  "resumen": "Roma presenta la primera gran exposición sobre Raffaella Carrà, 'Raffaella Carrà. Coraje. Estilo de vida. Libertad', del 26 de enero al 15 de abril de 2027 en el Museo de las Civilizaciones.",
+  "en": {
+   "titulo": "Exhibition on Raffaella Carrà in Rome",
+   "resumen": "Rome presents the first major exhibition on Raffaella Carrà, 'Raffaella Carrà. Courage. Lifestyle. Freedom', from January 26 to April 15, 2027, at the Museum of Civilizations."
+  },
+  "inicio": "2027-01-26",
+  "fin": "2027-04-15",
+  "hora": null,
+  "lugar": "Museo de las Civilizaciones",
+  "municipio": "Roma",
+  "provincia": "Roma",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "musica",
+   "museos"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.5
+ },
+ "da39d4d16c": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/15/aragon-enhorabuena-con-los-premios-goya-yasmina-praderas-isabel-pena-nominadas-2077307.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-15",
+  "es_plan": false
+ },
+ "40fed4c441": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/15/festival-pirineos-sur-ojo-los-colectivos-propalestinos-campana-para-frenar-adjudicacion-empresa-riff-star-2077291.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-15",
+  "es_plan": false
+ },
+ "93c3a83827": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/15/juan-jose-padilla-53-anos-sobre-cogida-zaragoza-toro-coger-sentia-me-moria-perdida-ojo-2077348.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-15",
+  "es_plan": false
+ },
+ "2f7d9e613e": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/15/jaime-cantizano-despide-ser-querido-despues-meses-entradas-salidas-hospital-enfrentarse-propio-sistema-inmune-no-podido-mas-2077349.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-15",
+  "es_plan": false
+ },
+ "6aedd8cff7": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/15/guitarricadelafuente-reacciona-dardo-jordan-firstman-barcelona-gente-alli-tambien-buena-2077320.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-15",
+  "es_plan": false
+ },
+ "f04abd63c4": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/15/eva-amaral-54anos-nina-gane-concurso-dibujo-colegio-zaragoza-no-dieron-premio-pensaban-habia-hecho-padre-2073217.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-15",
+  "es_plan": true,
+  "titulo": "Eva Amaral: Conciertos de fin de gira 'Dolce Vita' en Barcelona y Madrid",
+  "resumen": "Eva Amaral cerrará su exitosa gira 'Dolce Vita' con dos conciertos multitudinarios en Barcelona el 18 de diciembre y en Madrid el 28 de diciembre.",
+  "en": {
+   "titulo": "Eva Amaral: 'Dolce Vita' tour finale concerts in Barcelona and Madrid",
+   "resumen": "Eva Amaral will close her successful 'Dolce Vita' tour with two massive concerts in Barcelona on December 18th and in Madrid on December 28th."
+  },
+  "inicio": "2026-12-18",
+  "fin": "2026-12-28",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "9ee33f52da": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/15/marvel-rodaje-vengadores-secret-wars-almeria-febrero-2027-2077297.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-15",
+  "es_plan": true,
+  "titulo": "Marvel rodará 'Vengadores: Secret Wars' en Almería (Febrero 2027)",
+  "resumen": "Marvel Studios tiene previsto rodar parte de 'Vengadores: Secret Wars' en Almería, concretamente en Tabernas y la Alcazaba, entre el 9 y el 12 de febrero de 2027.",
+  "en": {
+   "titulo": "Marvel to film 'Avengers: Secret Wars' in Almería (February 2027)",
+   "resumen": "Marvel Studios plans to film parts of 'Avengers: Secret Wars' in Almería, specifically in Tabernas and La Alcazaba, between February 9th and 12th, 2027."
+  },
+  "inicio": "2027-02-09",
+  "fin": "2027-02-12",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": "Almería",
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "eb41b74233": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/15/santiago-abascal-50anos-levanto-primero-hago-beber-vaso-agua-cafe-desayuno-2073209.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-15",
+  "es_plan": false
+ },
+ "705b914525": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/15/kaseo-46anos-caminaba-calle-alfonso-zaragoza-chico-entrego-cosa-todavia-conservo-emociono-2071254.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-15",
+  "es_plan": true,
+  "titulo": "Kase.O inicia gira de presentación de 'Camisa de fuerza' en enero",
+  "resumen": "Kase.O comenzará en enero su gira de presentación del disco ‘Camisa de fuerza’, que recorrerá España y América con shows que prometen emociones fuertes.",
+  "en": {
+   "titulo": "Kase.O begins 'Camisa de fuerza' presentation tour in January",
+   "resumen": "Kase.O will start his tour to present the album ‘Camisa de fuerza’ in January, which will travel through Spain and America with shows promising strong emotions."
+  },
+  "inicio": "2027-01-01",
+  "fin": "2027-01-01",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "95a9beb721": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/15/joaquin-sabina-77anos-auge-pequenos-nacionalismos-siento-patria-grande-lengua-espanola-2073630.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-15",
+  "es_plan": false
+ },
+ "e5c3c40b93": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/15/bola-negra-ser-querido-amarga-navidad-favoritas-las-nominaciones-los-goya-2027-2077264.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-15",
+  "es_plan": true,
+  "titulo": "Anuncio de nominaciones Premios Goya 2027 en Pamplona",
+  "resumen": "Este martes se anunciarán las nominaciones a los Premios Goya 2027 en Pamplona. 'La bola negra', 'El ser querido' y 'Amarga Navidad' parten como favoritas.",
+  "en": {
+   "titulo": "Announcement of Goya Awards 2027 nominations in Pamplona",
+   "resumen": "This Tuesday, the nominations for the 2027 Goya Awards will be announced in Pamplona. 'La bola negra', 'El ser querido', and 'Amarga Navidad' are the frontrunners."
+  },
+  "inicio": "2027-02-06",
+  "fin": "2027-02-06",
+  "hora": "11:00",
+  "lugar": "Academia de Cine",
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "pantalla",
+   "libros"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "a79ad13d99": {
+  "url": "https://www.elnortedecastilla.es/culturas/musica/forma-fantasia-pasion-concierto-arderius-margarit-calderon-20261215175417-nt.html",
+  "fuente": "El Norte de Castilla (Culturas)",
+  "src": "prensa-nortecastilla-culturas",
+  "publicado": "2026-12-15",
+  "es_plan": true,
+  "titulo": "Concierto 'Forma, fantasía y pasión' de Arderíus y Margarit en Calderón",
+  "resumen": "La chelista y el pianista interpretarán obras de Beethoven, Debussy y Franck este sábado en el ciclo de Juventudes Musicales en el Teatro Calderón.",
+  "en": {
+   "titulo": "'Form, fantasy and passion' concert by Arderíus and Margarit at Calderón",
+   "resumen": "The cellist and pianist will perform works by Beethoven, Debussy, and Franck this Saturday in the Juventudes Musicales cycle at the Calderón Theater."
+  },
+  "inicio": "2026-12-20",
+  "fin": "2026-12-20",
+  "hora": null,
+  "lugar": "Teatro Calderón",
+  "municipio": null,
+  "provincia": null,
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.5
+ },
+ "ac9db8a28d": {
+  "url": "https://www.elnortedecastilla.es/culturas/musica/oscyl-celebra-navidad-ravel-ives-skriabin-viernes-20261215131417-nt.html",
+  "fuente": "El Norte de Castilla (Culturas)",
+  "src": "prensa-nortecastilla-culturas",
+  "publicado": "2026-12-15",
+  "es_plan": true,
+  "titulo": "Concierto de Navidad de la OSCyL con Ravel, Ives y Skriabin",
+  "resumen": "La Orquesta Sinfónica de Castilla y León (OSCyL) celebra la Navidad con un concierto extraordinario dirigido por Pierre Bleuse este viernes.",
+  "en": {
+   "titulo": "OSCyL Christmas Concert with Ravel, Ives, and Scriabin",
+   "resumen": "The Castilla y León Symphony Orchestra (OSCyL) celebrates Christmas with an extraordinary concert conducted by Pierre Bleuse this Friday."
+  },
+  "inicio": "2026-12-19",
+  "fin": "2026-12-19",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": null,
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura",
+   "navidad"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.5
+ },
+ "1275d83bcd": {
+  "url": "https://www.diariosur.es/culturas/cine/malaguenos-silver-chicon-pau-esteve-birba-nominados-premios-goya-20261215112558-nt.html",
+  "fuente": "Diario Sur (Culturas)",
+  "src": "prensa-diariosur-culturas",
+  "publicado": "2026-12-15",
+  "es_plan": true,
+  "titulo": "Nominaciones Premios Goya 2027: Malagueños Adelfa Calvo, Silver Chicón y Pau Esteve",
+  "resumen": "Adelfa Calvo, Silver Chicón y Pau Esteve, de Málaga, han sido nominados a los Premios Goya 2027. 'La bola negra' iguala el récord de candidaturas.",
+  "en": {
+   "titulo": "Goya Awards 2027 Nominations: Adelfa Calvo, Silver Chicón, and Pau Esteve from Málaga",
+   "resumen": "Adelfa Calvo, Silver Chicón, and Pau Esteve from Málaga have been nominated for the 2027 Goya Awards. 'La bola negra' ties the record for nominations."
+  },
+  "inicio": "2027-02-06",
+  "fin": "2027-02-06",
+  "hora": "11:00",
+  "lugar": null,
+  "municipio": null,
+  "provincia": "Málaga",
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "pantalla",
+   "libros"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "71bc0bf4e4": {
+  "url": "https://www.diariosur.es/culturas/obra-nuevo-cine-centro-malaga-acelera-20261211054517-nt.html",
+  "fuente": "Diario Sur (Culturas)",
+  "src": "prensa-diariosur-culturas",
+  "publicado": "2026-12-15",
+  "es_plan": true,
+  "titulo": "Nuevo cine del Centro de Málaga: Listo a finales de año",
+  "resumen": "La obra del nuevo cine del Centro de Málaga avanza y se espera que esté listo a finales de año, con dos salas disponibles para el próximo Festival de Málaga.",
+  "en": {
+   "titulo": "Málaga's new city center cinema: Ready by year-end",
+   "resumen": "Construction of Málaga's new city center cinema is progressing and is expected to be ready by the end of the year, with two screens available for the next Málaga Film Festival."
+  },
+  "inicio": "2026-12-31",
+  "fin": "2026-12-31",
+  "hora": null,
+  "lugar": "Centro",
+  "municipio": "Málaga",
+  "provincia": "Málaga",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "a5fa3cc0d7": {
+  "url": "https://www.ideal.es/culturas/almeria/medio-millar-aficionados-comic-universo-vinetas-almeria-20261215194226-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-15",
+  "es_plan": true,
+  "titulo": "Exposición de cómic en Almería hasta el 15 de enero",
+  "resumen": "La Biblioteca Central de Almería acoge un universo de viñetas con encuentros con autores, talleres y actividades educativas. Las exposiciones pueden visitarse hasta el 15 de enero.",
+  "en": {
+   "titulo": "Comic exhibition in Almería until January 15th",
+   "resumen": "The Central Library of Almería hosts a universe of comic strips with author meetings, workshops, and educational activities. The exhibitions can be visited until January 15th."
+  },
+  "inicio": "2026-12-15",
+  "fin": "2027-01-15",
+  "hora": null,
+  "lugar": "Biblioteca Central",
+  "municipio": null,
+  "provincia": "Almería",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "libros",
+   "actividades"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "75d8670b4d": {
+  "url": "https://www.ideal.es/culturas/almeria/victor-manuel-canciones-vida-viernes-maestro-padilla-20261215142536-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-15",
+  "es_plan": true,
+  "titulo": "Víctor Manuel en concierto en Almería este viernes",
+  "resumen": "Víctor Manuel actuará este viernes en el Maestro Padilla de Almería con su gira, repasando canciones de toda su vida y ofreciendo un repertorio repleto de himnos generacionales.",
+  "en": {
+   "titulo": "Víctor Manuel in concert in Almería this Friday",
+   "resumen": "Víctor Manuel will perform this Friday at the Maestro Padilla in Almería with his tour, revisiting songs from his entire career and offering a repertoire full of generational anthems."
+  },
+  "inicio": "2026-12-19",
+  "fin": "2026-12-19",
+  "hora": null,
+  "lugar": "Maestro Padilla",
+  "municipio": null,
+  "provincia": "Almería",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "9a6ab1e837": {
+  "url": "https://www.ideal.es/culturas/festival-granada/festival-granada-presenta-tercera-edicion-proyecto-educativo-20261215131423-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-15",
+  "es_plan": true,
+  "titulo": "Festival de Granada: Proyecto educativo Ópera kids para mayores",
+  "resumen": "El Festival de Granada presenta la tercera edición del proyecto educativo Ópera kids, con una nueva propuesta dirigida a los mayores, superando los 4.200 alumnos de primaria participantes.",
+  "en": {
+   "titulo": "Granada Festival: Ópera kids educational project for older students",
+   "resumen": "The Granada Festival presents the third edition of the Ópera kids educational project, with a new proposal aimed at older students, building on the participation of over 4,200 primary school students."
+  },
+  "inicio": "2026-12-15",
+  "fin": "2026-12-15",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": "Granada",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "musica",
+   "ninos"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
  }
 }

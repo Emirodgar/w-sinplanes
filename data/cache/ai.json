@@ -146,6 +146,23 @@
   ],
   "a_cubierto": true
  },
+ "2401020211": {
+  "id": "fafc010cfa",
+  "es": {
+   "titulo": "Concierto: Crăciun românesc (Navidad Rumana)",
+   "resumen": "Disfruta de un repertorio de villancicos tradicionales rumanos interpretado por jóvenes de la asociación NEPSIS en el Centro Cultural Nicolás Salmerón, Madrid. Entrada libre."
+  },
+  "en": {
+   "titulo": "Concert: Crăciun românesc (Romanian Christmas)",
+   "resumen": "Enjoy a repertoire of traditional Romanian Christmas carols performed by young people from the NEPSIS association at the Nicolás Salmerón Cultural Center, Madrid. Free entry."
+  },
+  "temas": [
+   "musica",
+   "navidad",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
  "2448882050": {
   "id": "8ce43acc22",
   "es": {
@@ -81918,6 +81935,1602 @@
   "temas": [
    "musica",
    "navidad",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "6388be1479": {
+  "id": "91cbac7cb6",
+  "es": {
+   "titulo": "Cabalgata de los Reyes Magos en Usera",
+   "resumen": "Disfruta de la tradicional Cabalgata de los Reyes Magos que recorrerá las calles de Usera, Madrid. El desfile comenzará en el Centro Cultural San Fermín y finalizará en la Explanada de la Junta Municipal."
+  },
+  "en": {
+   "titulo": "Three Kings Parade in Usera",
+   "resumen": "Enjoy the traditional Three Kings Parade as it winds through the streets of Usera, Madrid. The procession starts at the San Fermín Cultural Center and concludes at the Usera Municipal Board Esplanade."
+  },
+  "temas": [
+   "fiestas",
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": false
+ },
+ "e0aa499b8d": {
+  "id": "a72b2ab109",
+  "es": {
+   "titulo": "Exposición 'Carlos Franco' en CentroCentro",
+   "resumen": "Visita la exposición dedicada a Carlos Franco en el espacio cultural CentroCentro de Madrid. Una oportunidad para conocer la obra de este artista."
+  },
+  "en": {
+   "titulo": "'Carlos Franco' Exhibition at CentroCentro",
+   "resumen": "Visit the exhibition dedicated to Carlos Franco at the CentroCentro cultural space in Madrid. An opportunity to discover the artist's work."
+  },
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true
+ },
+ "431f97e47b": {
+  "id": "7c08ce0866",
+  "es": {
+   "titulo": "Charla científica: La ciencia de la Navidad",
+   "resumen": "Descubre los secretos científicos detrás de la Navidad en esta charla ilustrada. Aprende sobre el solsticio de invierno, calendarios y la estrella de Belén con experimentos y participación del público."
+  },
+  "en": {
+   "titulo": "Science Talk: The Science of Christmas",
+   "resumen": "Uncover the scientific secrets behind Christmas in this illustrated talk. Learn about the winter solstice, calendars, and the Star of Bethlehem through experiments and audience participation."
+  },
+  "temas": [
+   "cultura",
+   "ninos",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "ac192947ed": {
+  "id": "215452797c",
+  "es": {
+   "titulo": "Cine en Navidad: 'El origen de los guardianes'",
+   "resumen": "Disfruta de una sesión de cine navideño con la película 'El origen de los guardianes' en la Biblioteca Pública Municipal Francisco Ayala de Vicálvaro, Madrid."
+  },
+  "en": {
+   "titulo": "Christmas Cinema: 'Rise of the Guardians'",
+   "resumen": "Enjoy a Christmas cinema screening of the film 'Rise of the Guardians' at the Francisco Ayala Municipal Public Library in Vicálvaro, Madrid."
+  },
+  "temas": [
+   "pantalla",
+   "ninos",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "6b3ac5c094": {
+  "id": "14bef1f6d0",
+  "es": {
+   "titulo": "Concierto de Año Nuevo en la Iglesia de San Fermín",
+   "resumen": "Asiste al Concierto de Año Nuevo en la Iglesia de San Fermín de los Navarros, Madrid. La actuación de Nuria Fergó pondrá el broche de oro a una tarde de magia y tradición."
+  },
+  "en": {
+   "titulo": "New Year's Concert at San Fermín Church",
+   "resumen": "Attend the New Year's Concert at the San Fermín de los Navarros Church in Madrid. Nuria Fergó's performance will be the grand finale to an afternoon of magic and tradition."
+  },
+  "temas": [
+   "musica",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "a2d2a719d3": {
+  "id": "59b5e20461",
+  "es": {
+   "titulo": "Concierto: Música Navideña Checa",
+   "resumen": "Experimenta la Música Navideña Checa con 'Voces de Bohemia' y solistas en el Centro Cultural Nicolás Salmerón, Madrid. Un evento del Ciclo de Música Navideña Internacional."
+  },
+  "en": {
+   "titulo": "Concert: Czech Christmas Music",
+   "resumen": "Experience Czech Christmas Music with 'Voces de Bohemia' and soloists at the Nicolás Salmerón Cultural Center, Madrid. An event from the International Christmas Music Cycle."
+  },
+  "temas": [
+   "musica",
+   "navidad",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "455ba05176": {
+  "id": "548517c0d6",
+  "es": {
+   "titulo": "Coro Afasia Activa en Mercado Chamartín",
+   "resumen": "Disfruta de una actuación del Coro Afasia Activa en el Mercado de Chamartín, Madrid. Una oportunidad para disfrutar de música en un entorno comercial."
+  },
+  "en": {
+   "titulo": "Afasia Activa Choir at Chamartín Market",
+   "resumen": "Enjoy a performance by the Afasia Activa Choir at the Chamartín Market in Madrid. An opportunity to enjoy music in a commercial setting."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "b9c5b5abc9": {
+  "id": "dc2bbe4733",
+  "es": {
+   "titulo": "Coro en la explanada principal del Parque Alfonso XIII",
+   "resumen": "Asiste a una actuación coral en la explanada principal del Parque de Alfonso XIII en Madrid. Disfruta de música en un espacio al aire libre."
+  },
+  "en": {
+   "titulo": "Choir at Alfonso XIII Park Main Esplanade",
+   "resumen": "Attend a choir performance on the main esplanade of Alfonso XIII Park in Madrid. Enjoy music in an outdoor space."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": false
+ },
+ "a25b07495d": {
+  "id": "25dc37d867",
+  "es": {
+   "titulo": "Coro en la Plaza de El Salvador",
+   "resumen": "Disfruta de una actuación coral en la Plaza de El Salvador en Madrid. Un momento musical en un espacio público emblemático."
+  },
+  "en": {
+   "titulo": "Choir in El Salvador Square",
+   "resumen": "Enjoy a choir performance in El Salvador Square in Madrid. A musical moment in a symbolic public space."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": false
+ },
+ "a2052d2527": {
+  "id": "55be633e64",
+  "es": {
+   "titulo": "Coro en la Plaza de la República de El Ecuador",
+   "resumen": "Asiste a una actuación coral en la Plaza de la República de El Ecuador en Madrid. Una cita musical en este punto de encuentro de la ciudad."
+  },
+  "en": {
+   "titulo": "Choir in the Plaza de la República de El Ecuador",
+   "resumen": "Attend a choir performance in the Plaza de la República de El Ecuador in Madrid. A musical event in this city meeting point."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": false
+ },
+ "0b34a061ff": {
+  "id": "35ccd4c058",
+  "es": {
+   "titulo": "Coro en la plaza de Quito",
+   "resumen": "Disfruta de una actuación coral en la plaza de Quito en Madrid. Una oportunidad para escuchar música en vivo en un entorno urbano."
+  },
+  "en": {
+   "titulo": "Choir in Quito Square",
+   "resumen": "Enjoy a choir performance in Quito Square in Madrid. An opportunity to listen to live music in an urban setting."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": false
+ },
+ "ed41f32a6d": {
+  "id": "5d29ed882c",
+  "es": {
+   "titulo": "Coro en la Plaza del Duque de Pastrana",
+   "resumen": "Asiste a una actuación coral en la Plaza del Duque de Pastrana en Madrid. Un evento musical para disfrutar en este espacio de la ciudad."
+  },
+  "en": {
+   "titulo": "Choir in Plaza del Duque de Pastrana",
+   "resumen": "Attend a choir performance in Plaza del Duque de Pastrana in Madrid. A musical event to enjoy in this city square."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": false
+ },
+ "f3820e6996": {
+  "id": "a3b7f66eb4",
+  "es": {
+   "titulo": "Coro en la Estación de Chamartín",
+   "resumen": "Disfruta de una actuación coral en la Estación de Chamartín en Madrid. Una sorpresa musical en uno de los principales nudos de transporte de la ciudad."
+  },
+  "en": {
+   "titulo": "Choir at Chamartín Station",
+   "resumen": "Enjoy a choir performance at Chamartín Station in Madrid. A musical surprise at one of the city's main transport hubs."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "e313d54a8e": {
+  "id": "946606e840",
+  "es": {
+   "titulo": "Coro en la Plaza República Argentina",
+   "resumen": "Asiste a una actuación coral en la Plaza República Argentina en Madrid. Disfruta de música en vivo en este céntrico espacio."
+  },
+  "en": {
+   "titulo": "Choir in Plaza República Argentina",
+   "resumen": "Attend a choir performance in Plaza República Argentina in Madrid. Enjoy live music in this central square."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": false
+ },
+ "01e18303dc": {
+  "id": "652c7db73d",
+  "es": {
+   "titulo": "Coro en la Plaza Virgen de la Guadalupiana",
+   "resumen": "Disfruta de una actuación coral en la Plaza Virgen de la Guadalupiana en Madrid. Un momento musical en este rincón de la ciudad."
+  },
+  "en": {
+   "titulo": "Choir in Plaza Virgen de la Guadalupiana",
+   "resumen": "Enjoy a choir performance in Plaza Virgen de la Guadalupiana in Madrid. A musical moment in this corner of the city."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": false
+ },
+ "18bb8c5240": {
+  "id": "1c4b1edaba",
+  "es": {
+   "titulo": "Coro en la plazoleta central del Parque Santa María Magdalena",
+   "resumen": "Asiste a una actuación coral en la plazoleta central del Parque Santa María Magdalena en Madrid. Disfruta de música en un entorno natural."
+  },
+  "en": {
+   "titulo": "Choir in Santa María Magdalena Park Central Square",
+   "resumen": "Attend a choir performance in the central square of Santa María Magdalena Park in Madrid. Enjoy music in a natural setting."
+  },
+  "temas": [
+   "musica",
+   "cultura",
+   "parques"
+  ],
+  "a_cubierto": false
+ },
+ "3bf46c96df": {
+  "id": "0ad1cae7c9",
+  "es": {
+   "titulo": "Cuento de Navidad y manualidad en Biblioteca José Hierro",
+   "resumen": "Celebra la Navidad en la Biblioteca José Hierro con un cuento y una manualidad para crear adornos. Actividad para niños y niñas a partir de 5 años."
+  },
+  "en": {
+   "titulo": "Christmas Story and Craft at José Hierro Library",
+   "resumen": "Celebrate Christmas at the José Hierro Library with a story and a craft session to make decorations. Activity for children aged 5 and up."
+  },
+  "temas": [
+   "ninos",
+   "navidad",
+   "libros"
+  ],
+  "a_cubierto": true
+ },
+ "bcbd128595": {
+  "id": "b798c4c33c",
+  "es": {
+   "titulo": "Día del Mayor: Actuación musical de Mrs. Robinson",
+   "resumen": "Celebra el Día del Mayor con una actuación musical de Mrs. Robinson en el Centro Cultural Nicolás Salmerón, Madrid. Disfruta de música en un evento especial."
+  },
+  "en": {
+   "titulo": "Seniors' Day: Mrs. Robinson Musical Performance",
+   "resumen": "Celebrate Seniors' Day with a musical performance by Mrs. Robinson at the Nicolás Salmerón Cultural Center, Madrid. Enjoy music at a special event."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "7b31c2404e": {
+  "id": "ab93cf0fd7",
+  "es": {
+   "titulo": "Diálogos sonoros: de Viena a Buenos Aires",
+   "resumen": "Explora 'Diálogos sonoros: de Viena a Buenos Aires' en la Biblioteca Pública Municipal Eugenio Trías, Madrid. Un viaje musical y cultural en la Casa de Fieras de El Retiro."
+  },
+  "en": {
+   "titulo": "Sound Dialogues: From Vienna to Buenos Aires",
+   "resumen": "Explore 'Sound Dialogues: From Vienna to Buenos Aires' at the Eugenio Trías Municipal Public Library, Madrid. A musical and cultural journey in the El Retiro House of Beasts."
+  },
+  "temas": [
+   "musica",
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": true
+ },
+ "f217c94dd5": {
+  "id": "8a0010f3c4",
+  "es": {
+   "titulo": "Emilio Carrère: cronista del Viejo Madrid",
+   "resumen": "Descubre la figura de Emilio Carrère, cronista del Viejo Madrid, en una charla ofrecida por Lucía Carrère en la Biblioteca Pública Municipal Benito Pérez Galdós."
+  },
+  "en": {
+   "titulo": "Emilio Carrère: Chronicler of Old Madrid",
+   "resumen": "Discover the figure of Emilio Carrère, chronicler of Old Madrid, in a talk given by Lucía Carrère at the Benito Pérez Galdós Municipal Public Library."
+  },
+  "temas": [
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": true
+ },
+ "f421938264": {
+  "id": "a750ce4b09",
+  "es": {
+   "titulo": "Jornada Deportiva Navideña",
+   "resumen": "Participa en la Jornada Deportiva Navideña en el Centro Deportivo Municipal Barajas, Madrid. Una mañana de actividades físicas para celebrar las fiestas."
+  },
+  "en": {
+   "titulo": "Christmas Sports Day",
+   "resumen": "Participate in the Christmas Sports Day at the Barajas Municipal Sports Center, Madrid. A morning of physical activities to celebrate the holidays."
+  },
+  "temas": [
+   "deporte",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "7409a28cf6": {
+  "id": "b2967556ca",
+  "es": {
+   "titulo": "Jornada Navideña BMX Flat",
+   "resumen": "Disfruta de una jornada de BMX Flat con motivo de la Navidad en el Centro Deportivo Municipal Barajas, Madrid. Demostraciones y actividades sobre ruedas."
+  },
+  "en": {
+   "titulo": "Christmas BMX Flat Day",
+   "resumen": "Enjoy a Christmas BMX Flat event at the Barajas Municipal Sports Center, Madrid. Demonstrations and activities on wheels."
+  },
+  "temas": [
+   "deporte",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "01bc5e4616": {
+  "id": "a535d3f0a4",
+  "es": {
+   "titulo": "Lirica Time en Mercado Chamartín",
+   "resumen": "Asiste a 'Lirica Time' en el Mercado de Chamartín, Madrid. Una actuación para disfrutar de la lírica en un entorno cotidiano."
+  },
+  "en": {
+   "titulo": "Lirica Time at Chamartín Market",
+   "resumen": "Attend 'Lirica Time' at the Chamartín Market in Madrid. A performance to enjoy opera in an everyday setting."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "48dec60c00": {
+  "id": "b01b4b8201",
+  "es": {
+   "titulo": "Los grandes embaucadores: de los mitos a las óperas",
+   "resumen": "Continúa la exploración sobre 'Los grandes embaucadores: de los mitos a las óperas' con Manuel Oliveira Calvet en la Biblioteca Eugenio Trías, Madrid."
+  },
+  "en": {
+   "titulo": "The Great Deceivers: From Myths to Operas",
+   "resumen": "Continue the exploration of 'The Great Deceivers: From Myths to Operas' with Manuel Oliveira Calvet at the Eugenio Trías Library, Madrid."
+  },
+  "temas": [
+   "cultura",
+   "musica",
+   "libros"
+  ],
+  "a_cubierto": true
+ },
+ "95fdac13a6": {
+  "id": "5c07886e3b",
+  "es": {
+   "titulo": "Navidad con Alma Catracha: Concierto de Saxo y Voz",
+   "resumen": "Disfruta de un concierto de música navideña internacional con saxo y voz, interpretado por talento hondureño. Una velada cultural en colaboración con la Embajada de Honduras."
+  },
+  "en": {
+   "titulo": "Christmas with Honduran Soul: Sax and Voice Concert",
+   "resumen": "Enjoy a concert of international Christmas music featuring saxophone and voice, performed by Honduran talent. A cultural evening in collaboration with the Embassy of Honduras."
+  },
+  "temas": [
+   "musica",
+   "cultura",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "47f81dff4c": {
+  "id": "f39d1ee575",
+  "es": {
+   "titulo": "Navidad en la India: Conferencia, Danza y Canto",
+   "resumen": "Descubre cómo se celebra la Navidad en la India a través de una conferencia, danza y canto. Una celebración cultural de unidad y diversidad en colaboración con la Embajada de la India."
+  },
+  "en": {
+   "titulo": "Christmas in India: Conference, Dance, and Song",
+   "resumen": "Discover how Christmas is celebrated in India through a conference, dance, and song. A cultural celebration of unity and diversity in collaboration with the Embassy of India."
+  },
+  "temas": [
+   "cultura",
+   "musica",
+   "fiestas",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "234ae70f79": {
+  "id": "be5b97b17b",
+  "es": {
+   "titulo": "Los Pajes Reales en San Fermín de los Navarros",
+   "resumen": "Los Pajes de los Reyes Magos de Oriente visitan la Parroquia de San Fermín de los Navarros para recoger las cartas de los niños. Disfruta de un ambiente mágico y un roscón de Reyes con chocolate."
+  },
+  "en": {
+   "titulo": "The Royal Pages at San Fermín de los Navarros",
+   "resumen": "The Pages of the Three Wise Men visit San Fermín de los Navarros parish to collect children's letters. Enjoy a magical atmosphere and a King's cake with chocolate."
+  },
+  "temas": [
+   "navidad",
+   "ninos",
+   "fiestas"
+  ],
+  "a_cubierto": true
+ },
+ "7d43ccb55c": {
+  "id": "c9d1a17596",
+  "es": {
+   "titulo": "'Queremos Ser Duendes de Navidad': Casting de Ayudantes Navideños",
+   "resumen": "Participa en un divertido casting para convertirte en un duende navideño. Reyes Magos y Papá Noel buscan ayudantes especiales para esta Navidad."
+  },
+  "en": {
+   "titulo": "'We Want to Be Christmas Elves': Christmas Helper Audition",
+   "resumen": "Participate in a fun audition to become a Christmas elf. The Three Wise Men and Santa Claus are looking for special helpers this Christmas."
+  },
+  "temas": [
+   "navidad",
+   "ninos",
+   "fiestas"
+  ],
+  "a_cubierto": true
+ },
+ "d7109b5ca5": {
+  "id": "1a020688df",
+  "es": {
+   "titulo": "Espectáculo Infantil: 'Trap trap - Trapo Mimo'",
+   "resumen": "Un espectáculo de mimo para los más pequeños, recomendado para niños a partir de 2 años. Una divertida experiencia teatral."
+  },
+  "en": {
+   "titulo": "Children's Show: 'Trap trap - Trapo Mimo'",
+   "resumen": "A mime show for young children, recommended for ages 2 and up. A fun theatrical experience."
+  },
+  "temas": [
+   "ninos",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "fd4bb24840": {
+  "id": "f46e6bf4a3",
+  "es": {
+   "titulo": "Presentación del libro 'Las horas transparentes' de Raquel Abad Sotoca",
+   "resumen": "Presentación del libro 'Las horas transparentes' de Raquel Abad Sotoca en la Biblioteca Pública Municipal Ángel González."
+  },
+  "en": {
+   "titulo": "Book Presentation: 'Las horas transparentes' by Raquel Abad Sotoca",
+   "resumen": "Presentation of the book 'Las horas transparentes' by Raquel Abad Sotoca at the Ángel González Municipal Public Library."
+  },
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "68a0b92a9d": {
+  "id": "28d9b4ee7f",
+  "es": {
+   "titulo": "Taller de Casas Navideñas Luminosas",
+   "resumen": "Crea tus propias casas luminosas de Navidad en este taller. Aprende sobre tradiciones hogareñas y decora tu hogar con tus creaciones."
+  },
+  "en": {
+   "titulo": "Christmas Luminaria House Workshop",
+   "resumen": "Create your own luminous Christmas houses in this workshop. Learn about home traditions and decorate your home with your creations."
+  },
+  "temas": [
+   "navidad",
+   "ninos",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "478264ff84": {
+  "id": "7e9e60ad51",
+  "es": {
+   "titulo": "Presentación del libro 'La gran enciclopedia de las criaturas mitológicas de León'",
+   "resumen": "Descubre las más de 115 criaturas mitológicas de la provincia de León en esta enciclopedia ilustrada. Una exploración del imaginario leonés."
+  },
+  "en": {
+   "titulo": "Book Presentation: 'The Great Encyclopedia of Mythological Creatures of León'",
+   "resumen": "Discover over 115 mythological creatures from the province of León in this illustrated encyclopedia. An exploration of the Leonese imaginary."
+  },
+  "temas": [
+   "libros",
+   "cultura",
+   "naturaleza"
+  ],
+  "a_cubierto": true
+ },
+ "1d1c156b8f": {
+  "id": "59cfa76390",
+  "es": {
+   "titulo": "Taller de Mosaico 'Estrella de Navidad' para mayores de 7 años",
+   "resumen": "Crea una estrella de Navidad con la técnica de mosaico en este taller impartido por SoriaMuseum. Ideal para fomentar la creatividad en estas fiestas."
+  },
+  "en": {
+   "titulo": "Mosaic Workshop 'Christmas Star' for ages 7+",
+   "resumen": "Create a Christmas star using mosaic techniques in this workshop led by SoriaMuseum. Ideal for fostering creativity during the holidays."
+  },
+  "temas": [
+   "navidad",
+   "ninos",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "717cc6fe0b": {
+  "id": "6653f99238",
+  "es": {
+   "titulo": "Proyección de Cortometrajes: 'El día más corto'",
+   "resumen": "Celebra el solsticio de invierno con una selección de cortometrajes premiados y de temáticas contemporáneas. Una muestra de la industria audiovisual."
+  },
+  "en": {
+   "titulo": "Short Film Screening: 'The Shortest Day'",
+   "resumen": "Celebrate the winter solstice with a selection of award-winning short films on contemporary themes. A showcase of the audiovisual industry."
+  },
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "e066a5192a": {
+  "id": "4329cf3711",
+  "es": {
+   "titulo": "Exposición 'Salamanca Desamortizada' ampliada hasta el 10 de enero",
+   "resumen": "Explora las incautaciones de conventos y propiedades en Salamanca durante el siglo XIX. Una exposición sobre el contexto histórico y el liberalismo."
+  },
+  "en": {
+   "titulo": "Exhibition 'Salamanca Desamortizada' Extended Until January 10",
+   "resumen": "Explore the confiscations of convents and properties in Salamanca during the 19th century. An exhibition on the historical context and liberalism."
+  },
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true
+ },
+ "b38206d223": {
+  "id": "b8e33c33e7",
+  "es": {
+   "titulo": "Collegium Vocale Gent: \"Oratorio de Navidad\" de Bach",
+   "resumen": "Disfruta del \"Oratorio de Navidad\" de Bach interpretado por Collegium Vocale Gent bajo la dirección de Philippe Herreweghe. Una obra maestra que ilumina la temporada."
+  },
+  "en": {
+   "titulo": "Collegium Vocale Gent: Bach's \"Christmas Oratorio\"",
+   "resumen": "Enjoy Bach's \"Christmas Oratorio\" performed by Collegium Vocale Gent under the direction of Philippe Herreweghe. A masterpiece that illuminates the season."
+  },
+  "temas": [
+   "musica",
+   "navidad",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "921b54640b": {
+  "id": "3c69a6aa94",
+  "es": {
+   "titulo": "Banda Municipal de Música: \"El alma y la trascendencia\"",
+   "resumen": "Un concierto que explora la dimensión espiritual de la existencia a través de música nacida de la fe y la comunidad, con la participación del Goizargi Gospel Choir."
+  },
+  "en": {
+   "titulo": "Municipal Music Band: \"The Soul and Transcendence\"",
+   "resumen": "A concert exploring the spiritual dimension of existence through music born from faith and community, featuring the Goizargi Gospel Choir."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "8cf5943b31": {
+  "id": "fdb0d7c36f",
+  "es": {
+   "titulo": "Ciclo Nosferatu: \"Buddy, Buddy\" de Billy Wilder",
+   "resumen": "Última película de Billy Wilder, una comedia negra protagonizada por Jack Lemmon y Walter Matthau. Un asesino a sueldo se ve envuelto en situaciones inesperadas."
+  },
+  "en": {
+   "titulo": "Nosferatu Cycle: Billy Wilder's \"Buddy, Buddy\"",
+   "resumen": "Billy Wilder's final film, a black comedy starring Jack Lemmon and Walter Matthau. A hitman finds himself in unexpected situations."
+  },
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "afe2fb5a62": {
+  "id": "96567c60cc",
+  "es": {
+   "titulo": "Encuentros Literarios en Castellano (Biblioteca Foral de Bizkaia)",
+   "resumen": "Participa en un club de lectura en castellano en la Biblioteca Foral de Bizkaia. Un espacio para compartir ideas y descubrir nuevas lecturas."
+  },
+  "en": {
+   "titulo": "Literary Encounters in Spanish (Bizkaia Foral Library)",
+   "resumen": "Join a Spanish-language book club at the Bizkaia Foral Library. A space to share ideas and discover new readings."
+  },
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "1aec60f87d": {
+  "id": "c5db40190c",
+  "es": {
+   "titulo": "Club de Lectura: \"El olvido que seremos\" (Biblioteca Foral de Bizkaia)",
+   "resumen": "Únete al club de lectura de la Biblioteca Foral de Bizkaia para debatir sobre \"El olvido que seremos\". Un espacio para el intercambio literario."
+  },
+  "en": {
+   "titulo": "Book Club: \"El olvido que seremos\" (Bizkaia Foral Library)",
+   "resumen": "Join the Bizkaia Foral Library book club to discuss \"El olvido que seremos\". A space for literary exchange."
+  },
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "802759c8a0": {
+  "id": "51d45d1555",
+  "es": {
+   "titulo": "Hernani Zinekluba: \"Eddington\"",
+   "resumen": "Proyección de la película \"Eddington\", un drama dirigido por Ari Aster. Un enfrentamiento desata el caos en un pequeño pueblo de Nuevo México."
+  },
+  "en": {
+   "titulo": "Hernani Film Club: \"Eddington\"",
+   "resumen": "Screening of the film \"Eddington\", a drama directed by Ari Aster. A confrontation unleashes chaos in a small New Mexico town."
+  },
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "cbd2b46bf4": {
+  "id": "72642c464d",
+  "es": {
+   "titulo": "Teatro: \"7 urte\"",
+   "resumen": "Un thriller sobre cuatro socios de negocios enfrentados a la detención por fraude fiscal. Un mediador intenta resolver la tensa situación."
+  },
+  "en": {
+   "titulo": "Theater: \"7 urte\"",
+   "resumen": "A thriller about four business partners facing arrest for tax fraud. A mediator tries to resolve the tense situation."
+  },
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "9c3f446029": {
+  "id": "364ffdfcea",
+  "es": {
+   "titulo": "KLUBAK 2026-2027 - Club de lectura: \"King Kong teoria\"",
+   "resumen": "Participa en el club de lectura KLUBAK de la Biblioteca Koldo Mitxelena. Se leerá \"King Kong teoria\" de Virginie Despentes y otras obras."
+  },
+  "en": {
+   "titulo": "KLUBAK 2026-2027 - Book Club: \"King Kong Theory\"",
+   "resumen": "Join the KLUBAK book club at the Koldo Mitxelena Library. \"King Kong Theory\" by Virginie Despentes and other works will be read."
+  },
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "69951551e5": {
+  "id": "2c0034f210",
+  "es": {
+   "titulo": "Proyección + Coloquio: \"A nadie le importas\"",
+   "resumen": "Proyección de la película \"A nadie le importas\" seguida de un coloquio con sus directores. Una parodia sobre el mundo del espectáculo y la cancelación."
+  },
+  "en": {
+   "titulo": "Screening + Talk: \"A nadie le importas\"",
+   "resumen": "Screening of the film \"A nadie le importas\" followed by a Q&A with its directors. A parody of the entertainment world and cancel culture."
+  },
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "9c3ed4ab8e": {
+  "id": "27d2a426b6",
+  "es": {
+   "titulo": "Club de Ciencia Ficción: \"Proyecto Hail Mary\"",
+   "resumen": "Explora la ciencia ficción en este club de lectura. Se discutirá \"Proyecto Hail Mary\" de Andy Weir, sobre un astronauta en una misión desesperada."
+  },
+  "en": {
+   "titulo": "Science Fiction Club: \"Project Hail Mary\"",
+   "resumen": "Explore science fiction in this book club. \"Project Hail Mary\" by Andy Weir, about an astronaut on a desperate mission, will be discussed."
+  },
+  "temas": [
+   "libros",
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "75de1254c2": {
+  "id": "89c5fc2532",
+  "es": {
+   "titulo": "Klasikoak 2026: \"The Sugarland Express\" (Loca evasión)",
+   "resumen": "Proyección de \"The Sugarland Express\", dirigida por Steven Spielberg. Una pareja con limitaciones mentales intenta recuperar a su hijo."
+  },
+  "en": {
+   "titulo": "Klasikoak 2026: \"The Sugarland Express\"",
+   "resumen": "Screening of \"The Sugarland Express\", directed by Steven Spielberg. A couple with mental limitations tries to regain custody of their child."
+  },
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "46ec160f7f": {
+  "id": "d778f1692b",
+  "es": {
+   "titulo": "Taller de Lecturas Dramatizadas: \"ASÍ QUE PASEN CINCO AÑOS\"",
+   "resumen": "Participa en un taller de lecturas dramatizadas de \"ASÍ QUE PASEN CINCO AÑOS\" de Federico García Lorca. Una obra sobre amor y muerte."
+  },
+  "en": {
+   "titulo": "Dramatized Readings Workshop: \"ASÍ QUE PASEN CINCO AÑOS\"",
+   "resumen": "Participate in a dramatized readings workshop of Federico García Lorca's \"ASÍ QUE PASEN CINCO AÑOS\". A play about love and death."
+  },
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "ce9dbcc76c": {
+  "id": "b70c2198dc",
+  "es": {
+   "titulo": "Club de Lectura: \"Juana\" de Jon Artano",
+   "resumen": "Debate sobre \"Juana\" de Jon Artano, un libro de viajes que combina investigación periodística y crónica sobre una vida marcada por la guerra."
+  },
+  "en": {
+   "titulo": "Book Club: \"Juana\" by Jon Artano",
+   "resumen": "Discuss \"Juana\" by Jon Artano, a travel book combining journalistic investigation and chronicle about a life marked by war."
+  },
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "7aaee18112": {
+  "id": "540ea24e49",
+  "es": {
+   "titulo": "Filmoteca: \"La caza de brujas en Lapurdi\"",
+   "resumen": "Proyección del documental histórico \"La caza de brujas en Lapurdi\" (2025), que narra el proceso de brujería de 1609 en la región vasco-francesa. Se presentará y debatirá en el Centro Cultural Tafalla Kulturgunea."
+  },
+  "en": {
+   "titulo": "Film Library: \"The Witch Hunt in Lapurdi\"",
+   "resumen": "Screening of the historical documentary \"The Witch Hunt in Lapurdi\" (2025), detailing the 1609 witch trials in the French Basque region. Includes a presentation and discussion at Tafalla Kulturgunea Cultural Center."
+  },
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "d60f7518b3": {
+  "id": "580a60e6ba",
+  "es": {
+   "titulo": "Tertulias literarias en Arrasate: \"Paisaje con grano de arena\"",
+   "resumen": "Grupo de lectura mensual que se reúne para comentar libros. En esta ocasión, se debatirá \"Paisaje con grano de arena\" de Wislawa Szymborska. Las tertulias ofrecen la oportunidad de conocer diferentes estilos literarios y autores."
+  },
+  "en": {
+   "titulo": "Literary Gatherings in Arrasate: \"Landscape with a Grain of Sand\"",
+   "resumen": "Monthly book club meeting to discuss literature. This session focuses on Wislawa Szymborska's \"Landscape with a Grain of Sand.\" The gatherings provide opportunities to explore diverse literary styles and authors."
+  },
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": null
+ },
+ "2c70828583": {
+  "id": "23b812362d",
+  "es": {
+   "titulo": "Joao Barreto Trio",
+   "resumen": "Concierto de jazz europeo contemporáneo del joven pianista João Barreto, que fusiona composiciones originales con versiones de música tradicional portuguesa. El trío se inspira en grandes figuras del jazz y la música clásica."
+  },
+  "en": {
+   "titulo": "Joao Barreto Trio",
+   "resumen": "A contemporary European jazz concert by young pianist João Barreto, blending original compositions with traditional Portuguese music. The trio draws inspiration from jazz legends and classical music."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "080471c02f": {
+  "id": "dac1fa5bea",
+  "es": {
+   "titulo": "Igorreko zinekluba: \"POPEL\"",
+   "resumen": "Proyección del documental \"POPEL\", que narra la historia de dos familias entrelazadas por la búsqueda de sus antepasados deportados a campos nazis. Descubre un capítulo omitido de la historia y un homenaje a quienes arriesgaron sus vidas."
+  },
+  "en": {
+   "titulo": "Igorre Cinema Club: \"POPEL\"",
+   "resumen": "Screening of the documentary \"POPEL,\" which tells the story of two families connected through their search for ancestors deported to Nazi camps. It uncovers a forgotten chapter of history and honors those who risked their lives."
+  },
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "ecda38dfb9": {
+  "id": "f52aa6a74f",
+  "es": {
+   "titulo": "Presentación del libro \"Arabako euskara, gasteizko aldaera\"",
+   "resumen": "Presentación del libro de Aitor Arana Luzuriaga sobre el euskera de la zona de Vitoria-Gasteiz. Incluye un diccionario bidireccional y una gramática para facilitar el conocimiento del dialecto local."
+  },
+  "en": {
+   "titulo": "Book Presentation: \"Arabako euskara, gasteizko aldaera\"",
+   "resumen": "Presentation of Aitor Arana Luzuriaga's book on the Basque language dialect of the Vitoria-Gasteiz area. It features a bidirectional dictionary and a grammar guide to help understand the local dialect."
+  },
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "094e50d811": {
+  "id": "9d17108853",
+  "es": {
+   "titulo": "Auzoa kantari 2026-2027: txan",
+   "resumen": "Actuación musical en directo del grupo TXAN en el bar Ole tú! de Vitoria-Gasteiz. Un evento dentro del ciclo \"Auzoa kantari 2026-2027\"."
+  },
+  "en": {
+   "titulo": "Auzoa kantari 2026-2027: txan",
+   "resumen": "Live musical performance by the group TXAN at the Ole tú! bar in Vitoria-Gasteiz. Part of the \"Auzoa kantari 2026-2027\" series."
+  },
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "8f61be8a4f": {
+  "id": "7ca52cc291",
+  "es": {
+   "titulo": "Visita guiada: \"Toponimia de Vitoria. Nuestros nombres de lugar\"",
+   "resumen": "Visita guiada por Elena Martínez de Madina sobre la toponimia de Vitoria-Gasteiz, enmarcada en las exposiciones permanentes del centro cívico Zabalgana. Plazas limitadas."
+  },
+  "en": {
+   "titulo": "Guided Tour: \"Vitoria's Toponymy. Our Place Names\"",
+   "resumen": "Guided tour led by Elena Martínez de Madina focusing on the toponymy of Vitoria-Gasteiz, presented within the permanent exhibitions at the Zabalgana Civic Center. Limited capacity."
+  },
+  "temas": [
+   "cultura",
+   "rutas"
+  ],
+  "a_cubierto": true
+ },
+ "bb20ff4dd7": {
+  "id": "e8241546be",
+  "es": {
+   "titulo": "Charla literaria: \"Txerriak eta loreak\" (Jon Arretxe)",
+   "resumen": "Encuentro literario con el autor Jon Arretxe para trabajar y debatir sobre su libro \"Txerriak eta loreak\". Se celebrará en el Centro Cultural Iortia."
+  },
+  "en": {
+   "titulo": "Literary Talk: \"Txerriak eta loreak\" (Jon Arretxe)",
+   "resumen": "Literary meeting with author Jon Arretxe to discuss and analyze his book \"Txerriak eta loreak.\" The event will take place at the Iortia Cultural Center."
+  },
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "25af6b0d3e": {
+  "id": "44ae5b1350",
+  "es": {
+   "titulo": "Tertulia literaria sobre \"Elkarrekin esnatzeko ordua\"",
+   "resumen": "Charla y debate sobre la novela \"Elkarrekin esnatzeko ordua\" del autor Kirmen Uribe. La tertulia se llevará a cabo en la Biblioteca de Berriatua."
+  },
+  "en": {
+   "titulo": "Literary Gathering on \"Elkarrekin esnatzeko ordua\"",
+   "resumen": "Discussion and talk about the novel \"Elkarrekin esnatzeko ordua\" by author Kirmen Uribe. The literary gathering will be held at the Berriatua Library."
+  },
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": null
+ },
+ "588f79a376": {
+  "id": "1d745db674",
+  "es": {
+   "titulo": "\"Sacamantecas\" (Cines Antiguo Berri)",
+   "resumen": "Proyección de la película \"Sacamantecas\", ambientada en el siglo XIX en Álava, que narra la investigación de una serie de crímenes y la lucha por la justicia en tiempos de guerra."
+  },
+  "en": {
+   "titulo": "\"Sacamantecas\" (Antiguo Berri Cinemas)",
+   "resumen": "Screening of the film \"Sacamantecas,\" set in 19th-century Álava, depicting the investigation of a series of murders and the pursuit of justice during wartime."
+  },
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "72fea9fa6b": {
+  "id": "86d146cb4b",
+  "es": {
+   "titulo": "\"Herentzia\"",
+   "resumen": "Representación teatral de \"Herentzia\" de Kulunka Teatro, un drama contemporáneo que explora el miedo, la memoria familiar y la confusión entre realidad e imaginación tras un suceso traumático."
+  },
+  "en": {
+   "titulo": "\"Herentzia\"",
+   "resumen": "Theatrical performance of \"Herentzia\" by Kulunka Teatro, a contemporary drama exploring fear, family memory, and the blurring of reality and imagination after a traumatic event."
+  },
+  "temas": [
+   "cultura",
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "9bf5c4238f": {
+  "id": "b498f7308b",
+  "es": {
+   "titulo": "\"Atlas_Sesión especial\"",
+   "resumen": "Sesión especial de \"Atlas\" para inaugurar un nuevo espacio de autoedición. Se diseñará y materializará un exlibris utilizando cortadora láser, con la colaboración de Grasa Riso, Fanzine Fútbol Club y Arquimaña."
+  },
+  "en": {
+   "titulo": "\"Atlas_Special Session\"",
+   "resumen": "A special \"Atlas\" session to inaugurate a new self-publishing space. Participants will design and create a personalized bookplate (exlibris) using a laser cutter, with contributions from Grasa Riso, Fanzine Fútbol Club, and Arquimaña."
+  },
+  "temas": [
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "47b28f90b1": {
+  "id": "c339a6a921",
+  "es": {
+   "titulo": "Tertulias literarias: \"El hombre ilustrado\" (Ray Bradbury)",
+   "resumen": "Tertulia literaria en castellano, moderada por Ana Merino, sobre \"El hombre ilustrado\" de Ray Bradbury. Se celebrará en el Centro Cultural Okendo."
+  },
+  "en": {
+   "titulo": "Literary Gatherings: \"The Illustrated Man\" (Ray Bradbury)",
+   "resumen": "Literary discussion in Spanish, facilitated by Ana Merino, focusing on Ray Bradbury's \"The Illustrated Man.\" Held at the Okendo Cultural Center."
+  },
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "69b188ff32": {
+  "id": "86a7957c98",
+  "es": {
+   "titulo": "Tertulias literarias: \"Un viejo que leía novelas de amor\"",
+   "resumen": "Tertulia literaria en castellano, dinamizada por Ana Merino, centrada en la novela \"Un viejo que leía novelas de amor\" de Luis Sepúlveda. Tendrá lugar en el Centro Cultural Casares-Tomasene."
+  },
+  "en": {
+   "titulo": "Literary Gatherings: \"A Man Who Read Love Stories\"",
+   "resumen": "Literary discussion in Spanish, led by Ana Merino, focusing on Luis Sepúlveda's novel \"A Man Who Read Love Stories.\" The event will be held at the Casares-Tomasene Cultural Center."
+  },
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "6a89a333f0": {
+  "id": "a4f71cc87c",
+  "es": {
+   "titulo": "\"Maspalomas\"",
+   "resumen": "Proyección de la película \"Maspalomas\" (2025), que narra el regreso de Vicente a San Sebastián tras un accidente, obligándole a confrontar su relación con su hija y su identidad. Centro Cultural Egia."
+  },
+  "en": {
+   "titulo": "\"Maspalomas\"",
+   "resumen": "Screening of the film \"Maspalomas\" (2025), about Vicente's return to San Sebastián after an accident, forcing him to confront his relationship with his daughter and his identity. At the Egia Cultural Center."
+  },
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "9627f8bd68": {
+  "id": "101d67e6f1",
+  "es": {
+   "titulo": "Zarzuela: \"La viuda alegre\"",
+   "resumen": "Representación de la opereta \"La viuda alegre\" de Franz Lehár, en una versión española de Roger Junoy. Se divide en dos partes, los días 9 y 16 de diciembre, en la Casa de Cultura de Legazpi."
+  },
+  "en": {
+   "titulo": "Zarzuela: \"The Merry Widow\"",
+   "resumen": "Performance of the operetta \"The Merry Widow\" by Franz Lehár, presented in a Spanish version by Roger Junoy. The show is in two parts, on December 9th and 16th, at the Legazpi House of Culture."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "4a72c34680": {
+  "id": "f46994f093",
+  "es": {
+   "titulo": "CIMASUB Tour 2026 (Pasaia)",
+   "resumen": "Pasaia acoge la quinta edición del Ciclo Internacional de Cine Submarino (CIMASUB) del 2 al 16 de diciembre. Incluye proyecciones y una exposición de fotografía submarina, como parte del CIMASUB TOUR 2026/2027."
+  },
+  "en": {
+   "titulo": "CIMASUB Tour 2026 (Pasaia)",
+   "resumen": "Pasaia hosts the fifth edition of the International Underwater Film Cycle (CIMASUB) from December 2nd to 16th. Features screenings and an underwater photography exhibition as part of the CIMASUB TOUR 2026/2027."
+  },
+  "temas": [
+   "pantalla",
+   "naturaleza",
+   "agua"
+  ],
+  "a_cubierto": true
+ },
+ "b807d25665": {
+  "id": "62d3167ae8",
+  "es": {
+   "titulo": "CIMASUB Tour 2026 (Pasaia): exposición",
+   "resumen": "Exposición de fotografía submarina como parte de la quinta edición del Ciclo Internacional de Cine Submarino (CIMASUB) en Pasaia, del 2 al 16 de diciembre. Podrá visitarse durante las dos semanas del ciclo."
+  },
+  "en": {
+   "titulo": "CIMASUB Tour 2026 (Pasaia): exhibition",
+   "resumen": "Underwater photography exhibition as part of the fifth International Underwater Film Cycle (CIMASUB) in Pasaia, from December 2nd to 16th. Open for viewing throughout the two-week event."
+  },
+  "temas": [
+   "naturaleza",
+   "agua",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "6486751470": {
+  "id": "e5f9d9b369",
+  "es": {
+   "titulo": "Cuentacuentos: ADRIANA OLMEDO: \"De cuando salvé la Navidad\"",
+   "resumen": "Adriana Olmedo narra la historia \"De cuando salvé la Navidad\" en un cuentacuentos para todos los públicos. Una aventura navideña contada en la Casa de Cultura Palacio de Vallesantoro."
+  },
+  "en": {
+   "titulo": "Storytelling: ADRIANA OLMEDO: \"Of When I Saved Christmas\"",
+   "resumen": "Adriana Olmedo tells the story \"Of When I Saved Christmas\" in a storytelling session for all ages. A Christmas adventure presented at the Palacio de Vallesantoro House of Culture."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "5567cb2931": {
+  "id": "3074d64dd4",
+  "es": {
+   "titulo": "Presentación del libro \"Eibar desaparecida\"",
+   "resumen": "Presentación del libro de Josean Blanco que documenta la transformación urbana, industrial y social de Eibar a través de 175 fotografías. La obra está disponible en euskera y castellano."
+  },
+  "en": {
+   "titulo": "Book Presentation: \"Eibar Desaparecida\"",
+   "resumen": "Presentation of Josean Blanco's book documenting the urban, industrial, and social transformation of Eibar through 175 photographs. The work is available in Basque and Spanish."
+  },
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "f2473a460f": {
+  "id": "70cd98a0a4",
+  "es": {
+   "titulo": "Presentación de libro: \"Itzulera: sorterrira buelta\"",
+   "resumen": "Presentación del libro \"Itzulera: sorterrira buelta\" de Nahikari Ayo, profesora de bertsolaritza y escritora. La obra es fruto de una beca para creadores y explora temas de regreso y raíces."
+  },
+  "en": {
+   "titulo": "Book Presentation: \"Itzulera: sorterrira buelta\"",
+   "resumen": "Presentation of the book \"Itzulera: sorterrira buelta\" by Nahikari Ayo, a bertsolaritza teacher and writer. The work, created with a grant for artists, explores themes of return and roots."
+  },
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "c3cb326a1c": {
+  "id": "0dd65244a1",
+  "es": {
+   "titulo": "Conciertos Corales de Navidad 2026: BILBAO KAMERATA",
+   "resumen": "Actuación del coro Bilbao Kamerata dentro de la programación \"Conciertos Corales de Navidad 2026\". El grupo interpreta repertorios de diversas épocas y estilos."
+  },
+  "en": {
+   "titulo": "Christmas Choral Concerts 2026: BILBAO KAMERATA",
+   "resumen": "Performance by the Bilbao Kamerata choir as part of the \"Christmas Choral Concerts 2026\" program. The group performs repertoire from various eras and styles."
+  },
+  "temas": [
+   "musica",
+   "navidad",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "44b84325d1": {
+  "id": "4b057347c5",
+  "es": {
+   "titulo": "Cineclub de Bergara: \"HERMANAS\"",
+   "resumen": "Proyección de la película \"HERMANAS\" (2026), que aborda temas de familia, justicia y secretos tras una denuncia de agresión sexual. Dirigida por Ione Hernández Sáenz."
+  },
+  "en": {
+   "titulo": "Bergara Cinema Club: \"HERMANAS\"",
+   "resumen": "Screening of the film \"HERMANAS\" (2026), which addresses themes of family, justice, and secrets following a sexual assault accusation. Directed by Ione Hernández Sáenz."
+  },
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "b238abcced": {
+  "id": "4a8ec5eb76",
+  "es": {
+   "titulo": "Presentación del libro \"Darle fuego a Bilbao\"",
+   "resumen": "Presentación de la novela \"Darle fuego a Bilbao\" de Irantzu Varela, protagonizada por dos mujeres en la Aste Nagusia de Bilbao. Una historia sobre feminismo, rock y la ciudad."
+  },
+  "en": {
+   "titulo": "Book Presentation: \"Darle fuego a Bilbao\"",
+   "resumen": "Presentation of Irantzu Varela's novel \"Darle fuego a Bilbao,\" featuring two women during Bilbao's Aste Nagusia festival. A story about feminism, rock music, and the city."
+  },
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "99a304c170": {
+  "id": "cf4ac7cc81",
+  "es": {
+   "titulo": "Diálogos imprescindibles del cómic: \"NENÚFARES NEGROS\"",
+   "resumen": "Última sesión del año de \"Diálogos imprescindibles del cómic\", dedicada a la adaptación gráfica de \"Nenúfares negros\" de Michel Bussi. Una historia de misterio y belleza visual en Giverny."
+  },
+  "en": {
+   "titulo": "Essential Comic Dialogues: \"BLACK WATER LILIES\"",
+   "resumen": "The final \"Essential Comic Dialogues\" session of the year focuses on the graphic adaptation of Michel Bussi's \"Black Water Lilies.\" A story of mystery and visual beauty set in Giverny."
+  },
+  "temas": [
+   "libros",
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "8070667e54": {
+  "id": "a726459f4d",
+  "es": {
+   "titulo": "Nur & Ahmed: Charla musical sobre Palestina",
+   "resumen": "Nur y Ahmed Haddad, músicos y residentes en Gipuzkoa, ofrecen una charla musical sobre Palestina. Interpretarán canciones tradicionales y propias, compartiendo sus experiencias personales."
+  },
+  "en": {
+   "titulo": "Nur & Ahmed: Musical Talk on Palestine",
+   "resumen": "Nur and Ahmed Haddad, musicians living in Gipuzkoa, present a musical talk about Palestine. They will perform traditional and original songs, sharing their personal experiences."
+  },
+  "temas": [
+   "cultura",
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "c02c84b489": {
+  "id": "712955186e",
+  "es": {
+   "titulo": "Club de lectura feminista: \"Eta Karmele?\"",
+   "resumen": "Participa en el club de lectura feminista en la Biblioteca Municipal de Bermeo. Se debatirá sobre el libro \"Eta Karmele?\"."
+  },
+  "en": {
+   "titulo": "Feminist Reading Club: \"Eta Karmele?\"",
+   "resumen": "Join the feminist reading club at the Bermeo Municipal Library. The book \"Eta Karmele?\" will be discussed."
+  },
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "0a0dae3d62": {
+  "id": "ed053be808",
+  "es": {
+   "titulo": "Danzas con Txindurri Dantza Taldea",
+   "resumen": "Disfruta de una actuación de danzas tradicionales a cargo del grupo Txindurri Dantza Taldea en el Ermua Antzokia."
+  },
+  "en": {
+   "titulo": "Dances with Txindurri Dantza Taldea",
+   "resumen": "Enjoy a traditional dance performance by the group Txindurri Dantza Taldea at the Ermua Antzokia."
+  },
+  "temas": [
+   "cultura",
+   "fiestas"
+  ],
+  "a_cubierto": true
+ },
+ "7cf5e95d6a": {
+  "id": "3b3c065f42",
+  "es": {
+   "titulo": "Cuentacuentos navideño: \"Gabonetako ipuin musikatuak\"",
+   "resumen": "Sesión de cuentacuentos musicales navideños para niños de 5 a 10 años, a cargo de Itziar Gamero en la Biblioteca de Bilbao."
+  },
+  "en": {
+   "titulo": "Christmas Storytelling: \"Gabonetako ipuin musikatuak\"",
+   "resumen": "A Christmas musical storytelling session for children aged 5-10, presented by Itziar Gamero at the Bilbao Library."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "b0b78ca8d4": {
+  "id": "91f361b460",
+  "es": {
+   "titulo": "Cuentacuentos: \"Mari Domingi ezagutzen\"",
+   "resumen": "Elssie Xalbador narra el cuento \"Mari Domingi ezagutzen\" para niños de 4 a 8 años en la Biblioteca de Bilbao."
+  },
+  "en": {
+   "titulo": "Storytelling: \"Mari Domingi ezagutzen\"",
+   "resumen": "Elssie Xalbador tells the story \"Mari Domingi ezagutzen\" for children aged 4 to 8 at the Bilbao Library."
+  },
+  "temas": [
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "fdfbb914b0": {
+  "id": "8b730baac6",
+  "es": {
+   "titulo": "Club de novela gráfica: \"Bordados\"",
+   "resumen": "Club de lectura centrado en la novela gráfica \"Bordados\" de Marjane Satrapi, moderado por Elizabeth Casillas en la Biblioteca de Bilbao."
+  },
+  "en": {
+   "titulo": "Graphic Novel Book Club: \"Bordados\"",
+   "resumen": "A reading club focused on Marjane Satrapi's graphic novel \"Bordados\", moderated by Elizabeth Casillas at the Bilbao Library."
+  },
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "4b4a324d3b": {
+  "id": "6a51ebaae4",
+  "es": {
+   "titulo": "Cuentos: \"Kutxa zaharrean ezkutatutako ipuinak\"",
+   "resumen": "Actividad de fomento de la lectura en Zumaia, bajo el lema \"Irakurtzen duten zumaiarrak arriskutsuak dira\", reivindicando el poder liberador de la lectura."
+  },
+  "en": {
+   "titulo": "Storytelling: \"Kutxa zaharrean ezkutatutako ipuinak\"",
+   "resumen": "A reading promotion event in Zumaia, themed \"Reading people from Zumaia are dangerous\", celebrating the liberating power of literature."
+  },
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "157adb0980": {
+  "id": "17a68104ab",
+  "es": {
+   "titulo": "Cuentacuentos familiar con Maider Alcelay",
+   "resumen": "Maider Alcelay ofrece una sesión de cuentacuentos para público familiar en la Biblioteca de Aretxabaleta."
+  },
+  "en": {
+   "titulo": "Family Storytelling with Maider Alcelay",
+   "resumen": "Maider Alcelay presents a storytelling session for families at the Aretxabaleta Library."
+  },
+  "temas": [
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "da342c4496": {
+  "id": "da117d10a8",
+  "es": {
+   "titulo": "Documental: \"Muguruza FM 40 Tour\"",
+   "resumen": "Documental musical que celebra los 40 años de carrera de Fermin Muguruza, capturando su última gran gira colectiva."
+  },
+  "en": {
+   "titulo": "Documentary: \"Muguruza FM 40 Tour\"",
+   "resumen": "A musical documentary celebrating Fermin Muguruza's 40-year career, capturing his latest large-scale collective tour."
+  },
+  "temas": [
+   "musica",
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "87eb5b34b9": {
+  "id": "767502bf64",
+  "es": {
+   "titulo": "Conferencia: \"La búsqueda del comienzo. El nuevo museo\"",
+   "resumen": "Miguel Zugaza presenta el programa inaugural del nuevo museo, centrado en sus colecciones y con un homenaje al coleccionista Plácido Arango."
+  },
+  "en": {
+   "titulo": "Conference: \"The Search for the Beginning. The New Museum\"",
+   "resumen": "Miguel Zugaza outlines the new museum's inaugural program, focusing on its collections and featuring a tribute to collector Plácido Arango."
+  },
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true
+ },
+ "456524e766": {
+  "id": "30e9edc51b",
+  "es": {
+   "titulo": "Cineclub: \"Broken English\" (vose)",
+   "resumen": "Proyección del documental \"Broken English\" (vose) que recorre la vida de Marianne Faithfull, figura clave de la música británica."
+  },
+  "en": {
+   "titulo": "Film Club: \"Broken English\" (vose)",
+   "resumen": "Screening of the documentary \"Broken English\" (original version with subtitles) chronicling the life of Marianne Faithfull, a key figure in British music."
+  },
+  "temas": [
+   "musica",
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "b5c6d5c367": {
+  "id": "e8beabf9c6",
+  "es": {
+   "titulo": "Club de lectura: \"El encaje roto\"",
+   "resumen": "Club de lectura en la Biblioteca de Soraluze para comentar la novela \"El encaje roto\"."
+  },
+  "en": {
+   "titulo": "Book Club: \"El encaje roto\"",
+   "resumen": "A book club at the Soraluze Library to discuss the novel \"El encaje roto\"."
+  },
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "bd1f929691": {
+  "id": "32793008fb",
+  "es": {
+   "titulo": "Hora del cuento: \"Mari Domingiren Kontzertua\"",
+   "resumen": "Sesión de cuentacuentos \"Mari Domingiren Kontzertua\" en la Biblioteca Municipal de Mutriku."
+  },
+  "en": {
+   "titulo": "Story Time: \"Mari Domingiren Kontzertua\"",
+   "resumen": "Storytelling session \"Mari Domingiren Kontzertua\" at the Mutriku Municipal Library."
+  },
+  "temas": [
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "9c399845b3": {
+  "id": "90a7296af4",
+  "es": {
+   "titulo": "Película: \"Charlie supertxakurra\"",
+   "resumen": "Proyección de la película \"Charlie supertxakurra\", una historia sobre un perro especial que vive aventuras y cambia la vida de los demás."
+  },
+  "en": {
+   "titulo": "Film: \"Charlie supertxakurra\"",
+   "resumen": "Screening of the film \"Charlie supertxakurra\", a story about a special dog who has incredible adventures and changes the lives of others."
+  },
+  "temas": [
+   "ninos",
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "0601e5747c": {
+  "id": "482edae271",
+  "es": {
+   "titulo": "Cuentacuentos: \"Maridomingiren Kontzertua\"",
+   "resumen": "Libe Estebaranz narra cuentos de diferentes culturas en la Biblioteca Municipal de Mutriku, fomentando la diversidad."
+  },
+  "en": {
+   "titulo": "Storytelling: \"Maridomingiren Kontzertua\"",
+   "resumen": "Libe Estebaranz tells stories from different cultures at the Mutriku Municipal Library, promoting diversity."
+  },
+  "temas": [
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "db0a38a7e2": {
+  "id": "5b3c5aa1e5",
+  "es": {
+   "titulo": "Bertso Saioa: Unibertsolariak",
+   "resumen": "Disfruta de una sesión de bertsolaris (improvisadores de versos vascos) en Abisinia."
+  },
+  "en": {
+   "titulo": "Bertso Session: Unibertsolariak",
+   "resumen": "Enjoy a session of bertsolaris (Basque verse improvisers) in Abisinia."
+  },
+  "temas": [
+   "cultura",
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "58b2794b89": {
+  "id": "a2413779e0",
+  "es": {
+   "titulo": "Club de lectura: Kirmen Uribe y Asier Altuna",
+   "resumen": "Club de Lectura con Kirmen Uribe (libro \"Elkarrekin esnatzeko ordua\") y Asier Altuna (película \"Karmele\") en la Biblioteca de Berriatua."
+  },
+  "en": {
+   "titulo": "Book Club: Kirmen Uribe and Asier Altuna",
+   "resumen": "Reading club featuring Kirmen Uribe (book \"Elkarrekin esnatzeko ordua\") and Asier Altuna (film \"Karmele\") at the Berriatua Library."
+  },
+  "temas": [
+   "libros",
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "96f61fc1ad": {
+  "id": "3508583639",
+  "es": {
+   "titulo": "Teatro de marionetas: \"Olentzero eta Mari domingi\"",
+   "resumen": "Espectáculo de marionetas navideño \"Olentzero eta Mari domingi & sorginaren bila\" a cargo del grupo Ostomila en Basauri."
+  },
+  "en": {
+   "titulo": "Puppet Show: \"Olentzero eta Mari domingi\"",
+   "resumen": "Christmas puppet show \"Olentzero eta Mari domingi & sorginaren bila\" by the group Ostomila in Basauri."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "7eb064683a": {
+  "id": "04bf1a8872",
+  "es": {
+   "titulo": "Presentación de libro: \"Yoyes bere lehiotik\"",
+   "resumen": "Juli Garmendia y Glori Gonzalez presentan su libro \"Yoyes bere lehiotik\" junto al editor Inazio Mujika Iraola en Civivox Condestable."
+  },
+  "en": {
+   "titulo": "Book Presentation: \"Yoyes bere lehiotik\"",
+   "resumen": "Juli Garmendia and Glori Gonzalez present their book \"Yoyes bere lehiotik\" with editor Inazio Mujika Iraola at Civivox Condestable."
+  },
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "1c511e499d": {
+  "id": "f6ac6abd44",
+  "es": {
+   "titulo": "Concierto: FERNANDOCOSTA (Pamplona)",
+   "resumen": "FERNANDOCOSTA, referente del rap actual, actúa en Pamplona celebrando la música, el esfuerzo y la autenticidad con energía directa."
+  },
+  "en": {
+   "titulo": "Concert: FERNANDOCOSTA (Pamplona)",
+   "resumen": "FERNANDOCOSTA, a leading voice in current rap, performs in Pamplona, celebrating music, effort, and authenticity with direct energy."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "a38dac8f51": {
+  "id": "e9d3d392e3",
+  "es": {
+   "titulo": "Orquesta Sinfónica de Navarra: \"Idilios\"",
+   "resumen": "La Orquesta Sinfónica de Navarra presenta \"Idilios\" en Baluarte, con obras de Debussy y Ravel, acompañada por la Coral de Cámara de Pamplona."
+  },
+  "en": {
+   "titulo": "Navarra Symphony Orchestra: \"Idilios\"",
+   "resumen": "The Navarra Symphony Orchestra presents \"Idilios\" at Baluarte, featuring works by Debussy and Ravel, accompanied by the Pamplona Chamber Choir."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "758455dc26": {
+  "id": "d14f1828ce",
+  "es": {
+   "titulo": "Concierto: Peiremans+ (Vitoria-Gasteiz)",
+   "resumen": "Peiremans+, proyecto pop de músicos reconocidos, ofrece conciertos en Vitoria-Gasteiz antes de una pausa indefinida."
+  },
+  "en": {
+   "titulo": "Concert: Peiremans+ (Vitoria-Gasteiz)",
+   "resumen": "Peiremans+, a pop project by renowned musicians, performs in Vitoria-Gasteiz before an indefinite hiatus."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "26f758e7b3": {
+  "id": "38e5798265",
+  "es": {
+   "titulo": "Concierto: Mocedades y Los Panchos (Bilbao)",
+   "resumen": "Mocedades y Los Panchos unen sus voces en Bilbao para celebrar el 60 aniversario de Mocedades con un concierto de boleros y grandes éxitos."
+  },
+  "en": {
+   "titulo": "Concert: Mocedades and Los Panchos (Bilbao)",
+   "resumen": "Mocedades and Los Panchos join forces in Bilbao to celebrate Mocedades' 60th anniversary with a concert of boleros and greatest hits."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "39390e6e18": {
+  "id": "71d104e073",
+  "es": {
+   "titulo": "Flamenco: María Marín - \"Las tres marías\"",
+   "resumen": "La cantaora María Marín presenta \"Las tres marías\" en Bilbao, actualizando la tradición flamenca con un estilo único."
+  },
+  "en": {
+   "titulo": "Flamenco: María Marín - \"Las tres marías\"",
+   "resumen": "Flamenco singer María Marín presents \"Las tres marías\" in Bilbao, updating flamenco tradition with a unique style."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "81ae7ff384": {
+  "id": "a3d1c54e2a",
+  "es": {
+   "titulo": "Hora del cuento en euskera: Maite Franko",
+   "resumen": "Maite Franko ofrece una hora del cuento en euskera para niños de 3-4 años en la Biblioteca de Leioa. Requiere inscripción."
+  },
+  "en": {
+   "titulo": "Story Time in Euskera: Maite Franko",
+   "resumen": "Maite Franko presents a story time in Euskera for children aged 3-4 at the Leioa Library. Registration required."
+  },
+  "temas": [
+   "ninos",
    "cultura"
   ],
   "a_cubierto": true
