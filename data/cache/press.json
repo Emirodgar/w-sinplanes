@@ -422,34 +422,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "5aa88dc836": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/21/jose-miguel-contreras-ceo-septima-espana-hueco-debate-tranquilo-sin-gritos-insultos-2061323.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-10-21",
-  "es_plan": true,
-  "titulo": "Lanzamiento de la cadena de televisión La Séptima",
-  "resumen": "La nueva cadena de televisión La Séptima inicia su programación el 5 de noviembre, con contenidos centrados inicialmente en la campaña electoral y un programa al estilo de 'La clave'.",
-  "en": {
-   "titulo": "Launch of the television channel La Séptima",
-   "resumen": "The new television channel La Séptima begins its programming on November 5, with content initially focused on the electoral campaign and a show in the style of 'La clave'."
-  },
-  "inicio": "2026-11-05",
-  "fin": "2026-11-05",
-  "hora": "12:00",
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "pantalla",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
  "95b3edb183": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/21/the-heroes-experience-pedro-andreu-salen-gira-por-espana-pasaran-zaragoza-2061259.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -477,34 +449,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.85
- },
- "273ed92375": {
-  "url": "https://www.lasprovincias.es/culturas/tv/thriller-psicologico-basado-reales-llega-movistar-plus-20261015000808-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-10-21",
-  "es_plan": true,
-  "titulo": "Estreno de thriller psicológico en Movistar Plus",
-  "resumen": "Un nuevo thriller psicológico, basado en hechos reales, se estrenará en Movistar Plus el próximo 5 de noviembre y constará de ocho episodios.",
-  "en": {
-   "titulo": "Psychological thriller premiere on Movistar Plus",
-   "resumen": "A new psychological thriller, based on real events, will premiere on Movistar Plus on November 5th and will consist of eight episodes."
-  },
-  "inicio": "2026-11-05",
-  "fin": "2026-11-05",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": "Comunitat Valenciana",
-  "ambito": "nacional",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "pantalla",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
  },
  "490133fbf3": {
   "url": "https://www.20minutos.es/musica/rosalia-daddy-yankee-entre-los-artistas-que-actuaran-los-latin-grammy-2026_7051210_0.html",
@@ -758,34 +702,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.85
- },
- "c3bfb7d677": {
-  "url": "https://www.elcorreo.com/culturas/tv/parrilla-septima-sarah-santaolalla-tardes-alba-carrillo-20261022095823-nt.html",
-  "fuente": "El Correo (Culturas)",
-  "src": "prensa-elcorreo-culturas",
-  "publicado": "2026-10-22",
-  "es_plan": true,
-  "titulo": "Estreno de la cadena de TDT La Séptima",
-  "resumen": "La nueva cadena de televisión TDT 'La Séptima' comenzará sus emisiones el próximo 5 de noviembre, con Sarah Santaolalla en las tardes y Alba Carrillo los fines de semana.",
-  "en": {
-   "titulo": "Premiere of the DTT channel La Séptima",
-   "resumen": "The new DTT television channel 'La Séptima' will begin broadcasting on November 5th, featuring Sarah Santaolalla in the afternoons and Alba Carrillo on weekends."
-  },
-  "inicio": "2026-11-05",
-  "fin": "2026-11-05",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "pantalla",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
  },
  "c0762ea372": {
   "url": "https://www.laverdad.es/culturas/arde-bogota-abre-jueves-venta-general-entradas-20261022103522-nt.html",
@@ -1266,34 +1182,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "4fffbda348": {
-  "url": "https://www.ara.cat/media/has-resintonitzar-tele-encara-mires-ho_1_5887935.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "Cambios en la TDT: TV3 estrena emisión en ultra alta definición",
-  "resumen": "A partir del 5 de noviembre, la TDT cambiará en España. TV3 estrenará emisiones en ultra alta definición (UHD) en Cataluña, siendo la segunda autonómica en hacerlo.",
-  "en": {
-   "titulo": "Changes in DTT: TV3 premieres ultra-high definition broadcast",
-   "resumen": "From November 5, DTT will change in Spain. TV3 will premiere ultra-high definition (UHD) broadcasts in Catalonia, becoming the second regional channel to do so."
-  },
-  "inicio": "2026-11-05",
-  "fin": "2026-11-05",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "pantalla",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
  "f5d36a6e33": {
   "url": "https://www.lavanguardia.com/cultura/20261024/11667493/artista-mariaelena-roque.html",
   "fuente": "La Vanguardia (Cultura)",
@@ -1546,34 +1434,6 @@
    "cultura"
   ],
   "a_cubierto": null,
-  "confianza": 0.9
- },
- "1ab3ce9fdc": {
-  "url": "https://elpais.com/suscripciones/elpaismas/experiencias/2026-10-26/gustavo-dudamel-y-la-sinfonica-nacional-juvenil-de-venezuela-en-madrid.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-10-26",
-  "es_plan": true,
-  "titulo": "Gustavo Dudamel dirige la Sinfónica Nacional Juvenil de Venezuela en Madrid",
-  "resumen": "El prestigioso director Gustavo Dudamel regresa a Madrid para dirigir la Sinfónica Nacional Juvenil de Venezuela en el Auditorio Nacional de Música. Interpretará la Sinfonía nº 7 de Shostakóvich.",
-  "en": {
-   "titulo": "Gustavo Dudamel Conducts Venezuela's Simón Bolívar Symphony Orchestra in Madrid",
-   "resumen": "Renowned conductor Gustavo Dudamel returns to Madrid to lead the Simón Bolívar Symphony Orchestra of Venezuela at the National Music Auditorium. They will perform Shostakovich's Symphony No. 7."
-  },
-  "inicio": "2026-11-05",
-  "fin": "2026-11-05",
-  "hora": null,
-  "lugar": "Auditorio Nacional de Música",
-  "municipio": "Madrid",
-  "provincia": "Madrid",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": true,
   "confianza": 0.9
  },
  "41d65995ed": {
@@ -1936,35 +1796,6 @@
   "precio": null,
   "temas": [
    "musica",
-   "cultura",
-   "actividades"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
- "1b4659de3c": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/29/borja-ecce-homo-se-vivio-como-una-vergueenza-yo-creo-que-es-motivo-orgullo-2063762.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-10-29",
-  "es_plan": true,
-  "titulo": "Presentación de la novela 'El manantial de la alegría' sobre el Ecce Homo",
-  "resumen": "El escritor Millanes Rivas presenta su novela 'El manantial de la alegría', que narra lo sucedido con el Ecce Homo de Borja, el 4 de noviembre en Zaragoza y el 5 en Borja.",
-  "en": {
-   "titulo": "Presentation of the novel 'El manantial de la alegría' about the Ecce Homo",
-   "resumen": "Writer Millanes Rivas presents his novel 'El manantial de la alegría', which recounts the events of the Ecce Homo of Borja, on November 4th in Zaragoza and on the 5th in Borja."
-  },
-  "inicio": "2026-11-04",
-  "fin": "2026-11-05",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": "Zaragoza",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "libros",
    "cultura",
    "actividades"
   ],
@@ -3266,34 +3097,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "b7349b3e87": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/01/entrevista-marc-biarnes-vivimos-tiempos-los-que-se-premia-ser-idiota-2064756.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-01",
-  "es_plan": true,
-  "titulo": "Presentación del libro 'Qué hago, ¿me mato?' de Marc Biarnés",
-  "resumen": "Marc Biarnés presenta su nuevo libro 'Qué hago, ¿me mato?', donde disecciona con humor crítico el universo de la \"tontuna\". La publicación es el 5 de noviembre.",
-  "en": {
-   "titulo": "Book presentation 'Qué hago, ¿me mato?' by Marc Biarnés",
-   "resumen": "Marc Biarnés presents his new book 'Qué hago, ¿me mato?', where he dissects the universe of \"foolishness\" with critical humor. The publication is on November 5th."
-  },
-  "inicio": "2026-11-05",
-  "fin": "2026-11-05",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "libros",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
  "9f99f36857": {
   "url": "https://www.elcorreo.com/culturas/musica/barry-suma-segunda-noche-bilbao-20261031004416-nt.html",
   "fuente": "El Correo (Culturas)",
@@ -3349,34 +3152,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.7
- },
- "7efd7203ad": {
-  "url": "https://www.laverdad.es/culturas/libros/clara-obligado-importa-pensemos-lucha-derechos-humanos-20261101234351-nt.html",
-  "fuente": "La Verdad (Culturas)",
-  "src": "prensa-laverdad-culturas",
-  "publicado": "2026-11-01",
-  "es_plan": true,
-  "titulo": "Charla sobre el libro 'Exilio' en Murcia",
-  "resumen": "Clara Obligado conversará con Lola López Mondéjar sobre su libro 'Exilio' el 5 de noviembre en el Centro Cultural Las Claras de la Fundación Cajamurcia, en Murcia.",
-  "en": {
-   "titulo": "Talk about the book 'Exilio' in Murcia",
-   "resumen": "Clara Obligado will discuss her book 'Exilio' with Lola López Mondéjar on November 5th at the Centro Cultural Las Claras of Fundación Cajamurcia, in Murcia."
-  },
-  "inicio": "2026-11-05",
-  "fin": "2026-11-05",
-  "hora": null,
-  "lugar": "Centro Cultural Las Claras",
-  "municipio": "Murcia",
-  "provincia": "Murcia",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "libros"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
  },
  "3c2361e29a": {
   "url": "https://www.elcomercio.es/festival-cine-gijon/ficx-director-entrevista-edicion-musculo-programacion-peliculas-20261031180901-nt.html",
@@ -3734,33 +3509,6 @@
   "precio": null,
   "temas": [
    "musica"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
- "99af83cc2d": {
-  "url": "https://www.lasprovincias.es/culturas/tv/septima-programacion-nuevo-canal-tdt-llega-noviembre-20261101002902-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-02",
-  "es_plan": true,
-  "titulo": "Estreno del canal de TV La Séptima",
-  "resumen": "El nuevo canal generalista de televisión, La Séptima, inicia sus emisiones el 5 de noviembre y estará disponible en abierto para toda España.",
-  "en": {
-   "titulo": "Launch of the TV channel La Séptima",
-   "resumen": "The new generalist television channel, La Séptima, begins its broadcasts on November 5th and will be available free-to-air throughout Spain."
-  },
-  "inicio": "2026-11-05",
-  "fin": "2026-11-05",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": true,
-  "precio": null,
-  "temas": [
-   "pantalla"
   ],
   "a_cubierto": null,
   "confianza": 0.9
@@ -4188,33 +3936,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "f4e77352b7": {
-  "url": "https://www.ara.cat/cultura/tnc-estrena-maria-magdalena-catala-le-quai-cdn-d-angers_25_5898276.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-11-03",
-  "es_plan": true,
-  "titulo": "Maria Magdalena en Le Quai CDN d’Angers",
-  "resumen": "La obra 'Maria Magdalena' se representa en catalán en Le Quai CDN de Angers los días 4 y 5 de noviembre, continuando su gira internacional tras su estreno en Barcelona.",
-  "en": {
-   "titulo": "Maria Magdalena at Le Quai CDN d’Angers",
-   "resumen": "The play 'Maria Magdalena' is performed in Catalan at Le Quai CDN in Angers on November 4th and 5th, continuing its international tour after its premiere in Barcelona."
-  },
-  "inicio": "2026-11-04",
-  "fin": "2026-11-05",
-  "hora": null,
-  "lugar": "Le Quai CDN",
-  "municipio": "Angers",
-  "provincia": "Maine y Loira",
-  "ambito": "nacional",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
  "5b137ac23d": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/03/zinentiendo-arranca-zaragoza-con-una-seleccion-cine-lgtbqi-premiado-grandes-festivales-2065285.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -4326,34 +4047,6 @@
    "cultura"
   ],
   "a_cubierto": null,
-  "confianza": 0.85
- },
- "be7f46bcd6": {
-  "url": "https://www.laverdad.es/culturas/bullas-cartagena-jazz-festival-maxi-caballero-trio-20261103135426-nt.html",
-  "fuente": "La Verdad (Culturas)",
-  "src": "prensa-laverdad-culturas",
-  "publicado": "2026-11-03",
-  "es_plan": true,
-  "titulo": "Maxi Caballero Trío abre la programación semanal en Cartagena Jazz Festival",
-  "resumen": "El Maxi Caballero Trío actuará este miércoles en Mister Witt Café, abriendo la programación semanal del Cartagena Jazz Festival con su fusión de jazz contemporáneo, canción y folk.",
-  "en": {
-   "titulo": "Maxi Caballero Trio opens weekly program at Cartagena Jazz Festival",
-   "resumen": "The Maxi Caballero Trio will perform this Wednesday at Mister Witt Café, opening the weekly program of the Cartagena Jazz Festival with their fusion of contemporary jazz, song, and folk."
-  },
-  "inicio": "2026-11-05",
-  "fin": "2026-11-05",
-  "hora": null,
-  "lugar": "Mister Witt Café",
-  "municipio": "Cartagena",
-  "provincia": "Murcia",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": true,
   "confianza": 0.85
  },
  "8ea7b1e98a": {
@@ -4810,34 +4503,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "da3a3fb550": {
-  "url": "https://www.lasprovincias.es/culturas/tv/resintonizar-television-samsung-sony-septima-20261102115727-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-04",
-  "es_plan": true,
-  "titulo": "Resintonizar TV el 5 de noviembre por La Séptima y 4K",
-  "resumen": "El 5 de noviembre, la TDT se reorganiza con la llegada de La Séptima y emisiones en 4K. Se recomienda hacer una búsqueda automática de canales a partir de las 08:00.",
-  "en": {
-   "titulo": "Retune TV on November 5 for La Séptima and 4K",
-   "resumen": "On November 5, DTT will be reorganized with the arrival of La Séptima and 4K broadcasts. An automatic channel search is recommended from 08:00 onwards."
-  },
-  "inicio": "2026-11-05",
-  "fin": "2026-11-05",
-  "hora": "08:00",
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": true,
-  "precio": null,
-  "temas": [
-   "pantalla",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
  "cd0be9a563": {
   "url": "https://www.lasprovincias.es/culturas/roig-arena-entradas-concierto-ano-nuevo-20261103151451-nt.html",
   "fuente": "Las Provincias (Culturas)",
@@ -5002,34 +4667,6 @@
   "precio": null,
   "temas": [
    "musica"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
- "87b8e43677": {
-  "url": "https://www.larioja.com/culturas/elarrebato-acerca-sala-gonzalo-berceo-cine-moriarti-20261104081043-nt.html",
-  "fuente": "La Rioja (Culturas)",
-  "src": "prensa-larioja-culturas",
-  "publicado": "2026-11-04",
-  "es_plan": true,
-  "titulo": "Proyección de cortometrajes de los Moriarti en Logroño",
-  "resumen": "Elarrebato acerca el cine de los Moriarti a Logroño con la proyección de ocho de sus cortometrajes en la Sala Gonzalo de Berceo este jueves a partir de las 19:30 horas.",
-  "en": {
-   "titulo": "Screening of Moriarti's short films in Logroño",
-   "resumen": "Elarrebato brings Moriarti's cinema to Logroño with a screening of eight of their short films at Sala Gonzalo de Berceo this Thursday, starting at 7:30 PM."
-  },
-  "inicio": "2026-11-05",
-  "fin": "2026-11-05",
-  "hora": "19:30",
-  "lugar": "Sala Gonzalo de Berceo",
-  "municipio": "Logroño",
-  "provincia": "La Rioja",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
   ],
   "a_cubierto": true,
   "confianza": 0.9
@@ -5341,63 +4978,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "5d26b9aaa7": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/05/more-than-disc-edita-vinilo-calor-alaska-un-clasico-banda-telephunken-2065884.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-05",
-  "es_plan": true,
-  "titulo": "Presentación de 'Calor en Alaska' de Telephunken en Zaragoza",
-  "resumen": "El sello More Than Disc presenta este jueves 5 de noviembre en la Galería Kafell de Zaragoza 'Calor en Alaska' de Telephunken. El evento, con entrada libre, celebra el 25 aniversario del tema.",
-  "en": {
-   "titulo": "Presentation of Telephunken's 'Calor en Alaska' in Zaragoza",
-   "resumen": "The More Than Disc label presents Telephunken's 'Calor en Alaska' this Thursday, November 5th, at Galería Kafell in Zaragoza. The event, with free entry, celebrates the song's 25th anniversary."
-  },
-  "inicio": "2026-11-05",
-  "fin": "2026-11-05",
-  "hora": "20:00",
-  "lugar": "Galería Kafell",
-  "municipio": "Zaragoza",
-  "provincia": "Zaragoza",
-  "ambito": "local",
-  "gratis": true,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
- "f39a9538cc": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/05/zelda-ocarina-of-time-nintendo-switch-2-nueva-version-2065858.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-05",
-  "es_plan": true,
-  "titulo": "Nintendo lanza 'Zelda: Ocarina of Time' para Switch 2",
-  "resumen": "Nintendo relanza 'The Legend of Zelda: Ocarina of Time' para Switch 2 el 5 de noviembre, con gráficos actualizados, nuevas mecánicas y música reorquestada. La versión busca atraer tanto a fans veteranos como a nuevos jugadores.",
-  "en": {
-   "titulo": "Nintendo re-releases 'Zelda: Ocarina of Time' for Switch 2",
-   "resumen": "Nintendo is re-releasing 'The Legend of Zelda: Ocarina of Time' for Switch 2 on November 5th, featuring updated graphics, new mechanics, and re-orchestrated music. The version aims to attract both veteran fans and new players."
-  },
-  "inicio": "2026-11-05",
-  "fin": "2026-11-05",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "pantalla",
-   "cultura",
-   "actividades"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
  "9c71c8239d": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/05/alejandro-talavante-debut-38anos-toreamos-sentirnos-vivos-2065843.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -5480,34 +5060,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "6b71e50aed": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/05/jose-luis-esteban-quijote-es-una-novela-infinita-si-te-dejas-interpelar-los-clasicos-estan-siempre-vivos-2065628.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-05",
-  "es_plan": true,
-  "titulo": "Estreno de 'Sobras completas del Quijote' en el Teatro del Mercado de Zaragoza",
-  "resumen": "El actor y dramaturgo José Luis Esteban estrena el espectáculo 'Sobras completas del Quijote' en el Teatro del Mercado de Zaragoza. La obra promete complicidad, humor y música en directo.",
-  "en": {
-   "titulo": "Premiere of 'Sobras completas del Quijote' at the Teatro del Mercado in Zaragoza",
-   "resumen": "Actor and playwright José Luis Esteban premieres the show 'Sobras completas del Quijote' at the Teatro del Mercado in Zaragoza. The play promises camaraderie, humor, and live music."
-  },
-  "inicio": "2026-11-05",
-  "fin": "2026-11-05",
-  "hora": "20:00",
-  "lugar": "Teatro del Mercado",
-  "municipio": "Zaragoza",
-  "provincia": "Zaragoza",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "libros"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
  "f67fc39dbe": {
   "url": "https://www.elnortedecastilla.es/culturas/musica/gira-pasara-barcelona-sevilla-20261105132757-ntrc.html",
   "fuente": "El Norte de Castilla (Culturas)",
@@ -5535,34 +5087,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.9
- },
- "e60023d502": {
-  "url": "https://www.ideal.es/culturas/almeria/sara-lilu-cuarteto-kike-perdomo-brindan-almerijazz-20261105132857-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-05",
-  "es_plan": true,
-  "titulo": "Sara Lilu y Kike Perdomo en Almerijazz: noche de ritmo y voces magistrales",
-  "resumen": "Sara Lilu y el cuarteto de Kike Perdomo actuarán en el Teatro Apolo dentro del festival Almerijazz, ofreciendo una noche de 'scat' vocal y virtuosismo contemporáneo.",
-  "en": {
-   "titulo": "Sara Lilu and Kike Perdomo at Almerijazz: a night of rhythm and masterful voices",
-   "resumen": "Sara Lilu and Kike Perdomo's quartet will perform at the Teatro Apolo as part of the Almerijazz festival, offering a night of vocal 'scat' and contemporary virtuosity."
-  },
-  "inicio": "2026-11-05",
-  "fin": "2026-11-05",
-  "hora": null,
-  "lugar": "Teatro Apolo",
-  "municipio": "Almería",
-  "provincia": "Almería",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
  },
  "f8b0ce5542": {
   "url": "https://www.lasprovincias.es/culturas/musica/u2-fechas-conciertos-espana-20261105124903-nt.html",
@@ -5592,144 +5116,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "e3539b8a99": {
-  "url": "https://www.lasprovincias.es/culturas/tv/estreno-septima-javier-ruiz-muestra-plato-varios-20261105122727-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-05",
-  "es_plan": true,
-  "titulo": "Estreno de 'La Séptima': Javier Ruiz muestra el plató y el equipo del nuevo canal",
-  "resumen": "El director Javier Ruiz presenta el plató y el equipo de 110 periodistas del nuevo canal de televisión 'La Séptima', que arranca sus emisiones.",
-  "en": {
-   "titulo": "Premiere of 'La Séptima': Javier Ruiz shows the studio and the team of the new channel",
-   "resumen": "Director Javier Ruiz presents the studio and the team of 110 journalists for the new television channel 'La Séptima', which is launching its broadcasts."
-  },
-  "inicio": "2026-11-05",
-  "fin": "2026-11-05",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": true,
-  "precio": null,
-  "temas": [
-   "pantalla",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
- "173528ff73": {
-  "url": "https://www.lasprovincias.es/culturas/tv/septima-primeras-imagenes-nuevo-canal-estrena-television-20261105102321-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-05",
-  "es_plan": true,
-  "titulo": "'La Séptima' estrena hoy 5 de noviembre con primeras imágenes del nuevo canal",
-  "resumen": "El nuevo canal de televisión 'La Séptima' comienza sus emisiones hoy, 5 de noviembre, a las 12:00 horas, mostrando sus primeras imágenes y presentándose como un canal generalista.",
-  "en": {
-   "titulo": "'La Séptima' premieres today, November 5th, with first images of the new channel",
-   "resumen": "The new television channel 'La Séptima' begins its broadcasts today, November 5th, at 12:00 PM, showing its first images and presenting itself as a generalist channel."
-  },
-  "inicio": "2026-11-05",
-  "fin": "2026-11-05",
-  "hora": "12:00",
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": true,
-  "precio": null,
-  "temas": [
-   "pantalla",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
- "57f9765d55": {
-  "url": "https://www.lasprovincias.es/culturas/tv/presentadores-programas-confirmados-septima-nuevo-canal-television-20261104184816-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-05",
-  "es_plan": true,
-  "titulo": "Presentadores y programas confirmados de 'La Séptima', el nuevo canal de televisión",
-  "resumen": "Se detallan los presentadores y programas confirmados para 'La Séptima', el nuevo canal generalista que estrena hoy 5 de noviembre, enfocado en noticias y actualidad.",
-  "en": {
-   "titulo": "Confirmed presenters and programs for 'La Séptima', the new television channel",
-   "resumen": "The confirmed presenters and programs for 'La Séptima', the new generalist channel launching today, November 5th, focused on news and current affairs, are detailed."
-  },
-  "inicio": "2026-11-05",
-  "fin": "2026-11-05",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": true,
-  "precio": null,
-  "temas": [
-   "pantalla",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
- "bf260fa0c2": {
-  "url": "https://www.lasprovincias.es/culturas/tv/veronica-sanz-presentadora-pulso-septima-20261104001930-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-05",
-  "es_plan": true,
-  "titulo": "Estreno de La Séptima con Verónica Sanz",
-  "resumen": "La periodista Verónica Sanz presenta 'El pulso' en la nueva cadena de la TDT, La Séptima, que inicia sus emisiones este jueves.",
-  "en": {
-   "titulo": "La Séptima Premieres with Verónica Sanz",
-   "resumen": "Journalist Verónica Sanz presents 'El pulso' on the new DTT channel, La Séptima, which begins broadcasting this Thursday."
-  },
-  "inicio": "2026-11-05",
-  "fin": "2026-11-05",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": "Comunidad Valenciana",
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
- "0b2f1b5407": {
-  "url": "https://www.lasprovincias.es/culturas/tv/rocio-delgado-presentadora-sobre-mesa-septima-20261104002004-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-05",
-  "es_plan": true,
-  "titulo": "Estreno de La Séptima con Rocío Delgado",
-  "resumen": "Rocío Delgado presenta 'Sobre la Mesa' en La Séptima, la nueva cadena de la TDT que arranca sus emisiones el jueves 5 de noviembre.",
-  "en": {
-   "titulo": "La Séptima Premieres with Rocío Delgado",
-   "resumen": "Rocío Delgado presents 'Sobre la Mesa' on La Séptima, the new DTT channel launching this Thursday, November 5th."
-  },
-  "inicio": "2026-11-05",
-  "fin": "2026-11-05",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": "Comunidad Valenciana",
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
  "e4965c86bd": {
   "url": "https://www.lasprovincias.es/culturas/tv/carles-porta-estrena-nuevo-true-crime-movistar-20261021001810-nt.html",
   "fuente": "Las Provincias (Culturas)",
@@ -5744,34 +5130,6 @@
   },
   "inicio": "2026-11-12",
   "fin": "2026-11-12",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "pantalla",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
- "f150a218f9": {
-  "url": "https://www.lasprovincias.es/culturas/tv/tve-emite-peliculas-famosas-imanol-arias-canal-20261104001743-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-05",
-  "es_plan": true,
-  "titulo": "Películas en TDT: 'El Lute' y 'Cortina rasgada'",
-  "resumen": "Este jueves 5 de noviembre, la TDT ofrece 'El Lute, camina o revienta' de Imanol Arias y 'Cortina rasgada' de Alfred Hitchcock.",
-  "en": {
-   "titulo": "TDT Films: 'El Lute' and 'Torn Curtain'",
-   "resumen": "This Thursday, November 5th, TDT will broadcast Imanol Arias' 'El Lute, camina o revienta' and Alfred Hitchcock's 'Torn Curtain'."
-  },
-  "inicio": "2026-11-05",
-  "fin": "2026-11-05",
   "hora": null,
   "lugar": null,
   "municipio": null,
@@ -23662,13 +23020,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "11f101c441": {
-  "url": "https://www.europapress.es/cultura/noticia-resignificacion-cuelgamuros-mesa-eventual-gobierno-pp-vox-20261201152717.html",
-  "fuente": "Europa Press (Cultura)",
-  "src": "prensa-europapress-cultura",
-  "publicado": "2026-12-01",
-  "es_plan": false
- },
  "1377aec52b": {
   "url": "https://www.20minutos.es/musica/ketama-vuelve-los-escenarios-siete-anos-despues-para-celebrar-75-aniversario-nacimiento-camaron-isla_7068407_0.html",
   "fuente": "20minutos (Cultura)",
@@ -23697,90 +23048,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "40e712a346": {
-  "url": "https://www.20minutos.es/libros/quien-es-santiago-munoz-machado-que-renuncia-reeleccion-como-director-rae-jurista-historiador-escritor-editor_7068261_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-12-01",
-  "es_plan": false
- },
- "e18a3733a2": {
-  "url": "https://www.20minutos.es/cultura/policia-nacional-recupera-una-tablilla-cuneiforme-mesopotamica-escrita-sumerio-cuando-intentaban-venderla_7068251_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-12-01",
-  "es_plan": false
- },
- "bc8bb76524": {
-  "url": "https://www.20minutos.es/musica/gruta-77-apaga-sus-amplificadores-carabanchel-pierde-uno-los-ultimos-refugios-rock-madrileno_7068218_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-12-01",
-  "es_plan": false
- },
- "eeed7e8ae4": {
-  "url": "https://www.20minutos.es/artes/paul-mccartney-subasta-once-obras-basadas-las-ondas-sonoras-canciones-los-beatles_7068138_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-12-01",
-  "es_plan": false
- },
- "06aea50f59": {
-  "url": "https://www.20minutos.es/artes/repsol-inaugura-una-experiencia-inmersiva-parque-warner-que-invita-sumergirse-magia-energia_7068141_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-12-01",
-  "es_plan": false
- },
- "d2e7136b38": {
-  "url": "https://www.20minutos.es/cultura/blogs/yaestaellistoquetodolosabe/donde-surgio-famosa-expresion-ni-estan-todos-los-que-son-ni-son-todos-los-que-estan_7027621_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-12-01",
-  "es_plan": false
- },
- "409597576c": {
-  "url": "https://www.20minutos.es/musica/entrevista-marwan-disco-adrenalina_7064476_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-12-01",
-  "es_plan": false
- },
- "edb28ddbb3": {
-  "url": "https://elpais.com/cultura/cine/2026-12-01/muere-el-legendario-actor-michael-caine-a-los-93-anos.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-01",
-  "es_plan": false
- },
- "dbe64ffd02": {
-  "url": "https://elpais.com/cultura/cine/2026-12-01/12-peliculas-para-recordar-a-michael-caine-y-una-para-olvidar.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-01",
-  "es_plan": false
- },
- "b6078280d0": {
-  "url": "https://elpais.com/cultura/ruta-norteamericana/2026-12-01/protejamos-las-salas-de-concierto-como-lugares-de-refugio.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-01",
-  "es_plan": false
- },
- "55960c0362": {
-  "url": "https://elpais.com/cultura/2026-12-01/munoz-machado-no-se-presentara-a-un-nuevo-mandato-de-la-rae-que-coja-las-riendas-alguien-nuevo-y-desarrolle-su-proyecto.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-01",
-  "es_plan": false
- },
- "156b32eafb": {
-  "url": "https://elpais.com/cultura/2026-12-01/la-increible-vida-de-arte-del-matrimonio-martin-rueda.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-01",
-  "es_plan": false
  },
  "eb636b1021": {
   "url": "https://elpais.com/suscripciones/elpaismas/2026-12-01/realiza-una-visita-guiada-por-el-museo-guggenheim-bilbao.html",
@@ -23839,76 +23106,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "30ff56999d": {
-  "url": "https://www.lavanguardia.com/cultura/20261201/11698411/alfie-truco-final-10-mejores-peliculas-michael-caine.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-01",
-  "es_plan": false
- },
- "07ecdeba7b": {
-  "url": "https://www.lavanguardia.com/cultura/20261201/11698334/netflix-paga-caro-chiste-sobre-pene-david-miguel-angel.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-01",
-  "es_plan": false
- },
- "dc3cb245fe": {
-  "url": "https://www.lavanguardia.com/cultura/20261201/11698198/willem-dafoe-presidira-jurado-proxima-berlinale.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-01",
-  "es_plan": false
- },
- "184d76ab69": {
-  "url": "https://www.lavanguardia.com/cultura/20261201/11697743/bola-negra-gana-premio-publico-gotham-primera-cita-carrera-oscars.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-01",
-  "es_plan": false
- },
- "942b3b76f2": {
-  "url": "https://www.lavanguardia.com/cultura/20261201/11697672/vilajosana-guaret-torneig-dramaturgia-temporada-alta.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-01",
-  "es_plan": false
- },
- "eb528586f6": {
-  "url": "https://www.lavanguardia.com/cultura/20261201/11697479/garcia-andujar-afora-focus-ia-erik-canta-trap-macarra-romea.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-01",
-  "es_plan": false
- },
- "f72c34f3d8": {
-  "url": "https://www.lavanguardia.com/cultura/20261201/11697670/isabella-weber-asequibilidad.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-01",
-  "es_plan": false
- },
- "03158567c0": {
-  "url": "https://www.ara.cat/societat/immigracio/almenys-100-migrants-moren-naufragi-mauritania-dirigien-canaries_1_5930034.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-12-01",
-  "es_plan": false
- },
- "fbbd7d8096": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/01/isabel-gemio-infancia-silencios-calles-casa-libros-cultura-padres-trabajaban-sin-descanso-2072356.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-01",
-  "es_plan": false
- },
- "33055576b8": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/01/muere-actor-britanico-michael-caine-2073767.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-01",
-  "es_plan": false
- },
  "f1da87cce7": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/01/historica-libreria-pergamo-madrid-reabrira-puertas-9-diciembre-mano-halcon-maltes-2073789.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -23936,34 +23133,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.9
- },
- "16c750edbc": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/01/critica-concierto-pablo-sainz-villegas-zaragoza-pulsaciones-reflexiones-2073782.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-01",
-  "es_plan": false
- },
- "edae5544d4": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/01/taylor-swift-bad-bunny-shakira-lideran-rankings-globales-latinos-amazon-music-2026-2073766.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-01",
-  "es_plan": false
- },
- "680f8a9e73": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/01/miguel-rellan-espana-pais-detestable-politicos-unico-interesa-futbol-terrazas-2073710.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-01",
-  "es_plan": false
- },
- "7344daed8f": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/01/eva-amaral-ayer-noche-comence-leer-este-libro-maruja-que-grande-eres-2073682.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-01",
-  "es_plan": false
  },
  "d0e4a5eaaf": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/01/goya-inspira-nueva-edicion-festival-mujeres-musica-2073650.html",
@@ -23994,20 +23163,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "01ef73347d": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/01/joaquin-sabina-77anos-auge-pequenos-nacionalismos-siento-patria-grande-lengua-espanola-2073630.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-01",
-  "es_plan": false
- },
- "92c792e550": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/01/cantante-luis-miguel-confirma-su-regreso-los-escenarios-con-una-gira-2027-2073557.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-01",
-  "es_plan": false
- },
  "d87bac5a61": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/01/enrique-bunbury-59anos-primera-epoca-heroes-silencio-zaragoza-salvacion-devolvian-tierra-2073211.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -24034,20 +23189,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.9
- },
- "592c805780": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/01/andres-roca-rey-30anos-sentia-solo-vacio-hacia-fiestas-casa-gente-conocia-2073552.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-01",
-  "es_plan": false
- },
- "051740584b": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/01/andrea-levy-david-ucles-hagas-alarde-tomar-lorazepam-habito-fascista-2073555.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-01",
-  "es_plan": false
  },
  "301ead9fe9": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/01/alaska-63anos-dia-estaba-zaragoza-40000personas-vino-sensaciones-raras-faltaba-2072786.html",
@@ -24076,34 +23217,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "bd6b70be17": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/01/joan-manuel-serrat-82anos-madre-aragonesa-trabajaba-mula-oficialmente-documenta-labores-2072324.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-01",
-  "es_plan": false
- },
- "1ff7c805e1": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/01/frase-maria-montessori-sobre-educacion-hijos-unica-manera-poder-conseguir-disciplina-ninos-libertad-2043640.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-01",
-  "es_plan": false
- },
- "554fb34b34": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/01/raphael-83-anos-cantante-no-es-necesario-llevar-bandera-calle-ni-exhibirla-para-buen-espanol-2068991.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-01",
-  "es_plan": false
- },
- "ecd3f2e372": {
-  "url": "https://www.elnortedecastilla.es/culturas/gastronomia/voro-rompe-sequia-alcanza-tres-estrellas-michelin-20261201215258-ntrc.html",
-  "fuente": "El Norte de Castilla (Culturas)",
-  "src": "prensa-nortecastilla-culturas",
-  "publicado": "2026-12-01",
-  "es_plan": false
- },
  "7a84e4e8d2": {
   "url": "https://www.elnortedecastilla.es/culturas/cine/ruben-seca-lleva-vida-bisabuelo-represaliado-documental-20261201073245-nt.html",
   "fuente": "El Norte de Castilla (Culturas)",
@@ -24131,20 +23244,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "0d39abadb1": {
-  "url": "https://www.elnortedecastilla.es/culturas/arte/mentiras-poder-arte-20261201000545-ntrc.html",
-  "fuente": "El Norte de Castilla (Culturas)",
-  "src": "prensa-nortecastilla-culturas",
-  "publicado": "2026-12-01",
-  "es_plan": false
- },
- "e85ea396dc": {
-  "url": "https://www.diariosur.es/culturas/cine/antonio-banderas-pide-nuevo-gobierno-ley-mecenazgo-20261201223226-nt.html",
-  "fuente": "Diario Sur (Culturas)",
-  "src": "prensa-diariosur-culturas",
-  "publicado": "2026-12-01",
-  "es_plan": false
  },
  "06c8d57ac8": {
   "url": "https://www.ideal.es/culturas/almeria/musica-teatro-circo-llegaran-diciembre-cinco-municipios-20261201140849-nt.html",
@@ -24232,13 +23331,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "9b21fa8566": {
-  "url": "https://www.ideal.es/culturas/fallece-paco-ardura-hombre-susurraba-caballos-cine-20261201131942-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-12-01",
-  "es_plan": false
  },
  "6fc64e9712": {
   "url": "https://www.ideal.es/culturas/granada-acogera-jornadas-baztianas-celebrar-quinto-centenario-20261128115509-nt.html",
@@ -24383,13 +23475,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.85
- },
- "04a3e72f97": {
-  "url": "https://www.elcorreo.com/culturas/teatro/anos-fundicion-sala-puso-patas-arriba-teatro-20261130004418-nt.html",
-  "fuente": "El Correo (Culturas)",
-  "src": "prensa-elcorreo-culturas",
-  "publicado": "2026-12-01",
-  "es_plan": false
  },
  "4cb3026de2": {
   "url": "https://www.elcorreo.com/culturas/libros/manuel-marsol-congela-recuerdo-padre-penalti-eterno-20261130003921-nt.html",

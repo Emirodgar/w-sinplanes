@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "terms": [
   {
    "term": "arsenal - real madrid",
@@ -171,6 +171,16 @@
    ]
   },
   {
+   "term": "ciberataque redsys bancos",
+   "traffic": 5000,
+   "lastSeen": "2026-12-16",
+   "news": [
+    "Los bancos bloquean miles de tarjetas tras el ciberataque del Black Friday para evitar un bum del fraude",
+    "¿Tu tarjeta está entre las filtradas en Redsys? Cómo bloquearla y obligar al banco a devolverte el dinero según la UE",
+    "Ciberataque a la banca española: robo masivo de datos de tarjetas de crédito para realizar cargos fraudulentos"
+   ]
+  },
+  {
    "term": "posiciones de atlético nacional contra independiente santa fe",
    "traffic": 2000,
    "lastSeen": "2026-12-03",
@@ -318,6 +328,16 @@
     "Ndour keeps Vanoli's trust despite Franchi whistles",
     "Vanoli to hold Fiorentina press conference at 15:30 ahead of Parma trip",
     "Vanoli (press): Ndour is class, boos? He’ll learn to cope, Valdepenas"
+   ]
+  },
+  {
+   "term": "valeria vegas",
+   "traffic": 2000,
+   "lastSeen": "2026-12-16",
+   "news": [
+    "Boris Izaguirre: “La directora de mi colegio dijo que debía ir al psicólogo porque mi amaneramiento era preocupante”",
+    "El tremendo cabreo de Luis Merlo en 'Aquí no hay quien viva' por su homosexualidad: \"Viví una crisis con este tema\"",
+    "Estos son los invitados de Gonzalo Miró en 'La cena de los idiotas' hoy, martes 15 de diciembre"
    ]
   },
   {
@@ -551,33 +571,13 @@
    ]
   },
   {
-   "term": "mercedes milá",
-   "traffic": 500,
-   "lastSeen": "2026-12-01",
+   "term": "rotten tomatoes",
+   "traffic": 1000,
+   "lastSeen": "2026-12-16",
    "news": [
-    "'La cena de los idiotas' invita a Mercedes Milá, Pedro Piqueras, Ramón García y Anne Igartiburu",
-    "Estos son hoy los invitados de 'La cena de los idiotas', el programa de Gonzalo Miró tras 'La revuelta' en TVE (martes, 1 de diciembre)",
-    "Miguel Ángel Revilla planta a Gonzalo Miró en ‘La cena de los idiotas’: “Tengo que volver a Cantabria”"
-   ]
-  },
-  {
-   "term": "pedro piqueras",
-   "traffic": 500,
-   "lastSeen": "2026-12-01",
-   "news": [
-    "Pedro Piqueras: \"Tengo cinco gallinas y una huerta. En mi casa de Budapest desconecto, apago el móvil, leo un libro y paso desapercibido\"",
-    "La jubilación tranquila de Pedro Piqueras: “Ahora llevo una vida muy normal. Tengo cinco gallinas y una huerta. A las 5 estoy en pie. Es una hora muy buena para leer, hacer algo de yoga”",
-    "El titánico patrimonio de Pedro Piqueras (71 años): una casa en Madrid de 225 metros cuadrados, otra en Budapest, 'cinco gallinas y una huerta'"
-   ]
-  },
-  {
-   "term": "cupón diario once hoy",
-   "traffic": 500,
-   "lastSeen": "2026-12-01",
-   "news": [
-    "Cupón diario de la ONCE: comprobar sorteo del martes 1 de diciembre",
-    "Once, comprobar resultados y premios del Super Once del sorteo de hoy martes 1 de diciembre de 2026",
-    "Sorteos ONCE en directo hoy, martes 1 de diciembre: resultados del Cupón diario, Super ONCE, Triplex y Mi Día"
+    "Avengers: Doomsday review – collapse of the multiverse as Marvel hits the skids",
+    "‘Avengers: Doomsday’ Isn’t a Movie. It’s Supersized MCU Fan Service",
+    "Movie Review: A plea for the Avengers to stop assembling after the overstuffed ‘Doomsday’"
    ]
   },
   {
@@ -1007,6 +1007,26 @@
    ]
   },
   {
+   "term": "mar flores",
+   "traffic": 500,
+   "lastSeen": "2026-12-16",
+   "news": [
+    "Lara Ferreiro, psicóloga: \"En la relación de Mar Flores y Carlo Costanzia aparece un movimiento pendular: se busca la cercanía, pero si las expectativas no se cumplen, se produce un alejamiento\"",
+    "Lara Ferreiro, psicóloga: \"Mar Flores puede amar profundamente a su hijo y, al mismo tiempo, él puede haber experimentado determinados periodos de soledad, incomprensión o distancia\"",
+    "Luis Pliego, director de Lecturas: \"Carlo Costanzia cerró su negocio a los ocho meses con una deuda de 34.000 euros. Facturó unos 1000 euros al mes cuando pagaba un alquiler de 700 euros\""
+   ]
+  },
+  {
+   "term": "gonzalo miro",
+   "traffic": 500,
+   "lastSeen": "2026-12-16",
+   "news": [
+    "El tormentoso noviazgo de Gonzalo Miró y Eugenia Martínez de Irujo: \"Un día estábamos en un pueblecito muy bonito dando un paseo y un turista nos sacó fotos\"",
+    "¿Por qué no se emite La Revuelta hoy 15 de diciembre? Te explicamos el motivo",
+    "TVE toma medidas con ‘La Revuelta’ este martes"
+   ]
+  },
+  {
    "term": "binter",
    "traffic": 200,
    "lastSeen": "2026-12-02",
@@ -1034,46 +1054,6 @@
     "Racing Santander - Deportivo LIVE. LALIGA EA Sports latest updates",
     "My Fantasy points pick for Comunio and Biwenger for matchday 15",
     "Racing-Deportivo, Saturday: Racing have won all five recent meetings"
-   ]
-  },
-  {
-   "term": "anne igartiburu",
-   "traffic": 200,
-   "lastSeen": "2026-12-01",
-   "news": [
-    "La Navidad Anne Igartiburu: “ Lo que más me gusta es estar en casa, volver a Elorrio: el olor a chimenea, esperar con ganas al Olentzero”",
-    "El refugio de Anne Igartiburu en el País Vasco: palacios señoriales, una necrópolis milenaria y montañas de leyenda",
-    "El refugio de Anne Igartiburu en Aragón: un precioso enclave del Pirineo en el que tiene recuerdos \"muy especiales\" con su padre"
-   ]
-  },
-  {
-   "term": "cristina narbona",
-   "traffic": 200,
-   "lastSeen": "2026-12-01",
-   "news": [
-    "Andueza urges to fix soon the new leader of the PSOE and rules himself out for taking command of the party",
-    "Pedret rejects the abstention of the PSC and the PSOE to invest Feijóo",
-    "The PSE rules out abstaining in the investiture of Feijóo and urges the PNV to \"not divert attention\" from its results"
-   ]
-  },
-  {
-   "term": "juan del val",
-   "traffic": 200,
-   "lastSeen": "2026-12-01",
-   "news": [
-    "Juan del Val (56 años): \"Me gusta mucho el marisco y siempre en Nochebuena no falta un buen plato de langostinos, aunque echo de menos la lombarda de mi madre. Y por supuesto mi copa de vino\"",
-    "Juan del Val, 56 años: \"En Navidad siempre tomamos marisco, soy feliz con mis langostinos pero echo de menos la lombarda de mi madre\"",
-    "Pablo Motos dice sobre Pedro Sánchez lo que muchos españoles piensan tras su dimisión: «Ha sido el presidente de Gobierno más tóxico de la historia de la democracia»"
-   ]
-  },
-  {
-   "term": "alice campello",
-   "traffic": 200,
-   "lastSeen": "2026-12-01",
-   "news": [
-    "Los hijos de Alice Campello y Álvaro Morata sorprenden con su carta a Papá Noel: \"Regalarles un poco de dinero de nuestra familia\"",
-    "Alice Campello presume en redes sociales de ser una 'soccer mum'",
-    "Alice Campello, ante su Navidad más especial tras su segunda reconciliación con Álvaro Morata"
    ]
   },
   {
@@ -2095,6 +2075,46 @@
    ]
   },
   {
+   "term": "entre tierras",
+   "traffic": 200,
+   "lastSeen": "2026-12-16",
+   "news": [
+    "Cambio de estrategia: Antena 3 acelera el desenlace de 'Entre Tierras' con un maratón de tres horas",
+    "La historia llega a su fin: el próximo jueves, gran final de Entre tierras",
+    "¡La hija de Kaya y Zerrin está viva! Demir ha fingido su muerte para recuperar a su mujer"
+   ]
+  },
+  {
+   "term": "nasdaq-100",
+   "traffic": 200,
+   "lastSeen": "2026-12-16",
+   "news": [
+    "Anthropic is joining the Nasdaq-100, and CoreWeave is getting kicked out",
+    "Anthropic’s $12.7 Billion Buying Catalyst Is Coming—Will It Be Enough?",
+    "Anthropic, PBC(NasdaqGS: ANT) added to Russell Small Cap Comp Growth Benchmark"
+   ]
+  },
+  {
+   "term": "john wick",
+   "traffic": 200,
+   "lastSeen": "2026-12-16",
+   "news": [
+    "KARŌSHI: The Second Trailer Is a Neon-Blasted Blade Storm!",
+    "Giancarlo Esposito & Cynthia Erivo’s Futuristic, John Wick-Like Action Movie Karōshi Gets New Trailer",
+    "A Samurai in Dystopian NYC? Here’s What to Expect From ‘Karoshi’"
+   ]
+  },
+  {
+   "term": "emma suarez",
+   "traffic": 200,
+   "lastSeen": "2026-12-16",
+   "news": [
+    "Emma Suárez y Natalia de Molina en 'Desmontado un elefante'. ¿Qué significa el título?",
+    "Desmontando un elefante (2023) | La 2",
+    "Aitor Echevarría aborda las adicciones familiares en Desmontando un elefante"
+   ]
+  },
+  {
    "term": "melania trump",
    "traffic": 100,
    "lastSeen": "2026-12-08",
@@ -2102,36 +2122,6 @@
     "Melania Trump cambia radicalmente de estilo para desfilar en los premios Kennedy",
     "El espectacular traje dorado de 5.700 euros con el que Melania Trump se adelanta a la Nochevieja y ha dividido a la crítica",
     "Melania Trump cambia el vestido de gala por un traje dorado de Dolce & Gabbana perfecto para las fiestas de Navidad"
-   ]
-  },
-  {
-   "term": "rocío carrasco",
-   "traffic": 100,
-   "lastSeen": "2026-12-01",
-   "news": [
-    "Las mañanas de RNE - Juan Ramón Lucas - Revisitamos a Rocío Jurado - 01/12/26",
-    "Rocío Carrasco desvela lo que guarda con Rocío Jurado: \"Tengo grabada con ella una canción\"",
-    "Rocío Carrasco se emociona al recordar a su madre: \"Por un momento te crees que está y que lo ha cantado ayer\""
-   ]
-  },
-  {
-   "term": "youtube recap",
-   "traffic": 100,
-   "lastSeen": "2026-12-01",
-   "news": [
-    "Your YouTube Recap 2026 is here",
-    "Wrapped 2026: the annual app recaps are back again",
-    "YouTube launches year-end recaps for videos and music"
-   ]
-  },
-  {
-   "term": "juan bravo pp",
-   "traffic": 100,
-   "lastSeen": "2026-12-01",
-   "news": [
-    "Feijóo inicia de cero la negociación con Abascal: “Es mejor un buen acuerdo que uno rápido”",
-    "El PP quiere replicar con Vox la fórmula de la negociación de las comunidades",
-    "Vota y opina: ¿Qué tipo de Gobierno prefieres?"
    ]
   },
   {
@@ -2520,6 +2510,16 @@
     "Florence Pugh Explains Why Filming ‘Doomsday’ Was Harder Than ‘Dune’: ‘Like Wrangling 37 Kittens on Caffeine’",
     "Florence Pugh Has the Last Laugh in Hollywood’s $100M Box Office Battle",
     "Florence Pugh on ‘Dunesday’ and starring in both #DunePartThree and #AvengersDoomsday: “What an amazing honor it is to be a part of the type of cinematic history that this is.”"
+   ]
+  },
+  {
+   "term": "tierra lejana",
+   "traffic": 100,
+   "lastSeen": "2026-12-16",
+   "news": [
+    "En tierra lejana - Emitido en TV (14-12-26)",
+    "Sadakat chantajea a Alya para separarla de Cihan: o se marcha con Boran o no volverá a ver a su hijo",
+    "Zerrin se enfrenta a una decisión crucial en 'En tierra lejana': avance del capítulo 45 del martes 15 de diciembre de la serie turca de Antena 3"
    ]
   }
  ]

@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-14T23:32:42.421Z",
-  "today": "2026-12-15",
-  "events": 13586,
-  "review": 17,
+  "generated": "2026-12-16T00:23:19.348Z",
+  "today": "2026-12-16",
+  "events": 13683,
+  "review": 16,
   "ai": {
-    "calls": 17,
-    "seconds": 229,
+    "calls": 0,
+    "seconds": 37,
     "tripped": false
   },
   "sources": [
     {
       "id": "madrid-agenda",
       "status": "ok",
-      "count": 1225
+      "count": 1243
     },
     {
       "id": "jcyl-agenda",
       "status": "ok",
-      "count": 332
+      "count": 336
     },
     {
       "id": "euskadi-kulturklik",
@@ -27,7 +27,7 @@
     {
       "id": "coruna-agenda",
       "status": "ok",
-      "count": 151
+      "count": 150
     },
     {
       "id": "tmdb-estrenos",
@@ -42,44 +42,44 @@
     {
       "id": "prensa-europapress-cultura",
       "status": "ok",
-      "count": 3,
+      "count": 1,
       "candidatos": true
     },
     {
       "id": "prensa-20minutos-cultura",
       "status": "ok",
-      "count": 13,
+      "count": 17,
       "candidatos": true
     },
     {
       "id": "prensa-elpais-cultura",
       "status": "ok",
-      "count": 16,
+      "count": 13,
       "candidatos": true
     },
     {
       "id": "prensa-lavanguardia-cultura",
       "status": "ok",
-      "count": 24,
+      "count": 31,
       "candidatos": true
     },
     {
       "id": "prensa-ara-cultura",
       "status": "ok",
-      "count": 5,
+      "count": 3,
       "candidatos": true
     },
     {
       "id": "prensa-heraldo-ocio",
       "status": "ok",
-      "count": 17,
+      "count": 20,
       "candidatos": true
     },
     {
       "id": "prensa-nortecastilla-culturas",
-      "nombre": "El Norte de Castilla (Culturas)",
-      "status": "error",
-      "detail": "HTTP 403 en https://www.elnortedecastilla.es/rss/2.0/?section=culturas"
+      "status": "ok",
+      "count": 5,
+      "candidatos": true
     },
     {
       "id": "prensa-nortecastilla-salamanca",
@@ -96,25 +96,25 @@
     {
       "id": "prensa-ideal-culturas",
       "status": "ok",
-      "count": 22,
+      "count": 23,
       "candidatos": true
     },
     {
       "id": "prensa-hoy-culturas",
-      "nombre": "Hoy (Culturas)",
-      "status": "error",
-      "detail": "HTTP 403 en https://www.hoy.es/rss/2.0/?section=culturas"
+      "status": "ok",
+      "count": 2,
+      "candidatos": true
     },
     {
       "id": "prensa-elcorreo-culturas",
       "status": "ok",
-      "count": 11,
+      "count": 10,
       "candidatos": true
     },
     {
       "id": "prensa-diariovasco-culturas",
       "status": "ok",
-      "count": 10,
+      "count": 9,
       "candidatos": true
     },
     {
@@ -125,33 +125,33 @@
     },
     {
       "id": "prensa-laverdad-culturas",
-      "nombre": "La Verdad (Culturas)",
-      "status": "error",
-      "detail": "HTTP 403 en https://www.laverdad.es/rss/2.0/?section=culturas"
+      "status": "ok",
+      "count": 15,
+      "candidatos": true
     },
     {
       "id": "prensa-diariomontanes-culturas",
-      "nombre": "El Diario Montañés (Culturas)",
-      "status": "error",
-      "detail": "HTTP 403 en https://www.eldiariomontanes.es/rss/2.0/?section=culturas"
+      "status": "ok",
+      "count": 11,
+      "candidatos": true
     },
     {
       "id": "prensa-elcomercio-culturas",
       "status": "ok",
-      "count": 6,
+      "count": 8,
       "candidatos": true
     },
     {
       "id": "prensa-larioja-culturas",
       "status": "ok",
-      "count": 12,
+      "count": 10,
       "candidatos": true
     },
     {
       "id": "prensa-elprogreso",
-      "status": "ok",
-      "count": 8,
-      "candidatos": true
+      "nombre": "El Progreso (Lugo)",
+      "status": "error",
+      "detail": "HTTP 403 en https://www.elprogreso.es/rss/"
     }
   ]
 }
