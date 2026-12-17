@@ -34245,5 +34245,1166 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
+ },
+ "7504c5caf4": {
+  "url": "https://www.20minutos.es/musica/virginia-bejar-nueva-directora-academia-musica-espana_7074683_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-17",
+  "es_plan": false
+ },
+ "c8a389c846": {
+  "url": "https://www.20minutos.es/musica/beyonce-se-unira-jay-z-escenario-durante-espectaculo-medio-tiempo-super-bowl_7074651_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-17",
+  "es_plan": true,
+  "titulo": "Beyoncé actuará con Jay-Z en el espectáculo de medio tiempo de la Super Bowl",
+  "resumen": "Beyoncé se unirá a Jay-Z en el escenario del espectáculo de medio tiempo de la Super Bowl LXI, que se celebrará el 14 de febrero de 2027 en el SoFi Stadium de Inglewood, California.",
+  "en": {
+   "titulo": "Beyoncé to perform with Jay-Z at the Super Bowl halftime show",
+   "resumen": "Beyoncé will join Jay-Z on stage for the Super Bowl LXI halftime show, taking place on February 14, 2027, at the SoFi Stadium in Inglewood, California."
+  },
+  "inicio": "2027-02-14",
+  "fin": "2027-02-14",
+  "hora": null,
+  "lugar": "SoFi Stadium",
+  "municipio": "Inglewood",
+  "provincia": "California",
+  "ambito": "nacional",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "deporte",
+   "pantalla"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "1995f1873b": {
+  "url": "https://www.20minutos.es/artes/pedro-ramon-padre-iker-jimenez-artista-me-interesan-las-capacidades-contradicciones-ser-humano_7074163_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-17",
+  "es_plan": true,
+  "titulo": "Exposición antológica de Pedro Ramón en Casa de Vacas",
+  "resumen": "El pintor y galerista Pedro Ramón expone una antología de su obra en Casa de Vacas hasta el 27 de diciembre, mostrando su estudio personal en medio de la muestra.",
+  "en": {
+   "titulo": "Anthological exhibition by Pedro Ramón at Casa de Vacas",
+   "resumen": "Painter and gallerist Pedro Ramón is exhibiting an anthology of his work at Casa de Vacas until December 27th, showcasing his personal studio amidst the exhibition."
+  },
+  "inicio": "2026-12-17",
+  "fin": "2026-12-27",
+  "hora": null,
+  "lugar": "Casa de Vacas",
+  "municipio": "Madrid",
+  "provincia": "Madrid",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "41662aba88": {
+  "url": "https://elpais.com/cultura/2026-12-17/banksy-reaparece-en-gales-con-un-mural-en-una-tienda-de-vapeadores.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-17",
+  "es_plan": false
+ },
+ "445d42468b": {
+  "url": "https://elpais.com/cultura/2026-12-17/el-auge-de-la-autoedicion-ventajas-polemicas-y-riesgos-de-un-fenomeno-al-alza.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-17",
+  "es_plan": false
+ },
+ "c3f294d5f7": {
+  "url": "https://elpais.com/cultura/2026-12-17/las-peliculas-de-manolo-millares-cuando-el-gran-artista-de-la-abstraccion-conto-sus-inquietudes-con-una-camara.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-17",
+  "es_plan": true,
+  "titulo": "Sesiones de cine de Manolo Millares en el Reina Sofía",
+  "resumen": "El Museo Reina Sofía dedica tres sesiones de cine a Manolo Millares, mostrando sus películas rodadas en súper-8, restauradas por el centenario de su nacimiento.",
+  "en": {
+   "titulo": "Manolo Millares film screenings at the Reina Sofía",
+   "resumen": "The Reina Sofía Museum is dedicating three film screenings to Manolo Millares, showcasing his Super-8 films, restored for the centenary of his birth."
+  },
+  "inicio": "2026-12-17",
+  "fin": "2026-12-19",
+  "hora": null,
+  "lugar": "Museo Reina Sofía",
+  "municipio": "Madrid",
+  "provincia": "Madrid",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "museos",
+   "pantalla"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "9a4b70db4e": {
+  "url": "https://elpais.com/cultura/2026-12-17/el-sol-negro-de-anish-kapoor-eclipsa-el-teatro-en-el-simon-boccanegra-del-real.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-17",
+  "es_plan": true,
+  "titulo": "Juan Luis Guerra en concierto en IFEMA Madrid",
+  "resumen": "Juan Luis Guerra ofrecerá un concierto en IFEMA Madrid, dentro de Starlite Occident, presentando un repertorio de bachatas y merengues ante 7.500 personas.",
+  "en": {
+   "titulo": "Juan Luis Guerra in concert at IFEMA Madrid",
+   "resumen": "Juan Luis Guerra will perform a concert at IFEMA Madrid, as part of Starlite Occident, presenting a repertoire of bachatas and merengues to 7,500 attendees."
+  },
+  "inicio": "2026-12-17",
+  "fin": "2026-12-17",
+  "hora": null,
+  "lugar": "IFEMA",
+  "municipio": "Madrid",
+  "provincia": "Madrid",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "fiestas"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "aeebdaa894": {
+  "url": "https://elpais.com/cultura/2026-12-17/de-fukuoka-al-niagara-juan-luis-guerra-convierte-ifema-en-una-fiesta-caribena.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-17",
+  "es_plan": false
+ },
+ "1773f00de9": {
+  "url": "https://elpais.com/cultura/2026-12-17/50-anos-de-historias-de-la-editorial-pre-textos-del-gesto-inesperado-de-nick-cave-a-la-gran-idea-de-dos-nietos-de-valle-inclan.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-17",
+  "es_plan": true,
+  "titulo": "Exposición 50 años de la editorial Pre-Textos en la Universitat de València",
+  "resumen": "La Universitat de València acoge una exposición que celebra los 50 años de la editorial Pre-Textos, homenajeando a uno de sus fundadores, Manuel Ramírez.",
+  "en": {
+   "titulo": "Exhibition: 50 years of Pre-Textos publishing house at the University of Valencia",
+   "resumen": "The University of Valencia is hosting an exhibition celebrating 50 years of the Pre-Textos publishing house, honoring one of its founders, Manuel Ramírez."
+  },
+  "inicio": "2026-12-17",
+  "fin": "2026-12-17",
+  "hora": null,
+  "lugar": "Universitat de València",
+  "municipio": "València",
+  "provincia": "València",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "09a968708d": {
+  "url": "https://www.lavanguardia.com/cultura/cine/20261217/11710781/bola-negra-javis-supera-primer-corte-oscar-cinco-categorias.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-17",
+  "es_plan": false
+ },
+ "93b669b3e0": {
+  "url": "https://www.lavanguardia.com/cultura/20261217/11710190/que-videojuego-clasica.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-17",
+  "es_plan": true,
+  "titulo": "Conciertos de bandas sonoras de videojuegos en grandes auditorios",
+  "resumen": "Los conciertos de bandas sonoras de videojuegos atraen a jóvenes a la música clásica en grandes auditorios, desde el Royal Albert Hall hasta el Auditori del Fòrum.",
+  "en": {
+   "titulo": "Video game soundtrack concerts in major auditoriums",
+   "resumen": "Video game soundtrack concerts are attracting young people to classical music in major auditoriums, from the Royal Albert Hall to the Auditori del Fòrum."
+  },
+  "inicio": "2026-12-17",
+  "fin": "2026-12-17",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": "Cataluña",
+  "ambito": "nacional",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "26b9867551": {
+  "url": "https://www.ara.cat/cultura/cinema/critiques/ray-gunn-utopia-carrerons-foscos-brad-bird_1_5945583.html",
+  "fuente": "Ara (Cultura)",
+  "src": "prensa-ara-cultura",
+  "publicado": "2026-12-17",
+  "es_plan": false
+ },
+ "4b18587222": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/17/loquillo-65anos-mi-abuelo-buen-aragones-noble-seco-honrado-rudo-seco-pensado-mejor-parte-2075723.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-17",
+  "es_plan": false
+ },
+ "a3f23fa0ee": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/17/mario-vaquerizo-vamos-adquirir-edificio-dos-locales-gran-via-pensando-nuestro-futuro-2063830.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-17",
+  "es_plan": false
+ },
+ "5b97e825f1": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/17/critica-hijo-comica-teatro-principal-zaragoza-arco-iris-jose-sacristan-2077931.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-17",
+  "es_plan": true,
+  "titulo": "Crítica de 'El hijo de la cómica' en el Teatro Principal de Zaragoza",
+  "resumen": "Se presenta la obra 'El hijo de la cómica' en el Teatro Principal de Zaragoza, una dramatización de las memorias de un cómico escrita por José Sacristán.",
+  "en": {
+   "titulo": "Review of 'El hijo de la cómica' at the Teatro Principal in Zaragoza",
+   "resumen": "The play 'El hijo de la cómica' is being presented at the Teatro Principal in Zaragoza, a dramatization of a comedian's memoirs written by José Sacristán."
+  },
+  "inicio": "2026-12-17",
+  "fin": "2026-12-17",
+  "hora": null,
+  "lugar": "Teatro Principal",
+  "municipio": "Zaragoza",
+  "provincia": "Zaragoza",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "8585750036": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/17/ni-busco-ni-apoyo-fama-shiloh-hija-angelina-jolie-brad-pitt-reclama-que-se-respete-su-privacidad-2077922.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-17",
+  "es_plan": false
+ },
+ "694260acca": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/17/miguel-bernardeau-recibira-un-premio-revista-variety-por-su-papel-bola-negra-2077890.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-17",
+  "es_plan": true,
+  "titulo": "Miguel Bernardeau recibe premio de Variety en California",
+  "resumen": "El actor español Miguel Bernardeau será homenajeado con el premio al Impacto Creativo en la Actuación Innovadora por su papel en 'La Bola Negra' en una gala el 8 de enero en California.",
+  "en": {
+   "titulo": "Miguel Bernardeau receives Variety award in California",
+   "resumen": "Spanish actor Miguel Bernardeau will be honored with the Creative Impact Award for Innovative Acting for his role in 'La Bola Negra' at a gala on January 8th in California."
+  },
+  "inicio": "2027-01-08",
+  "fin": "2027-01-08",
+  "hora": null,
+  "lugar": "Festival Internacional de Cine de Palm Springs",
+  "municipio": "Palm Springs",
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "270d473af9": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/17/sara-baras-celebro-corazon-que-jota-sea-patrimonio-humanidad-2077793.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-17",
+  "es_plan": true,
+  "titulo": "Sara Baras presenta su espectáculo 'Infinita' en Zaragoza",
+  "resumen": "La bailaora y coreógrafa Sara Baras presenta su vigésimo montaje, 'Infinita', este sábado 19 de diciembre a las 21:00 en el Auditorio de Zaragoza.",
+  "en": {
+   "titulo": "Sara Baras presents her show 'Infinita' in Zaragoza",
+   "resumen": "Dancer and choreographer Sara Baras presents her twentieth production, 'Infinita', this Saturday, December 19th at 9:00 PM at the Zaragoza Auditorium."
+  },
+  "inicio": "2026-12-19",
+  "fin": "2026-12-19",
+  "hora": "21:00",
+  "lugar": "Auditorio de Zaragoza Princesa Leonor",
+  "municipio": "Zaragoza",
+  "provincia": "Zaragoza",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "musica"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.95
+ },
+ "dee2549168": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/17/ana-castrillo-circo-es-un-arte-que-genera-mucho-amor-2077622.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-17",
+  "es_plan": true,
+  "titulo": "Compañía D’Click celebra 15 años en Zaragoza",
+  "resumen": "La compañía D’Click celebra su 15 aniversario con el espectáculo 'Frágiles' los días 19 y 20 de diciembre en el Centro Cívico Delicias de Zaragoza.",
+  "en": {
+   "titulo": "D’Click company celebrates 15 years in Zaragoza",
+   "resumen": "The D’Click company celebrates its 15th anniversary with the show 'Frágiles' on December 19th and 20th at the Centro Cívico Delicias in Zaragoza."
+  },
+  "inicio": "2026-12-19",
+  "fin": "2026-12-20",
+  "hora": null,
+  "lugar": "Centro Cívico Delicias",
+  "municipio": "Zaragoza",
+  "provincia": "Zaragoza",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.95
+ },
+ "e4d61027f7": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/17/patrimonio-dani-martin-tres-propiedades-propia-productora-musical-millones-euros-invertidos-sector-inmobiliario-2077451.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-17",
+  "es_plan": true,
+  "titulo": "Dani Martín inicia gira '25 p*t*s años' en Zaragoza en 2027",
+  "resumen": "Dani Martín ofrecerá un concierto en Zaragoza el 2 de julio de 2027 como parte de su gira de despedida '25 p*t*s años'.",
+  "en": {
+   "titulo": "Dani Martín starts '25 p*t*s años' tour in Zaragoza in 2027",
+   "resumen": "Dani Martín will perform a concert in Zaragoza on July 2, 2027, as part of his farewell tour '25 p*t*s años'."
+  },
+  "inicio": "2027-07-02",
+  "fin": "2027-07-02",
+  "hora": null,
+  "lugar": "Ibercaja Estadio",
+  "municipio": "Zaragoza",
+  "provincia": "Zaragoza",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.95
+ },
+ "77d05a93e9": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/17/antonio-carmona-61anos-desayuno-zumo-verde-tostada-pasta-tomate-aceite-aguacate-galletas-maria-beber-cafe-leche-soja-2077142.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-17",
+  "es_plan": false
+ },
+ "93ae46c243": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/17/psicologa-lara-ferreiro-analiza-comedor-isabel-preysler-puerta-hierro-madrid-explica-cuentan-ella-porcelana-vitrinas-mesa-navidad-2076809.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-17",
+  "es_plan": false
+ },
+ "ce67e6d700": {
+  "url": "https://www.elnortedecastilla.es/culturas/musica/barry-carlos-ares-sonrisa-julia-suman-conexion-20261217120618-nt.html",
+  "fuente": "El Norte de Castilla (Culturas)",
+  "src": "prensa-nortecastilla-culturas",
+  "publicado": "2026-12-17",
+  "es_plan": false
+ },
+ "6517d4c19f": {
+  "url": "https://www.diariosur.es/culturas/malaga-toros-malagueta-acogera-espectaculos-taurinos-2027-20261217114458-nt.html",
+  "fuente": "Diario Sur (Culturas)",
+  "src": "prensa-diariosur-culturas",
+  "publicado": "2026-12-17",
+  "es_plan": true,
+  "titulo": "La Malagueta acogerá 16 espectáculos taurinos en 2027",
+  "resumen": "La plaza de toros de La Malagueta en Málaga acogerá 16 espectáculos taurinos durante la feria, que se desarrollará del 7 al 21 de agosto de 2027.",
+  "en": {
+   "titulo": "La Malagueta to host 16 bullfighting events in 2027",
+   "resumen": "The La Malagueta bullring in Malaga will host 16 bullfighting events during the fair, which will take place from August 7th to 21st, 2027."
+  },
+  "inicio": "2027-08-07",
+  "fin": "2027-08-21",
+  "hora": null,
+  "lugar": "Plaza de toros de La Malagueta",
+  "municipio": "Málaga",
+  "provincia": "Málaga",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "fiestas"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.95
+ },
+ "c69da0324c": {
+  "url": "https://www.ideal.es/culturas/jaen/repelo-doble-faena-ganan-premio-internacional-relatos-20261217124910-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-17",
+  "es_plan": false
+ },
+ "060a6e3b49": {
+  "url": "https://www.ideal.es/culturas/alvaro-tato-reflexiona-sobre-adolescencia-dificultad-presente-20261217115016-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-17",
+  "es_plan": false
+ },
+ "93537485c9": {
+  "url": "https://www.ideal.es/culturas/almeria/comienza-programa-cultural-navideno-cajamar-salon-actos-20261217114014-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-17",
+  "es_plan": true,
+  "titulo": "Programa cultural navideño de Cajamar en Almería",
+  "resumen": "Cajamar inicia su programa cultural navideño gratuito en Almería los días 19 y 20 de diciembre y 3 de enero con tres citas a las 12:00 horas.",
+  "en": {
+   "titulo": "Cajamar's Christmas cultural program in Almería",
+   "resumen": "Cajamar begins its free Christmas cultural program in Almería on December 19th and 20th, and January 3rd, with three events at 12:00 PM."
+  },
+  "inicio": "2026-12-19",
+  "fin": "2027-01-03",
+  "hora": "12:00",
+  "lugar": "Sede Cajamar Las Mariposas",
+  "municipio": "Almería",
+  "provincia": "Almería",
+  "ambito": "local",
+  "gratis": true,
+  "precio": "entrada libre hasta completar aforo",
+  "temas": [
+   "cultura",
+   "ninos",
+   "navidad"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.95
+ },
+ "4e319dc87a": {
+  "url": "https://www.elcorreo.com/culturas/erramun-martikorena-despedira-junio-navarra-arena-20261217113025-nt.html",
+  "fuente": "El Correo (Culturas)",
+  "src": "prensa-elcorreo-culturas",
+  "publicado": "2026-12-17",
+  "es_plan": false
+ },
+ "4ced2edfd2": {
+  "url": "https://www.diariovasco.com/culturas/jazzaldia/herbie-hancock-branford-marsalis-ibrahim-maalouf-vuelven-20261217112453-nt.html",
+  "fuente": "El Diario Vasco (Culturas)",
+  "src": "prensa-diariovasco-culturas",
+  "publicado": "2026-12-17",
+  "es_plan": false
+ },
+ "4a316ac370": {
+  "url": "https://www.diariovasco.com/culturas/musica/dificil-aprender-tocar-solo-cuerpo-20261217001443-nt.html",
+  "fuente": "El Diario Vasco (Culturas)",
+  "src": "prensa-diariovasco-culturas",
+  "publicado": "2026-12-17",
+  "es_plan": false
+ },
+ "e34890b249": {
+  "url": "https://www.diariovasco.com/culturas/musica/jazz-baila-cuerda-floja-20261217075259-nt.html",
+  "fuente": "El Diario Vasco (Culturas)",
+  "src": "prensa-diariovasco-culturas",
+  "publicado": "2026-12-17",
+  "es_plan": true,
+  "titulo": "Ainara Ortega presenta nuevo álbum de jazz en el Teatro Principal",
+  "resumen": "La cantante Ainara Ortega actuará en el Teatro Principal acompañada de Joaquín Chacón, Bobby Martínez y Pablo Martín Caminero para presentar su nuevo álbum de estándares de jazz en formato de cuarteto.",
+  "en": {
+   "titulo": "Ainara Ortega presents new jazz album at Teatro Principal",
+   "resumen": "Singer Ainara Ortega will perform at the Teatro Principal accompanied by Joaquín Chacón, Bobby Martínez, and Pablo Martín Caminero to present her new album of jazz standards in a quartet format."
+  },
+  "inicio": "2026-12-17",
+  "fin": "2026-12-17",
+  "hora": null,
+  "lugar": "Teatro Principal",
+  "municipio": null,
+  "provincia": "Gipuzkoa",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "77213c66a3": {
+  "url": "https://www.diariovasco.com/culturas/economia-social-fuente-inspiradora-20261217075003-nt.html",
+  "fuente": "El Diario Vasco (Culturas)",
+  "src": "prensa-diariovasco-culturas",
+  "publicado": "2026-12-17",
+  "es_plan": true,
+  "titulo": "Festival Ekos premia trabajos audiovisuales y gráficos",
+  "resumen": "El Festival Ekos se celebra en el Kursaal, premiando trabajos audiovisuales y gráficos que reflejan la economía social. El evento tendrá lugar en un recinto abarrotado.",
+  "en": {
+   "titulo": "Ekos Festival awards audiovisual and graphic works",
+   "resumen": "The Ekos Festival takes place at the Kursaal, awarding audiovisual and graphic works that reflect the social economy. The event will be held in a packed venue."
+  },
+  "inicio": "2026-12-17",
+  "fin": "2026-12-17",
+  "hora": null,
+  "lugar": "Kursaal",
+  "municipio": null,
+  "provincia": "Gipuzkoa",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "15ae081a2c": {
+  "url": "https://www.lasprovincias.es/culturas/tv/tve-anuncia-emision-pelicula-protagonizada-cecilia-roth-20261217015248-nt.html",
+  "fuente": "Las Provincias (Culturas)",
+  "src": "prensa-lasprovincias-culturas",
+  "publicado": "2026-12-17",
+  "es_plan": true,
+  "titulo": "TVE emite película ganadora de Oscar y Goya este jueves",
+  "resumen": "TVE emitirá este jueves 17 de diciembre en horario de máxima audiencia una película protagonizada por Cecilia Roth, Penélope Cruz y Candela Peña, que ha sido galardonada con un Oscar y siete premios Goya.",
+  "en": {
+   "titulo": "TVE airs Oscar and Goya winning film this Thursday",
+   "resumen": "TVE will broadcast this Thursday, December 17th, during prime time, a film starring Cecilia Roth, Penélope Cruz, and Candela Peña, which has won an Oscar and seven Goya awards."
+  },
+  "inicio": "2026-12-17",
+  "fin": "2026-12-17",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "36938aa461": {
+  "url": "https://www.lasprovincias.es/culturas/tv/movistar-plus-desvela-fecha-estreno-nuevo-thriller-20261216015219-nt.html",
+  "fuente": "Las Provincias (Culturas)",
+  "src": "prensa-lasprovincias-culturas",
+  "publicado": "2026-12-17",
+  "es_plan": true,
+  "titulo": "Estreno de nuevo thriller de Movistar Plus a principios de 2027",
+  "resumen": "Movistar Plus anuncia el estreno de su nuevo thriller misterioso, protagonizado por una estrella de 'La casa de papel'. La serie hispanochilena de seis episodios llegará a la plataforma a principios de 2027.",
+  "en": {
+   "titulo": "New Movistar Plus thriller premieres in early 2027",
+   "resumen": "Movistar Plus announces the premiere of its new mystery thriller, starring a 'La casa de papel' star. The six-episode Spanish-Chilean series will arrive on the platform in early 2027."
+  },
+  "inicio": "2027-01-01",
+  "fin": "2027-01-31",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.7
+ },
+ "30dc463a7b": {
+  "url": "https://www.lasprovincias.es/culturas/tv/tve-anuncia-emision-pelicula-protagonizada-eduard-fernandez-20261216013811-nt.html",
+  "fuente": "Las Provincias (Culturas)",
+  "src": "prensa-lasprovincias-culturas",
+  "publicado": "2026-12-17",
+  "es_plan": true,
+  "titulo": "TVE emite película ganadora de cinco Goya este miércoles",
+  "resumen": "TVE emitirá este miércoles 16 de diciembre en horario de máxima audiencia una película protagonizada por Eduard Fernández, Clara Segura y Salva Reina, que obtuvo cinco premios Goya en 2025.",
+  "en": {
+   "titulo": "TVE airs film with five Goya awards this Wednesday",
+   "resumen": "TVE will broadcast this Wednesday, December 16th, during prime time, a film starring Eduard Fernández, Clara Segura, and Salva Reina, which won five Goya awards in 2025."
+  },
+  "inicio": "2026-12-16",
+  "fin": "2026-12-16",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "733543f268": {
+  "url": "https://www.lasprovincias.es/culturas/rosita-amores-derechas-verguenza-decirlo-20261216012415-nt.html",
+  "fuente": "Las Provincias (Culturas)",
+  "src": "prensa-lasprovincias-culturas",
+  "publicado": "2026-12-17",
+  "es_plan": true,
+  "titulo": "Exposición 'Orgullo y Libertad' de Rosita Amores en el Centro del Carmen",
+  "resumen": "La artista Rosita Amores protagoniza la exposición 'Orgullo y Libertad' en el Centro del Carmen. La muestra celebra su trayectoria y su identidad.",
+  "en": {
+   "titulo": "'Pride and Freedom' exhibition by Rosita Amores at Centro del Carmen",
+   "resumen": "Artist Rosita Amores stars in the exhibition 'Pride and Freedom' at the Centro del Carmen. The exhibition celebrates her career and identity."
+  },
+  "inicio": "2026-12-17",
+  "fin": "2026-12-17",
+  "hora": null,
+  "lugar": "Centro del Carmen",
+  "municipio": null,
+  "provincia": "Comunitat Valenciana",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.5
+ },
+ "00972c4ce6": {
+  "url": "https://www.laverdad.es/culturas/musica/fangoria-shinova-ojete-calor-encabezan-cartel-noches-20261217111746-nt.html",
+  "fuente": "La Verdad (Culturas)",
+  "src": "prensa-laverdad-culturas",
+  "publicado": "2026-12-17",
+  "es_plan": true,
+  "titulo": "Festival Las Noches del Camino en Caravaca de la Cruz con Fangoria y más",
+  "resumen": "El festival Las Noches del Camino celebra su cuarta edición en Caravaca de la Cruz los días 9 y 10 de julio, con actuaciones de Fangoria, Shinova, La La Love You, Ojete Calor, Miss Caffeina, Pájaro Guía y Aníbal Gómez DJ.",
+  "en": {
+   "titulo": "Las Noches del Camino festival in Caravaca de la Cruz with Fangoria and more",
+   "resumen": "The Las Noches del Camino festival celebrates its fourth edition in Caravaca de la Cruz on July 9th and 10th, featuring performances by Fangoria, Shinova, La La Love You, Ojete Calor, Miss Caffeina, Pájaro Guía, and Aníbal Gómez DJ."
+  },
+  "inicio": "2027-07-09",
+  "fin": "2027-07-10",
+  "hora": null,
+  "lugar": null,
+  "municipio": "Caravaca de la Cruz",
+  "provincia": "Región de Murcia",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "fiestas"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.5
+ },
+ "c37019b3e5": {
+  "url": "https://www.eldiariomontanes.es/culturas/japc-reune-particular-vinculo-imagenes-fundacion-bruno-20261217073350-nt.html",
+  "fuente": "El Diario Montañés (Culturas)",
+  "src": "prensa-diariomontanes-culturas",
+  "publicado": "2026-12-17",
+  "es_plan": true,
+  "titulo": "Inauguración de exposición fotográfica de JAPC en Fundación Bruno Alonso",
+  "resumen": "El pintor y comisario Jesús Alberto Pérez Castaños inaugura mañana la exposición fotográfica 'Hay cosas sobre las que es mejor guardar silencio y solo fotografiarlas' en la Fundación Bruno Alonso.",
+  "en": {
+   "titulo": "Opening of JAPC photography exhibition at Fundación Bruno Alonso",
+   "resumen": "Painter and curator Jesús Alberto Pérez Castaños will inaugurate the photography exhibition 'There are things it's better to keep silent about and just photograph them' tomorrow at the Fundación Bruno Alonso."
+  },
+  "inicio": "2026-12-18",
+  "fin": "2026-12-18",
+  "hora": null,
+  "lugar": "Fundación Bruno Alonso",
+  "municipio": null,
+  "provincia": "Cantabria",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "644466ab0d": {
+  "url": "https://www.larioja.com/culturas/musica/orfeon-logrones-ofrece-seis-actuaciones-navidad-20261217100041-nt.html",
+  "fuente": "La Rioja (Culturas)",
+  "src": "prensa-larioja-culturas",
+  "publicado": "2026-12-17",
+  "es_plan": true,
+  "titulo": "El Orfeón Logroñés ofrece seis actuaciones en Navidad",
+  "resumen": "El Orfeón Logroñés realizará seis actuaciones durante la Navidad, incluyendo conciertos en Logroño y Albelda. El ciclo comienza este viernes en la Fundación Ibercaja con alumnos de Art Music Bratescu.",
+  "en": {
+   "titulo": "Orfeón Logroñés offers six Christmas performances",
+   "resumen": "The Orfeón Logroñés will give six performances during Christmas, including concerts in Logroño and Albelda. The series begins this Friday at Fundación Ibercaja with students from Art Music Bratescu."
+  },
+  "inicio": "2026-12-18",
+  "fin": "2026-12-18",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": "La Rioja",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "navidad",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "16f5b73271": {
+  "url": "https://www.larioja.com/culturas/cascanueces-preludia-navidad-20261216092835-nt.html",
+  "fuente": "La Rioja (Culturas)",
+  "src": "prensa-larioja-culturas",
+  "publicado": "2026-12-17",
+  "es_plan": true,
+  "titulo": "'El Cascanueces' en el Teatro Bretón de Logroño este jueves",
+  "resumen": "El Teatro Bretón de Logroño presenta este jueves el ballet clásico 'El Cascanueces', a cargo de Tatiana Solovieva Producciones, a las 20:00 horas, como preludio a la Navidad.",
+  "en": {
+   "titulo": "'The Nutcracker' at Teatro Bretón in Logroño this Thursday",
+   "resumen": "The Teatro Bretón in Logroño presents the classic ballet 'The Nutcracker' this Thursday, performed by Tatiana Solovieva Producciones, at 8:00 PM, as a prelude to Christmas."
+  },
+  "inicio": "2026-12-17",
+  "fin": "2026-12-17",
+  "hora": "20:00",
+  "lugar": "Teatro Bretón",
+  "municipio": "Logroño",
+  "provincia": "La Rioja",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "musica",
+   "ninos"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "0a491806b2": {
+  "url": "https://www.larioja.com/culturas/agenda-cultural-rioja-diciembre-20261214090115-nt.html",
+  "fuente": "La Rioja (Culturas)",
+  "src": "prensa-larioja-culturas",
+  "publicado": "2026-12-17",
+  "es_plan": true,
+  "titulo": "Agenda cultural de La Rioja del 17 al 20 de diciembre",
+  "resumen": "La agenda cultural de La Rioja del 17 al 20 de diciembre incluye más de setenta eventos, destacando el ballet 'El Cascanueces' y la obra 'Verborrea' con Javier Cámara en el Bretón de Logroño.",
+  "en": {
+   "titulo": "La Rioja cultural agenda from December 17th to 20th",
+   "resumen": "La Rioja's cultural agenda from December 17th to 20th features over seventy events, including the ballet 'The Nutcracker' and the play 'Verborrea' with Javier Cámara at the Bretón in Logroño."
+  },
+  "inicio": "2026-12-17",
+  "fin": "2026-12-20",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": "La Rioja",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "musica",
+   "pantalla"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "79e373ca78": {
+  "url": "https://www.larioja.com/culturas/ia-encrucijada-enriquecera-lengua-hara-perder-diversidad-20261216232827-nt.html",
+  "fuente": "La Rioja (Culturas)",
+  "src": "prensa-larioja-culturas",
+  "publicado": "2026-12-17",
+  "es_plan": true,
+  "titulo": "Jornadas sobre IA, lengua y economía en Diario LA RIOJA",
+  "resumen": "Diario LA RIOJA y Vocento organizan unas jornadas centradas en el impacto de la Inteligencia Artificial en la lengua española, la universidad y la economía.",
+  "en": {
+   "titulo": "Conferences on AI, language, and economy at Diario LA RIOJA",
+   "resumen": "Diario LA RIOJA and Vocento are organizing conferences focusing on the impact of Artificial Intelligence on the Spanish language, university, and economy."
+  },
+  "inicio": "2026-12-17",
+  "fin": "2026-12-17",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": "La Rioja",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "libros",
+   "actividades"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "694986e8c9": {
+  "url": "https://www.europapress.es/cultura/teatroreal-01040/noticia-sangrienta-simon-boccanegra-verdi-convence-publico-teatro-real-20261216234921.html",
+  "fuente": "Europa Press (Cultura)",
+  "src": "prensa-europapress-cultura",
+  "publicado": "2026-12-16",
+  "es_plan": true,
+  "titulo": "La ópera 'Simon Boccanegra' de Verdi en el Teatro Real",
+  "resumen": "El Teatro Real presenta la ópera 'Simon Boccanegra' de Giuseppe Verdi. La producción cuenta con Daniel Luis de Vicente en el rol titular tras la baja de Ludovic Tézier.",
+  "en": {
+   "titulo": "Verdi's opera 'Simon Boccanegra' at Teatro Real",
+   "resumen": "The Teatro Real presents Giuseppe Verdi's opera 'Simon Boccanegra'. The production features Daniel Luis de Vicente in the titular role after Ludovic Tézier's withdrawal."
+  },
+  "inicio": "2026-12-16",
+  "fin": "2026-12-16",
+  "hora": null,
+  "lugar": "Teatro Real",
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "musica"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "8798800c5a": {
+  "url": "https://www.europapress.es/cultura/cine-00128/noticia-vengadores-doomsday-adelanta-estrenos-jueves-duneparte-tres-talento-matar-tambien-cartelera-20261216114827.html",
+  "fuente": "Europa Press (Cultura)",
+  "src": "prensa-europapress-cultura",
+  "publicado": "2026-12-16",
+  "es_plan": true,
+  "titulo": "Estrenos de cine este jueves: 'Vengadores: Doomsday' y más",
+  "resumen": "La cartelera cinematográfica se adelanta al jueves con el estreno de 'Vengadores: Doomsday', una de las grandes apuestas navideñas de Marvel, junto a 'Dune: Parte Tres' y 'Talento para matar'.",
+  "en": {
+   "titulo": "Cinema premieres this Thursday: 'Avengers: Doomsday' and more",
+   "resumen": "The cinema lineup moves up to Thursday with the premiere of 'Avengers: Doomsday', one of Marvel's big Christmas bets, along with 'Dune: Part Three' and 'The Virtuoso'."
+  },
+  "inicio": "2026-12-17",
+  "fin": "2026-12-17",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "2f16f487c7": {
+  "url": "https://www.20minutos.es/musica/bunbury-celebrara-sus-60-anos-con-dos-conciertos-unicos-2027_7074518_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-16",
+  "es_plan": true,
+  "titulo": "Bunbury celebra 60 años con dos conciertos únicos en 2027",
+  "resumen": "Bunbury conmemorará sus 60 años con dos conciertos exclusivos en 2027: uno en Zaragoza durante el Festival Vive Latino y otro en Bogotá, Colombia. Ambas actuaciones serán en septiembre.",
+  "en": {
+   "titulo": "Bunbury celebrates 60 years with two unique concerts in 2027",
+   "resumen": "Bunbury will commemorate his 60th birthday with two exclusive concerts in 2027: one in Zaragoza during the Vive Latino Festival and another in Bogotá, Colombia. Both performances will take place in September."
+  },
+  "inicio": "2027-09-01",
+  "fin": "2027-09-30",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": "España",
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.8
+ },
+ "271c461736": {
+  "url": "https://www.20minutos.es/musica/precios-desorbitados-reventa-las-entradas-para-concierto-supersubmarina-400-1-900-euros_7074436_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-16",
+  "es_plan": true,
+  "titulo": "Concierto de Supersubmarina: entradas de reventa a precios desorbitados",
+  "resumen": "Las entradas para el concierto de regreso de Supersubmarina el 2 de marzo de 2027 en el Movistar Arena de Madrid se han agotado. La reventa ya ofrece precios de hasta 1.900 euros.",
+  "en": {
+   "titulo": "Supersubmarina concert: exorbitant resale ticket prices",
+   "resumen": "Tickets for Supersubmarina's comeback concert on March 2, 2027, at Madrid's Movistar Arena are sold out. Resale prices are already reaching up to 1,900 euros."
+  },
+  "inicio": "2027-03-02",
+  "fin": "2027-03-02",
+  "hora": null,
+  "lugar": "Movistar Arena",
+  "municipio": "Madrid",
+  "provincia": "Madrid",
+  "ambito": "local",
+  "gratis": false,
+  "precio": "desde 400 a 1.900 euros",
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "bf79ac13fc": {
+  "url": "https://www.20minutos.es/musica/oreja-van-gogh-programa-un-nuevo-concierto-royal-albert-hall-londres_7074277_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-16",
+  "es_plan": true,
+  "titulo": "La Oreja de Van Gogh actuará en el Royal Albert Hall de Londres",
+  "resumen": "La banda La Oreja de Van Gogh ofrecerá un concierto en el Royal Albert Hall de Londres el próximo 3 de marzo, como parte de su gira internacional 'Tantas cosas que contar'.",
+  "en": {
+   "titulo": "La Oreja de Van Gogh to perform at London's Royal Albert Hall",
+   "resumen": "The band La Oreja de Van Gogh will perform a concert at London's Royal Albert Hall on March 3rd, as part of their international tour 'Tantas cosas que contar'."
+  },
+  "inicio": "2027-03-03",
+  "fin": "2027-03-03",
+  "hora": null,
+  "lugar": "Royal Albert Hall",
+  "municipio": "Londres",
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "00ee30bd64": {
+  "url": "https://www.20minutos.es/musica/locura-por-supersubmarina-se-caen-las-paginas-venta-entradas-para-su-concierto-madrid_7074095_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-16",
+  "es_plan": true,
+  "titulo": "Supersubmarina agota entradas para 'El despertar de los bichos' en Madrid",
+  "resumen": "El concierto especial de Supersubmarina, 'El despertar de los bichos', el 2 de marzo de 2027 en el Movistar Arena de Madrid, ha agotado sus entradas en minutos. Contará con numerosos artistas invitados.",
+  "en": {
+   "titulo": "Supersubmarina sells out tickets for 'El despertar de los bichos' in Madrid",
+   "resumen": "Supersubmarina's special concert, 'El despertar de los bichos', on March 2, 2027, at Madrid's Movistar Arena, sold out in minutes. It will feature numerous guest artists."
+  },
+  "inicio": "2027-03-02",
+  "fin": "2027-03-02",
+  "hora": null,
+  "lugar": "Movistar Arena",
+  "municipio": "Madrid",
+  "provincia": "Madrid",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "c53d1d77f2": {
+  "url": "https://www.20minutos.es/musica/billboard-starlite-homenajean-abraham-mateo-madrid-con-premio-billboard-no1-su-trayectoria-musical_7074127_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-16",
+  "es_plan": false
+ },
+ "f3f4e16b55": {
+  "url": "https://www.20minutos.es/libros/jacobo-bergareche-rosa-montero-entre-los-distinguidos-con-los-premios-brutal-literatura_7073878_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-16",
+  "es_plan": true,
+  "titulo": "Premios Brutal de Literatura en el Círculo de Bellas Artes",
+  "resumen": "El Círculo de Bellas Artes de Madrid acoge la segunda edición de los Premios 'Brutal' de Literatura, entregados por la Cadena SER, reconociendo lo mejor de la producción literaria del año.",
+  "en": {
+   "titulo": "Brutal Literature Awards at the Círculo de Bellas Artes",
+   "resumen": "The Círculo de Bellas Artes in Madrid hosts the second edition of the 'Brutal' Literature Awards, presented by Cadena SER, recognizing the best literary productions of the year."
+  },
+  "inicio": "2026-12-15",
+  "fin": "2026-12-15",
+  "hora": null,
+  "lugar": "Círculo de Bellas Artes",
+  "municipio": "Madrid",
+  "provincia": "Madrid",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "efa6d03ba3": {
+  "url": "https://www.20minutos.es/cultura/blogs/yaestaellistoquetodolosabe/cual-es-origen-expresion-tener-agallas_7029752_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-16",
+  "es_plan": false
+ },
+ "7700af694b": {
+  "url": "https://www.20minutos.es/cultura/blogs/motel-margot/gran-silencio-los-buenos-valedores-autoeditado-2026_6954121_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-16",
+  "es_plan": false
+ },
+ "d87ec1cfaf": {
+  "url": "https://elpais.com/cultura/2026-12-16/la-casa-natal-de-cernuda-abre-sus-puertas-al-centenario-de-la-generacion-del-27.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-16",
+  "es_plan": false
+ },
+ "7a6dfdd237": {
+  "url": "https://elpais.com/cultura/2026-12-16/hallados-40-libros-en-braille-del-lyceum-club-femenino-en-un-archivo-de-la-once.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-16",
+  "es_plan": false
+ },
+ "1fa61e4b1a": {
+  "url": "https://elpais.com/cultura/2026-12-16/supersubmarina-agota-las-entradas-de-su-concierto-de-regreso-en-menos-de-dos-horas.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-16",
+  "es_plan": true,
+  "titulo": "Supersubmarina agota entradas de su concierto de regreso en Madrid",
+  "resumen": "Las 17.000 entradas para el concierto de regreso de Supersubmarina el 2 de marzo de 2027 en el Movistar Arena de Madrid se han vendido en menos de dos horas, a pesar de los problemas técnicos.",
+  "en": {
+   "titulo": "Supersubmarina sells out tickets for its comeback concert in Madrid",
+   "resumen": "All 17,000 tickets for Supersubmarina's comeback concert on March 2, 2027, at Madrid's Movistar Arena were sold out in less than two hours, despite technical issues."
+  },
+  "inicio": "2027-03-02",
+  "fin": "2027-03-02",
+  "hora": null,
+  "lugar": "Movistar Arena",
+  "municipio": "Madrid",
+  "provincia": "Madrid",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "5643bd8c87": {
+  "url": "https://elpais.com/cultura/2026-12-16/valeria-luiselli-alana-s-portero-arturo-perez-reverte-y-jorge-volpi-entre-los-15-autores-que-optan-al-ii-premio-aena-de-narrativa.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-16",
+  "es_plan": false
+ },
+ "97a379ff97": {
+  "url": "https://elpais.com/cultura/2026-12-16/el-dificil-camino-del-mubea-la-memoria-visual-del-arte-canario-que-abre-sus-puertas-las-palmas.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-16",
+  "es_plan": true,
+  "titulo": "El Mubea, nuevo museo de arte canario, abre sus puertas en Las Palmas",
+  "resumen": "El Mubea Gran Canaria Museo de Bellas Artes inaugura sus instalaciones en un antiguo hospital del siglo XVIII en Las Palmas, tras más de una década de proyectos y obras.",
+  "en": {
+   "titulo": "Mubea, the new Canary Islands art museum, opens its doors in Las Palmas",
+   "resumen": "The Mubea Gran Canaria Museum of Fine Arts inaugurates its facilities in an 18th-century former hospital in Las Palmas, after more than a decade of projects and construction."
+  },
+  "inicio": "2026-12-17",
+  "fin": "2026-12-17",
+  "hora": null,
+  "lugar": "Mubea Gran Canaria Museo de Bellas Artes",
+  "municipio": "Las Palmas de Gran Canaria",
+  "provincia": "Las Palmas",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "museos",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "8b46a5794c": {
+  "url": "https://elpais.com/suscripciones/elpaismas/experiencias/2026-12-16/accede-a-la-preventa-exclusiva-del-concierto-de-andres-suarez-en-el-umf.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-16",
+  "es_plan": true,
+  "titulo": "Preventa exclusiva para el concierto de Andrés Suárez en Madrid",
+  "resumen": "Los suscriptores de EL PAÍS tienen acceso a una preventa exclusiva para los conciertos de Andrés Suárez en el UMusic Hotel Teatro Albeniz de Madrid los días 12, 13 y 14 de marzo de 2027.",
+  "en": {
+   "titulo": "Exclusive presale for Andrés Suárez's concert in Madrid",
+   "resumen": "EL PAÍS subscribers have exclusive access to a presale for Andrés Suárez's concerts at the UMusic Hotel Teatro Albeniz in Madrid on March 12, 13, and 14, 2027."
+  },
+  "inicio": "2027-03-12",
+  "fin": "2027-03-14",
+  "hora": null,
+  "lugar": "UMusic Hotel Teatro Albeniz",
+  "municipio": "Madrid",
+  "provincia": "Madrid",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "0b52d46909": {
+  "url": "https://www.lavanguardia.com/cultura/20261216/11710428/bola-negra-exposicion-barcelona-movistar.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-16",
+  "es_plan": false
+ },
+ "d4ee8b4599": {
+  "url": "https://www.lavanguardia.com/cultura/20261216/11710420/bola-negra-javis-close-guitarrica.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-16",
+  "es_plan": false
  }
 }

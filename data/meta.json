@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-17T10:58:29.559Z",
+  "generated": "2026-12-17T12:00:09.964Z",
   "today": "2026-12-17",
-  "events": 13899,
-  "review": 17,
+  "events": 13944,
+  "review": 19,
   "ai": {
-    "calls": 0,
-    "seconds": 31,
+    "calls": 17,
+    "seconds": 276,
     "tripped": false
   },
   "sources": [
@@ -27,7 +27,7 @@
     {
       "id": "coruna-agenda",
       "status": "ok",
-      "count": 155
+      "count": 157
     },
     {
       "id": "tmdb-estrenos",
@@ -78,7 +78,7 @@
     {
       "id": "prensa-nortecastilla-culturas",
       "status": "ok",
-      "count": 6,
+      "count": 7,
       "candidatos": true
     },
     {
@@ -90,13 +90,13 @@
     {
       "id": "prensa-diariosur-culturas",
       "status": "ok",
-      "count": 4,
+      "count": 5,
       "candidatos": true
     },
     {
       "id": "prensa-ideal-culturas",
       "status": "ok",
-      "count": 29,
+      "count": 32,
       "candidatos": true
     },
     {
@@ -108,13 +108,13 @@
     {
       "id": "prensa-elcorreo-culturas",
       "status": "ok",
-      "count": 9,
+      "count": 10,
       "candidatos": true
     },
     {
       "id": "prensa-diariovasco-culturas",
       "status": "ok",
-      "count": 15,
+      "count": 16,
       "candidatos": true
     },
     {
@@ -126,7 +126,7 @@
     {
       "id": "prensa-laverdad-culturas",
       "status": "ok",
-      "count": 16,
+      "count": 17,
       "candidatos": true
     },
     {
