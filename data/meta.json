@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-18T10:34:05.983Z",
+  "generated": "2026-12-18T11:41:16.242Z",
   "today": "2026-12-18",
-  "events": 14107,
-  "review": 18,
+  "events": 14134,
+  "review": 19,
   "ai": {
-    "calls": 0,
-    "seconds": 41,
+    "calls": 13,
+    "seconds": 199,
     "tripped": false
   },
   "sources": [
@@ -60,7 +60,7 @@
     {
       "id": "prensa-lavanguardia-cultura",
       "status": "ok",
-      "count": 43,
+      "count": 47,
       "candidatos": true
     },
     {
@@ -96,7 +96,7 @@
     {
       "id": "prensa-ideal-culturas",
       "status": "ok",
-      "count": 27,
+      "count": 28,
       "candidatos": true
     },
     {

@@ -34320,5 +34320,933 @@
   "src": "prensa-lavanguardia-cultura",
   "publicado": "2026-12-16",
   "es_plan": false
+ },
+ "41e9b9f2fd": {
+  "url": "https://www.20minutos.es/libros/si-no-sabe-que-es-acotar-esta-fuera-mundo-los-jovenes-saga-literaria-fantasia-amor-que-se-vende-por-millones_7073306_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-18",
+  "es_plan": false
+ },
+ "8b405f83a9": {
+  "url": "https://elpais.com/cultura/cine/2026-12-18/steven-spielberg-de-la-a-a-la-z-ochenta-anos-del-mago-del-cine.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-18",
+  "es_plan": false
+ },
+ "ffd212254a": {
+  "url": "https://elpais.com/cultura/cine/2026-12-18/le-debemos-tantos-momentos-gozosos-senor-spielberg.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-18",
+  "es_plan": false
+ },
+ "fdf3fbb85d": {
+  "url": "https://elpais.com/cultura/2026-12-18/eduardo-mendoza-gana-con-la-intriga-del-funeral-inconveniente-el-premio-francisco-umbral-2026.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-18",
+  "es_plan": false
+ },
+ "604239320d": {
+  "url": "https://elpais.com/cultura/cine/2026-12-18/vengadores-doomsday-el-multiverso-destruyo-la-frescura-superheroica.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-18",
+  "es_plan": false
+ },
+ "24ba31c2a0": {
+  "url": "https://elpais.com/cultura/cine/2026-12-18/dune-parte-3-farragoso-cierre-de-la-historia-del-mesias-que-se-torcio-en-el-fascismo.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-18",
+  "es_plan": false
+ },
+ "09bd0be695": {
+  "url": "https://elpais.com/espana/catalunya/2026-12-18/maria-rovira-celebra-los-40-anos-de-su-compania-con-un-espectaculo-sobre-la-musa-de-la-danza.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-18",
+  "es_plan": true,
+  "titulo": "María Rovira celebra 40 años de danza con el estreno de 'Terpsícore' en Mataró",
+  "resumen": "La coreógrafa María Rovira celebra el 40 aniversario de su compañía con el estreno de 'Terpsícore', una obra inspirada en la musa de la danza, este sábado en el Teatro Monumental de Mataró.",
+  "en": {
+   "titulo": "María Rovira celebrates 40 years of dance with the premiere of 'Terpsícore' in Mataró",
+   "resumen": "Choreographer María Rovira celebrates her company's 40th anniversary with the premiere of 'Terpsícore', a work inspired by the muse of dance, this Saturday at the Teatro Monumental in Mataró."
+  },
+  "inicio": "2026-12-19",
+  "fin": "2026-12-19",
+  "hora": null,
+  "lugar": "Teatro Monumental",
+  "municipio": "Mataró",
+  "provincia": "Barcelona",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "ea6a9b002d": {
+  "url": "https://elpais.com/cultura/cine/2026-12-18/talento-para-matar-sin-noticias-de-tom-ripley.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-18",
+  "es_plan": false
+ },
+ "5ebfd47203": {
+  "url": "https://elpais.com/cultura/cine/2026-12-18/ray-gunn-un-trepidante-homenaje-retrofuturista-y-animado-al-policiaco-clasico.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-18",
+  "es_plan": false
+ },
+ "6123bdf6c3": {
+  "url": "https://elpais.com/cultura/el-toro-por-los-cuernos/2026-12-18/euforia-en-el-toreo-al-suelo-que-siguen-los-nuestros.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-18",
+  "es_plan": false
+ },
+ "3c0ec63c1d": {
+  "url": "https://www.lavanguardia.com/cultura/culturas/20261218/11708925/santos-inocentes.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-18",
+  "es_plan": false
+ },
+ "b9971896d7": {
+  "url": "https://www.lavanguardia.com/cultura/culturas/20261218/11708920/queridos-reyes-magos.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-18",
+  "es_plan": false
+ },
+ "28826866f9": {
+  "url": "https://www.lavanguardia.com/cultura/culturas/20261218/11708901/gran-ano-eva-baltasar.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-18",
+  "es_plan": false
+ },
+ "520e7ce0cf": {
+  "url": "https://www.lavanguardia.com/cultura/culturas/20261218/11704898/flores-cocinas-juegos-clasicos-ponen-canto.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-18",
+  "es_plan": false
+ },
+ "3da17b8291": {
+  "url": "https://www.lavanguardia.com/cultura/20261218/11711836/nits-occident-rick-astley-roxette-carminho-joan-dausa-miguel-poveda-artistas-destacados-jardines-palau-pedralbes.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-18",
+  "es_plan": false
+ },
+ "8ed526ba7a": {
+  "url": "https://www.lavanguardia.com/qf/planes/20261218/11711293/amaia-romero-debuta-palau-sant-jordi-rompiendo-maldicion-ganador-ot.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-18",
+  "es_plan": true,
+  "titulo": "Amaia debuta en el Palau Sant Jordi",
+  "resumen": "La artista Amaia presenta su álbum 'Si abro los ojos no es real' en una actuación en solitario en el Palau Sant Jordi de Barcelona. La actuación marca su debut en este emblemático recinto.",
+  "en": {
+   "titulo": "Amaia debuts at Palau Sant Jordi",
+   "resumen": "Artist Amaia presents her album 'Si abro los ojos no es real' in a solo performance at Barcelona's Palau Sant Jordi. The show marks her debut at this iconic venue."
+  },
+  "inicio": "2026-12-18",
+  "fin": "2026-12-18",
+  "hora": null,
+  "lugar": "Palau Sant Jordi",
+  "municipio": "Barcelona",
+  "provincia": "Barcelona",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "8f9b5c928f": {
+  "url": "https://www.lavanguardia.com/qf/planes/20261218/11711291/amaral-vuelve-noche-sant-jordi-decir-adios-dolce-vita.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-18",
+  "es_plan": true,
+  "titulo": "Amaral dice adiós a su 'Dolce vita' en el Sant Jordi",
+  "resumen": "El grupo zaragozano Amaral ofrece el penúltimo concierto de presentación de su último disco en el Palau Sant Jordi, cerrando también el festival Guitar BCN.",
+  "en": {
+   "titulo": "Amaral says goodbye to their 'Dolce vita' at Sant Jordi",
+   "resumen": "The Zaragoza-based group Amaral performs the second-to-last concert presenting their latest album at Palau Sant Jordi, also closing the Guitar BCN festival."
+  },
+  "inicio": "2026-12-18",
+  "fin": "2026-12-18",
+  "hora": null,
+  "lugar": "Palau Sant Jordi",
+  "municipio": "Barcelona",
+  "provincia": "Barcelona",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "0f13809f33": {
+  "url": "https://www.lavanguardia.com/cultura/20261218/11711110/barcelona-nunca-entendio-liceu-tampoco-entiende-madrid-real.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-18",
+  "es_plan": false
+ },
+ "16c672998e": {
+  "url": "https://www.lavanguardia.com/cultura/20261218/11710974/dune-3-villeneuve-entrevista-chalamet-zendaya.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-18",
+  "es_plan": false
+ },
+ "6c24a620cd": {
+  "url": "https://www.lavanguardia.com/cultura/20261218/11710925/dune-parte-3-clausura-discreta-otros-estrenos-semana.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-18",
+  "es_plan": true,
+  "titulo": "Estrenos de cine de la semana: 'Dune: Parte 3' y otros",
+  "resumen": "Se reseñan los estrenos cinematográficos de la semana, incluyendo 'Dune: Parte 3', 'Vengadores: Doomsday', 'Talento para matar' y 'Desmadre en la granja'.",
+  "en": {
+   "titulo": "This week's movie premieres: 'Dune: Part 3' and others",
+   "resumen": "The week's cinematic premieres are reviewed, including 'Dune: Part 3', 'Avengers: Doomsday', 'The Kill Room', and 'Animal Farm'."
+  },
+  "inicio": "2026-12-18",
+  "fin": "2026-12-18",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "febb7215af": {
+  "url": "https://www.lavanguardia.com/qf/planes/20261218/11710297/humorista-peyu-llevara-nuevo-espectaculo-acustic-todas-comarcas-catalunya.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-18",
+  "es_plan": true,
+  "titulo": "El humorista Peyu inicia gira con su espectáculo 'Acústic'",
+  "resumen": "El humorista Peyu presenta su nuevo espectáculo 'Acústic', una propuesta minimalista y cercana que recorrerá todas las comarcas de Catalunya durante casi dos años.",
+  "en": {
+   "titulo": "Comedian Peyu starts tour with his show 'Acústic'",
+   "resumen": "Comedian Peyu presents his new show 'Acústic', a minimalist and intimate performance that will tour all regions of Catalonia for almost two years."
+  },
+  "inicio": "2026-12-18",
+  "fin": "2026-12-18",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": "Barcelona",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.7
+ },
+ "c004fd0e49": {
+  "url": "https://www.lavanguardia.com/qf/artes/20261218/11710289/thriller-inmobiliario-voltors-llega-teatre-gaudi-barcelona.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-18",
+  "es_plan": true,
+  "titulo": "Estreno de 'Voltors' en el Teatre Gaudí Barcelona",
+  "resumen": "El Teatre Gaudí Barcelona estrena 'Voltors', un thriller inmobiliario sobre la herencia de un piso que enfrenta a dos hermanas, protagonizado por Mercè Comes y Rosa Andreu.",
+  "en": {
+   "titulo": "'Voltors' premieres at Teatre Gaudí Barcelona",
+   "resumen": "Teatre Gaudí Barcelona premieres 'Voltors', a real estate thriller about inheriting an apartment that pits two sisters against each other, starring Mercè Comes and Rosa Andreu."
+  },
+  "inicio": "2026-12-18",
+  "fin": "2026-12-18",
+  "hora": null,
+  "lugar": "Teatre Gaudí Barcelona",
+  "municipio": "Barcelona",
+  "provincia": "Barcelona",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "d112967299": {
+  "url": "https://www.lavanguardia.com/cultura/cine/20261218/11709394/talento-matar-adentra-mente-patricia-highsmith.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-18",
+  "es_plan": false
+ },
+ "0dbf5bb84c": {
+  "url": "https://www.ara.cat/cultura/art/david-armengol-guanya-concurs-direccio-capella_25_5947325.html",
+  "fuente": "Ara (Cultura)",
+  "src": "prensa-ara-cultura",
+  "publicado": "2026-12-18",
+  "es_plan": false
+ },
+ "a78d8a3266": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/18/joven-pueblo-zaragoza-santa-engracia-protagonista-famoso-concurso-television-nacional-alla-tu-2078214.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-18",
+  "es_plan": false
+ },
+ "1d28358c1d": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/18/frase-josefina-aldecoa-educacion-ninos-padres-obsesionados-libertad-hijos-reprimir-forma-comportarse-2072927.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-18",
+  "es_plan": false
+ },
+ "fd3e24e152": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/18/seju-monzon-hermano-gran-wyoming-tiene-pisos-pequenos-no-compra-edificios-tiene-alquileres-euros-pregunten-inquilinos-2078210.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-18",
+  "es_plan": false
+ },
+ "4421704f4c": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/18/angela-molina-71anos-desayuno-fruta-cafe-leche-pan-biologico-todas-semillas-posibles-aceite-oliva-anado-dos-huevos-fritos-2076436.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-18",
+  "es_plan": false
+ },
+ "d4ca09b571": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/18/justin-timberlake-revela-que-sufrio-abusos-sexuales-cuando-era-un-nino-tres-anos-2078186.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-18",
+  "es_plan": false
+ },
+ "5f1f46ace4": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/18/morante-puebla-47anos-sufro-enfermedad-muy-dificil-curar-sometido-tratamientos-agresivos-fuertes-2075999.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-18",
+  "es_plan": false
+ },
+ "761271c369": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/18/monica-naranjo-52anos-siempre-buen-saque-desayuno-fruta-temporada-te-pan-avena-aceite-queso-blanco-2066000.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-18",
+  "es_plan": false
+ },
+ "bb41e5ca97": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/18/leticia-sabater-concierto-gratis-calatayud-zaragoza-recibir-navidad-2078045.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-18",
+  "es_plan": true,
+  "titulo": "Leticia Sabater da concierto gratis en Calatayud por Navidad",
+  "resumen": "Leticia Sabater ofrecerá un concierto gratuito en Calatayud (Zaragoza) este sábado 19 de diciembre. La actuación tendrá lugar en la Factoría Resort a la 1:30 de la madrugada, con fiesta previa desde las 23:30.",
+  "en": {
+   "titulo": "Leticia Sabater gives free concert in Calatayud for Christmas",
+   "resumen": "Leticia Sabater will perform a free concert in Calatayud (Zaragoza) this Saturday, December 19th. The show will take place at Factoría Resort at 1:30 AM, with a pre-party starting at 11:30 PM."
+  },
+  "inicio": "2026-12-19",
+  "fin": "2026-12-19",
+  "hora": "01:30",
+  "lugar": "Factoría Resort",
+  "municipio": "Calatayud",
+  "provincia": "Zaragoza",
+  "ambito": "local",
+  "gratis": true,
+  "precio": "Gratuito (recoger invitaciones)",
+  "temas": [
+   "musica",
+   "fiestas"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "6bd69d0dfe": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/18/eva-amaral-54anos-panadera-escucho-nuestras-canciones-confundio-oreja-van-gogh-2077991.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-18",
+  "es_plan": false
+ },
+ "c1a18faed8": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/18/alana-portero-48anos-lugar-huesca-san-juan-pena-visite-mucho-carino-paso-verano-vivi-mucha-pena-2077745.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-18",
+  "es_plan": false
+ },
+ "1204cb2959": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/18/angelina-jolie-orgullosa-debut-teatral-hija-shiloh-angeles-2077699.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-18",
+  "es_plan": false
+ },
+ "cb4d4bc118": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/18/melendi-47anos-espana-dinero-impuestos-costuras-invasion-ceuta-accidentes-tren-2076800.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-18",
+  "es_plan": true,
+  "titulo": "Melendi da tres conciertos en Madrid en diciembre",
+  "resumen": "Melendi ofrecerá tres conciertos consecutivos en el Movistar Arena de Madrid los días 21, 22 y 23 de diciembre de 2026, para cerrar el año.",
+  "en": {
+   "titulo": "Melendi gives three concerts in Madrid in December",
+   "resumen": "Melendi will perform three consecutive concerts at the Movistar Arena in Madrid on December 21st, 22nd, and 23rd, 2026, to close the year."
+  },
+  "inicio": "2026-12-21",
+  "fin": "2026-12-23",
+  "hora": null,
+  "lugar": "Movistar Arena",
+  "municipio": "Madrid",
+  "provincia": "Madrid",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "2e5369bcf3": {
+  "url": "https://www.elnortedecastilla.es/culturas/tv/rtve-afronta-navidad-clasicos-renovados-inevitable-aire-20261218000359-ntrc.html",
+  "fuente": "El Norte de Castilla (Culturas)",
+  "src": "prensa-nortecastilla-culturas",
+  "publicado": "2026-12-18",
+  "es_plan": false
+ },
+ "f2f7be79be": {
+  "url": "https://www.ideal.es/culturas/jaen/estrellas-nochebuena-propone-recorrido-musical-barroco-europeo-20261218121024-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-18",
+  "es_plan": false
+ },
+ "29cedf5bde": {
+  "url": "https://www.ideal.es/culturas/maquine-regresa-navidad-isabel-catolica-aclamado-montaje-20261218104245-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-18",
+  "es_plan": false
+ },
+ "d5a53ce49b": {
+  "url": "https://www.elcorreo.com/culturas/musica/bbk-legends-repesca-tom-morello-reduce-dia-20261217174234-nt.html",
+  "fuente": "El Correo (Culturas)",
+  "src": "prensa-elcorreo-culturas",
+  "publicado": "2026-12-18",
+  "es_plan": true,
+  "titulo": "BBK Legends: Tom Morello actúa el 3 de julio, día gratuito",
+  "resumen": "El festival BBK Legends contará con la actuación de Tom Morello el 3 de julio. El festival comenzará con una jornada gratuita el 2 de julio en el Parque Miribilla.",
+  "en": {
+   "titulo": "BBK Legends: Tom Morello performs on July 3rd, free day",
+   "resumen": "The BBK Legends festival will feature a performance by Tom Morello on July 3rd. The festival will begin with a free day on July 2nd at Parque Miribilla."
+  },
+  "inicio": "2027-07-02",
+  "fin": "2027-07-03",
+  "hora": null,
+  "lugar": "Parque Miribilla",
+  "municipio": null,
+  "provincia": "Bizkaia",
+  "ambito": "local",
+  "gratis": true,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "06b35338c8": {
+  "url": "https://www.diariovasco.com/culturas/musica/rudiger-presenta-cuarto-disco-solitario-love-muscle-20261218072123-nt.html",
+  "fuente": "El Diario Vasco (Culturas)",
+  "src": "prensa-diariovasco-culturas",
+  "publicado": "2026-12-18",
+  "es_plan": true,
+  "titulo": "Rüdiger presenta su disco 'Love is a Muscle' en Dabadaba",
+  "resumen": "Rüdiger presentará su cuarto disco en solitario, 'Love is a Muscle', este viernes en la sala Dabadaba. Atman actuará como telonero a las 21:30.",
+  "en": {
+   "titulo": "Rüdiger presents his album 'Love is a Muscle' at Dabadaba",
+   "resumen": "Rüdiger will present his fourth solo album, 'Love is a Muscle', this Friday at the Dabadaba venue. Atman will open the show at 9:30 PM."
+  },
+  "inicio": "2026-12-18",
+  "fin": "2026-12-18",
+  "hora": "21:30",
+  "lugar": "Dabadaba",
+  "municipio": "Donostia/San Sebastián",
+  "provincia": "Gipuzkoa",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "57e8b72928": {
+  "url": "https://www.diariovasco.com/culturas/musica/sara-zozaya-amorante-gartxot-viernes-kutxa-fundazioa-20261218072156-nt.html",
+  "fuente": "El Diario Vasco (Culturas)",
+  "src": "prensa-diariovasco-culturas",
+  "publicado": "2026-12-18",
+  "es_plan": true,
+  "titulo": "Sara Zozaya, Amorante y Gartxot en Kutxa Fundazioa Kluba",
+  "resumen": "Sara Zozaya, Amorante y Gartxot ofrecerán un concierto conjunto este viernes en Kutxa Fundazioa Kluba. Sara Zozaya presentará su propuesta 'attä'.",
+  "en": {
+   "titulo": "Sara Zozaya, Amorante, and Gartxot at Kutxa Fundazioa Kluba",
+   "resumen": "Sara Zozaya, Amorante, and Gartxot will perform a joint concert this Friday at Kutxa Fundazioa Kluba. Sara Zozaya will present her work 'attä'."
+  },
+  "inicio": "2026-12-18",
+  "fin": "2026-12-18",
+  "hora": null,
+  "lugar": "Kutxa Fundazioa Kluba",
+  "municipio": "Donostia/San Sebastián",
+  "provincia": "Gipuzkoa",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "a9a0a7c31b": {
+  "url": "https://www.diariovasco.com/bajo-deba/eibar/tangram-explora-posibilidades-violonchelo-sabado-coliseo-20261217181250-nt.html",
+  "fuente": "El Diario Vasco (Culturas)",
+  "src": "prensa-diariovasco-culturas",
+  "publicado": "2026-12-18",
+  "es_plan": true,
+  "titulo": "Tangram explora el violonchelo en el Coliseo",
+  "resumen": "El sábado, Tangram ofrecerá un concierto en el Coliseo centrado en las posibilidades del violonchelo, con composiciones propias de Quico Pugès, Marçal Ayats y Carles Muñoz.",
+  "en": {
+   "titulo": "Tangram explores cello possibilities at Coliseo",
+   "resumen": "On Saturday, Tangram will present a concert at the Coliseo exploring the possibilities of the cello, featuring original compositions by Quico Pugès, Marçal Ayats, and Carles Muñoz."
+  },
+  "inicio": "2026-12-19",
+  "fin": "2026-12-19",
+  "hora": null,
+  "lugar": "Coliseo",
+  "municipio": "Errenteria",
+  "provincia": "Gipuzkoa",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "875059d2a0": {
+  "url": "https://www.diariovasco.com/culturas/musica/tres-amigas-madres-cuarentaneras-asalto-noche-donostiarra-20261218001208-nt.html",
+  "fuente": "El Diario Vasco (Culturas)",
+  "src": "prensa-diariovasco-culturas",
+  "publicado": "2026-12-18",
+  "es_plan": true,
+  "titulo": "Putas Amak actúa este viernes en Le Bukowski",
+  "resumen": "El grupo Putas Amak actuará este viernes en la sala Le Bukowski de Donostia, ofreciendo un directo de electrónica y actitud punk que reivindica la noche.",
+  "en": {
+   "titulo": "Putas Amak performs this Friday at Le Bukowski",
+   "resumen": "The group Putas Amak will perform this Friday at the Le Bukowski venue in Donostia, offering an electronic and punk act that reclaims nightlife."
+  },
+  "inicio": "2026-12-18",
+  "fin": "2026-12-18",
+  "hora": null,
+  "lugar": "Le Bukowski",
+  "municipio": "Donostia/San Sebastián",
+  "provincia": "Gipuzkoa",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "d8c637514d": {
+  "url": "https://www.diariovasco.com/culturas/rostros-improvisados-fermin-urdanoz-20261218183851-nt.html",
+  "fuente": "El Diario Vasco (Culturas)",
+  "src": "prensa-diariovasco-culturas",
+  "publicado": "2026-12-18",
+  "es_plan": true,
+  "titulo": "Exposición 'Distira' con Fermín Urdánoz en La Central de Gros",
+  "resumen": "La galería La Central de Gros inaugura hoy la exposición conjunta 'Distira', que incluye obras del pintor pamplonés Fermín Urdánoz.",
+  "en": {
+   "titulo": "'Distira' exhibition with Fermín Urdánoz at La Central de Gros",
+   "resumen": "The La Central de Gros gallery opens the joint exhibition 'Distira' today, featuring works by the Pamplona-based painter Fermín Urdánoz."
+  },
+  "inicio": "2026-12-18",
+  "fin": "2026-12-18",
+  "hora": null,
+  "lugar": "Galería La Central de Gros",
+  "municipio": "Donostia/San Sebastián",
+  "provincia": "Gipuzkoa",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "a2721de7c0": {
+  "url": "https://www.diariovasco.com/culturas/musica/musica-ilumina-concierto-20261217223812-nt.html",
+  "fuente": "El Diario Vasco (Culturas)",
+  "src": "prensa-diariovasco-culturas",
+  "publicado": "2026-12-18",
+  "es_plan": true,
+  "titulo": "Concierto de DV en el Kursaal",
+  "resumen": "Concierto navideño protagonizado por María Berasarte y Landarbaso Abesbatza en el Kursaal. La cita tiene un fin solidario destinado al Teléfono de la Esperanza.",
+  "en": {
+   "titulo": "DV Concert at Kursaal",
+   "resumen": "Christmas concert featuring María Berasarte and Landarbaso Abesbatza at the Kursaal. The event has a solidarity purpose for the Hope Phone."
+  },
+  "inicio": "2026-12-18",
+  "fin": "2026-12-18",
+  "hora": null,
+  "lugar": "Kursaal",
+  "municipio": null,
+  "provincia": "Gipuzkoa",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura",
+   "fiestas"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "b44f70cb77": {
+  "url": "https://www.laverdad.es/culturas/pintura-refugio-alfonso-albacete-t20-20261217194438-nt.html",
+  "fuente": "La Verdad (Culturas)",
+  "src": "prensa-laverdad-culturas",
+  "publicado": "2026-12-18",
+  "es_plan": true,
+  "titulo": "Exposición de Alfonso Albacete en T20",
+  "resumen": "El maestro de la pintura Alfonso Albacete presenta una exposición que revisa su historia artística desde los años 70 hasta la actualidad. La muestra se inaugura este viernes.",
+  "en": {
+   "titulo": "Alfonso Albacete Exhibition at T20",
+   "resumen": "Master painter Alfonso Albacete presents an exhibition reviewing his artistic history from the 70s to the present. The show opens this Friday."
+  },
+  "inicio": "2026-12-18",
+  "fin": "2026-12-18",
+  "hora": null,
+  "lugar": "T20",
+  "municipio": null,
+  "provincia": "Región de Murcia",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.5
+ },
+ "bab2e47bf4": {
+  "url": "https://www.eldiariomontanes.es/culturas/sobrado-pintor-incansable-linea-20261218075044-nt.html",
+  "fuente": "El Diario Montañés (Culturas)",
+  "src": "prensa-diariomontanes-culturas",
+  "publicado": "2026-12-18",
+  "es_plan": false
+ },
+ "2690c90f59": {
+  "url": "https://www.eldiariomontanes.es/culturas/colegio-arquitectos-revisa-transformacion-ciudades-espanolas-ultimos-20261218071605-nt.html",
+  "fuente": "El Diario Montañés (Culturas)",
+  "src": "prensa-diariomontanes-culturas",
+  "publicado": "2026-12-18",
+  "es_plan": true,
+  "titulo": "Exposición sobre la transformación de ciudades españolas",
+  "resumen": "El Colegio de Arquitectos presenta una muestra itinerante sobre la transformación de las ciudades españolas en los últimos 50 años. Se inaugura el 22 de diciembre.",
+  "en": {
+   "titulo": "Exhibition on the Transformation of Spanish Cities",
+   "resumen": "The College of Architects presents a traveling exhibition on the transformation of Spanish cities over the last 50 years. It opens on December 22nd."
+  },
+  "inicio": "2026-12-22",
+  "fin": "2026-12-22",
+  "hora": null,
+  "lugar": "Centro Ricardo Lorenzo",
+  "municipio": null,
+  "provincia": "Cantabria",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "2e4f458ae0": {
+  "url": "https://www.larioja.com/culturas/museo-wurth-abre-tarde-xiv-open-mercado-20261218111129-nt.html",
+  "fuente": "La Rioja (Culturas)",
+  "src": "prensa-larioja-culturas",
+  "publicado": "2026-12-18",
+  "es_plan": true,
+  "titulo": "XIV Open Mercado de Diseño y Artesanía en Museo Würth",
+  "resumen": "El Museo Würth inaugura esta tarde su XIV Open Mercado, que reunirá a 60 firmas de diseño y artesanía.",
+  "en": {
+   "titulo": "14th Open Market of Design and Craftsmanship at Würth Museum",
+   "resumen": "The Würth Museum opens its 14th Open Market this afternoon, featuring 60 design and craftsmanship firms."
+  },
+  "inicio": "2026-12-18",
+  "fin": "2026-12-18",
+  "hora": null,
+  "lugar": "Museo Würth",
+  "municipio": null,
+  "provincia": "La Rioja",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "aef7eaba45": {
+  "url": "https://www.larioja.com/culturas/autoriaes-muestra-altura-grandes-eventos-europeos-20261218082914-nt.html",
+  "fuente": "La Rioja (Culturas)",
+  "src": "prensa-larioja-culturas",
+  "publicado": "2026-12-18",
+  "es_plan": false
+ },
+ "a3b9366014": {
+  "url": "https://www.europapress.es/cultura/cine-00128/noticia-premios-forque-inauguran-manana-temporada-premios-cine-espanol-bola-negra-favorita-20261217180508.html",
+  "fuente": "Europa Press (Cultura)",
+  "src": "prensa-europapress-cultura",
+  "publicado": "2026-12-17",
+  "es_plan": true,
+  "titulo": "Gala de los Premios Forqué 2026",
+  "resumen": "Los Premios Forqué inauguran la temporada de cine español con su 32ª edición en el IFEMA Madrid. 'La Bola Negra' es la favorita.",
+  "en": {
+   "titulo": "Forqué Awards Gala 2026",
+   "resumen": "The Forqué Awards open the Spanish cinema awards season with its 32nd edition at IFEMA Madrid. 'La Bola Negra' is the favorite."
+  },
+  "inicio": "2026-12-19",
+  "fin": "2026-12-19",
+  "hora": null,
+  "lugar": "IFEMA Madrid",
+  "municipio": "Madrid",
+  "provincia": "Madrid",
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "libros",
+   "pantalla"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "396c45aaae": {
+  "url": "https://www.europapress.es/cultura/cine-00128/noticia-peliculas-participadas-atresmedia-cine-bola-negra-torrente-presidente-recaudan-mas-80-millones-20261217180340.html",
+  "fuente": "Europa Press (Cultura)",
+  "src": "prensa-europapress-cultura",
+  "publicado": "2026-12-17",
+  "es_plan": false
+ },
+ "47465d0e53": {
+  "url": "https://www.20minutos.es/musica/robbie-williams-queens-of-the-stone-age-morat-becky-g-siloe-encabezan-cartel-son-do-camino-2027_7074982_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-17",
+  "es_plan": true,
+  "titulo": "O Son Do Camiño 2027: Robbie Williams, Queens of the Stone Age y Morat",
+  "resumen": "El festival O Son Do Camiño celebra su décimo aniversario en Santiago de Compostela del 17 al 19 de junio de 2027, con un cartel que incluye a Robbie Williams, Queens of the Stone Age y Morat.",
+  "en": {
+   "titulo": "O Son Do Camiño 2027: Robbie Williams, Queens of the Stone Age, and Morat",
+   "resumen": "The O Son Do Camiño festival celebrates its tenth anniversary in Santiago de Compostela from June 17-19, 2027, with a lineup featuring Robbie Williams, Queens of the Stone Age, and Morat."
+  },
+  "inicio": "2027-06-17",
+  "fin": "2027-06-19",
+  "hora": null,
+  "lugar": "Monte do Gozo",
+  "municipio": "Santiago de Compostela",
+  "provincia": "A Coruña",
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "fiestas",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "3c10bdfba3": {
+  "url": "https://www.20minutos.es/musica/dellafuente-vende-una-hora-las-entradas-cinco-conciertos-movistar-arena_7074972_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-17",
+  "es_plan": false
+ },
+ "9829a4404e": {
+  "url": "https://www.20minutos.es/cultura/rae-entrega-sus-xxiii-premios-una-edicion-critica-historia-mexicana-guion-pelicula-volvereis_7074990_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-17",
+  "es_plan": true,
+  "titulo": "Entrega XXIII Premios Real Academia Española",
+  "resumen": "La RAE entrega sus premios a la edición crítica de 'Historia mexicana' y al guion de la película 'Volveréis'. El acto tuvo lugar el 17 de diciembre.",
+  "en": {
+   "titulo": "23rd Royal Spanish Academy Awards Ceremony",
+   "resumen": "The RAE presents its awards for the critical edition of 'Historia mexicana' and the screenplay for the film 'Volveréis'. The ceremony took place on December 17th."
+  },
+  "inicio": "2026-12-17",
+  "fin": "2026-12-17",
+  "hora": null,
+  "lugar": "Real Academia Española",
+  "municipio": "Madrid",
+  "provincia": "Madrid",
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "libros",
+   "pantalla"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "5be2302184": {
+  "url": "https://www.20minutos.es/musica/victor-manuel-aplaza-su-concierto-almeria-por-motivos-salud_7074939_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-17",
+  "es_plan": true,
+  "titulo": "Concierto de Víctor Manuel en Almería (aplazado)",
+  "resumen": "El concierto de Víctor Manuel en Almería, aplazado por motivos de salud, se celebrará el próximo 10 de enero en el Auditorio Maestro Padilla.",
+  "en": {
+   "titulo": "Víctor Manuel Concert in Almería (Postponed)",
+   "resumen": "Víctor Manuel's concert in Almería, postponed due to health reasons, will take place on January 10th at the Auditorio Maestro Padilla."
+  },
+  "inicio": "2027-01-10",
+  "fin": "2027-01-10",
+  "hora": null,
+  "lugar": "Auditorio Maestro Padilla",
+  "municipio": "Almería",
+  "provincia": "Almería",
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "6412cce259": {
+  "url": "https://www.20minutos.es/libros/sombra-miguel-delibes-es-alargada-eterna-2027-se-celebraran-los-80-anos-su-premio-nadal_7074889_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-17",
+  "es_plan": true,
+  "titulo": "Edición conmemorativa de 'La sombra del ciprés es alargada'",
+  "resumen": "La editorial Destino publicará el 8 de enero una edición conmemorativa de 'La sombra del ciprés es alargada' para celebrar los 80 años del Premio Nadal de Miguel Delibes.",
+  "en": {
+   "titulo": "Commemorative Edition of 'La sombra del ciprés es alargada'",
+   "resumen": "Destino publishing house will release a commemorative edition of 'La sombra del ciprés es alargada' on January 8th to celebrate the 80th anniversary of Miguel Delibes' Nadal Prize."
+  },
+  "inicio": "2027-01-08",
+  "fin": "2027-01-08",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": "España",
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "11dc4fd15f": {
+  "url": "https://www.20minutos.es/cultura/comision-para-conmemoracion-centenario-generacion-27-celebrara-649-actividades_7074876_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-17",
+  "es_plan": false
+ },
+ "e8ea3aa185": {
+  "url": "https://www.20minutos.es/musica/marc-anthony-lleva-espana-su-gira-mundial-the-last-dance_7074848_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-17",
+  "es_plan": true,
+  "titulo": "Gira 'The Last Dance' de Marc Anthony en España",
+  "resumen": "Marc Anthony trae su gira mundial 'The Last Dance' a España en julio de 2027, con conciertos en Cádiz, Sevilla, Valencia y Madrid.",
+  "en": {
+   "titulo": "Marc Anthony's 'The Last Dance' Tour in Spain",
+   "resumen": "Marc Anthony brings his world tour 'The Last Dance' to Spain in July 2027, with concerts in Cádiz, Seville, Valencia, and Madrid."
+  },
+  "inicio": "2027-07-03",
+  "fin": "2027-07-22",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": "España",
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
  }
 }
