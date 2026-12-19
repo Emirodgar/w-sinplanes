@@ -15,6 +15,23 @@
   ],
   "a_cubierto": true
  },
+ "1162594169": {
+  "id": "e9ab09a702",
+  "es": {
+   "titulo": "CANDLELIGHT Bilbao: \"Bandas Sonoras de Películas Navideñas\"",
+   "resumen": "Concierto de música clásica a la luz de las velas interpretando bandas sonoras de películas navideñas, como 'Solo en Casa' y 'El Expreso Polar'. Duración: 60 minutos."
+  },
+  "en": {
+   "titulo": "CANDLELIGHT Bilbao: \"Soundtracks of Christmas Movies\"",
+   "resumen": "A candlelit classical music concert performing soundtracks from Christmas movies, such as 'Home Alone' and 'The Polar Express'. Duration: 60 minutes."
+  },
+  "temas": [
+   "musica",
+   "navidad",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
  "1603191440": {
   "id": "e69fb6077b",
   "es": {
@@ -84759,6 +84776,1583 @@
    "resumen": "Theater play \"Taxi\" by Tartean Teatroa starring Mikel Martinez, exploring the life of an infatuated taxi driver and his encounters with clients."
   },
   "temas": [
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "e250822dca": {
+  "id": "4cec64249d",
+  "es": {
+   "titulo": "Muestra del Libro Infantil y Juvenil",
+   "resumen": "Descubre las novedades literarias del año anterior para público infantil y juvenil. Una guía útil para bibliotecarios, educadores, padres y lectores de hasta 16 años. Incluye cuentacuentos el 14 de enero."
+  },
+  "en": {
+   "titulo": "Children's and Youth Book Exhibition",
+   "resumen": "Discover the previous year's literary novelties for children and young people. A useful guide for librarians, educators, parents, and readers up to 16 years old. Includes a storytelling session on January 14th."
+  },
+  "temas": [
+   "libros",
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": null
+ },
+ "a411661e69": {
+  "id": "db0108cc29",
+  "es": {
+   "titulo": "Aquel último tiburón",
+   "resumen": "Proyección de la película 'Aquel último tiburón' en la Cineteca Madrid. Una oportunidad para disfrutar del cine."
+  },
+  "en": {
+   "titulo": "That Last Shark",
+   "resumen": "Screening of the film 'That Last Shark' at Cineteca Madrid. An opportunity to enjoy cinema."
+  },
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "6ece8e01c9": {
+  "id": "f05d0b9797",
+  "es": {
+   "titulo": "Artes en el Retiro",
+   "resumen": "Recorrido guiado por los jardines de El Buen Retiro para descubrir diversas expresiones artísticas como escultura, prosa, poesía, música y arquitectura. Requiere inscripción previa."
+  },
+  "en": {
+   "titulo": "Arts in El Retiro",
+   "resumen": "Guided tour through the gardens of El Buen Retiro to discover various artistic expressions like sculpture, prose, poetry, music, and architecture. Prior registration is required."
+  },
+  "temas": [
+   "cultura",
+   "rutas",
+   "parques"
+  ],
+  "a_cubierto": false
+ },
+ "ba6c171093": {
+  "id": "8695bb240f",
+  "es": {
+   "titulo": "Autor: Pablo Neruda",
+   "resumen": "Ciclo de lecturas poéticas dedicado a Pablo Neruda, que se celebrará los segundos sábados de mes de noviembre a julio. Una invitación a leer, escuchar y conversar sobre poesía."
+  },
+  "en": {
+   "titulo": "Author: Pablo Neruda",
+   "resumen": "Poetry reading cycle dedicated to Pablo Neruda, held on the second Saturdays of the month from November to July. An invitation to read, listen, and discuss poetry."
+  },
+  "temas": [
+   "libros",
+   "cultura",
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "9314024b42": {
+  "id": "7235ba7b56",
+  "es": {
+   "titulo": "Bras Rodrigo",
+   "resumen": "Concierto de Navidad celta con Bras Rodrigo en la plaza de Isabel II. El artista asturiano presenta su nuevo álbum, fusionando tradición celta con villancicos universales."
+  },
+  "en": {
+   "titulo": "Bras Rodrigo",
+   "resumen": "Celtic Christmas concert with Bras Rodrigo in Plaza de Isabel II. The Asturian artist presents his new album, blending Celtic tradition with universal carols."
+  },
+  "temas": [
+   "musica",
+   "navidad",
+   "cultura"
+  ],
+  "a_cubierto": false
+ },
+ "0bb13785f4": {
+  "id": "f8bddc65f0",
+  "es": {
+   "titulo": "Carrillón",
+   "resumen": "Espectáculo navideño y animación infantil con 'Carrillón' en la Plaza de Daoíz y Velarde. Entrada libre hasta completar aforo."
+  },
+  "en": {
+   "titulo": "Carillon",
+   "resumen": "Christmas show and children's entertainment with 'Carillon' in Plaza de Daoíz y Velarde. Free entry until capacity is reached."
+  },
+  "temas": [
+   "navidad",
+   "ninos",
+   "musica"
+  ],
+  "a_cubierto": false
+ },
+ "885446d71e": {
+  "id": "e000415300",
+  "es": {
+   "titulo": "Christmas Angels",
+   "resumen": "Actuación del grupo vocal femenino The Angels en la plaza de Isabel II. Ofrecen un repertorio de villancicos y clásicos navideños con calidad vocal y coreografías."
+  },
+  "en": {
+   "titulo": "Christmas Angels",
+   "resumen": "Performance by the female vocal group The Angels in Plaza de Isabel II. They offer a repertoire of carols and Christmas classics with vocal quality and choreography."
+  },
+  "temas": [
+   "musica",
+   "navidad"
+  ],
+  "a_cubierto": false
+ },
+ "fd742c39e4": {
+  "id": "dce1a9d664",
+  "es": {
+   "titulo": "Christmas Rock Project",
+   "resumen": "Concierto de rock navideño en la plaza de Isabel II con NP Band. Mezclan éxitos navideños y clásicos del rock para vivir la Navidad a todo volumen."
+  },
+  "en": {
+   "titulo": "Christmas Rock Project",
+   "resumen": "Christmas rock concert in Plaza de Isabel II with NP Band. They mix Christmas hits and rock classics to experience Christmas at full volume."
+  },
+  "temas": [
+   "musica",
+   "navidad"
+  ],
+  "a_cubierto": false
+ },
+ "bda8a1da50": {
+  "id": "19231825a7",
+  "es": {
+   "titulo": "Clásicos del Espronceda - Especial Navidad",
+   "resumen": "Ciclo de cine navideño en el Centro Cultural Espronceda, con la proyección de 'La mujer del obispo' y un coloquio posterior. Recomendado a partir de 12 años."
+  },
+  "en": {
+   "titulo": "Classics of Espronceda - Christmas Special",
+   "resumen": "Christmas film series at the Espronceda Cultural Center, featuring the screening of 'The Bishop's Wife' followed by a discussion. Recommended for ages 12 and up."
+  },
+  "temas": [
+   "pantalla",
+   "navidad",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "5acd02b467": {
+  "id": "be98ed5ce7",
+  "es": {
+   "titulo": "Concierto de góspel",
+   "resumen": "Concierto de góspel en el Centro Cultural El Pozo del tío Raimundo. El coro Matritum Cantat y solistas repasan la historia del espiritual negro y el góspel."
+  },
+  "en": {
+   "titulo": "Gospel Concert",
+   "resumen": "Gospel concert at the El Pozo del tío Raimundo Cultural Center. The Matritum Cantat choir and soloists review the history of black spirituals and gospel."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "aa4f86b95f": {
+  "id": "6a9796db81",
+  "es": {
+   "titulo": "Coral Real del Casino de Madrid",
+   "resumen": "Actuación de la Coral Real del Casino de Madrid en la plaza de Isabel II. Un concierto vocal para celebrar las fiestas con magia y ensoñación."
+  },
+  "en": {
+   "titulo": "Royal Choir of the Casino of Madrid",
+   "resumen": "Performance by the Royal Choir of the Casino of Madrid in Plaza de Isabel II. A vocal concert to celebrate the holidays with magic and dreams."
+  },
+  "temas": [
+   "musica",
+   "navidad"
+  ],
+  "a_cubierto": false
+ },
+ "b5e3346a8f": {
+  "id": "91756e992d",
+  "es": {
+   "titulo": "Crescendo, Teatro Real",
+   "resumen": "El programa 'Crescendo' del Teatro Real presenta formaciones musicales en la plaza de Isabel II, interpretando clásicos y populares de ópera y zarzuela."
+  },
+  "en": {
+   "titulo": "Crescendo, Teatro Real",
+   "resumen": "The 'Crescendo' program from Teatro Real features musical ensembles in Plaza de Isabel II, performing opera and zarzuela classics and popular pieces."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": false
+ },
+ "6a5e46d7b2": {
+  "id": "c6e656e965",
+  "es": {
+   "titulo": "Cuba y la noche",
+   "resumen": "Proyección de la película 'Cuba y la noche' en la Cineteca Madrid. Una cita para los amantes del cine."
+  },
+  "en": {
+   "titulo": "Cuba and the Night",
+   "resumen": "Screening of the film 'Cuba and the Night' at Cineteca Madrid. An event for cinema lovers."
+  },
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "0f37af88dc": {
+  "id": "507a62034d",
+  "es": {
+   "titulo": "Cuento de invierno",
+   "resumen": "Proyección de 'Cuento de invierno' en la Cineteca Madrid. Una historia de amor y reencuentros en Navidad, no recomendada para menores de 12 años."
+  },
+  "en": {
+   "titulo": "Winter's Tale",
+   "resumen": "Screening of 'Winter's Tale' at Cineteca Madrid. A story of love and reunions at Christmas, not recommended for those under 12."
+  },
+  "temas": [
+   "pantalla",
+   "navidad",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "36c88178ac": {
+  "id": "8a9dece4fe",
+  "es": {
+   "titulo": "Danza El Cascanueces",
+   "resumen": "Representación del ballet clásico 'El Cascanueces' en el Centro Cultural Galileo. Una producción mágica para disfrutar en familia durante la Navidad."
+  },
+  "en": {
+   "titulo": "Dance The Nutcracker",
+   "resumen": "Performance of the classical ballet 'The Nutcracker' at the Galileo Cultural Center. A magical production for family enjoyment during Christmas."
+  },
+  "temas": [
+   "cultura",
+   "ninos",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "4a007c2925": {
+  "id": "e34243db84",
+  "es": {
+   "titulo": "Edith Salazar",
+   "resumen": "Espectáculo navideño de la artista venezolana Edith Salazar en la plaza de Isabel II. Música instrumental, guitarras y baile para celebrar la Navidad."
+  },
+  "en": {
+   "titulo": "Edith Salazar",
+   "resumen": "Christmas show by Venezuelan artist Edith Salazar in Plaza de Isabel II. Instrumental music, guitars, and dance to celebrate Christmas."
+  },
+  "temas": [
+   "musica",
+   "navidad",
+   "cultura"
+  ],
+  "a_cubierto": false
+ },
+ "8b821ca18a": {
+  "id": "ecd159fb3a",
+  "es": {
+   "titulo": "El agua en los jardines de El Retiro",
+   "resumen": "Recorrido histórico por el uso del agua en los jardines de El Retiro, desde las naumaquias de Felipe IV hasta el lago actual. Requiere inscripción previa."
+  },
+  "en": {
+   "titulo": "Water in the Gardens of El Retiro",
+   "resumen": "Historical tour of water usage in the gardens of El Retiro, from Philip IV's naumachiae to the current lake. Prior registration is required."
+  },
+  "temas": [
+   "agua",
+   "cultura",
+   "rutas",
+   "parques"
+  ],
+  "a_cubierto": false
+ },
+ "a3326f70ce": {
+  "id": "d6d3a5b0d8",
+  "es": {
+   "titulo": "El amor de Swann",
+   "resumen": "Proyección de 'El amor de Swann' en la Cineteca Madrid. La historia de un amor apasionado en la Belle Époque parisina, no recomendada para menores de 12 años."
+  },
+  "en": {
+   "titulo": "Swann in Love",
+   "resumen": "Screening of 'Swann in Love' at Cineteca Madrid. The story of a passionate love affair in Parisian Belle Époque, not recommended for those under 12."
+  },
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "09d0c7b6f5": {
+  "id": "362fe18601",
+  "es": {
+   "titulo": "El loro Pereyra",
+   "resumen": "Espectáculo de títeres 'El loro Pereyra' en el Teatro de Títeres de El Retiro. Una obra para disfrutar del arte de los títeres."
+  },
+  "en": {
+   "titulo": "Pereyra the Parrot",
+   "resumen": "Puppet show 'Pereyra the Parrot' at the El Retiro Puppet Theater. A performance to enjoy the art of puppetry."
+  },
+  "temas": [
+   "cultura",
+   "ninos"
+  ],
+  "a_cubierto": true
+ },
+ "ed4bec7dae": {
+  "id": "aba3c47e77",
+  "es": {
+   "titulo": "El último tiburón",
+   "resumen": "Proyección de 'El último tiburón' en la Cineteca Madrid. Un thriller sobre un tiburón blanco que aterroriza una población costera."
+  },
+  "en": {
+   "titulo": "The Last Shark",
+   "resumen": "Screening of 'The Last Shark' at Cineteca Madrid. A thriller about a great white shark terrorizing a coastal town."
+  },
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "a7912bc25f": {
+  "id": "d3b4d2c276",
+  "es": {
+   "titulo": "Exposición: Iguales ante la cámara",
+   "resumen": "Exposición del Museo Tiflológico de la ONCE con fotografías de autores con discapacidad visual grave. Una perspectiva única sobre la creación fotográfica."
+  },
+  "en": {
+   "titulo": "Exhibition: Equal Before the Camera",
+   "resumen": "Exhibition from the ONCE Tiflológico Museum featuring photographs by visually impaired artists. A unique perspective on photographic creation."
+  },
+  "temas": [
+   "museos",
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "814e7b6d4c": {
+  "id": "6963699ff3",
+  "es": {
+   "titulo": "Fanny y Alexander",
+   "resumen": "Proyección de 'Fanny y Alexander' en la Cineteca Madrid. La historia de dos hermanos en la Suecia de principios de siglo XX, no recomendada para menores de 12 años."
+  },
+  "en": {
+   "titulo": "Fanny and Alexander",
+   "resumen": "Screening of 'Fanny and Alexander' at Cineteca Madrid. The story of two siblings in early 20th-century Sweden, not recommended for those under 12."
+  },
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "8baf7842ec": {
+  "id": "d9b89694de",
+  "es": {
+   "titulo": "Inauguración de la Navidad en el Distrito de Retiro",
+   "resumen": "Comienza la Navidad en el Distrito de Retiro con pasacalles, gymkhana, pregón, espectáculo de luz y sonido, fuegos artificiales y zambomba flamenca."
+  },
+  "en": {
+   "titulo": "Christmas Inauguration in Retiro District",
+   "resumen": "Christmas begins in the Retiro District with a parade, gymkhana, proclamation, light and sound show, fireworks, and flamenco zambomba."
+  },
+  "temas": [
+   "navidad",
+   "fiestas",
+   "musica",
+   "ninos"
+  ],
+  "a_cubierto": false
+ },
+ "96a92a7a60": {
+  "id": "f208ceed1d",
+  "es": {
+   "titulo": "Itinerario Ornitológico Parque Emperatriz María de Austria",
+   "resumen": "Observación de aves en el Parque Emperatriz María de Austria. Un recorrido familiar para descubrir la biodiversidad del parque, se recomienda traer prismáticos."
+  },
+  "en": {
+   "titulo": "Birdwatching Itinerary Empress Maria of Austria Park",
+   "resumen": "Birdwatching in Empress Maria of Austria Park. A family-friendly tour to discover the park's biodiversity; binoculars are recommended."
+  },
+  "temas": [
+   "naturaleza",
+   "parques",
+   "rutas",
+   "ninos"
+  ],
+  "a_cubierto": false
+ },
+ "aad107c24d": {
+  "id": "4d8ad8a3b9",
+  "es": {
+   "titulo": "La lectora",
+   "resumen": "Proyección de 'La lectora' en la Cineteca Madrid. Una historia sobre el descubrimiento de los placeres de la vida a través de la lectura, no recomendada para menores de 12 años."
+  },
+  "en": {
+   "titulo": "The Reader",
+   "resumen": "Screening of 'The Reader' at Cineteca Madrid. A story about discovering life's pleasures through reading, not recommended for those under 12."
+  },
+  "temas": [
+   "pantalla",
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "26ef4494b3": {
+  "id": "50809215cc",
+  "es": {
+   "titulo": "La voz de la luna",
+   "resumen": "Última película de Federico Fellini. Sigue las aventuras de un hombre recién dado de alta de un centro de salud mental y sus amigos inadaptados en busca del amor. Apta para todos los públicos."
+  },
+  "en": {
+   "titulo": "The Voice of the Moon",
+   "resumen": "Federico Fellini's final film follows the adventures of a man recently released from a mental health facility and his misfit friends in search of love. Suitable for all audiences."
+  },
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "03a3d5c982": {
+  "id": "cb804f28ca",
+  "es": {
+   "titulo": "Las aventuras de Rapunzel",
+   "resumen": "Un espectáculo de 60 minutos para todos los públicos donde Rapunzel debe salvar a su camaleón. Una aventura musical llena de valores y canciones originales."
+  },
+  "en": {
+   "titulo": "The Adventures of Rapunzel",
+   "resumen": "A 60-minute show for all audiences where Rapunzel must save her chameleon. A musical adventure full of values and original songs."
+  },
+  "temas": [
+   "ninos",
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "fe9d061ae6": {
+  "id": "e175e63a6c",
+  "es": {
+   "titulo": "Los Miserables",
+   "resumen": "El aclamado musical narra la historia de Jean Valjean en la Francia del siglo XIX, su búsqueda de redención y su huida del inspector Javert, en medio de una revolución."
+  },
+  "en": {
+   "titulo": "Les Misérables",
+   "resumen": "The acclaimed musical tells the story of Jean Valjean in 19th-century France, his quest for redemption, and his pursuit by Inspector Javert amidst a revolution."
+  },
+  "temas": [
+   "cultura",
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "cda50490d8": {
+  "id": "c0a13a28b6",
+  "es": {
+   "titulo": "Mako, el tiburón de la muerte",
+   "resumen": "Proyección cinematográfica en la Cineteca Madrid."
+  },
+  "en": {
+   "titulo": "Mako, the Shark of Death",
+   "resumen": "Film screening at Cineteca Madrid."
+  },
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "c4d549aed4": {
+  "id": "23abe894aa",
+  "es": {
+   "titulo": "Microconciertos",
+   "resumen": "Disfruta de microconciertos gratuitos de música en vivo en diversas calles y plazas de Madrid durante diciembre. Variedad de grupos musicales."
+  },
+  "en": {
+   "titulo": "Micro-concerts",
+   "resumen": "Enjoy free micro-concerts of live music in various streets and squares of Madrid during December. Various musical groups."
+  },
+  "temas": [
+   "musica",
+   "cultura",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "8a89f0aebb": {
+  "id": "67339101c8",
+  "es": {
+   "titulo": "Música coral Coro Veredas",
+   "resumen": "Concierto navideño a cargo del Coro Veredas en la Iglesia del Perpetuo Socorro. Interpretará temas clásicos y tradicionales de Navidad."
+  },
+  "en": {
+   "titulo": "Choral Music Coro Veredas",
+   "resumen": "Christmas concert by Coro Veredas at the Iglesia del Perpetuo Socorro. They will perform classic and traditional Christmas themes."
+  },
+  "temas": [
+   "musica",
+   "navidad",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "162b6f8359": {
+  "id": "f80b617418",
+  "es": {
+   "titulo": "Navi pelis",
+   "resumen": "Ciclo de cine gratuito en el Centro Cultural Buenavista con películas como 'Pesadilla antes de Navidad', 'Solo en casa' y 'Frozen 2'."
+  },
+  "en": {
+   "titulo": "Xmas Movies",
+   "resumen": "Free film series at the Centro Cultural Buenavista featuring movies like 'The Nightmare Before Christmas', 'Home Alone', and 'Frozen 2'."
+  },
+  "temas": [
+   "pantalla",
+   "ninos",
+   "navidad",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "3013e34acd": {
+  "id": "2519e8f416",
+  "es": {
+   "titulo": "Orlando",
+   "resumen": "Película que narra la inmortal vida de Orlando, quien cambia de género a lo largo de los siglos. Recomendada para la igualdad de género."
+  },
+  "en": {
+   "titulo": "Orlando",
+   "resumen": "A film chronicling the immortal life of Orlando, who changes gender over the centuries. Recommended for promoting gender equality."
+  },
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "9e1a3b938f": {
+  "id": "31b15f73c7",
+  "es": {
+   "titulo": "Principiantes",
+   "resumen": "Drama ambientado en Londres en 1958 sobre un joven fotógrafo, la moda, la música y las tensiones raciales en Notting Hill. No recomendada para menores de 12 años."
+  },
+  "en": {
+   "titulo": "Beginners",
+   "resumen": "A drama set in 1958 London about a young photographer, fashion, music, and racial tensions in Notting Hill. Not recommended for under 12s."
+  },
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "737f4a23bf": {
+  "id": "28c7883fe7",
+  "es": {
+   "titulo": "Shrek",
+   "resumen": "Un ogro solitario debe rescatar a una princesa de un dragón para recuperar la paz en su pantano. Una aventura que desafía estereotipos."
+  },
+  "en": {
+   "titulo": "Shrek",
+   "resumen": "A lonely ogre must rescue a princess from a dragon to regain peace in his swamp. An adventure that challenges stereotypes."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "0e0fda4e32": {
+  "id": "b50fd67a31",
+  "es": {
+   "titulo": "Taller Crea tus propias cariocas",
+   "resumen": "Taller familiar para crear y bailar con cariocas hechas con materiales reutilizados. A partir de 7 años. Imprescindible reserva previa."
+  },
+  "en": {
+   "titulo": "Workshop Create Your Own Poi",
+   "resumen": "Family workshop to create and dance with poi made from recycled materials. For ages 7 and up. Advance booking essential."
+  },
+  "temas": [
+   "ninos",
+   "actividades",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "345c28419f": {
+  "id": "733787c6ed",
+  "es": {
+   "titulo": "Taller cuentacuentos 'Clota la gota'.",
+   "resumen": "Taller infantil (2-10 años) sobre el ciclo del agua con la historia de 'Clota la gota' y una manualidad de marcapáginas. Reserva previa."
+  },
+  "en": {
+   "titulo": "Storytelling Workshop 'Clota la gota'.",
+   "resumen": "Children's workshop (ages 2-10) about the water cycle with the story of 'Clota la gota' and a bookmark craft. Advance booking required."
+  },
+  "temas": [
+   "ninos",
+   "actividades",
+   "agua",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "86e7190114": {
+  "id": "85647d4980",
+  "es": {
+   "titulo": "Taller de Historia y Arte 'Madrid, ciudad en transformación'",
+   "resumen": "Recorrido histórico por Madrid desde la Edad Media hasta la actualidad, abordando urbanismo, arquitectura y arte. Sesiones en enero."
+  },
+  "en": {
+   "titulo": "History and Art Workshop 'Madrid, City in Transformation'",
+   "resumen": "Historical tour of Madrid from the Middle Ages to the present, covering urbanism, architecture, and art. Sessions in January."
+  },
+  "temas": [
+   "cultura",
+   "museos",
+   "rutas"
+  ],
+  "a_cubierto": true
+ },
+ "308163b276": {
+  "id": "a15b4aa351",
+  "es": {
+   "titulo": "Talleres infantiles",
+   "resumen": "Talleres gratuitos para niños en la Plaza de Daoíz y Velarde. Entrada libre hasta completar aforo. Fechas en diciembre."
+  },
+  "en": {
+   "titulo": "Children's Workshops",
+   "resumen": "Free workshops for children in Plaza de Daoíz y Velarde. Free entry until capacity is reached. Dates in December."
+  },
+  "temas": [
+   "ninos",
+   "actividades",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "62561a7c93": {
+  "id": "2bfe29e6ab",
+  "es": {
+   "titulo": "Techos de Madrid",
+   "resumen": "Exposición de maquetas de cúpulas y chapiteles de edificios madrileños, realizadas con diversos materiales. Abierta de lunes a sábado."
+  },
+  "en": {
+   "titulo": "Roofs of Madrid",
+   "resumen": "Exhibition of models of domes and spires of Madrid buildings, made with various materials. Open Monday to Saturday."
+  },
+  "temas": [
+   "cultura",
+   "museos",
+   "arte"
+  ],
+  "a_cubierto": true
+ },
+ "94b8c44d45": {
+  "id": "aa285a3191",
+  "es": {
+   "titulo": "Tertulias de filosofía - Biblioteca Ángel González",
+   "resumen": "Taller mensual de iniciación a la filosofía con tertulias argumentadas. Sesiones los viernes de enero. Inscripción previa necesaria."
+  },
+  "en": {
+   "titulo": "Philosophy Gatherings - Ángel González Library",
+   "resumen": "Monthly introductory philosophy workshop with reasoned discussions. Sessions on Fridays in January. Advance registration required."
+  },
+  "temas": [
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": true
+ },
+ "47d54095db": {
+  "id": "101c873261",
+  "es": {
+   "titulo": "Tiburón",
+   "resumen": "Clásico del cine de suspense. Un pueblo costero es aterrorizado por un tiburón blanco, y un equipo se une para cazarlo."
+  },
+  "en": {
+   "titulo": "Jaws",
+   "resumen": "A classic suspense film. A coastal town is terrorized by a great white shark, and a team unites to hunt it down."
+  },
+  "temas": [
+   "pantalla",
+   "cultura",
+   "agua"
+  ],
+  "a_cubierto": true
+ },
+ "0d22b86229": {
+  "id": "42090b9dee",
+  "es": {
+   "titulo": "Tiroriro",
+   "resumen": "Espectáculo familiar donde la pianista y actriz Esther Toledano interpreta bandas sonoras de cine con música, humor y juegos."
+  },
+  "en": {
+   "titulo": "Tiroriro",
+   "resumen": "Family show where pianist and actress Esther Toledano performs famous film soundtracks with music, humor, and games."
+  },
+  "temas": [
+   "ninos",
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "8fb03cb5c6": {
+  "id": "93073f4a28",
+  "es": {
+   "titulo": "Trap trap - Trapo Mimo",
+   "resumen": "Espectáculo infantil de mimo recomendado para niños a partir de 2 años."
+  },
+  "en": {
+   "titulo": "Trap trap - Trapo Mimo",
+   "resumen": "Children's mime show recommended for children aged 2 and up."
+  },
+  "temas": [
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "262a753615": {
+  "id": "7a78349bed",
+  "es": {
+   "titulo": "Tren de la Navidad",
+   "resumen": "Recorrido navideño en tren por las calles de Chamberí, lleno de magia, luces y música. Horarios variados y días festivos."
+  },
+  "en": {
+   "titulo": "Christmas Train",
+   "resumen": "Christmas train ride through the streets of Chamberí, full of magic, lights, and music. Various schedules and holiday dates."
+  },
+  "temas": [
+   "navidad",
+   "cultura",
+   "ninos"
+  ],
+  "a_cubierto": true
+ },
+ "aa482c4d27": {
+  "id": "1316920c44",
+  "es": {
+   "titulo": "Visita de Papá Noel",
+   "resumen": "Los niños podrán conocer a Papá Noel, entregar sus cartas y vivir la ilusión navideña en familia en el Centro Cultural Nicolás Salmerón."
+  },
+  "en": {
+   "titulo": "Visit from Santa Claus",
+   "resumen": "Children can meet Santa Claus, hand over their letters, and experience the Christmas magic with their families at the Centro Cultural Nicolás Salmerón."
+  },
+  "temas": [
+   "ninos",
+   "navidad",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "77baafe990": {
+  "id": "d15c55e8c5",
+  "es": {
+   "titulo": "Mesas literarias. Zamora Negra",
+   "resumen": "El I Festival de Cultura Noir en Zamora incluye mesas literarias, cine fórum, talleres y rutas. La Biblioteca Pública acoge encuentros con autores y la exposición 'Killers'."
+  },
+  "en": {
+   "titulo": "Literary Panels. Zamora Negra",
+   "resumen": "The 1st Noir Culture Festival in Zamora features literary panels, film forums, workshops, and routes. The Public Library hosts author encounters and the 'Killers' exhibition."
+  },
+  "temas": [
+   "cultura",
+   "libros",
+   "rutas"
+  ],
+  "a_cubierto": true
+ },
+ "69d4c6e2e5": {
+  "id": "de96179350",
+  "es": {
+   "titulo": "'La panadería de la abuela' (LA IMAGINACIÓN TEATRO)",
+   "resumen": "Espectáculo de cuentos y canciones tradicionales que rememora las costumbres de antaño, con participación del público. Duración: 50 min."
+  },
+  "en": {
+   "titulo": "'Grandma's Bakery' (LA IMAGINACIÓN TEATRO)",
+   "resumen": "A show of traditional stories and songs that recalls old customs, with audience participation. Duration: 50 min."
+  },
+  "temas": [
+   "cultura",
+   "ninos",
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "d227debd63": {
+  "id": "465e2825bd",
+  "es": {
+   "titulo": "'Lázaro de Tormes' (CARLOS ALBA)",
+   "resumen": "Adaptación teatral del clásico de la novela picaresca, con humor y complicidad, que retrata la sociedad española del siglo XVI. Duración: 60 min."
+  },
+  "en": {
+   "titulo": "'Lázaro de Tormes' (CARLOS ALBA)",
+   "resumen": "Theatrical adaptation of the picaresque novel classic, with humor and audience engagement, portraying 16th-century Spanish society. Duration: 60 min."
+  },
+  "temas": [
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": true
+ },
+ "0699bb4eb1": {
+  "id": "9100b27c5c",
+  "es": {
+   "titulo": "'Ópera para niños y niñas Hansel y Grettel' (FERRO TEATRO)",
+   "resumen": "Adaptación infantil de la ópera 'Hansel y Gretel', con fragmentos musicales adaptados y una dramaturgia ágil que integra al público."
+  },
+  "en": {
+   "titulo": "'Opera for Children Hansel and Gretel' (FERRO TEATRO)",
+   "resumen": "Children's adaptation of the opera 'Hansel and Gretel', with adapted musical excerpts and an agile dramaturgy that involves the audience."
+  },
+  "temas": [
+   "ninos",
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "584d4dc1ba": {
+  "id": "0dcee94b5c",
+  "es": {
+   "titulo": "'Una historia entre miles' (COLORÍN Y COLORADA)",
+   "resumen": "Obra de teatro de suspense para adultos que mezcla comedia y drama, explorando temas como el suicidio, el amor y la esperanza. Dos amigos se reencuentran tras la pandemia para compartir sus vivencias en una trama que también aborda el humor y la vida."
+  },
+  "en": {
+   "titulo": "'A Story Among Thousands' (COLORÍN Y COLORADA)",
+   "resumen": "A suspenseful adult play blending comedy and drama, exploring themes like suicide, love, and hope. Two friends reunite post-pandemic to share their experiences in a story that also touches on humor and life."
+  },
+  "temas": [
+   "cultura",
+   "musica"
+  ],
+  "a_cubierto": null
+ },
+ "dc9fc4c2ad": {
+  "id": "8775e0b7f3",
+  "es": {
+   "titulo": "Taller de Navidad: 'Gincana en el Museo'",
+   "resumen": "El Museo de Ávila ofrece un taller navideño para niños que combina aprendizaje y diversión. Es una actividad gratuita, pero se requiere reserva previa."
+  },
+  "en": {
+   "titulo": "Christmas Workshop: 'Museum Scavenger Hunt'",
+   "resumen": "The Museum of Ávila offers a Christmas workshop for children that combines learning and fun. It is a free activity, but prior reservation is required."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "b2eeaab32a": {
+  "id": "f40ac1a10e",
+  "es": {
+   "titulo": "Jornadas y Presentación del Itinerario 'Un Paisaje de Batalla'",
+   "resumen": "Jornadas sobre turismo bélico responsable, presentación de un itinerario y visita guiada a un fortín. Requiere inscripción previa y algunas actividades tienen plazas limitadas."
+  },
+  "en": {
+   "titulo": "Days and Presentation of the 'Battle Landscape' Itinerary",
+   "resumen": "Conferences on responsible war tourism, presentation of an itinerary, and a guided tour of a fortification. Pre-registration is required, and some activities have limited spots."
+  },
+  "temas": [
+   "cultura",
+   "rutas",
+   "actividades"
+  ],
+  "a_cubierto": null
+ },
+ "aaf21d6ef8": {
+  "id": "1394d569a3",
+  "es": {
+   "titulo": "Cuentacuentos 'Tarde de cuentos en Navidad'",
+   "resumen": "Mercedes Herrero ofrecerá una tarde de cuentos navideños en la Biblioteca Pública de Palencia. La entrada es libre hasta completar aforo y es para mayores de 4 años."
+  },
+  "en": {
+   "titulo": "Storytelling 'Christmas Story Afternoon'",
+   "resumen": "Mercedes Herrero will present a Christmas storytelling session at the Public Library of Palencia. Entry is free until capacity is reached and is for ages 4 and up."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "c02742a991": {
+  "id": "0c49d1d922",
+  "es": {
+   "titulo": "Cuentacuentos 'Cuentos de principio a fin'",
+   "resumen": "Abrapalabra Cuentacuentos presenta un espectáculo interactivo que combina contar y cantar historias en la Biblioteca Pública de Palencia. Entrada libre hasta completar aforo."
+  },
+  "en": {
+   "titulo": "Storytelling 'Stories from Beginning to End'",
+   "resumen": "Abrapalabra Cuentacuentos presents an interactive show combining storytelling and singing at the Public Library of Palencia. Entry is free until capacity is reached."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "6d842f57c8": {
+  "id": "22281a0a6b",
+  "es": {
+   "titulo": "Magia en Navidad: 'Magia entre libros' con Francisco Mousinho",
+   "resumen": "Espectáculo de magia familiar a cargo de Francisco Mousinho en la Biblioteca Pública de Zamora. La entrada es libre hasta completar aforo. También habrá sorteo de libros y material de magia."
+  },
+  "en": {
+   "titulo": "Magic at Christmas: 'Magic Among Books' with Francisco Mousinho",
+   "resumen": "A family magic show by Francisco Mousinho at the Public Library of Zamora. Entry is free until capacity is reached. There will also be a raffle for books and magic supplies."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "7f082657f2": {
+  "id": "f11588b309",
+  "es": {
+   "titulo": "Magia en Navidad: 'Magia entre libros' con Martilda",
+   "resumen": "La maga y actriz Martilda ofrecerá un espectáculo de magia familiar en la Biblioteca Pública de Zamora. La entrada es libre hasta completar aforo. Se sortearán libros y material de magia."
+  },
+  "en": {
+   "titulo": "Magic at Christmas: 'Magic Among Books' with Martilda",
+   "resumen": "Magician and actress Martilda will present a family magic show at the Public Library of Zamora. Entry is free until capacity is reached. Books and magic supplies will be raffled."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "5523899d6d": {
+  "id": "1c98b412b4",
+  "es": {
+   "titulo": "'Magia, humor y participación' (MAGO REBOR)",
+   "resumen": "Espectáculo de magia familiar, participativo y con humor de Mago Rebor, diseñado para que niños y adultos disfruten juntos. La duración es de 70 minutos."
+  },
+  "en": {
+   "titulo": "'Magic, Humor, and Participation' (MAGO REBOR)",
+   "resumen": "A family magic show by Mago Rebor, featuring participation and humor, designed for both children and adults to enjoy together. The duration is 70 minutes."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "847d7f2f2e": {
+  "id": "49f7c80ebe",
+  "es": {
+   "titulo": "'Pasacalles' (ANIMARTS)",
+   "resumen": "Espectáculo de pasacalles con varias opciones temáticas, incluyendo un dirigible gigante, un barco, caballos luminosos y un buzón navideño para recoger cartas. Duración: 50 min."
+  },
+  "en": {
+   "titulo": "'Street Parade' (ANIMARTS)",
+   "resumen": "A street parade show with various thematic options, including a giant airship, a ship, illuminated horses, and a Christmas mailbox for collecting letters. Duration: 50 min."
+  },
+  "temas": [
+   "cultura",
+   "fiestas",
+   "ninos"
+  ],
+  "a_cubierto": null
+ },
+ "244fefc473": {
+  "id": "90739d8f1d",
+  "es": {
+   "titulo": "Taller infantil de juegos de mesa 'Juega en la biblioteca'",
+   "resumen": "Taller de juegos de mesa para niños a partir de 7 años en la Biblioteca Pública de Palencia. Hay 15 plazas disponibles y se requiere inscripción en la Sala Infantil."
+  },
+  "en": {
+   "titulo": "Children's Board Game Workshop 'Play at the Library'",
+   "resumen": "A board game workshop for children aged 7 and up at the Public Library of Palencia. There are 15 spots available, and registration is required at the Children's Section."
+  },
+  "temas": [
+   "ninos",
+   "actividades",
+   "libros"
+  ],
+  "a_cubierto": true
+ },
+ "a5dfa2b165": {
+  "id": "fe1187ad45",
+  "es": {
+   "titulo": "El Día Más Corto [ED+C]",
+   "resumen": "Celebración del cortometraje en la Biblioteca Pública de Segovia con la proyección de cuatro cortometrajes premiados en los Goya. Duración total: 43 minutos. Recomendado para mayores de 14 años."
+  },
+  "en": {
+   "titulo": "The Shortest Day [ED+C]",
+   "resumen": "A celebration of short films at the Public Library of Segovia, featuring the screening of four Goya Award-winning short films. Total duration: 43 minutes. Recommended for ages 14 and up."
+  },
+  "temas": [
+   "cultura",
+   "pantalla",
+   "libros"
+  ],
+  "a_cubierto": true
+ },
+ "4fab06c996": {
+  "id": "e866e6378e",
+  "es": {
+   "titulo": "'El sillón mágico' (PANDORA ANIMACIÓN)",
+   "resumen": "Espectáculo de cuentacuentos donde un sillón mágico transforma al protagonista en diferentes personajes que narran sus historias. Duración: 60 min."
+  },
+  "en": {
+   "titulo": "'The Magic Armchair' (PANDORA ANIMACIÓN)",
+   "resumen": "A storytelling show where a magic armchair transforms the protagonist into different characters who narrate their stories. Duration: 60 min."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "02437ba0e3": {
+  "id": "8e823edf91",
+  "es": {
+   "titulo": "'La princesa del hielo' (FÉNIX PRODUCCIONES)",
+   "resumen": "Adaptación teatral musical de 'La princesa del hielo', donde dos hermanas enfrentan sus miedos para descubrir el poder del amor verdadero. Duración: 70 min."
+  },
+  "en": {
+   "titulo": "'The Ice Princess' (FÉNIX PRODUCCIONES)",
+   "resumen": "A musical theater adaptation of 'The Ice Princess', where two sisters face their fears to discover the power of true love. Duration: 70 min."
+  },
+  "temas": [
+   "cultura",
+   "musica",
+   "ninos"
+  ],
+  "a_cubierto": true
+ },
+ "3af1411e3e": {
+  "id": "2b13827309",
+  "es": {
+   "titulo": "'La ratita presumida' (TROPOS, TEATRO DE TITERES)",
+   "resumen": "Versión cómica y musical del cuento tradicional 'La ratita presumida', con títeres, canciones y retahílas infantiles. Duración: 45 min."
+  },
+  "en": {
+   "titulo": "'The Vain Little Mouse' (TROPOS, PUPPET THEATER)",
+   "resumen": "A comedic and musical version of the traditional tale 'The Vain Little Mouse', featuring puppets, songs, and children's rhymes. Duration: 45 min."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "c5e9e51fc9": {
+  "id": "1289ac6b3d",
+  "es": {
+   "titulo": "'Magia con juguetes' (MAGO OSKI)",
+   "resumen": "Espectáculo de magia interactivo y familiar con humor, donde los juguetes y el público son los protagonistas. Duración: 60 min."
+  },
+  "en": {
+   "titulo": "'Magic with Toys' (MAGO OSKI)",
+   "resumen": "An interactive and family-friendly magic show with humor, where toys and the audience are the main stars. Duration: 60 min."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "51171f60fa": {
+  "id": "f17c460bcf",
+  "es": {
+   "titulo": "'Rocío Durcal es inolvidable' (TXALO)",
+   "resumen": "Carmen Morales revisa la vida y canciones de su madre, Rocío Dúrcal, en un musical que mezcla nostalgia, humor y momentos entrañables. Duración: 90 min."
+  },
+  "en": {
+   "titulo": "'Rocío Durcal is Unforgettable' (TXALO)",
+   "resumen": "Carmen Morales reviews the life and songs of her mother, Rocío Dúrcal, in a musical that blends nostalgia, humor, and endearing moments. Duration: 90 min."
+  },
+  "temas": [
+   "cultura",
+   "musica",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "a9be51d36b": {
+  "id": "ab9da60a3f",
+  "es": {
+   "titulo": "'Trío inmortal: Nino Bravo, Camilo Sesto y Raphael' (JOSÉ ORTIZ)",
+   "resumen": "Espectáculo de teatro cómico que rinde homenaje a los icónicos cantantes Nino Bravo, Camilo Sesto y Raphael. Duración: 50 min."
+  },
+  "en": {
+   "titulo": "'Immortal Trio: Nino Bravo, Camilo Sesto, and Raphael' (JOSÉ ORTIZ)",
+   "resumen": "A comedic theater show paying tribute to the iconic singers Nino Bravo, Camilo Sesto, and Raphael. Duration: 50 min."
+  },
+  "temas": [
+   "cultura",
+   "musica",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "a4fa787f4d": {
+  "id": "a4ea29affe",
+  "es": {
+   "titulo": "Jeanette (50 años de carrera)",
+   "resumen": "Concierto de Jeanette celebrando 50 años de carrera, repasando sus éxitos como 'Soy rebelde' y 'Por qué te vas'. Un viaje sonoro y visual por su universo musical."
+  },
+  "en": {
+   "titulo": "Jeanette (50 Years of Career)",
+   "resumen": "Jeanette's concert celebrating 50 years in music, revisiting her hits like 'Soy rebelde' and 'Por qué te vas'. A sound and visual journey through her musical universe."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null
+ },
+ "d55d5def60": {
+  "id": "f5dfac9e39",
+  "es": {
+   "titulo": "Anestesia + Cobra",
+   "resumen": "Concierto de Anestesia celebrando el 30 aniversario de su LP 'Erantzun', con la actuación también del grupo Cobra. Sala Jimmy Jazz."
+  },
+  "en": {
+   "titulo": "Anestesia + Cobra",
+   "resumen": "Anestesia concert celebrating the 30th anniversary of their LP 'Erantzun', also featuring the band Cobra. Sala Jimmy Jazz."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "3bcfbb370a": {
+  "id": "95cb570eb5",
+  "es": {
+   "titulo": "Navidad 2026-2027 en Euskalduna: JANUS LESTER",
+   "resumen": "Jokin Pinatxo (Janus Lester) presenta su nuevo disco 'Lore' en el Palacio Euskalduna, ofreciendo una mezcla de pop, folk y electrónica con influencias anglosajonas."
+  },
+  "en": {
+   "titulo": "Christmas 2026-2027 at Euskalduna: JANUS LESTER",
+   "resumen": "Jokin Pinatxo (Janus Lester) presents his new album 'Lore' at the Euskalduna Palace, offering a mix of pop, folk, and electronic music with Anglo-Saxon influences."
+  },
+  "temas": [
+   "musica",
+   "cultura",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "e4479c3618": {
+  "id": "2c6225768e",
+  "es": {
+   "titulo": "Ruper Ordorika & Mugalariak: concierto de navidad",
+   "resumen": "Ruper Ordorika & Mugalariak ofrecerán un concierto especial de Navidad en el Kafe Antzokia de Bilbao."
+  },
+  "en": {
+   "titulo": "Ruper Ordorika & Mugalariak: Christmas Concert",
+   "resumen": "Ruper Ordorika & Mugalariak will perform a special Christmas concert at the Kafe Antzokia in Bilbao."
+  },
+  "temas": [
+   "musica",
+   "navidad",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "b8609ee8a8": {
+  "id": "5f1afda1fc",
+  "es": {
+   "titulo": "Concierto de Lia Kali en Bilbao",
+   "resumen": "Disfruta de la voz única de Lia Kali en Bilbao. Su música fusiona reggae, soul y sonidos urbanos con letras personales sobre libertad. Una de las voces destacadas de la escena musical actual."
+  },
+  "en": {
+   "titulo": "Lia Kali Concert in Bilbao",
+   "resumen": "Enjoy Lia Kali's unique voice in Bilbao. Her music blends reggae, soul, and urban sounds with personal lyrics about freedom. She is one of the most prominent voices in today's music scene."
+  },
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": null
+ },
+ "4cd36548c8": {
+  "id": "412d59adf5",
+  "es": {
+   "titulo": "Fito y Fitipaldis en Pamplona con Aullidos Tour",
+   "resumen": "Fito & Fitipaldis regresan a Pamplona con su Aullidos Tour en un formato más íntimo. Podrás escuchar temas de su último disco y clásicos de la banda en el Auditorio Baluarte."
+  },
+  "en": {
+   "titulo": "Fito y Fitipaldis in Pamplona with Aullidos Tour",
+   "resumen": "Fito & Fitipaldis return to Pamplona with their Aullidos Tour in a more intimate format. You can listen to songs from their latest album and band classics at the Baluarte Auditorium."
+  },
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "d3e34ca6f6": {
+  "id": "7f8ba564da",
+  "es": {
+   "titulo": "Cancelado: \"Gran Circo Acrobático de China\"",
+   "resumen": "El espectáculo \"Gran Circo Acrobático de China\", que prometía ser un deleite visual con más de 30 artistas, ha sido cancelado. Originalmente se presentaba en el Social Antzokia."
+  },
+  "en": {
+   "titulo": "Cancelled: \"Great Chinese Acrobatic Circus\"",
+   "resumen": "The \"Great Chinese Acrobatic Circus\" show, which promised a visual delight with over 30 artists, has been cancelled. It was originally scheduled to be presented at the Social Antzokia."
+  },
+  "temas": [
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "011ab2e9ab": {
+  "id": "efbaa95653",
+  "es": {
+   "titulo": "Festival ZKZ Topaketa 2026: Gala de circo en Zalla",
+   "resumen": "Disfruta de una gala de circo para todos los públicos dentro del Festival ZKZ Topaketa 2026 en Zalla. Un espectáculo con humor, entretenimiento y habilidades circenses profesionales."
+  },
+  "en": {
+   "titulo": "ZKZ Topaketa Festival 2026: Circus Gala in Zalla",
+   "resumen": "Enjoy a circus gala for all audiences as part of the ZKZ Topaketa Festival 2026 in Zalla. A show featuring humor, entertainment, and professional circus skills."
+  },
+  "temas": [
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "dfecea4d52": {
+  "id": "3fd53cfbff",
+  "es": {
+   "titulo": "Concierto de Navidad de Biotz Alai abesbatza en Getxo",
+   "resumen": "La coral Biotz Alai celebra su tradicional Concierto de Navidad en Muxikebarri. Disfruta de un repertorio de villancicos y obras corales para vivir el espíritu navideño."
+  },
+  "en": {
+   "titulo": "Biotz Alai Choir's Christmas Concert in Getxo",
+   "resumen": "The Biotz Alai choir celebrates its traditional Christmas Concert at Muxikebarri. Enjoy a repertoire of carols and choral works to experience the Christmas spirit."
+  },
+  "temas": [
+   "musica",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "ca48d5ed9b": {
+  "id": "4d0fd7efea",
+  "es": {
+   "titulo": "\"Tretatxu\" en Donostia / San Sebastián",
+   "resumen": "Anita Maravillas & Portal 71 presentan \"Tretatxu\", la historia de un bandolero admirado por su pueblo. Un espectáculo para todos los públicos lleno de aventuras, humor y ternura."
+  },
+  "en": {
+   "titulo": "\"Tretatxu\" in Donostia / San Sebastián",
+   "resumen": "Anita Maravillas & Portal 71 present \"Tretatxu\", the story of a bandit admired by his people. A show for all audiences filled with adventure, humor, and tenderness."
+  },
+  "temas": [
+   "cultura",
+   "ninos"
+  ],
+  "a_cubierto": true
+ },
+ "a5cba9a0e5": {
+  "id": "53e1814586",
+  "es": {
+   "titulo": "\"Afines\" de Marcat Dance en Donostia / San Sebastián",
+   "resumen": "La compañía Marcat Dance presenta \"Afines\", una pieza de danza contemporánea que explora la conexión entre dos cuerpos a través del movimiento y el lenguaje corporal."
+  },
+  "en": {
+   "titulo": "\"Afines\" by Marcat Dance in Donostia / San Sebastián",
+   "resumen": "The company Marcat Dance presents \"Afines\", a contemporary dance piece exploring the connection between two bodies through movement and body language."
+  },
+  "temas": [
+   "cultura",
+   "deporte"
+  ],
+  "a_cubierto": true
+ },
+ "6d2585a06c": {
+  "id": "67bad03456",
+  "es": {
+   "titulo": "Concierto de Maskak + Gere en Azpeitia",
+   "resumen": "Los grupos Maskak y Gere actuarán en San Agustin Kulturgunea. Maskak presentará su nuevo trabajo \"Siklikkoak\" y Gere ofrecerá su electrónica melancólica."
+  },
+  "en": {
+   "titulo": "Maskak + Gere Concert in Azpeitia",
+   "resumen": "The bands Maskak and Gere will perform at San Agustin Kulturgunea. Maskak will present their new work \"Siklikkoak\" and Gere will offer their melancholic electronic music."
+  },
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "e8d00f88bc": {
+  "id": "d5d422ce2d",
+  "es": {
+   "titulo": "Festival de Cortos de Humor de Arrigorriaga - Humor en Corto 2026",
+   "resumen": "El Festival Humor en Corto celebra su 25 aniversario en Arrigorriaga. Disfruta de más de 60 cortometrajes, encuentros profesionales y espectáculos de humor en vivo."
+  },
+  "en": {
+   "titulo": "Arrigorriaga Short Film Festival - Humor en Corto 2026",
+   "resumen": "The Humor en Corto Festival celebrates its 25th anniversary in Arrigorriaga. Enjoy over 60 short films, professional meetings, and live comedy shows."
+  },
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "39d15e6291": {
+  "id": "bfd5a9cf08",
+  "es": {
+   "titulo": "Iber Rock Tributos: Extremoduro y Marea en Vitoria-Gasteiz",
+   "resumen": "Disfruta de una noche de tributos a Extremoduro y Marea con las bandas Amor Castúo y Perros Verdes en la Sala Kubik. Más de 3 horas de música en directo."
+  },
+  "en": {
+   "titulo": "Iber Rock Tributes: Extremoduro and Marea in Vitoria-Gasteiz",
+   "resumen": "Enjoy a night of tributes to Extremoduro and Marea with the bands Amor Castúo and Perros Verdes at Sala Kubik. Over 3 hours of live music."
+  },
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "dea75b4e33": {
+  "id": "e79905c8be",
+  "es": {
+   "titulo": "Candlelight Bilbao: \"Navidad: Cascanueces y clásicos navideños\"",
+   "resumen": "Experimenta \"Cascanueces y clásicos navideños\" a la luz de las velas en Bilbao. Un concierto que combina piezas de ballet, música clásica y villancicos tradicionales."
+  },
+  "en": {
+   "titulo": "Candlelight Bilbao: \"Christmas: The Nutcracker and Christmas Classics\"",
+   "resumen": "Experience \"The Nutcracker and Christmas Classics\" by candlelight in Bilbao. A concert combining ballet pieces, classical music, and traditional carols."
+  },
+  "temas": [
+   "musica",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "91b448eafe": {
+  "id": "57c51cca7c",
+  "es": {
+   "titulo": "Zornotzako Musika Banda: \"Sustraien aztarnak\" en Amorebieta-Etxano",
+   "resumen": "La Zornotzako Musika Banda presenta \"Sustraien aztarnak\", un concierto que une pasado y presente a través de la música, en colaboración con la banda Seiren."
+  },
+  "en": {
+   "titulo": "Zornotzako Musika Banda: \"Sustraien aztarnak\" in Amorebieta-Etxano",
+   "resumen": "The Zornotzako Musika Banda presents \"Sustraien aztarnak\", a concert that connects past and present through music, in collaboration with the band Seiren."
+  },
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "21bce980e9": {
+  "id": "8dd831a4ec",
+  "es": {
+   "titulo": "Petite Lorena: \"Tremenda\" en Pamplona/Iruña",
+   "resumen": "La humorista Petite Lorena presenta su espectáculo \"Tremenda\" en Pamplona. Prepárate para reír sin parar con su humor afilado y su peculiar visión del mundo."
+  },
+  "en": {
+   "titulo": "Petite Lorena: \"Tremenda\" in Pamplona/Iruña",
+   "resumen": "Comedian Petite Lorena presents her show \"Tremenda\" in Pamplona. Get ready to laugh non-stop with her sharp humor and unique worldview."
+  },
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "346e7cb582": {
+  "id": "246e7c32c5",
+  "es": {
+   "titulo": "Ezpalak - Fin de gira + Periferia en Donostia / San Sebastián",
+   "resumen": "Ezpalak se despide temporalmente de los escenarios con un concierto especial en Intxaurrondo, acompañado de la banda Periferia. Una noche para celebrar su trayectoria."
+  },
+  "en": {
+   "titulo": "Ezpalak - End of Tour + Periferia in Donostia / San Sebastián",
+   "resumen": "Ezpalak says a temporary farewell to the stage with a special concert at Intxaurrondo, accompanied by the band Periferia. A night to celebrate their career."
+  },
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "a08f5c7169": {
+  "id": "7febe6225b",
+  "es": {
+   "titulo": "\"Go!azen 13.0\" en Leioa",
+   "resumen": "La 13ª temporada de \"Go!azen\" se traslada a la Wellington Music Academy en Leioa. Nuevos alumnos y profesores se unen a los habituales en esta edición."
+  },
+  "en": {
+   "titulo": "\"Go!azen 13.0\" in Leioa",
+   "resumen": "The 13th season of \"Go!azen\" moves to the Wellington Music Academy in Leioa. New students and teachers join the regulars in this edition."
+  },
+  "temas": [
+   "musica",
+   "ninos"
+  ],
+  "a_cubierto": true
+ },
+ "88ef423f00": {
+  "id": "18f45ff95a",
+  "es": {
+   "titulo": "Concierto de KABRöNES!!! + Lepoka en Villava/Atarrabia",
+   "resumen": "La banda KABRöNES!!! y el grupo LEPOKA actuarán en la Sala Totem. Una noche de música en directo para disfrutar."
+  },
+  "en": {
+   "titulo": "KABRöNES!!! + Lepoka Concert in Villava/Atarrabia",
+   "resumen": "The band KABRöNES!!! and the group LEPOKA will perform at Sala Totem. A night of live music to enjoy."
+  },
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "4aa4403fba": {
+  "id": "fa1e28d47b",
+  "es": {
+   "titulo": "Amarauna 2026: \"La voz de los objetos rechazados\" en Vitoria-Gasteiz",
+   "resumen": "Descubre \"La voz de los objetos rechazados\", un \"exponcierto\" del artista Tunipanea en Vitoria-Gasteiz. Explora instrumentos musicales experimentales creados con materiales reciclados."
+  },
+  "en": {
+   "titulo": "Amarauna 2026: \"The Voice of Rejected Objects\" in Vitoria-Gasteiz",
+   "resumen": "Discover \"The Voice of Rejected Objects\", an \"exponcert\" by artist Tunipanea in Vitoria-Gasteiz. Explore experimental musical instruments made from recycled materials."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "984348786f": {
+  "id": "adc5373a2f",
+  "es": {
+   "titulo": "\"Lucia Joyce. un pequeño drama en movimiento\" en Getxo",
+   "resumen": "Un drama en movimiento que explora la vida de Lucía Joyce, hija de James Joyce. Un homenaje a la danza, la libertad y el arte de sentir."
+  },
+  "en": {
+   "titulo": "\"Lucia Joyce. A Little Drama in Motion\" in Getxo",
+   "resumen": "A drama in motion exploring the life of Lucía Joyce, daughter of James Joyce. A tribute to dance, freedom, and the art of feeling."
+  },
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "5ec8e3c5bb": {
+  "id": "334e8280c3",
+  "es": {
+   "titulo": "\"Abentura Historiaurrean\" en Donostia / San Sebastián",
+   "resumen": "Película de animación infantil \"Abentura Historiaurrean\" en el Museo San Telmo. Vick y sus amigos viajan al pasado y viven emocionantes aventuras."
+  },
+  "en": {
+   "titulo": "\"Prehistoric Adventure\" in Donostia / San Sebastián",
+   "resumen": "Children's animated film \"Prehistoric Adventure\" at the San Telmo Museum. Vick and his friends travel to the past and experience exciting adventures."
+  },
+  "temas": [
+   "ninos",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "0402b527fb": {
+  "id": "c32b4d32d7",
+  "es": {
+   "titulo": "\"The Jury Experience: Travesía Mortal\" en Bilbao",
+   "resumen": "Participa como jurado en \"The Jury Experience: Travesía Mortal\", un drama judicial interactivo en la Sociedad Filarmónica de Bilbao. Escucha, analiza y decide."
+  },
+  "en": {
+   "titulo": "\"The Jury Experience: Mortal Crossing\" in Bilbao",
+   "resumen": "Participate as a juror in \"The Jury Experience: Mortal Crossing\", an interactive judicial drama at the Bilbao Philharmonic Society. Listen, analyze, and decide."
+  },
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "02058f0409": {
+  "id": "adbb7c72ce",
+  "es": {
+   "titulo": "Día del Euskera 2026 en Markina-Xemein: \"Nor naizen baneki\"",
+   "resumen": "Celebra el Día del Euskera en Markina-Xemein con la obra \"Nor naizen baneki\". Una reflexión teatral sobre la identidad y el autoconocimiento."
+  },
+  "en": {
+   "titulo": "Euskera Day 2026 in Markina-Xemein: \"If I Knew Who I Am\"",
+   "resumen": "Celebrate Euskera Day in Markina-Xemein with the play \"Nor naizen baneki\". A theatrical reflection on identity and self-knowledge."
+  },
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "69d6e2af10": {
+  "id": "0b523c6731",
+  "es": {
+   "titulo": "\"Gabon kontua\" en Bilbao",
+   "resumen": "Vive una experiencia mágica con \"Gabon kontua\" en Bilbao. Un cuento bilingüe cantado y bailado para toda la familia, con música en directo y un gran elenco."
+  },
+  "en": {
+   "titulo": "\"Gabon kontua\" in Bilbao",
+   "resumen": "Experience a magical journey with \"Gabon kontua\" in Bilbao. A bilingual tale sung and danced for the whole family, featuring live music and a large cast."
+  },
+  "temas": [
+   "navidad",
+   "cultura",
+   "ninos"
+  ],
+  "a_cubierto": true
+ },
+ "c3d7fe77ef": {
+  "id": "d019c71497",
+  "es": {
+   "titulo": "PEPPERMINT SEXTET Kolektif en Donostia / San Sebastián",
+   "resumen": "El grupo Peppermint Sextet presenta su nuevo disco \"Bixi bixi\" en Donostia. Disfruta de su fusión musical en directo."
+  },
+  "en": {
+   "titulo": "PEPPERMINT SEXTET Kolektif in Donostia / San Sebastián",
+   "resumen": "The group Peppermint Sextet presents their new album \"Bixi bixi\" in Donostia. Enjoy their live musical fusion."
+  },
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "c8baedf056": {
+  "id": "c4e7e65af1",
+  "es": {
+   "titulo": "\"Anónima\" de Vaivén Circo en Pamplona/Iruña",
+   "resumen": "Vaivén Circo presenta \"Anónima\", un espectáculo de circo contemporáneo que rinde homenaje a las personas invisibles y celebra la vida a través del arte."
+  },
+  "en": {
+   "titulo": "\"Anónima\" by Vaivén Circo in Pamplona/Iruña",
+   "resumen": "Vaivén Circo presents \"Anónima\", a contemporary circus show that pays tribute to invisible people and celebrates life through art."
+  },
+  "temas": [
+   "actividades",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "52482d31e8": {
+  "id": "0e1cf2c596",
+  "es": {
+   "titulo": "Filmoteca Vasca: Ciclo Klasikoak 2026",
+   "resumen": "La Filmoteca Vasca presenta el ciclo Klasikoak 2026, con proyecciones de grandes títulos de la historia del cine en varias ciudades vascas y San Juan de Luz."
+  },
+  "en": {
+   "titulo": "Basque Film Archive: Klasikoak 2026 Cycle",
+   "resumen": "The Basque Film Archive presents the Klasikoak 2026 cycle, featuring screenings of major titles from cinema history in various Basque cities and Saint-Jean-de-Luz."
+  },
+  "temas": [
+   "pantalla",
    "cultura"
   ],
   "a_cubierto": true

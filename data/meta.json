@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-19T10:03:40.918Z",
+  "generated": "2026-12-19T11:04:43.596Z",
   "today": "2026-12-19",
-  "events": 14320,
+  "events": 14307,
   "review": 18,
   "ai": {
-    "calls": 0,
-    "seconds": 49,
+    "calls": 14,
+    "seconds": 230,
     "tripped": false
   },
   "sources": [
@@ -149,9 +149,9 @@
     },
     {
       "id": "prensa-elprogreso",
-      "nombre": "El Progreso (Lugo)",
-      "status": "error",
-      "detail": "HTTP 403 en https://www.elprogreso.es/rss/"
+      "status": "ok",
+      "count": 14,
+      "candidatos": true
     }
   ]
 }

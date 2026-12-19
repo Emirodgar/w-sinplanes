@@ -361,6 +361,26 @@
    ]
   },
   {
+   "term": "marc márquez",
+   "traffic": 2000,
+   "lastSeen": "2026-12-19",
+   "news": [
+    "Jorge Martín a TVE: \"Marc dejará un vacío\"",
+    "“La retirada de Márquez me ha dejado un vacío grande”",
+    "Entrevista a Jorge Martín: «Pelear con Marc Márquez no es lo mismo que pelear con cualquier otro"
+   ]
+  },
+  {
+   "term": "rtve",
+   "traffic": 2000,
+   "lastSeen": "2026-12-19",
+   "news": [
+    "El Consejo de Estado rechaza la vía de Pedro Sánchez para resolver el IVA de RTVE: 1.000 millones de euros en juego",
+    "El Consejo de Estado rechaza el rescate por decreto y casi 1.000 millones a RTVE y avisa al Gobierno: será nulo",
+    "El Gobierno quiere blindar RTVE con un decreto para que el Estado asuma parte de su deuda millonaria"
+   ]
+  },
+  {
    "term": "lotería",
    "traffic": 1000,
    "lastSeen": "2026-12-05",
@@ -628,6 +648,26 @@
     "La bonita dedicatoria de Nico Williams tras su gol al Granada",
     "El regalazo de Nico Williams con un aficionado en Riazor y su promesa para la Copa: \"Lo vuelvo a intentar\"",
     "Nico Williams dedica su gol a Damián y defiende causas sociales"
+   ]
+  },
+  {
+   "term": "el tiempo en sevilla",
+   "traffic": 1000,
+   "lastSeen": "2026-12-19",
+   "news": [
+    "AEMET: pronóstico del tiempo en Sevilla para hoy, sábado 19 de diciembre",
+    "Temperaturas en Sevilla: prepárate antes de salir de casa",
+    "AEMET prevé cielos despejados y nieblas matinales en Andalucía"
+   ]
+  },
+  {
+   "term": "loteria",
+   "traffic": 1000,
+   "lastSeen": "2026-12-19",
+   "news": [
+    "¿Qué novedades trae la Lotería de Navidad de este año? Siete series más y una cifra récord de décimos",
+    "Del ritual de las tres llaves a las bolas grabadas con láser: los secretos del Sorteo de la Lotería de Navidad",
+    "A qué hora puedes empezar a cobrar los premios de la Lotería de Navidad"
    ]
   },
   {
@@ -1117,6 +1157,26 @@
    ]
   },
   {
+   "term": "tiempo sevilla",
+   "traffic": 500,
+   "lastSeen": "2026-12-19",
+   "news": [
+    "Sevilla se prepara para 36 horas de lluvia antes de Navidad: estas son las franjas con un 100% de probabilidad a partir de hoy, según la Aemet",
+    "Estas son las horas en las que más lloverá hoy en Cádiz: la Aemet señala qué días del fin de semana habrá agua",
+    "Fin de semana de lluvias y bajada de temperaturas en Andalucía: Los lugares con avisos amarillo y naranja por el temporal"
+   ]
+  },
+  {
+   "term": "josep maria bartomeu",
+   "traffic": 500,
+   "lastSeen": "2026-12-19",
+   "news": [
+    "La Fiscalía se querella contra el Barça y el hermano de Messi por delito fiscal: dejaron de tributar hasta 2,7 millones en 2 años",
+    "La Fiscalía se querella contra el Barça, Bartomeu y el hermano de Messi por presuntos delitos fiscales",
+    "Nuevo frente judicial: la Fiscalía se querella contra el FC Barcelona"
+   ]
+  },
+  {
    "term": "openai",
    "traffic": 200,
    "lastSeen": "2026-12-06",
@@ -1398,11 +1458,11 @@
   {
    "term": "televisión digital terrestre",
    "traffic": 200,
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-19",
    "news": [
-    "La TDT sigue siendo la mayor fuente del consumo de TV en España, y estas son las tecnologías que la mejorarán en los próximos años",
-    "La TDT va a cambiar con grandes novedades: 5G Broadcast, emisiones interactivas y más",
-    "RTVE quiere acelerar el apagón de la TDT en HD: su objetivo es que todos los canales emitan en UHD antes de 2031"
+    "Mientras España apuesta todo a la TDT, Portugal quiere apagarla para siempre y cambiarla por esta alternativa para ver la televisión, y tiene todo el sentido",
+    "Mientras España estrena el 4K en la TDT, las cadenas portuguesas quieren un apagón a lo bestia: solo televisión gratis por Internet",
+    "Portugal planea apagar la TDT en 2031 y sustituirla por televisión gratuita a través de internet"
    ]
   },
   {
@@ -2196,6 +2256,26 @@
    ]
   },
   {
+   "term": "expropiación",
+   "traffic": 200,
+   "lastSeen": "2026-12-19",
+   "news": [
+    "La Xunta inicia, con 20 parcelas, la expropiación para la senda peatonal de Broullón, en Moaña",
+    "Descartada la expropiación de la fábrica de Lledó en Móstoles: las 600 viviendas previstas siguen en el aire",
+    "Reino Unido sacrifica inversión contra el cambio climático a cambio de vivienda"
+   ]
+  },
+  {
+   "term": "tiempo valladolid",
+   "traffic": 200,
+   "lastSeen": "2026-12-19",
+   "news": [
+    "Navidad con tiempo estable y suave y Año Nuevo pasado por agua en Castilla y León",
+    "Aemet prevé un invierno más cálido y húmedo de lo normal",
+    "Esta es la previsión del tiempo para Nochebuena y Navidad en Castilla y León"
+   ]
+  },
+  {
    "term": "melania trump",
    "traffic": 100,
    "lastSeen": "2026-12-08",
@@ -2560,6 +2640,15 @@
     "Horóscopo de hoy, sábado 19 de diciembre de 2026: tiempo de serenidad en el hogar y decisiones prácticas",
     "El horóscopo de hoy, sábado 19 de diciembre de 2026, predicciones diarias con la Luna en Aries, favorable para Leo y Aries",
     "Horóscopo de hoy, sábado 19 de diciembre. Horóscopo diario gratis sobre salud, amor y trabajo."
+   ]
+  },
+  {
+   "term": "tiempo gijon",
+   "traffic": 100,
+   "lastSeen": "2026-12-19",
+   "news": [
+    "El tiempo en Gijón para hoy: alertas por fenómenos costeros y vientos",
+    "El tiempo en Gijón para hoy: alerta amarilla por fenómenos costeros"
    ]
   }
  ]
