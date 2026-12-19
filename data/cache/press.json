@@ -872,35 +872,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "a054f21878": {
-  "url": "https://www.lavanguardia.com/qf/planes/20261023/11665131/marianne-faithfull-david-bowie-fermin-muguruza-jordi-savall-protagonistas-festival-in-edit.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "Festival In-Edit de cine musical en Barcelona",
-  "resumen": "La 24ª edición del festival In-Edit proyectará 70 documentales musicales del 29 de octubre al 8 de noviembre en los cines Mooby Aribau de Barcelona.",
-  "en": {
-   "titulo": "In-Edit Music Film Festival in Barcelona",
-   "resumen": "The 24th edition of the In-Edit festival will screen 70 music documentaries from October 29th to November 8th at the Mooby Aribau cinemas in Barcelona."
-  },
-  "inicio": "2026-10-29",
-  "fin": "2026-11-08",
-  "hora": null,
-  "lugar": "Mooby Aribau",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
  "e0e186f989": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/23/camilo-anuncia-regreso-espana-nueva-gira-fechas-entradas-ciudades-2027-2062107.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -1038,90 +1009,6 @@
   "temas": [
    "cultura",
    "pantalla"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
- "eb4f6b47d4": {
-  "url": "https://www.lavanguardia.com/cultura/20261023/11666746/6-o-festival-42-insiste-ia-mecanismos-miedo-nuestra-sociedad.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "6.º Festival 42 de Géneros Fantásticos en Barcelona",
-  "resumen": "El 6.º Festival 42 de Géneros Fantásticos se celebra del 4 al 8 de noviembre en la Fabra i Coats de Barcelona, centrado en la IA y los mecanismos del miedo.",
-  "en": {
-   "titulo": "6th Festival 42 of Fantastic Genres in Barcelona",
-   "resumen": "The 6th Festival 42 of Fantastic Genres takes place from November 4th to 8th at Fabra i Coats in Barcelona, focusing on AI and the mechanisms of fear."
-  },
-  "inicio": "2026-11-04",
-  "fin": "2026-11-08",
-  "hora": null,
-  "lugar": "Fabra i Coats",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "libros"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
- "285d057a6c": {
-  "url": "https://www.lavanguardia.com/encatala/20261023/11666748/6e-festival-42-insisteix-ia-mecanismes-por-societat.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "6è Festival 42 de Gèneres Fantàstics a Barcelona",
-  "resumen": "El 6è Festival 42 de Gèneres Fantàstics se celebra del 4 al 8 de novembre a la Fabra i Coats de Barcelona, centrat en la IA i els mecanismes de la por.",
-  "en": {
-   "titulo": "6th Festival 42 of Fantastic Genres in Barcelona",
-   "resumen": "The 6th Festival 42 of Fantastic Genres takes place from November 4th to 8th at Fabra i Coats in Barcelona, focusing on AI and the mechanisms of fear."
-  },
-  "inicio": "2026-11-04",
-  "fin": "2026-11-08",
-  "hora": null,
-  "lugar": "Fabra i Coats",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "libros"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
- "c2339e14b1": {
-  "url": "https://llegim.ara.cat/actualitat/pors-futurs-possibles-marquen-programacio-festival-42_25_5888089.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-10-23",
-  "es_plan": true,
-  "titulo": "Festival 42 de Gèneres Fantàstics en Barcelona",
-  "resumen": "La Fabra i Coats de Barcelona será la sede de la sexta edición del Festival 42, dedicado a los géneros fantásticos, del 4 al 8 de noviembre, con 73 actividades y autores destacados.",
-  "en": {
-   "titulo": "42 Festival of Fantastic Genres in Barcelona",
-   "resumen": "La Fabra i Coats in Barcelona will host the sixth edition of the 42 Festival, dedicated to fantastic genres, from November 4 to 8, featuring 73 activities and notable authors."
-  },
-  "inicio": "2026-11-04",
-  "fin": "2026-11-08",
-  "hora": null,
-  "lugar": "Fabra i Coats",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "libros"
   ],
   "a_cubierto": true,
   "confianza": 0.85
@@ -1376,62 +1263,6 @@
   "temas": [
    "musica",
    "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
- "678db317c1": {
-  "url": "https://www.lavanguardia.com/cultura/20261026/11668492/by-invitation-internacionaliza-apuesta-mujeres-artistas.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-10-26",
-  "es_plan": true,
-  "titulo": "Feria de arte By Invitation en Barcelona del 5 al 8 de noviembre",
-  "resumen": "La 7ª edición de la feria de arte moderno y contemporáneo By Invitation se celebrará en Barcelona del 5 al 8 de noviembre, con enfoque en la internacionalización y la presencia de mujeres artistas.",
-  "en": {
-   "titulo": "By Invitation Art Fair in Barcelona from November 5th to 8th",
-   "resumen": "The 7th edition of the modern and contemporary art fair By Invitation will take place in Barcelona from November 5th to 8th, focusing on internationalization and the presence of women artists."
-  },
-  "inicio": "2026-11-05",
-  "fin": "2026-11-08",
-  "hora": null,
-  "lugar": "Círculo Ecuestre",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "actividades"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
- "9605900a5e": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/26/paloma-san-basilio-dulcinea-teatro-principal-zaragoza-cervantes-feminista-2062936.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-10-26",
-  "es_plan": true,
-  "titulo": "Dulcinea: Paloma San Basilio en el Teatro Principal de Zaragoza",
-  "resumen": "Paloma San Basilio presenta 'Dulcinea', un espectáculo que combina interpretación y música sobre la figura femenina de Don Quijote. Podrá verse en el Teatro Principal de Zaragoza del 5 al 8 de noviembre.",
-  "en": {
-   "titulo": "Dulcinea: Paloma San Basilio at the Teatro Principal of Zaragoza",
-   "resumen": "Paloma San Basilio presents 'Dulcinea', a show combining acting and music about the female figure of Don Quixote. It can be seen at the Teatro Principal of Zaragoza from November 5th to 8th."
-  },
-  "inicio": "2026-11-05",
-  "fin": "2026-11-08",
-  "hora": null,
-  "lugar": "Teatro Principal",
-  "municipio": "Zaragoza",
-  "provincia": "Zaragoza",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "musica"
   ],
   "a_cubierto": true,
   "confianza": 0.9
@@ -1999,34 +1830,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "721a433255": {
-  "url": "https://www.ideal.es/culturas/almeria/jovenes-talentos-almerienses-big-bandarax-inauguraran-festival-20261028142654-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-10-28",
-  "es_plan": true,
-  "titulo": "Festival Almerijazz",
-  "resumen": "El Festival Almerijazz se celebra del 1 al 8 de noviembre con nueve propuestas, incluyendo talentos locales y figuras consolidadas. Inaugura la Big Bandarax.",
-  "en": {
-   "titulo": "Almerijazz Festival",
-   "resumen": "The Almerijazz Festival takes place from November 1st to 8th with nine events, featuring local talents and established artists. The Big Bandarax will open the festival."
-  },
-  "inicio": "2026-11-01",
-  "fin": "2026-11-08",
-  "hora": null,
-  "lugar": "Auditorio",
-  "municipio": "Almería",
-  "provincia": "Almería",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
  "26936f6196": {
   "url": "https://www.ideal.es/culturas/almeria/cajamar-classijazz-impulsan-produccion-propia-lelisir-damore-20261028140741-nt.html",
   "fuente": "Ideal (Culturas)",
@@ -2194,34 +1997,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.95
- },
- "a002cd69ce": {
-  "url": "https://www.diariovasco.com/bidasoa/irun/bodas-figaro-vuelven-amaia-dos-decadas-despues-20261029201117-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-10-30",
-  "es_plan": true,
-  "titulo": "'Las bodas de Fígaro' en el Teatro Amaia",
-  "resumen": "La Asociación Lírica Luis Mariano presenta la ópera 'Las bodas de Fígaro' en el Teatro Amaia los días 7 y 8 de noviembre.",
-  "en": {
-   "titulo": "'The Marriage of Figaro' at the Amaia Theater",
-   "resumen": "The Asociación Lírica Luis Mariano presents the opera 'The Marriage of Figaro' at the Amaia Theater on November 7 and 8."
-  },
-  "inicio": "2026-11-07",
-  "fin": "2026-11-08",
-  "hora": "18:30",
-  "lugar": "Teatro Amaia",
-  "municipio": null,
-  "provincia": "Gipuzkoa",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "musica"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
  },
  "d3895108b2": {
   "url": "https://www.diariovasco.com/culturas/goyo-jimenez-umore-comico-terapeuta-20261030190844-nt.html",
@@ -2472,34 +2247,6 @@
    "cultura",
    "naturaleza",
    "museos"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
- "124221ef8c": {
-  "url": "https://www.ideal.es/culturas/paulina-carmen-voz-granadina-conquisto-miguel-rios-20261031000355-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-10-31",
-  "es_plan": true,
-  "titulo": "Paulina del Carmen actuará el 8 de noviembre en el Isabel la Católica",
-  "resumen": "La cantautora granadina Paulina del Carmen actuará el 8 de noviembre en el Isabel la Católica, repasando su trayectoria y presentando su primer disco.",
-  "en": {
-   "titulo": "Paulina del Carmen will perform on November 8 at Isabel la Católica",
-   "resumen": "Granada-born singer-songwriter Paulina del Carmen will perform on November 8 at Isabel la Católica, reviewing her career and presenting her first album."
-  },
-  "inicio": "2026-11-08",
-  "fin": "2026-11-08",
-  "hora": null,
-  "lugar": "Isabel la Católica",
-  "municipio": null,
-  "provincia": "Granada",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
   ],
   "a_cubierto": null,
   "confianza": 0.9
@@ -2842,35 +2589,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "e20d3cac2b": {
-  "url": "https://www.lavanguardia.com/cultura/culturas/20261101/11670181/by-invitation-teje-mapa-artistico.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-01",
-  "es_plan": true,
-  "titulo": "Salón de arte By Invitation en Barcelona (5-8 noviembre)",
-  "resumen": "La séptima edición del salón de arte By Invitation se celebra en Barcelona del 5 al 8 de noviembre en el Círculo Ecuestre, reuniendo a 23 galerías y 90 artistas.",
-  "en": {
-   "titulo": "By Invitation Art Fair in Barcelona (November 5-8)",
-   "resumen": "The seventh edition of the By Invitation art fair takes place in Barcelona from November 5th to 8th at the Círculo Ecuestre, featuring 23 galleries and 90 artists."
-  },
-  "inicio": "2026-11-05",
-  "fin": "2026-11-08",
-  "hora": null,
-  "lugar": "Círculo Ecuestre",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "museos",
-   "actividades"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
  },
  "17777ef92a": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/01/kaseo-tenia-colega-dijo-vivia-marques-conteste-disco-facil-revientalo-2064272.html",
@@ -3652,63 +3370,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "8ea7b1e98a": {
-  "url": "https://www.laverdad.es/culturas/cuenta-atras-inicio-segunda-feria-libro-molina-20261103131411-nt.html",
-  "fuente": "La Verdad (Culturas)",
-  "src": "prensa-laverdad-culturas",
-  "publicado": "2026-11-03",
-  "es_plan": true,
-  "titulo": "Segunda Feria del Libro de Molina de Segura",
-  "resumen": "La segunda Feria del Libro de Molina de Segura se celebrará del 5 al 8 de noviembre en el paseo de Rosales, con la presencia de Carmen Mola, Blue Jeans y autores regionales.",
-  "en": {
-   "titulo": "Second Book Fair of Molina de Segura",
-   "resumen": "The second Book Fair of Molina de Segura will be held from November 5th to 8th on Paseo de Rosales, featuring Carmen Mola, Blue Jeans, and regional authors."
-  },
-  "inicio": "2026-11-05",
-  "fin": "2026-11-08",
-  "hora": null,
-  "lugar": "Paseo de Rosales",
-  "municipio": "Molina de Segura",
-  "provincia": "Murcia",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "libros",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "4cf012b214": {
-  "url": "https://www.eldiariomontanes.es/culturas/charlas-talleres-musica-festival-fanzines-autoedicion-caricias-20261103080258-nt.html",
-  "fuente": "El Diario Montañés (Culturas)",
-  "src": "prensa-diariomontanes-culturas",
-  "publicado": "2026-11-03",
-  "es_plan": true,
-  "titulo": "II festival de fanzines y autoedición Caricias",
-  "resumen": "Festival de fanzines y autoedición con charlas, talleres y música. Participarán un centenar de creadores y expositores.",
-  "en": {
-   "titulo": "II Caricias fanzine and self-publishing festival",
-   "resumen": "Fanzine and self-publishing festival featuring talks, workshops, and music, with around a hundred creators and exhibitors."
-  },
-  "inicio": "2026-11-07",
-  "fin": "2026-11-08",
-  "hora": null,
-  "lugar": "Fábrica de Creación",
-  "municipio": null,
-  "provincia": "Cantabria",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "libros",
-   "actividades"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.75
  },
  "c05591141b": {
   "url": "https://www.larioja.com/culturas/ccr-acogera-sabados-noviembre-ciclo-documentales-danza-20261103125722-nt.html",
@@ -4775,35 +4436,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "5460784fbf": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/06/plan-gratuito-domingo-zaragoza-mercadillo-artesania-food-truck-actividades-infantiles-2066099.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-06",
-  "es_plan": true,
-  "titulo": "Mercadillo gratuito en Zaragoza con artesanía y actividades infantiles",
-  "resumen": "La Plaza de Las Armas de Zaragoza acoge un mercadillo gratuito con más de 20 puestos de artesanía, food truck y actividades para toda la familia.",
-  "en": {
-   "titulo": "Free market in Zaragoza with crafts and children's activities",
-   "resumen": "Plaza de Las Armas in Zaragoza hosts a free market with over 20 craft stalls, a food truck, and activities for the whole family."
-  },
-  "inicio": "2026-11-08",
-  "fin": "2026-11-08",
-  "hora": "10:30",
-  "lugar": "Plaza de Las Armas",
-  "municipio": "Zaragoza",
-  "provincia": "Zaragoza",
-  "ambito": "local",
-  "gratis": true,
-  "precio": null,
-  "temas": [
-   "fiestas",
-   "gastronomia",
-   "ninos"
-  ],
-  "a_cubierto": false,
-  "confianza": 0.85
- },
  "b5560d19db": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/07/victor-manuel-79anos-hecho-santiago-abascal-accidente-ferroviario-urda-gente-mala-toxica-2066567.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -4884,34 +4516,6 @@
    "cultura",
    "libros",
    "museos"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "b5965c443c": {
-  "url": "https://www.larioja.com/culturas/compania-nacho-duato-breton-espectaculo-20261107191841-nt.html",
-  "fuente": "La Rioja (Culturas)",
-  "src": "prensa-larioja-culturas",
-  "publicado": "2026-11-07",
-  "es_plan": true,
-  "titulo": "La Compañía Nacho Duato presenta 'Gnawa' este domingo en El Bretón",
-  "resumen": "La Compañía Nacho Duato presenta su espectáculo de danza contemporánea 'Gnawa' este domingo en El Bretón, dentro del Festival de Teatro.",
-  "en": {
-   "titulo": "Nacho Duato Company presents 'Gnawa' this Sunday at El Bretón",
-   "resumen": "The Nacho Duato Company presents its contemporary dance show 'Gnawa' this Sunday at El Bretón, as part of the Theater Festival."
-  },
-  "inicio": "2026-11-08",
-  "fin": "2026-11-08",
-  "hora": null,
-  "lugar": "El Bretón",
-  "municipio": null,
-  "provincia": "La Rioja",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "actividades"
   ],
   "a_cubierto": null,
   "confianza": 0.85
@@ -5193,34 +4797,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "e17bcac7ae": {
-  "url": "https://www.lasprovincias.es/culturas/tv/punt-emite-domingo-mayores-obras-maestras-alfred-20261107010314-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-08",
-  "es_plan": true,
-  "titulo": "À Punt emite este domingo una obra maestra de Hitchcock",
-  "resumen": "La cadena autonómica À Punt emitirá este domingo una película de Alfred Hitchcock, considerada una obra maestra del género thriller. La emisión forma parte de una selección de las mejores cintas disponibles para ver.",
-  "en": {
-   "titulo": "À Punt broadcasts a Hitchcock masterpiece this Sunday",
-   "resumen": "The regional channel À Punt will broadcast an Alfred Hitchcock film this Sunday, considered a masterpiece of the thriller genre. The broadcast is part of a selection of the best films available to watch."
-  },
-  "inicio": "2026-11-08",
-  "fin": "2026-11-08",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
  "806a98e738": {
   "url": "https://www.lasprovincias.es/culturas/tv/crimen-cam-netflix-20261107153925-nt.html",
   "fuente": "Las Provincias (Culturas)",
@@ -5416,33 +4992,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "175caa995c": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/07/walls-me-hace-muy-feliz-que-zaragoza-sea-primera-fecha-gira-espana-es-un-inicio-bastante-potente-2066580.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-07",
-  "es_plan": true,
-  "titulo": "Walls: Inicio de gira \"El Día en el que me olvides\" en Zaragoza",
-  "resumen": "El artista Walls arranca su gira española \"El Día en el que me olvides\" con dos conciertos en la Sala Oasis de Zaragoza. Ambas fechas han agotado todas las entradas.",
-  "en": {
-   "titulo": "Walls: \"El Día en el que me olvides\" tour start in Zaragoza",
-   "resumen": "Artist Walls kicks off his Spanish tour \"El Día en el que me olvides\" with two concerts at Sala Oasis in Zaragoza. Both dates have sold out."
-  },
-  "inicio": "2026-11-07",
-  "fin": "2026-11-08",
-  "hora": null,
-  "lugar": "Sala Oasis",
-  "municipio": "Zaragoza",
-  "provincia": "Zaragoza",
-  "ambito": "local",
-  "gratis": false,
-  "precio": "Agotado",
-  "temas": [
-   "musica"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
  },
  "00e42b1b1a": {
   "url": "https://www.diariosur.es/culturas/vuelve-rebelion-fabrica-ocho-artistas-malaga-20261106214005-nt.html",
@@ -22774,13 +22323,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "60849bf3a4": {
-  "url": "https://www.lavanguardia.com/cultura/20261204/11700157/26-autores-jovenes-literatura-espanol-lista-fil-guadalajara.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-04",
-  "es_plan": false
- },
  "2f964a785b": {
   "url": "https://www.lavanguardia.com/cultura/20261204/11699789/fatherland-cineasta-modelico-otros-estrenos-semana.html",
   "fuente": "La Vanguardia (Cultura)",
@@ -22893,20 +22435,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "36178cb9f7": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/04/gran-wyoming-19-viviendas-que-suban-impuestos-patrimonio-me-perjudica-aunque-puedo-estar-deacuerdo-con-ello-2065127.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-04",
-  "es_plan": false
- },
- "df81b1d833": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/04/pedro-piqueras-71anos-acuesto-pronto-me-levanto-no-duermo-mucho-me-levanto-hora-buena-leer-yoga-2069490.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-04",
-  "es_plan": false
- },
  "5839348e49": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/04/zaragoza-celebra-25-aniversario-su-salon-comic-con-70-autores-2074506.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -22963,27 +22491,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "23f31c4c09": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/04/marta-sanchez-tomo-algunas-vitaminas-cuando-necesito-colageno-cucharadas-miel-granos-sal-meterme-cama-2074303.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-04",
-  "es_plan": false
- },
- "16e31de5f6": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/04/tamara-falco-desayuno-tostada-pan-integral-aguacate-salmon-cafe-leche-gusta-comer-sano-empezar-manana-tomando-carbohidratos-2074104.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-04",
-  "es_plan": false
- },
- "33db4d10ce": {
-  "url": "https://www.elnortedecastilla.es/culturas/migracion-bajo-mirada-rossy-palma-20261203000542-ntrc.html",
-  "fuente": "El Norte de Castilla (Culturas)",
-  "src": "prensa-nortecastilla-culturas",
-  "publicado": "2026-12-04",
-  "es_plan": false
- },
  "e17d556654": {
   "url": "https://www.elcorreo.com/culturas/arte/guggenheim-abu-dabi-presenta-obras-abrira-viernes-20261202003024-nt.html",
   "fuente": "El Correo (Culturas)",
@@ -23012,41 +22519,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "af7ab3636e": {
-  "url": "https://www.elcorreo.com/culturas/cine/divertido-corto-dos-vizcainos-viaja-edad-media-20261203000506-nt.html",
-  "fuente": "El Correo (Culturas)",
-  "src": "prensa-elcorreo-culturas",
-  "publicado": "2026-12-04",
-  "es_plan": false
- },
- "90c4e4ec72": {
-  "url": "https://www.diariovasco.com/culturas/escolares-abren-puertas-azoka-20261204001411-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-12-04",
-  "es_plan": false
- },
- "3950a940bc": {
-  "url": "https://www.lasprovincias.es/culturas/tv/pedro-piqueras-confiesa-mayor-error-periodista-pedido-20261202010113-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-12-04",
-  "es_plan": false
- },
- "d8df31f2fb": {
-  "url": "https://www.lasprovincias.es/culturas/musica/unica-via-afectados-macroestafa-estopa-recuperen-dinero-20261204012022-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-12-04",
-  "es_plan": false
- },
- "4ad956ba10": {
-  "url": "https://www.lasprovincias.es/culturas/tv/adaptacion-harry-potter-llega-hbo-max-navidad-20261201010807-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-12-04",
-  "es_plan": false
- },
  "a177ac433d": {
   "url": "https://www.lasprovincias.es/culturas/tv/hoy-viernes-television-pelicula-aclamada-christopher-nolan-20261203003107-nt.html",
   "fuente": "Las Provincias (Culturas)",
@@ -23073,13 +22545,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "4c42e88d10": {
-  "url": "https://www.lasprovincias.es/culturas/jose-maria-pou-vox-acuerdo-politicas-terror-20261202002459-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-12-04",
-  "es_plan": false
  },
  "7656dd8e9c": {
   "url": "https://www.europapress.es/cultura/musica-00129/noticia-carin-leon-desembarca-madrid-festival-cura-fest-reunira-morat-taburete-grupo-frontera-20261203190150.html",
@@ -24282,20 +23747,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "adf608f5f7": {
-  "url": "https://www.20minutos.es/libros/isabel-allende-ya-es-best-seller-con-su-premio-planeta-un-mes-hora-antes-alba-arrasa-espana-latinoamerica_7069995_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-12-04",
-  "es_plan": false
- },
- "cf28fdd29b": {
-  "url": "https://www.20minutos.es/musica/asi-suena-not-giving-up-on-us-esperada-colaboracion-aitana-martin-garrix_7069872_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-12-04",
-  "es_plan": false
- },
  "b637e06a26": {
   "url": "https://www.20minutos.es/musica/nick-cave-regresa-espana-septiembre-junto-colin-greenwood-bajista-radiohead_7069842_0.html",
   "fuente": "20minutos (Cultura)",
@@ -24323,55 +23774,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.9
- },
- "0a982fdc94": {
-  "url": "https://www.20minutos.es/musica/luis-miguel-novio-paloma-cuevas-saca-nuevo-disco-mi-gran-amor-nueve-anos-despues-ultimo_7069684_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-12-04",
-  "es_plan": false
- },
- "beeff8b1f8": {
-  "url": "https://www.20minutos.es/cultura/japon-se-cansa-promocionar-anime-su-cultura-extranjero-tras-perder-310-millones-euros-da-tijeretazo_7069670_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-12-04",
-  "es_plan": false
- },
- "c3f45f2da0": {
-  "url": "https://www.20minutos.es/musica/rocio-carrasco-rescata-disco-pendiente-rocio-jurado-verla-cantando-este-disco-me-daba-sensacion-que-estaba-viva_7069390_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-12-04",
-  "es_plan": false
- },
- "e8596c82ad": {
-  "url": "https://elpais.com/cultura/cine/2026-12-04/vengadores-doomsday-contra-dune-parte-3-y-otros-esperados-estrenos-de-cine-en-diciembre.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-04",
-  "es_plan": false
- },
- "99f5f20c33": {
-  "url": "https://elpais.com/espana/catalunya/2026-12-04/la-generalitat-eleva-al-constitucional-el-litigio-por-los-murales-de-sijena-y-amenaza-con-prolongar-el-proceso.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-04",
-  "es_plan": false
- },
- "dccc05e57b": {
-  "url": "https://elpais.com/cultura/2026-12-04/estafa-en-la-venta-de-entradas-para-un-concierto-de-estopa-en-valencia-se-puede-reclamar-el-dinero-perdido.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-04",
-  "es_plan": false
- },
- "a5efb2969e": {
-  "url": "https://elpais.com/cultura/2026-12-04/yunchan-lim-hace-suyo-a-mozart-sin-alterar-sus-partituras.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-04",
-  "es_plan": false
  },
  "8757796749": {
   "url": "https://elpais.com/suscripciones/elpaismas/experiencias/2026-12-04/disfruta-de-una-visita-guiada-en-el-centro-botin-de-santander.html",
@@ -24401,13 +23803,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "a36294542a": {
-  "url": "https://www.lavanguardia.com/cultura/20261204/11701294/ethan-iverson-liceu-big-band-poco.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-04",
-  "es_plan": false
- },
  "6032d5684e": {
   "url": "https://www.lavanguardia.com/cultura/musica/20261204/11701276/nick-cave-regresa-espana-septiembre-dos-conciertos-barcelona-valencia.html",
   "fuente": "La Vanguardia (Cultura)",
@@ -24435,34 +23830,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "4acc078907": {
-  "url": "https://www.lavanguardia.com/cultura/20261204/11701269/jonathan-nott-me-gusta-actitud-gente-catalana-dicen.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-04",
-  "es_plan": false
- },
- "1757850bcf": {
-  "url": "https://www.lavanguardia.com/cultura/20261204/11701225/presentacion-oficial-jonathan-nott-nuevo-director-musical-liceu.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-04",
-  "es_plan": false
- },
- "ab6d7cad82": {
-  "url": "https://www.lavanguardia.com/cultura/20261204/11701154/catalunya-eleva-constitucional-litigio-pinturas-sala-capitular-sijena.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-04",
-  "es_plan": false
- },
- "c4c742f6c6": {
-  "url": "https://www.lavanguardia.com/cultura/20261204/11701071/mil-nuevas-maneras-llegar-libro-amazon-foro-lectura-brl.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-04",
-  "es_plan": false
  },
  "513da9223f": {
   "url": "https://www.lavanguardia.com/cultura/20261204/11701014/homenaje-raimon-palau-musica-suma-segundo-concierto-2-febrero.html",
@@ -24492,34 +23859,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "ef6a1cd9eb": {
-  "url": "https://www.lavanguardia.com/cultura/20261204/11700787/eli-cortinas-reflexiona-sobre-capacidad-manipuladora-imagenes-reina-sofia.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-04",
-  "es_plan": false
- },
- "7e5234c4af": {
-  "url": "https://www.lavanguardia.com/cultura/20261204/11700697/mnac-certifica-pinturas-profanas-llegaron-buen-monasterio-sijena.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-04",
-  "es_plan": false
- },
- "7ad4289f3c": {
-  "url": "https://www.ara.cat/cultura/teatre/sergi-belbel-torna-l-univers-quantic-drama-sentimental_1_5933469.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-12-04",
-  "es_plan": false
- },
- "1c0dbe0dd9": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/04/bola-negra-hace-historia-con-11-nominaciones-los-premios-critics-choice-awards-2074878.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-04",
-  "es_plan": false
- },
  "92c091e1f2": {
   "url": "https://www.heraldo.es/ocio-y-cultura/las-fotos-43a-feria-artesania-zaragoza-2074815-1.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -24548,13 +23887,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "6e0bdef269": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/04/critica-concierto-little-barrie-vivan-las-rarezas-2074814.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-04",
-  "es_plan": false
  },
  "92e04453e0": {
   "url": "https://elpais.com/cultura/2026-12-06/el-cuadro-era-de-bernini-los-huesos-no-eran-de-la-hermana-de-cleopatra.html",
@@ -25379,13 +24711,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "9d629ba51f": {
-  "url": "https://www.ideal.es/culturas/jaen/historia-detras-alhondiga-jaen-edificio-anterior-teatro-20261204181131-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-12-04",
-  "es_plan": false
- },
  "ed0abecd91": {
   "url": "https://www.ideal.es/culturas/interpol-pablo-alboran-junto-ocg-james-suman-20261204152735-nt.html",
   "fuente": "Ideal (Culturas)",
@@ -25554,13 +24879,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "0c1740b244": {
-  "url": "https://www.ideal.es/culturas/cine/promesa-goya-volveremos-2031-granada-capital-europea-20261204104812-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-12-04",
-  "es_plan": false
  },
  "aa49573c16": {
   "url": "https://www.hoy.es/culturas/trazos/siempre-guerra-20261205174753-nt.html",
@@ -26449,13 +25767,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.5
- },
- "a3f7927e70": {
-  "url": "https://www.elcorreo.com/culturas/convertirse-buen-influencer-euskaldun-instagram-tiktok-20261204211134-nt.html",
-  "fuente": "El Correo (Culturas)",
-  "src": "prensa-elcorreo-culturas",
-  "publicado": "2026-12-04",
-  "es_plan": false
  },
  "0fece2a79d": {
   "url": "https://www.elcorreo.com/culturas/mirada-fotografica-diferente-azoka-durango-largo-anos-20261204224258-nt.html",
