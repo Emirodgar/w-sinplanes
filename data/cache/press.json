@@ -730,35 +730,6 @@
   "a_cubierto": null,
   "confianza": 0.7
  },
- "c871087bdf": {
-  "url": "https://www.eldiariomontanes.es/culturas/artistas-cantabros-dia-muertos-estrenan-especiales-faro-20261022072429-nt.html",
-  "fuente": "El Diario Montañés (Culturas)",
-  "src": "prensa-diariomontanes-culturas",
-  "publicado": "2026-10-22",
-  "es_plan": true,
-  "titulo": "Especiales de Faro Santander: Día de Muertos",
-  "resumen": "Faro Santander celebra el Día de Muertos con un Altar inspirado en la Colección Gelman y un programa especial del 28 de octubre al 9 de noviembre.",
-  "en": {
-   "titulo": "Faro Santander Specials: Day of the Dead",
-   "resumen": "Faro Santander celebrates the Day of the Dead with an Altar inspired by the Gelman Collection and a special program from October 28 to November 9."
-  },
-  "inicio": "2026-10-28",
-  "fin": "2026-11-09",
-  "hora": null,
-  "lugar": "Faro Santander",
-  "municipio": "Santander",
-  "provincia": "Cantabria",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "fiestas",
-   "museos"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
  "4937f8e4a8": {
   "url": "https://www.larioja.com/culturas/grupo-enigma-taller-sonoro-xii-festival-musica-20261022092020-nt.html",
   "fuente": "La Rioja (Culturas)",
@@ -2702,34 +2673,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "7851234e64": {
-  "url": "https://www.elcomercio.es/culturas/libros/cien-anos-luciano-castanon-hombre-poliedrico-cultura-20261031115438-nt.html",
-  "fuente": "El Comercio (Culturas)",
-  "src": "prensa-elcomercio-culturas",
-  "publicado": "2026-11-01",
-  "es_plan": true,
-  "titulo": "Homenaje a Luciano Castañón en Gijón",
-  "resumen": "Se organiza un homenaje a Luciano Castañón el lunes 9 de noviembre en el Antiguo Instituto de Gijón para celebrar el centenario de su nacimiento y la edición de su novela 'Los días como pájaros'.",
-  "en": {
-   "titulo": "Tribute to Luciano Castañón in Gijón",
-   "resumen": "A tribute to Luciano Castañón will be held on Monday, November 9th, at the Antiguo Instituto in Gijón to celebrate the centenary of his birth and the publication of his novel 'Los días como pájaros'."
-  },
-  "inicio": "2026-11-09",
-  "fin": "2026-11-09",
-  "hora": null,
-  "lugar": "Antiguo Instituto",
-  "municipio": "Gijón",
-  "provincia": "Asturias",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "libros"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
  "09e27bee56": {
   "url": "https://www.larioja.com/culturas/palabras-imagenes-dos-formas-contar-20261031190355-nt.html",
   "fuente": "La Rioja (Culturas)",
@@ -3456,34 +3399,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "920f9f661e": {
-  "url": "https://www.ideal.es/culturas/principios-noviembre-granada-buena-musica-siempre-20261102153853-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-02",
-  "es_plan": true,
-  "titulo": "Conciertos recomendados en Granada a principios de noviembre",
-  "resumen": "Agenda de conciertos recomendados para la semana a principios de noviembre en Granada.",
-  "en": {
-   "titulo": "Recommended concerts in Granada in early November",
-   "resumen": "Schedule of recommended concerts for the week in early November in Granada."
-  },
-  "inicio": "2026-11-03",
-  "fin": "2026-11-09",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": "Granada",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.75
- },
  "26a6accaa9": {
   "url": "https://www.20minutos.es/cultura/chirichota-regresa-madrid-con-dos-unicas-funciones-vuelven-los-clasicos-beethoven-mozart-se-enfrentan-regueton_7057049_0.html",
   "fuente": "20minutos (Cultura)",
@@ -3991,34 +3906,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "6cb5d49613": {
-  "url": "https://www.ara.cat/media/series/beteve-reforca-l-aposta-ficcio-serie-episodic_1_5899794.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-11-05",
-  "es_plan": true,
-  "titulo": "Betevé estrena la serie de ficción 'Episòdic'",
-  "resumen": "Betevé, la televisión pública de Barcelona, lanza este domingo 'Episòdic', una serie antológica que adaptará obras literarias y teatrales catalanas. El proyecto, creado y dirigido por 38 estudiantes de cine, busca impulsar a las nuevas generaciones audiovisuales.",
-  "en": {
-   "titulo": "Betevé premieres the fiction series 'Episòdic'",
-   "resumen": "Betevé, Barcelona's public television, launches 'Episòdic' this Sunday, an anthology series that will adapt Catalan literary and theatrical works. The project, created and directed by 38 film students, aims to boost new audiovisual generations."
-  },
-  "inicio": "2026-11-09",
-  "fin": "2026-11-09",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
  },
  "d6d807d0bd": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/05/u2-anade-barcelona-sus-agenda-conciertos-espana-2065981.html",
@@ -4629,34 +4516,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "a0edb68207": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/08/enrique-bunbury-obligado-detener-concierto-mas-8000personas-2065189.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-08",
-  "es_plan": true,
-  "titulo": "Enrique Bunbury continúa su gira 'Nuevas Mutaciones Tour'",
-  "resumen": "Enrique Bunbury continúa su exitosa gira 'Nuevas Mutaciones Tour' por Latinoamérica, con próximas paradas en Santiago de Chile.",
-  "en": {
-   "titulo": "Enrique Bunbury continues his 'Nuevas Mutaciones Tour'",
-   "resumen": "Enrique Bunbury continues his successful 'Nuevas Mutaciones Tour' through Latin America, with upcoming stops in Santiago de Chile."
-  },
-  "inicio": "2026-11-09",
-  "fin": "2026-11-09",
-  "hora": null,
-  "lugar": "Multiespacio Costa 21",
-  "municipio": "Lima",
-  "provincia": "Lima",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.5
- },
  "646c9bb1bc": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/08/monica-naranjo-52anos-siempre-tenido-buen-saque-desayuno-fruta-temporada-tostada-avena-queso-aceite-2066000.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -5049,63 +4908,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "996ae14f70": {
-  "url": "https://elpais.com/espana/catalunya/2026-11-09/la-musica-catalana-se-moviliza-por-la-vivienda-con-la-cancion-estimada-valentina.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-09",
-  "es_plan": true,
-  "titulo": "Presentación canción 'Estimada Valentina' por el derecho a la vivienda",
-  "resumen": "Más de 30 artistas catalanes lanzan el himno 'Estimada Valentina' para apoyar la huelga por la vivienda. El acto de presentación será el 9 de noviembre en la sala La Paloma de Barcelona.",
-  "en": {
-   "titulo": "Presentation of song 'Estimada Valentina' for housing rights",
-   "resumen": "Over 30 Catalan artists release the anthem 'Estimada Valentina' to support the housing strike. The presentation event will take place on November 9th at Sala La Paloma in Barcelona."
-  },
-  "inicio": "2026-11-09",
-  "fin": "2026-11-09",
-  "hora": "19:00",
-  "lugar": "Sala La Paloma",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura",
-   "actividades"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
- "a88fd5ffb8": {
-  "url": "https://www.lavanguardia.com/cultura/20261109/11679839/treintena-artistas-unen-poner-musica-huelga-vivienda.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-09",
-  "es_plan": true,
-  "titulo": "Presentación de la canción 'Estimada Valentina' por la vivienda",
-  "resumen": "La canción 'Estimada Valentina', creada por una treintena de músicos para apoyar la huelga por la vivienda, se presenta en el claustro de la Universidad de Barcelona.",
-  "en": {
-   "titulo": "Presentation of the song 'Estimada Valentina' for housing",
-   "resumen": "The song 'Estimada Valentina', created by about thirty musicians to support the housing strike, is presented in the cloister of the University of Barcelona."
-  },
-  "inicio": "2026-11-09",
-  "fin": "2026-11-09",
-  "hora": null,
-  "lugar": "Universidad de Barcelona",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
  "f2a0135074": {
   "url": "https://www.lavanguardia.com/cultura/20261109/11676718/imprescindibles-festival-hilaria-humor-comedia-barcelona-monologos-musica-cultura-gavalda-masferrer-brl.html",
   "fuente": "La Vanguardia (Cultura)",
@@ -5302,63 +5104,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "25ce147907": {
-  "url": "https://www.ideal.es/culturas/almeria/clasijazz-liberation-music-orchestra-pone-broche-oro-20261109140938-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-09",
-  "es_plan": true,
-  "titulo": "Clasijazz Liberation Music Orchestra en Almerijazz",
-  "resumen": "La Clasijazz Liberation Music Orchestra cierra la 34ª edición del certamen Almerijazz con un concierto tributo a Carla Bley y Charlie Haden. El evento se celebra en el Auditorio Municipal Maestro Padilla.",
-  "en": {
-   "titulo": "Clasijazz Liberation Music Orchestra at Almerijazz",
-   "resumen": "The Clasijazz Liberation Music Orchestra concludes the 34th edition of the Almerijazz festival with a tribute concert to Carla Bley and Charlie Haden. The event takes place at the Auditorio Municipal Maestro Padilla."
-  },
-  "inicio": "2026-11-09",
-  "fin": "2026-11-09",
-  "hora": null,
-  "lugar": "Auditorio Municipal Maestro Padilla",
-  "municipio": "Almería",
-  "provincia": "Almería",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
- "2c992e09ed": {
-  "url": "https://www.ideal.es/culturas/festival-granada-noir-apuesta-diversidad-cultural-programacion-20261109134735-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-09",
-  "es_plan": true,
-  "titulo": "Festival Granada Noir",
-  "resumen": "El festival Granada Noir comienza hoy con una programación diversa que incluye cine y un encuentro gastronómico-literario. Se entregarán premios a cineastas y a una funcionaria de prisiones.",
-  "en": {
-   "titulo": "Granada Noir Festival",
-   "resumen": "The Granada Noir festival begins today with a diverse program including cinema and a gastro-literary meeting. Awards will be presented to filmmakers and a prison official."
-  },
-  "inicio": "2026-11-09",
-  "fin": "2026-11-09",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Granada",
-  "provincia": "Granada",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "libros",
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
  "9ddf8aa029": {
   "url": "https://www.ideal.es/culturas/almeria/tom-berenger-emma-suarez-paula-echevarria-enrique-20261109124605-nt.html",
   "fuente": "Ideal (Culturas)",
@@ -5378,144 +5123,6 @@
   "municipio": "Almería",
   "provincia": "Almería",
   "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "pantalla",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "278192be8a": {
-  "url": "https://www.ideal.es/culturas/musica/elliot-murphy-granada-20261109090937-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-09",
-  "es_plan": true,
-  "titulo": "Conciertos en Granada con Elliot Murphy",
-  "resumen": "El cantautor americano Elliot Murphy encabeza la agenda de conciertos de esta semana en Granada, ofreciendo una actuación destacada.",
-  "en": {
-   "titulo": "Concerts in Granada featuring Elliot Murphy",
-   "resumen": "American singer-songwriter Elliot Murphy headlines the concert schedule in Granada this week, offering a notable performance."
-  },
-  "inicio": "2026-11-09",
-  "fin": "2026-11-09",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Granada",
-  "provincia": "Granada",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "d89bc05cef": {
-  "url": "https://www.diariovasco.com/culturas/musica/dabadaba-festival-20261108174950-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-11-09",
-  "es_plan": true,
-  "titulo": "Festival de nuevos grupos en Dabadaba",
-  "resumen": "La sala Dabadaba de San Sebastián organizó un festival para promocionar a grupos emergentes, ofreciendo una tarde para descubrir talento musical antes de su popularización.",
-  "en": {
-   "titulo": "New Bands Festival at Dabadaba",
-   "resumen": "The Dabadaba venue in San Sebastián organized a festival to promote emerging bands, offering an afternoon to discover musical talent before it becomes widely known."
-  },
-  "inicio": "2026-11-09",
-  "fin": "2026-11-09",
-  "hora": null,
-  "lugar": "Dabadaba",
-  "municipio": "San Sebastián",
-  "provincia": "Gipuzkoa",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
- "cfb404a0b9": {
-  "url": "https://www.diariovasco.com/culturas/libros/sarrionandia-juan-gabriel-vasquez-literaktum-20261109194006-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-11-09",
-  "es_plan": true,
-  "titulo": "Festival Literaktum en San Sebastián",
-  "resumen": "El festival Literaktum de San Sebastián comienza hoy con la participación de Sarrionandia y Juan Gabriel Vásquez. Mañana continuará con una charla de Lucía Solla Sobral.",
-  "en": {
-   "titulo": "Literaktum Festival in San Sebastián",
-   "resumen": "The Literaktum festival in San Sebastián begins today with the participation of Sarrionandia and Juan Gabriel Vásquez. Tomorrow it will continue with a talk by Lucía Solla Sobral."
-  },
-  "inicio": "2026-11-09",
-  "fin": "2026-11-09",
-  "hora": null,
-  "lugar": null,
-  "municipio": "San Sebastián",
-  "provincia": "Gipuzkoa",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "libros",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
- "149c5d8e5d": {
-  "url": "https://www.lasprovincias.es/culturas/tv/programacion-septima-hoy-lunes-entrevista-pedro-sanchez-20261108003725-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-09",
-  "es_plan": true,
-  "titulo": "Programación de La Séptima: Entrevista a Pedro Sánchez",
-  "resumen": "La cadena La Séptima estrena hoy su programación con una entrevista a Pedro Sánchez, contraprogramando a otros formatos televisivos.",
-  "en": {
-   "titulo": "La Séptima Program Schedule: Interview with Pedro Sánchez",
-   "resumen": "The La Séptima channel premieres its programming today with an interview with Pedro Sánchez, counter-programming other television formats."
-  },
-  "inicio": "2026-11-09",
-  "fin": "2026-11-09",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": "Comunitat Valenciana",
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "da6c9bc67e": {
-  "url": "https://www.lasprovincias.es/culturas/tv/emite-lunes-halcon-maltes-cinta-consolido-humphrey-20261108003502-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-09",
-  "es_plan": true,
-  "titulo": "La 2 emite 'El halcón maltés'",
-  "resumen": "La 2 emitirá hoy 'El halcón maltés', la película dirigida por John Huston que consolidó a Humphrey Bogart como estrella del cine negro.",
-  "en": {
-   "titulo": "La 2 broadcasts 'The Maltese Falcon'",
-   "resumen": "La 2 will broadcast 'The Maltese Falcon' today, the film directed by John Huston that established Humphrey Bogart as a film noir star."
-  },
-  "inicio": "2026-11-09",
-  "fin": "2026-11-09",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": "Comunitat Valenciana",
-  "ambito": "nacional",
   "gratis": null,
   "precio": null,
   "temas": [
@@ -23049,13 +22656,6 @@
   "a_cubierto": null,
   "confianza": 0.7
  },
- "c471d8ae04": {
-  "url": "https://www.20minutos.es/libros/lorenzo-silva-se-atreve-con-francisco-vitoria-su-ultimo-libro-un-humanista-intelectual-que-no-se-ha-hecho-justicia_7069783_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-12-05",
-  "es_plan": false
- },
  "c594cd64b2": {
   "url": "https://elpais.com/cultura/2026-12-05/djehuty-era-el-o-ella-dos-libros-y-una-exposicion-resucitan-al-fiel-ministro-de-la-faraona-hatshepsut-mientras-se-plantea-el-enigma-de-su-identidad.html",
   "fuente": "El País (Cultura)",
@@ -23085,34 +22685,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "73c57dc810": {
-  "url": "https://www.lavanguardia.com/cultura/20261205/11701664/sylvester-stallone-sera-homenajeado-premio-cecil-b-demille-globos-oro.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-05",
-  "es_plan": false
- },
- "04601e73a7": {
-  "url": "https://www.lavanguardia.com/cultura/20261205/11701651/madurez-orchestra-dell-accademia-nazionale-di-santa-cecilia.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-05",
-  "es_plan": false
- },
- "43626ed9bb": {
-  "url": "https://www.lavanguardia.com/cultura/20261205/11701317/hoy-michael-caine-michael-caine-sistema-facilita-vivan-interpretacion-hijos-porteros-limpiadoras.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-05",
-  "es_plan": false
- },
- "fe61f56cfb": {
-  "url": "https://www.lavanguardia.com/cultura/20261205/11701285/pulsiones-barrocas-cocina-ferran-adria-sujetame-cubata.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-05",
-  "es_plan": false
- },
  "d920ce0543": {
   "url": "https://www.lavanguardia.com/cultura/20261205/11701259/junji-ito-hay-sutileza-dar-miedo.html",
   "fuente": "La Vanguardia (Cultura)",
@@ -23140,27 +22712,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "0f6b3b6dbc": {
-  "url": "https://www.lavanguardia.com/cultura/culturas/20261205/11700945/cultura-conservadora-feijoo-semper.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-05",
-  "es_plan": false
- },
- "74e4fca7d6": {
-  "url": "https://www.lavanguardia.com/cultura/culturas/20261205/11697906/mann-cine-encuentros-desencuentros.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-05",
-  "es_plan": false
- },
- "24acb3fcef": {
-  "url": "https://diumenge.ara.cat/diumenge/feixisme-no-fantasma_128_5924897.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-12-05",
-  "es_plan": false
  },
  "a7961657bb": {
   "url": "https://www.heraldo.es/ocio-y-cultura/inicio-los-actos-425-aniversario-nacimiento-baltasar-gracian-desde-belmonte-imagenes-2074980-1.html",
@@ -23274,13 +22825,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "4cbb422c8b": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/05/joan-manuel-serrat-82anos-madre-aragonesa-trabajaba-mula-oficialmente-documenta-labores-2072324.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-05",
-  "es_plan": false
- },
  "4cf95286fb": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/05/isabel-diaz-ayuso-entregada-bunbury-concierto-madrid-musico-2074935.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -23307,13 +22851,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "05ce6f50a7": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/05/frase-maria-montessori-educacion-hijos-unica-manera-conseguir-disciplina-ninos-libertad-2043640.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-05",
-  "es_plan": false
  },
  "0fdff224ec": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/05/goya-jota-cosmopolita-unen-nuevo-espectaculo-teatro-principal-2074898.html",
@@ -23430,27 +22967,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "2910842b8a": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/05/ruben-montoya-asociar-nuestra-identidad-unicamente-un-pasado-romano-conlleva-muchos-riesgos-2074489.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-05",
-  "es_plan": false
- },
- "238af724e4": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/05/jose-sacristan-famoso-albacete-logrono-bien-valorarlo-justa-medida-sentido-comun-2074445.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-05",
-  "es_plan": false
- },
- "bca55a5092": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/05/ortega-cano-siempre-he-tenido-deseo-pintar-desde-nino-he-estado-pintando-cerdo-2073666.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-05",
-  "es_plan": false
- },
  "fa2ac37794": {
   "url": "https://www.elnortedecastilla.es/culturas/tv/patricia-conde-rechazar-propuestas-perderme-crianza-hijo-20261205000515-ntrc.html",
   "fuente": "El Norte de Castilla (Culturas)",
@@ -23478,20 +22994,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "c5a4e7f99c": {
-  "url": "https://www.elnortedecastilla.es/salamanca/herido-gravedad-inconsciente-tras-pelea-madrugada-salamanca-20261205111819-nt.html",
-  "fuente": "El Norte de Castilla (Salamanca)",
-  "src": "prensa-nortecastilla-salamanca",
-  "publicado": "2026-12-05",
-  "es_plan": false
- },
- "3bac8a5e64": {
-  "url": "https://www.diariosur.es/culturas/musica/delaossa-eazyboi-reunen-familia-hiphop-20261205112455-nt.html",
-  "fuente": "Diario Sur (Culturas)",
-  "src": "prensa-diariosur-culturas",
-  "publicado": "2026-12-05",
-  "es_plan": false
  },
  "1eda786d2e": {
   "url": "https://www.ideal.es/culturas/escuela-taurina-antonio-ramirez-inaugurara-diciembre-monumental-20261205123330-nt.html",
@@ -24435,20 +23937,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "ee7869d32f": {
-  "url": "https://www.ara.cat/cultura/musica/dirigeixo-he-trobar-arquitectura-explicar-historia_128_5934185.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-12-05",
-  "es_plan": false
- },
- "61c82dca98": {
-  "url": "https://www.ara.cat/societat/emergencia-social/quins-drets-ajudes-socials-risc-pp-vox_1_5931972.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-12-05",
-  "es_plan": false
- },
  "f86af0b134": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/05/ruta-relojes-zaragoza-2074850.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -24506,13 +23994,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "d62413f649": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/05/manuscrito-cancion-dont-look-back-in-anger-oasis-vendido-alto-precio-2074994.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-05",
-  "es_plan": false
  },
  "281815970c": {
   "url": "https://www.ideal.es/culturas/jaen/momento-evolucion-vez-disfrutando-pasa-20261124203328-nt.html",
@@ -24600,27 +24081,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "c424959f8f": {
-  "url": "https://www.elcorreo.com/culturas/conocen-clasificados-gran-final-bertsos-20261205203712-nt.html",
-  "fuente": "El Correo (Culturas)",
-  "src": "prensa-elcorreo-culturas",
-  "publicado": "2026-12-05",
-  "es_plan": false
- },
- "b4cf9522f9": {
-  "url": "https://www.elcorreo.com/culturas/rap-euskera-verso-acaba-palabra-gara-ponemos-20261204210111-nt.html",
-  "fuente": "El Correo (Culturas)",
-  "src": "prensa-elcorreo-culturas",
-  "publicado": "2026-12-05",
-  "es_plan": false
- },
- "e9b1e58721": {
-  "url": "https://www.diariovasco.com/tolosa-goierri/tolosa/dora-salazar-esculpe-fuerza-femenina-local-20261205174158-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-12-05",
-  "es_plan": false
- },
  "a05c2ba798": {
   "url": "https://www.diariovasco.com/culturas/muestra-sobre-pequenos-cortes-superficies-cierra-ano-tabakalera-20261205154646-nt.html",
   "fuente": "El Diario Vasco (Culturas)",
@@ -24648,13 +24108,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.85
- },
- "5a46904103": {
-  "url": "https://www.laverdad.es/culturas/musica/frutos-decidido-mejor-20261205174116-nt.html",
-  "fuente": "La Verdad (Culturas)",
-  "src": "prensa-laverdad-culturas",
-  "publicado": "2026-12-05",
-  "es_plan": false
  },
  "fd330ed7ee": {
   "url": "https://www.diariosur.es/culturas/musica/martin-carpena-celebra-alto-25o-aniversario-proximo-20261204174008-nt.html",
