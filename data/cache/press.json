@@ -34863,5 +34863,851 @@
   ],
   "a_cubierto": true,
   "confianza": 0.85
+ },
+ "809eb7ef82": {
+  "url": "https://www.20minutos.es/musica/aleesha-no-quiero-encasillarme-mi-musica-refleja-todas-las-versiones-mi_7069802_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-20",
+  "es_plan": false
+ },
+ "d15ea0d672": {
+  "url": "https://elpais.com/cultura/cine/2026-12-20/china-suspende-la-proyeccion-anticipada-de-dune-parte-tres.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-20",
+  "es_plan": false
+ },
+ "ab0607e5a8": {
+  "url": "https://elpais.com/cultura/2026-12-20/gregorio-prieto-el-artista-de-la-generacion-del-27-a-quien-la-bola-negra-saco-de-su-letargo.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-20",
+  "es_plan": false
+ },
+ "68589e8da2": {
+  "url": "https://elpais.com/cultura/2026-12-20/deva-cassel-modelo-y-actriz-es-duro-crecer-bajo-las-comparaciones-constantes.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-20",
+  "es_plan": false
+ },
+ "279657ed75": {
+  "url": "https://www.lavanguardia.com/cultura/20261220/11712891/mejor-barcelona-resucita-escudella.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-20",
+  "es_plan": false
+ },
+ "aeffc1ac45": {
+  "url": "https://www.lavanguardia.com/cultura/20261220/11712881/guzel-yajina-retrata-eisenstein-genio-cine-sovietico-corazon-habia-mas-minima-chispa-politica.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-20",
+  "es_plan": false
+ },
+ "ed2c7949e4": {
+  "url": "https://www.lavanguardia.com/cultura/cine/20261220/11713094/bola-negra-gana-forque-mejor-pelicula-querido-lleva-interpretaciones.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-20",
+  "es_plan": false
+ },
+ "ca557ef509": {
+  "url": "https://www.lavanguardia.com/cultura/20261220/11713178/literatura-latinoamericana-hecho-ciudad.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-20",
+  "es_plan": false
+ },
+ "5ba3ef0552": {
+  "url": "https://www.lavanguardia.com/cultura/20261220/11713177/autocritica-mato-ilusion-colectiva.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-20",
+  "es_plan": false
+ },
+ "f56f39dea3": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/20/miguel-angel-berna-prepara-un-montaje-que-auna-blues-jota-2078684.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-20",
+  "es_plan": true,
+  "titulo": "Miguel Ángel Berna y Chanel Haynes unen blues y jota en Zaragoza",
+  "resumen": "Miguel Ángel Berna y la corista de los Rolling Stones, Chanel Haynes, estrenarán el espectáculo 'Blues del Mediterráneo' el 20 de enero en el Teatro de las Esquinas de Zaragoza. El montaje fusiona blues y jota aragonesa.",
+  "en": {
+   "titulo": "Miguel Ángel Berna and Chanel Haynes unite blues and jota in Zaragoza",
+   "resumen": "Miguel Ángel Berna and Rolling Stones' backing vocalist Chanel Haynes will premiere the show 'Blues del Mediterráneo' on January 20th at the Teatro de las Esquinas in Zaragoza. The production fuses blues and Aragonese jota."
+  },
+  "inicio": "2027-01-20",
+  "fin": "2027-01-20",
+  "hora": "20:00",
+  "lugar": "Teatro de las Esquinas",
+  "municipio": "Zaragoza",
+  "provincia": "Zaragoza",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "7f662fbf23": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/20/monica-naranjo-52anos-siempre-buen-saque-primero-desayuno-fruta-temporada-te-pan-avena-aceite-queso-2066000.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-20",
+  "es_plan": false
+ },
+ "19cac71ce4": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/20/melendi-47anos-espana-dinero-impuestos-accidentes-tren-no-prevencion-vias-2076800.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-20",
+  "es_plan": true,
+  "titulo": "Melendi cierra 2026 con tres conciertos en el Movistar Arena de Madrid",
+  "resumen": "Melendi despedirá el año 2026 con tres conciertos consecutivos en el Movistar Arena de Madrid los días 21, 22 y 23 de diciembre. El artista asturiano, a sus 47 años, ha alcanzado un equilibrio personal y profesional.",
+  "en": {
+   "titulo": "Melendi closes 2026 with three concerts at Madrid's Movistar Arena",
+   "resumen": "Melendi will bid farewell to 2026 with three consecutive concerts at Madrid's Movistar Arena on December 21st, 22nd, and 23rd. The 47-year-old Asturian artist has achieved personal and professional balance."
+  },
+  "inicio": "2026-12-21",
+  "fin": "2026-12-23",
+  "hora": null,
+  "lugar": "Movistar Arena",
+  "municipio": "Madrid",
+  "provincia": "Madrid",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "eb0edfac1c": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/20/monica-carrillo-es-un-privilegio-dedicarse-periodismo-comunicacion-2078670.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-20",
+  "es_plan": false
+ },
+ "c8cace2302": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/20/pena-solera-aragonesa-premia-catedratico-jesus-uson-2078657.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-20",
+  "es_plan": false
+ },
+ "4d695bcd74": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/20/pablo-chiapella-anos-mediodia-no-tomo-solido-desayuno-cafes-expresos-solos-sin-azucar-cargaditos-2077412.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-20",
+  "es_plan": false
+ },
+ "9d2178c948": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/20/cristina-llanos-exvocalista-dover-agradece-apoyo-contar-violacion-sufrio-nunca-voy-olvidaros-cuando-haya-ido-2077363.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-20",
+  "es_plan": false
+ },
+ "cf523d03a1": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/20/raices-separadas-kira-miro-salva-reina-santa-brigida-palmas-gran-canaria-lugares-separados-14kilometros-2075320.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-20",
+  "es_plan": false
+ },
+ "6517ab2139": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/20/bola-negra-ser-querido-se-coronan-32-edicion-los-premios-forque-2078661.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-20",
+  "es_plan": false
+ },
+ "f6d698e16e": {
+  "url": "https://www.elnortedecastilla.es/culturas/verdi-regresa-real-volcanico-simon-boccanegra-20261220001016-ntrc.html",
+  "fuente": "El Norte de Castilla (Culturas)",
+  "src": "prensa-nortecastilla-culturas",
+  "publicado": "2026-12-20",
+  "es_plan": false
+ },
+ "44419bb750": {
+  "url": "https://www.ideal.es/culturas/almeria/fms-llega-primera-vez-tierras-almerienses-mano-20261220105154-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-20",
+  "es_plan": true,
+  "titulo": "La FMS llega por primera vez a Vícar",
+  "resumen": "La Freestyle Master Series (FMS) aterriza por primera vez en Vícar, Almería, de la mano de Hip Hop Street Vícar. El evento se celebrará el próximo 16 de enero.",
+  "en": {
+   "titulo": "FMS arrives in Vícar for the first time",
+   "resumen": "The Freestyle Master Series (FMS) lands in Vícar, Almería, for the first time, presented by Hip Hop Street Vícar. The event will take place on January 16th."
+  },
+  "inicio": "2027-01-16",
+  "fin": "2027-01-16",
+  "hora": null,
+  "lugar": null,
+  "municipio": "Vícar",
+  "provincia": "Almería",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "musica"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "403dc11d93": {
+  "url": "https://www.ideal.es/culturas/almeria/auditorio-vicar-acoge-exposicion-fotografica-motivo-aniversario-20261220104136-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-20",
+  "es_plan": false
+ },
+ "b815bccd1b": {
+  "url": "https://www.elcorreo.com/culturas/musica/janus-lester-llena-euskalduna-ruper-ordorika-agota-20261220082747-nt.html",
+  "fuente": "El Correo (Culturas)",
+  "src": "prensa-elcorreo-culturas",
+  "publicado": "2026-12-20",
+  "es_plan": false
+ },
+ "7b3cfe578f": {
+  "url": "https://www.lasprovincias.es/culturas/tv/tve-anuncia-emision-maraton-clasico-robin-williams-20261219013109-nt.html",
+  "fuente": "Las Provincias (Culturas)",
+  "src": "prensa-lasprovincias-culturas",
+  "publicado": "2026-12-20",
+  "es_plan": true,
+  "titulo": "La 1 de TVE emite maratón de clásico de Robin Williams y Kirsten Dunst",
+  "resumen": "La 1 de TVE celebra la Navidad con la emisión de un maratón de una saga cinematográfica clásica protagonizada por Robin Williams y Kirsten Dunst. El evento tendrá lugar este domingo 20 de diciembre.",
+  "en": {
+   "titulo": "La 1 de TVE broadcasts marathon of Robin Williams and Kirsten Dunst classic",
+   "resumen": "La 1 de TVE celebrates Christmas by broadcasting a marathon of a classic film saga starring Robin Williams and Kirsten Dunst. The event will take place this Sunday, December 20th."
+  },
+  "inicio": "2026-12-20",
+  "fin": "2026-12-20",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": true,
+  "precio": null,
+  "temas": [
+   "pantalla",
+   "cultura",
+   "ninos"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "c47b7fd114": {
+  "url": "https://www.lasprovincias.es/culturas/valencianos-ano-esperan-decision-final-20261212193745-nt.html",
+  "fuente": "Las Provincias (Culturas)",
+  "src": "prensa-lasprovincias-culturas",
+  "publicado": "2026-12-20",
+  "es_plan": false
+ },
+ "ceee0ad676": {
+  "url": "https://www.eldiariomontanes.es/culturas/ocho-estudios-santander-obra-veinte-artistas-abren-20261220084232-nt.html",
+  "fuente": "El Diario Montañés (Culturas)",
+  "src": "prensa-diariomontanes-culturas",
+  "publicado": "2026-12-20",
+  "es_plan": true,
+  "titulo": "Ocho estudios de Santander se abren al público con obra de veinte artistas",
+  "resumen": "La Asociación de Artistas Visuales de Cantabria organiza 'Nudos', una iniciativa que abre al público ocho estudios de Santander con obras de veinte artistas. La exposición se desarrollará del 26 al 28 de diciembre.",
+  "en": {
+   "titulo": "Eight studios in Santander open to the public with works by twenty artists",
+   "resumen": "The Cantabrian Association of Visual Artists organizes 'Nudos', an initiative that opens eight studios in Santander to the public, featuring works by twenty artists. The exhibition will run from December 26th to 28th."
+  },
+  "inicio": "2026-12-26",
+  "fin": "2026-12-28",
+  "hora": null,
+  "lugar": null,
+  "municipio": "Santander",
+  "provincia": "Cantabria",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "cd33f033b2": {
+  "url": "https://www.europapress.es/cultura/musica-00129/noticia-yung-beef-echa-cierre-pluggg-madrid-megatrones-eco-despedida-antes-paron-20261219235148.html",
+  "fuente": "Europa Press (Cultura)",
+  "src": "prensa-europapress-cultura",
+  "publicado": "2026-12-19",
+  "es_plan": false
+ },
+ "66e1b2f6a3": {
+  "url": "https://www.europapress.es/cultura/musica-00129/noticia-raphael-convierte-concierto-madrid-noche-leyenda-les-amo-tanto-20261219231936.html",
+  "fuente": "Europa Press (Cultura)",
+  "src": "prensa-europapress-cultura",
+  "publicado": "2026-12-19",
+  "es_plan": false
+ },
+ "d21501799d": {
+  "url": "https://www.europapress.es/cultura/cine-00128/noticia-cine-espanol-llega-forque-miedo-incertidumbre-futuro-cultura-pp-vox-20261219214500.html",
+  "fuente": "Europa Press (Cultura)",
+  "src": "prensa-europapress-cultura",
+  "publicado": "2026-12-19",
+  "es_plan": false
+ },
+ "8164644ff0": {
+  "url": "https://elpais.com/cultura/cine/2026-12-19/nanni-moretti-director-de-cine-no-me-parece-nada-dificil-ser-de-izquierdas-hoy-con-una-derecha-cada-vez-mas-barbara.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-19",
+  "es_plan": true,
+  "titulo": "Nanni Moretti estrena 'Sucederá esta noche' el 25 de diciembre",
+  "resumen": "El cineasta italiano Nanni Moretti estrena su nueva película 'Sucederá esta noche' el próximo 25 de diciembre en España. El filme, que celebra sus 50 años de carrera, fue presentado en Venecia y San Sebastián.",
+  "en": {
+   "titulo": "Nanni Moretti premieres 'It Will Happen Tonight' on December 25th",
+   "resumen": "Italian filmmaker Nanni Moretti premieres his new film 'It Will Happen Tonight' on December 25th in Spain. The movie, celebrating his 50-year career, was presented in Venice and San Sebastián."
+  },
+  "inicio": "2026-12-25",
+  "fin": "2026-12-25",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "f52b77370a": {
+  "url": "https://elpais.com/cultura/cine/2026-12-19/la-bola-negra-la-serie-el-castillo-y-javier-bardem-y-victoria-luengo-triunfan-en-los-premios-forque-2026.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-19",
+  "es_plan": false
+ },
+ "53467e57f6": {
+  "url": "https://www.lavanguardia.com/cultura/cine/20261219/11712909/fallece-cineasta-hungara-marta-meszaros-primera-mujer-ganar-oso-oro-berlinale.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-19",
+  "es_plan": false
+ },
+ "c04aed773a": {
+  "url": "https://www.lavanguardia.com/cultura/20261219/11712850/caye-casas-pelicula-deberia-existir-dirigir-meca-cine.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-19",
+  "es_plan": false
+ },
+ "c8cf5e7955": {
+  "url": "https://www.ara.cat/cultura/xina-suspen-preestrenes-dune-part-three_25_5948889.html",
+  "fuente": "Ara (Cultura)",
+  "src": "prensa-ara-cultura",
+  "publicado": "2026-12-19",
+  "es_plan": false
+ },
+ "320b173d65": {
+  "url": "https://www.ara.cat/cultura/guggenheim-nova-york-acomiada-14-plantilla-setmana-despres-d-obrir-nou-museu-abu-dhabi_25_5948772.html",
+  "fuente": "Ara (Cultura)",
+  "src": "prensa-ara-cultura",
+  "publicado": "2026-12-19",
+  "es_plan": false
+ },
+ "12f88c9d5a": {
+  "url": "https://www.ara.cat/estils/bola-drac-slam-dunk-ruta-descobrir-japo_130_5942766.html",
+  "fuente": "Ara (Cultura)",
+  "src": "prensa-ara-cultura",
+  "publicado": "2026-12-19",
+  "es_plan": false
+ },
+ "44ea4d753a": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/19/critica-concierto-lagrimas-mermelada-lata-bombillas-tunel-tiempo-2078575.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-19",
+  "es_plan": false
+ },
+ "fa308bd743": {
+  "url": "https://www.elnortedecastilla.es/culturas/musica/luces-colores-navidad-20261219180637-nt.html",
+  "fuente": "El Norte de Castilla (Culturas)",
+  "src": "prensa-nortecastilla-culturas",
+  "publicado": "2026-12-19",
+  "es_plan": false
+ },
+ "8be1e4b560": {
+  "url": "https://www.elnortedecastilla.es/culturas/libros/sabina-poeta-dylan-bob-quiza-mejor-musico-20261219133413-nt.html",
+  "fuente": "El Norte de Castilla (Culturas)",
+  "src": "prensa-nortecastilla-culturas",
+  "publicado": "2026-12-19",
+  "es_plan": false
+ },
+ "977368d42f": {
+  "url": "https://www.diariosur.es/culturas/diez-artistas-revisitan-historia-general-torrijos-20261218222710-nt.html",
+  "fuente": "Diario Sur (Culturas)",
+  "src": "prensa-diariosur-culturas",
+  "publicado": "2026-12-19",
+  "es_plan": false
+ },
+ "de5ffb903d": {
+  "url": "https://www.ideal.es/culturas/almeria/plaza-vieja-enciende-citas-luz-reyes-20261219130511-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-19",
+  "es_plan": false
+ },
+ "cab25e7770": {
+  "url": "https://www.elcorreo.com/culturas/arte/mary-mccartney-gustan-parecen-perfectas-20261219131713-nt.html",
+  "fuente": "El Correo (Culturas)",
+  "src": "prensa-elcorreo-culturas",
+  "publicado": "2026-12-19",
+  "es_plan": false
+ },
+ "ca0977d63c": {
+  "url": "https://www.elcorreo.com/culturas/cine/muere-actriz-genevieve-bujold-derroche-clase-coraje-20261219183441-nt.html",
+  "fuente": "El Correo (Culturas)",
+  "src": "prensa-elcorreo-culturas",
+  "publicado": "2026-12-19",
+  "es_plan": false
+ },
+ "a5ba8ac06d": {
+  "url": "https://www.diariovasco.com/culturas/musica/fiesta-navidad-pop-donostiarra-clasicos-jovenes-altxerri-20261219183443-nt.html",
+  "fuente": "El Diario Vasco (Culturas)",
+  "src": "prensa-diariovasco-culturas",
+  "publicado": "2026-12-19",
+  "es_plan": false
+ },
+ "33fe756510": {
+  "url": "https://www.laverdad.es/culturas/libros/excelencia-talento-afectos-presentacion-historia-sombra-angel-20261219134323-nt.html",
+  "fuente": "La Verdad (Culturas)",
+  "src": "prensa-laverdad-culturas",
+  "publicado": "2026-12-19",
+  "es_plan": false
+ },
+ "03fa479165": {
+  "url": "https://www.elcomercio.es/culturas/legado-xuan-bello-encontrara-lugar-caja-letras-20261219195058-nt.html",
+  "fuente": "El Comercio (Culturas)",
+  "src": "prensa-elcomercio-culturas",
+  "publicado": "2026-12-19",
+  "es_plan": true,
+  "titulo": "Homenaje a Xuan Bello en la Caja de las Letras del Instituto Cervantes",
+  "resumen": "El escritor asturiano Xuan Bello recibirá un homenaje el 12 de enero en la Caja de las Letras del Instituto Cervantes en Madrid, con la participación de su familia y el presidente del Principado.",
+  "en": {
+   "titulo": "Tribute to Xuan Bello at the Instituto Cervantes' Caja de las Letras",
+   "resumen": "Asturian writer Xuan Bello will be honored on January 12th at the Instituto Cervantes' Caja de las Letras in Madrid, with the participation of his family and the President of the Principality."
+  },
+  "inicio": "2027-01-12",
+  "fin": "2027-01-12",
+  "hora": null,
+  "lugar": "Caja de las Letras, Instituto Cervantes",
+  "municipio": "Madrid",
+  "provincia": "Madrid",
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "09133e6acb": {
+  "url": "https://llegim.ara.cat/actualitat/bola-rosalia-disfressa-parquing-subterrani-no-veieu-noticies_1_5947526.html",
+  "fuente": "Ara (Cultura)",
+  "src": "prensa-ara-cultura",
+  "publicado": "2026-12-18",
+  "es_plan": false
+ },
+ "d2f4e14b10": {
+  "url": "https://www.heraldo.es/ocio-y-cultura/fotos-tarde-se-mueve-emite-desde-plaza-seo-2078390-1.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-18",
+  "es_plan": true,
+  "titulo": "Telecinco emite 'La tarde se mueve' desde la Plaza de la Seo",
+  "resumen": "El programa de Telecinco 'La tarde se mueve' se emite en directo desde la Plaza de la Seo en Zaragoza, con público presente y una agenda centrada en la crónica social.",
+  "en": {
+   "titulo": "Telecinco broadcasts 'La tarde se mueve' from Plaza de la Seo",
+   "resumen": "The Telecinco program 'La tarde se mueve' is broadcast live from Plaza de la Seo in Zaragoza, with an audience present and an agenda focused on social chronicle."
+  },
+  "inicio": "2026-12-18",
+  "fin": "2026-12-18",
+  "hora": null,
+  "lugar": "Plaza de la Seo",
+  "municipio": "Zaragoza",
+  "provincia": "Zaragoza",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "pantalla",
+   "actividades"
+  ],
+  "a_cubierto": false,
+  "confianza": 0.9
+ },
+ "889e9042a0": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/18/ion-aramendi-lleva-su-programa-telecinco-seo-soy-muy-fan-zaragoza-2078376.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-18",
+  "es_plan": true,
+  "titulo": "Ion Aramendi lleva su programa a La Seo de Zaragoza",
+  "resumen": "El programa de Telecinco 'La tarde se mueve' se emite en directo desde la Plaza de La Seo en Zaragoza, atrayendo a curiosos que se acercan a ver a los colaboradores.",
+  "en": {
+   "titulo": "Ion Aramendi brings his program to La Seo in Zaragoza",
+   "resumen": "The Telecinco program 'La tarde se mueve' is broadcast live from Plaza de La Seo in Zaragoza, attracting curious onlookers who come to see the collaborators."
+  },
+  "inicio": "2026-12-18",
+  "fin": "2026-12-18",
+  "hora": null,
+  "lugar": "Plaza de La Seo",
+  "municipio": "Zaragoza",
+  "provincia": "Zaragoza",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "pantalla",
+   "actividades"
+  ],
+  "a_cubierto": false,
+  "confianza": 0.9
+ },
+ "db15f6e612": {
+  "url": "https://www.elnortedecastilla.es/culturas/musica/maria-pelae-nuevo-espectaculo-verdad-hablar-entranas-20261218195728-nt.html",
+  "fuente": "El Norte de Castilla (Culturas)",
+  "src": "prensa-nortecastilla-culturas",
+  "publicado": "2026-12-18",
+  "es_plan": true,
+  "titulo": "María Peláe: Concierto navideño en Valladolid",
+  "resumen": "La artista María Peláe actuará en Valladolid el 22 de diciembre con un concierto de temática navideña en el Auditorio Miguel Delibes, prometiendo un espectáculo lleno de verdad.",
+  "en": {
+   "titulo": "María Peláe: Christmas concert in Valladolid",
+   "resumen": "The artist María Peláe will perform in Valladolid on December 22nd with a Christmas-themed concert at the Auditorio Miguel Delibes, promising a show full of truth."
+  },
+  "inicio": "2026-12-22",
+  "fin": "2026-12-22",
+  "hora": null,
+  "lugar": "Auditorio Miguel Delibes",
+  "municipio": "Valladolid",
+  "provincia": "Valladolid",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "fiestas",
+   "navidad"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "a53fb65487": {
+  "url": "https://www.elnortedecastilla.es/salamanca/policia-nacional-busca-menor-edad-desaparecido-capital-20261218162445-nt.html",
+  "fuente": "El Norte de Castilla (Salamanca)",
+  "src": "prensa-nortecastilla-salamanca",
+  "publicado": "2026-12-18",
+  "es_plan": false
+ },
+ "1753cc3d5b": {
+  "url": "https://www.diariosur.es/culturas/ia-deja-trabajo-reinventas-boli-arte-20261218224214-nt.html",
+  "fuente": "Diario Sur (Culturas)",
+  "src": "prensa-diariosur-culturas",
+  "publicado": "2026-12-18",
+  "es_plan": true,
+  "titulo": "Exposición de Marta García en Málaga",
+  "resumen": "La dibujante Marta García presenta su primera exposición individual en Málaga, mostrando su universo artístico a través de dibujos hechos con bolígrafo Bic.",
+  "en": {
+   "titulo": "Marta García exhibition in Málaga",
+   "resumen": "The illustrator Marta García presents her first solo exhibition in Málaga, showcasing her artistic universe through Bic pen drawings."
+  },
+  "inicio": "2026-12-18",
+  "fin": "2026-12-18",
+  "hora": null,
+  "lugar": null,
+  "municipio": "Málaga",
+  "provincia": "Málaga",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.7
+ },
+ "4cc885d78f": {
+  "url": "https://www.ideal.es/culturas/jaen/colaboracion-universidades-jaen-nuevo-mexico-permite-recuperar-20261218181754-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-18",
+  "es_plan": true,
+  "titulo": "Presentación de 'Los pastores de Belén' en Jaén",
+  "resumen": "Se presenta el libro 'Los pastores de Belén' y un audiovisual de su representación teatral, resultado de la colaboración entre las universidades de Jaén y Nuevo México.",
+  "en": {
+   "titulo": "Presentation of 'Los pastores de Belén' in Jaén",
+   "resumen": "The book 'Los pastores de Belén' and an audiovisual of its theatrical representation are presented, a result of the collaboration between the universities of Jaén and New Mexico."
+  },
+  "inicio": "2026-12-18",
+  "fin": "2026-12-18",
+  "hora": null,
+  "lugar": null,
+  "municipio": "Jaén",
+  "provincia": "Jaén",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "libros",
+   "navidad"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.7
+ },
+ "cafe6202fd": {
+  "url": "https://www.ideal.es/culturas/jorge-pastor-expone-testigos-guadix-20261218164524-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-18",
+  "es_plan": true,
+  "titulo": "Exposición fotográfica 'Testigos' de Jorge Pastor en Guadix",
+  "resumen": "Jorge Pastor expone su proyecto fotográfico 'Testigos' en el Guil Cultural Contemporáneo de Guadix, del 19 de diciembre al 9 de enero, con visitas guiadas.",
+  "en": {
+   "titulo": "Jorge Pastor's photographic exhibition 'Testigos' in Guadix",
+   "resumen": "Jorge Pastor exhibits his photographic project 'Testigos' at the Guil Cultural Contemporáneo in Guadix, from December 19th to January 9th, with guided tours."
+  },
+  "inicio": "2026-12-19",
+  "fin": "2027-01-09",
+  "hora": null,
+  "lugar": "Guil Cultural Contemporáneo",
+  "municipio": "Guadix",
+  "provincia": "Granada",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "1f7c9abcbf": {
+  "url": "https://www.ideal.es/culturas/aplazada-novillada-domingo-monumental-frascuelo-prevision-lluvia-20261218150611-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-18",
+  "es_plan": true,
+  "titulo": "Aplazada novillada en Granada al 27 de diciembre",
+  "resumen": "La novillada prevista para este domingo en la Monumental de Frascuelo de Granada ha sido aplazada al 27 de diciembre debido a la previsión de lluvia.",
+  "en": {
+   "titulo": "Bullfight postponed in Granada to December 27th",
+   "resumen": "The bullfight scheduled for this Sunday at the Monumental de Frascuelo in Granada has been postponed to December 27th due to rain forecast."
+  },
+  "inicio": "2026-12-27",
+  "fin": "2026-12-27",
+  "hora": null,
+  "lugar": "Monumental de Frascuelo",
+  "municipio": "Granada",
+  "provincia": "Granada",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "deporte",
+   "fiestas"
+  ],
+  "a_cubierto": false,
+  "confianza": 0.9
+ },
+ "388dfef677": {
+  "url": "https://www.ideal.es/culturas/almeria/banda-municipal-almeria-bienvenida-navidad-villancicos-musica-20261218145702-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-18",
+  "es_plan": true,
+  "titulo": "Banda Municipal de Almería da la bienvenida a la Navidad",
+  "resumen": "La Banda Municipal de Almería actúa este domingo en el Auditorio Maestro Padilla junto al Coro Infantil Vocla para dar la bienvenida a la Navidad con villancicos y música.",
+  "en": {
+   "titulo": "Almería Municipal Band welcomes Christmas",
+   "resumen": "The Almería Municipal Band performs this Sunday at the Auditorio Maestro Padilla with the Coro Infantil Vocla to welcome Christmas with carols and music."
+  },
+  "inicio": "2026-12-20",
+  "fin": "2026-12-20",
+  "hora": null,
+  "lugar": "Auditorio Maestro Padilla",
+  "municipio": "Almería",
+  "provincia": "Almería",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "fiestas",
+   "navidad"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "8373f191f0": {
+  "url": "https://www.ideal.es/culturas/hospital-san-juan-dios-acoge-primera-gran-20261218141831-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-18",
+  "es_plan": true,
+  "titulo": "Primera retrospectiva de María Moreno en Granada",
+  "resumen": "El Hospital San Juan de Dios de Granada acoge la primera gran retrospectiva de María Moreno, con más de medio centenar de obras que abarcan cinco décadas de su carrera.",
+  "en": {
+   "titulo": "First retrospective of María Moreno in Granada",
+   "resumen": "The Hospital San Juan de Dios in Granada hosts the first major retrospective of María Moreno, featuring over fifty works spanning five decades of her career."
+  },
+  "inicio": "2026-12-18",
+  "fin": "2026-12-18",
+  "hora": null,
+  "lugar": "Hospital San Juan de Dios",
+  "municipio": "Granada",
+  "provincia": "Granada",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "f2e8547eac": {
+  "url": "https://www.ideal.es/culturas/almeria/banda-municipal-almeria-celebra-concierto-navidad-entrada-20261218125438-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-18",
+  "es_plan": true,
+  "titulo": "Concierto de Navidad de la Banda Municipal de Almería",
+  "resumen": "La Banda Municipal de Almería celebra su concierto de Navidad con entrada libre en el Auditorio Maestro Padilla, interpretando villancicos, música de cine y 'Los tres Reyes Magos'.",
+  "en": {
+   "titulo": "Almería Municipal Band Christmas Concert",
+   "resumen": "The Almería Municipal Band holds its Christmas concert with free admission at the Auditorio Maestro Padilla, performing carols, film music, and 'Los tres Reyes Magos'."
+  },
+  "inicio": "2026-12-18",
+  "fin": "2026-12-18",
+  "hora": null,
+  "lugar": "Auditorio Maestro Padilla",
+  "municipio": "Almería",
+  "provincia": "Almería",
+  "ambito": "local",
+  "gratis": true,
+  "precio": "entrada libre",
+  "temas": [
+   "musica",
+   "fiestas",
+   "navidad"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "e405026f32": {
+  "url": "https://www.ideal.es/culturas/almeria/diego-cigala-actuara-proximo-diciembre-auditorio-gira-20261218123812-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-18",
+  "es_plan": true,
+  "titulo": "Diego El Cigala actuará en Granada el 26 de diciembre",
+  "resumen": "El cantaor Diego El Cigala ofrecerá un concierto el próximo 26 de diciembre en el Auditorio de Granada con su gira 'Aurora', recorriendo diversos estilos musicales.",
+  "en": {
+   "titulo": "Diego El Cigala will perform in Granada on December 26th",
+   "resumen": "The singer Diego El Cigala will give a concert on December 26th at the Auditorio in Granada with his 'Aurora' tour, covering various musical styles."
+  },
+  "inicio": "2026-12-26",
+  "fin": "2026-12-26",
+  "hora": null,
+  "lugar": "Auditorio",
+  "municipio": "Granada",
+  "provincia": "Granada",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "7bdb9a79a3": {
+  "url": "https://www.ideal.es/culturas/almeria/coco-musical-viaje-musica-emocion-llega-sabado-20261218122340-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-18",
+  "es_plan": true,
+  "titulo": "'Coco, el musical' en Roquetas de Mar este sábado",
+  "resumen": "El musical 'Coco, el musical', basado en la tradición mexicana del Día de Muertos, llega este sábado al Teatro Auditorio de Roquetas de Mar a las 18 horas.",
+  "en": {
+   "titulo": "'Coco, el musical' in Roquetas de Mar this Saturday",
+   "resumen": "The musical 'Coco, el musical', based on the Mexican tradition of the Day of the Dead, arrives this Saturday at the Teatro Auditorio de Roquetas de Mar at 6 PM."
+  },
+  "inicio": "2026-12-19",
+  "fin": "2026-12-19",
+  "hora": "18:00",
+  "lugar": "Teatro Auditorio",
+  "municipio": "Roquetas de Mar",
+  "provincia": "Almería",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura",
+   "ninos"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "f5a9072579": {
+  "url": "https://www.elcorreo.com/culturas/musica/janus-lester-aprendi-cantar-copiando-enaut-elorrieta-20261218165746-nt.html",
+  "fuente": "El Correo (Culturas)",
+  "src": "prensa-elcorreo-culturas",
+  "publicado": "2026-12-18",
+  "es_plan": true,
+  "titulo": "Estreno de 'Popera' de Janus Lester en Bilbao",
+  "resumen": "El navarro Jokin Pinatxo, como Janus Lester, estrena su nuevo álbum 'Popera' este sábado en el Euskalduna de Bilbao, combinando música y cine.",
+  "en": {
+   "titulo": "Janus Lester's 'Popera' premieres in Bilbao",
+   "resumen": "Navarrese Jokin Pinatxo, as Janus Lester, premieres his new album 'Popera' this Saturday at the Euskalduna in Bilbao, combining music and film."
+  },
+  "inicio": "2026-12-19",
+  "fin": "2026-12-19",
+  "hora": null,
+  "lugar": "Euskalduna",
+  "municipio": "Bilbao",
+  "provincia": "Vizcaya",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
  }
 }

@@ -101,6 +101,16 @@
    ]
   },
   {
+   "term": "marruecos",
+   "traffic": 10000,
+   "lastSeen": "2026-12-20",
+   "news": [
+    "La estrategia a tres bandas de Feijóo para recuperar una posición de fuerza frente a Marruecos",
+    "Caos y protestas en el embolsamiento: más de 7 horas para cruzar a Marruecos",
+    "Enfado en Marruecos con Feijóo por exigir respuestas a Sánchez sobre el Sáhara y la invasión de Ceuta"
+   ]
+  },
+  {
    "term": "burgos - cádiz",
    "traffic": 5000,
    "lastSeen": "2026-12-07",
@@ -618,6 +628,16 @@
     "¿Qué novedades trae la Lotería de Navidad de este año? Siete series más y una cifra récord de décimos",
     "Del ritual de las tres llaves a las bolas grabadas con láser: los secretos del Sorteo de la Lotería de Navidad",
     "A qué hora puedes empezar a cobrar los premios de la Lotería de Navidad"
+   ]
+  },
+  {
+   "term": "esquela",
+   "traffic": 1000,
+   "lastSeen": "2026-12-20",
+   "news": [
+    "Itziar Ojanguren Iraola",
+    "Faustino Narro Barrio",
+    "Ana María Ribalaygua Muñiz"
    ]
   },
   {
@@ -1238,11 +1258,11 @@
   {
    "term": "avión",
    "traffic": 200,
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-20",
    "news": [
-    "Un avión gubernamental de EEUU aterriza en Moscú por segunda vez en tres días",
-    "Un Boeing 757 del gobierno de EE.UU. aterriza en Moscú desde Riga sin visita oficial anunciada",
-    "Reportan avión del gobierno de EEUU en Rusia por segunda vez en tres días"
+    "Un controlador aéreo denuncia los riesgos al viajar en avión por una nueva herramienta de IA de Estados Unidos",
+    "Un controlador aéreo, alerta al Congreso: la IA de la FAA es \"un peligro sustancial y específico\"",
+    "La FAA estudia permitir que la IA dirija aeronaves con intervención humana limitada"
    ]
   },
   {
@@ -2126,16 +2146,6 @@
    ]
   },
   {
-   "term": "esquela",
-   "traffic": 200,
-   "lastSeen": "2026-12-20",
-   "news": [
-    "Itziar Ojanguren Iraola",
-    "Faustino Narro Barrio",
-    "María Josefa Sainz Cobo"
-   ]
-  },
-  {
    "term": "koplowitz",
    "traffic": 200,
    "lastSeen": "2026-12-20",
@@ -2172,6 +2182,16 @@
    "news": [
     "Sandra Gago nos desvela su menú para Navidad: \"Me encantan los carabineros al horno. También las angulas\"",
     "La curiosa velada que ha reunido a Feliciano López y Sandra Gago con Laura Caballero, directora de 'La que se avecina'"
+   ]
+  },
+  {
+   "term": "el gordo de villamanín",
+   "traffic": 200,
+   "lastSeen": "2026-12-20",
+   "news": [
+    "El año de sombras sobre el Gordo de Villamanín: cuatro años para que todo prescriba mientras continúan las sospechas",
+    "«Pensaba que nos iban a matar»: Villamanín revive el infierno de los 3 millones 'perdidos' de El Gordo",
+    "Fiebre lotera en Villamanín tras el «bendito error» de la última Navidad: «El botón de la ira baja con 60.000 euros por papeleta»"
    ]
   },
   {
@@ -2535,9 +2555,9 @@
    "traffic": 100,
    "lastSeen": "2026-12-20",
    "news": [
-    "Qué hacer en el Bierzo estas navidades",
-    "Las curiosidades que deja la lotería de Navidad en el Bierzo: «Parece que todos los niños nacieron ese día»",
-    "La Diputación de León crea una línea de 100.000 euros para colonias felinas"
+    "La 'justicia' del franquismo impartida en montes y caminos de El Bierzo e investigada por el régimen",
+    "Una Ponferrada de ilusión mágica",
+    "Ponferrada se pone el sombrero para llenar de luz su Navidad"
    ]
   },
   {
@@ -2548,6 +2568,46 @@
     "La confesión de Franco Stupaczuk: “Me equivoqué al volver con Yanguas”",
     "Stupaczuk lamenta su ruptura con Di Nenno: \"Cometí un error al volver a Yanguas\".",
     "Stupaczuk si pente della rottura con Di Nenno: \"Ho fatto un errore tornando da Yanguas\""
+   ]
+  },
+  {
+   "term": "denis villeneuve",
+   "traffic": 100,
+   "lastSeen": "2026-12-20",
+   "news": [
+    "Dune: Parte Tres, la gran saga de ciencia ficción echa el cierre de la mano de Denis Villeneuve",
+    "Un Villeneuve exhausto remata una trilogía colosal",
+    "Final explicado de 'Dune: Parte tres': qué significa el destino de Paul Atreides y el futuro de Arrakis"
+   ]
+  },
+  {
+   "term": "masayoshi yokoyama",
+   "traffic": 100,
+   "lastSeen": "2026-12-20",
+   "news": [
+    "Las grandes empresas no quieren que los creativos hablen, y lo que ha ocurrido en SEGA explica bien por qué",
+    "Polémica en Yakuza: el jefe de Ryu Ga Gotoku Studio se disculpa tras asegurar que no busca «complacer» a las jugadoras",
+    "El jefe de RGG Studio dijo que le parecería bien perder a las fans femeninas de Like a Dragon"
+   ]
+  },
+  {
+   "term": "luto",
+   "traffic": 100,
+   "lastSeen": "2026-12-20",
+   "news": [
+    "Governador Daniel Vilela decreta luto oficial pela morte do ex-deputado José dos Santos Freire",
+    "Prefeito Eduardo Siqueira Campos decreta luto pelo falecimento de José dos Santos Freire",
+    "Nota de pesar pelo falecimento do advogado José dos Santos Freire"
+   ]
+  },
+  {
+   "term": "regla de gasto",
+   "traffic": 100,
+   "lastSeen": "2026-12-20",
+   "news": [
+    "La burla de la regla de gasto: el Ministerio de Hacienda confirma tras el 29-N que no la cumple ni él",
+    "La verdadera hipoteca sobre España",
+    "La AIReF pide vigilar al Consell de Mallorca por el riesgo de que se pase de gasto en 2026"
    ]
   }
  ]
