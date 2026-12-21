@@ -87567,5 +87567,838 @@
    "musica"
   ],
   "a_cubierto": null
+ },
+ "3ac62f3d89": {
+  "id": "bac270fd45",
+  "es": {
+   "titulo": "Canta juegos",
+   "resumen": "Un viaje lleno de risas y música con personajes infantiles. Cuatro amigos vivirán aventuras donde la amistad y la alegría serán protagonistas. Ideal para todos los públicos."
+  },
+  "en": {
+   "titulo": "Canta juegos",
+   "resumen": "A journey full of laughter and music with children's characters. Four friends will experience adventures where friendship and joy take center stage. Ideal for all audiences."
+  },
+  "temas": [
+   "ninos",
+   "musica"
+  ],
+  "a_cubierto": null
+ },
+ "7cbb69fa45": {
+  "id": "1362ac62c4",
+  "es": {
+   "titulo": "Cineforum: Cortometrajes del Festival de Cine y Naturaleza",
+   "resumen": "Proyección de cortometrajes ambientales del Festival de Cine y Naturaleza 'Valle de la Fuenfría'. Tras la visualización, se abrirá un debate para compartir impresiones. Actividad para todos los públicos."
+  },
+  "en": {
+   "titulo": "Cineforum: Short Films from the Film and Nature Festival",
+   "resumen": "Screening of environmental short films from the 'Valle de la Fuenfría' Film and Nature Festival. A discussion will follow to share impressions. Suitable for all audiences."
+  },
+  "temas": [
+   "pantalla",
+   "naturaleza",
+   "ninos"
+  ],
+  "a_cubierto": true
+ },
+ "533fef890f": {
+  "id": "c7f927266f",
+  "es": {
+   "titulo": "Concierto de Año Nuevo",
+   "resumen": "Disfruta de un Concierto de Año Nuevo con piezas clásicas y populares, incluyendo obras de Strauss y Chueca. Entrada libre hasta completar aforo."
+  },
+  "en": {
+   "titulo": "New Year's Concert",
+   "resumen": "Enjoy a New Year's Concert featuring classical and popular pieces, including works by Strauss and Chueca. Free entry until capacity is reached."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "0c0ab7456a": {
+  "id": "9c5466e5f0",
+  "es": {
+   "titulo": "Crear con las manos y con calma",
+   "resumen": "Una actividad para dibujar, escribir y pintar de forma relajada. Un espacio para la creatividad manual y la calma en la biblioteca."
+  },
+  "en": {
+   "titulo": "Create with your hands and with calm",
+   "resumen": "An activity to draw, write, and paint in a relaxed manner. A space for manual creativity and calm at the library."
+  },
+  "temas": [
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "2541aadebf": {
+  "id": "d4112d1c5c",
+  "es": {
+   "titulo": "Infierno azul",
+   "resumen": "Una joven surfista queda atrapada en un islote frente a la costa mexicana, con un enorme tiburón blanco impidiendo su rescate. Un thriller de supervivencia."
+  },
+  "en": {
+   "titulo": "Blue Hell",
+   "resumen": "A young surfer gets trapped on a small island off the Mexican coast, with a huge white shark blocking her rescue. A survival thriller."
+  },
+  "temas": [
+   "pantalla",
+   "deporte",
+   "agua"
+  ],
+  "a_cubierto": true
+ },
+ "5fe6010361": {
+  "id": "f0db6e6de6",
+  "es": {
+   "titulo": "Inteligencia Artificial aplicada al Marketing Digital",
+   "resumen": "Curso para jóvenes (+16 años) sobre cómo aplicar la IA al marketing digital. Aprende a usar herramientas de IA, mejora tus habilidades y tu empleabilidad."
+  },
+  "en": {
+   "titulo": "Artificial Intelligence applied to Digital Marketing",
+   "resumen": "Course for young people (+16 years) on applying AI to digital marketing. Learn to use AI tools, improve your skills, and employability."
+  },
+  "temas": [
+   "pantalla",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "596f4e80f3": {
+  "id": "becd7bdab2",
+  "es": {
+   "titulo": "Itinerario Ornitológico Monte de El Pardo",
+   "resumen": "Paseo guiado para reconocer aves en el Monte de El Pardo, centrado en el ecosistema fluvial del río Manzanares. Actividad familiar recomendada a partir de 7 años."
+  },
+  "en": {
+   "titulo": "Birdwatching Itinerary Monte de El Pardo",
+   "resumen": "Guided walk to identify birds in Monte de El Pardo, focusing on the Manzanares River's fluvial ecosystem. Family activity recommended for ages 7 and up."
+  },
+  "temas": [
+   "naturaleza",
+   "rutas",
+   "ninos"
+  ],
+  "a_cubierto": null
+ },
+ "96fad2511a": {
+  "id": "662d44ef7c",
+  "es": {
+   "titulo": "Itinerario Ornitológico Parque del Oeste",
+   "resumen": "Ruta de observación de aves en el Parque del Oeste, uno de los pulmones verdes de Madrid. Disfruta de la avifauna en un entorno natural. Actividad familiar a partir de 7 años."
+  },
+  "en": {
+   "titulo": "Birdwatching Itinerary Parque del Oeste",
+   "resumen": "Birdwatching route in Parque del Oeste, one of Madrid's green lungs. Enjoy the birdlife in a natural setting. Family activity recommended for ages 7 and up."
+  },
+  "temas": [
+   "naturaleza",
+   "rutas",
+   "ninos"
+  ],
+  "a_cubierto": null
+ },
+ "db58784de2": {
+  "id": "abcc0b99af",
+  "es": {
+   "titulo": "Los niños lobo",
+   "resumen": "Proyección cinematográfica. Una película para explorar historias y personajes en la Cineteca Madrid."
+  },
+  "en": {
+   "titulo": "The Wolf Children",
+   "resumen": "Film screening. A movie to explore stories and characters at Cineteca Madrid."
+  },
+  "temas": [
+   "pantalla",
+   "ninos"
+  ],
+  "a_cubierto": true
+ },
+ "b755701c70": {
+  "id": "aaa867ef7e",
+  "es": {
+   "titulo": "Senda Los secretos del Parque Lineal del Manzanares",
+   "resumen": "Recorrido guiado por el Parque Lineal del Manzanares para descubrir sus secretos, disfrutando de su entorno y biodiversidad. Apto para público general a partir de 7 años."
+  },
+  "en": {
+   "titulo": "Trail The secrets of the Manzanares Linear Park",
+   "resumen": "Guided walk through the Manzanares Linear Park to discover its secrets, enjoying its environment and biodiversity. Suitable for the general public aged 7 and up."
+  },
+  "temas": [
+   "naturaleza",
+   "rutas",
+   "ninos"
+  ],
+  "a_cubierto": null
+ },
+ "f6dd5d8f1d": {
+  "id": "82e8a9c7c8",
+  "es": {
+   "titulo": "Visitas culturales para nuestros mayores: Ruta de belenes",
+   "resumen": "Ruta guiada por los belenes más destacados en iglesias emblemáticas de La Latina y Centro. La visita comienza en el Museo de San Isidro."
+  },
+  "en": {
+   "titulo": "Cultural visits for our elders: Nativity scene route",
+   "resumen": "Guided tour of the most outstanding nativity scenes in emblematic churches in La Latina and Centro. The visit begins at the Museo de San Isidro."
+  },
+  "temas": [
+   "cultura",
+   "rutas",
+   "navidad"
+  ],
+  "a_cubierto": null
+ },
+ "71b000a1b6": {
+  "id": "1ee1453a27",
+  "es": {
+   "titulo": "Zorro y liebre salvan el bosque",
+   "resumen": "Una obra teatral infantil que combina aventura y valores en el Centro Cultural Alfonso Ussía."
+  },
+  "en": {
+   "titulo": "Fox and Hare save the forest",
+   "resumen": "A children's play combining adventure and values at the Alfonso Ussía Cultural Center."
+  },
+  "temas": [
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "85a0f933d7": {
+  "id": "58f5ed73e8",
+  "es": {
+   "titulo": "'Egipto eterno. Imágenes del pasado y legado en el presente'",
+   "resumen": "Exposición en la Biblioteca Pública Municipal Eugenio Trías sobre el antiguo Egipto, explorando su legado a través de imágenes."
+  },
+  "en": {
+   "titulo": "'Eternal Egypt. Images of the past and legacy in the present'",
+   "resumen": "Exhibition at the Eugenio Trías Municipal Public Library about ancient Egypt, exploring its legacy through images."
+  },
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true
+ },
+ "b36a71efb3": {
+  "id": "62e6c85726",
+  "es": {
+   "titulo": "'Stone soup', con Mamen Storyteller",
+   "resumen": "Sesión de cuentacuentos en inglés para niños a partir de 4 años. Una forma lúdica y entretenida de familiarizarse con el idioma y despertar la imaginación."
+  },
+  "en": {
+   "titulo": "'Stone soup', with Mamen Storyteller",
+   "resumen": "Storytelling session in English for children aged 4 and up. A fun and entertaining way to get familiar with the language and spark imagination."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": true
+ },
+ "947ad1f808": {
+  "id": "b4e7d76df5",
+  "es": {
+   "titulo": "¡Tintorera!",
+   "resumen": "Thriller de terror (no recomendado para menores de 18 años) sobre dos amigos cazadores de tiburones que se enfrentan a un peligroso reto en sus vacaciones."
+  },
+  "en": {
+   "titulo": "Tintorera!",
+   "resumen": "Horror thriller (not recommended for under 18s) about two shark-hunting friends who face a dangerous challenge during their vacation."
+  },
+  "temas": [
+   "pantalla",
+   "agua",
+   "deporte"
+  ],
+  "a_cubierto": true
+ },
+ "31e002290b": {
+  "id": "87c1cf2aee",
+  "es": {
+   "titulo": "Antigüedad grecolatina: Música y Antigüedad",
+   "resumen": "Ciclo de conferencias sobre la relación entre música y la antigüedad grecolatina, con ponencias de expertos universitarios. Se exploran temas como la música pitagórica y los instrumentos."
+  },
+  "en": {
+   "titulo": "Greco-Roman Antiquity: Music and Antiquity",
+   "resumen": "Lecture series on the relationship between music and Greco-Roman antiquity, featuring university experts. Topics include Pythagorean music and instruments."
+  },
+  "temas": [
+   "cultura",
+   "musica",
+   "libros"
+  ],
+  "a_cubierto": true
+ },
+ "90fe3fd416": {
+  "id": "ad05e13ff8",
+  "es": {
+   "titulo": "Dantza Plazetan 2026: Ondalan Erraldoien Konpartsa",
+   "resumen": "Celebración del folklore vasco con actuaciones de danzas, kalejiras y pasacalles de gigantes en diferentes barrios de Bilbao. Incluye danzas típicas de Carnaval de Lantz."
+  },
+  "en": {
+   "titulo": "Dantza Plazetan 2026: Ondalan Giant Parade",
+   "resumen": "Celebration of Basque folklore with dance performances, street parades, and giant processions in various Bilbao neighborhoods. Includes traditional Lantz Carnival dances."
+  },
+  "temas": [
+   "cultura",
+   "fiestas",
+   "musica"
+  ],
+  "a_cubierto": null
+ },
+ "c65b9c11ae": {
+  "id": "eaa62a0d1e",
+  "es": {
+   "titulo": "Ballet Clásico Internacional: \"El lago de los cisnes\"",
+   "resumen": "Representación de 'El lago de los cisnes' por el Ballet Clásico Internacional. Una obra maestra del ballet clásico con música de Tchaikovsky y coreografía de Petipa."
+  },
+  "en": {
+   "titulo": "International Classical Ballet: \"Swan Lake\"",
+   "resumen": "Performance of 'Swan Lake' by the International Classical Ballet. A masterpiece of classical ballet with music by Tchaikovsky and choreography by Petipa."
+  },
+  "temas": [
+   "cultura",
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "4d42563a16": {
+  "id": "6f6faa1dae",
+  "es": {
+   "titulo": "'Escuelas de barriada de bizkaia. una decisiva actuación educativa y cultural'",
+   "resumen": "Exposición sobre la creación de escuelas rurales en Bizkaia entre 1919 y 1937, que promovieron la educación y el uso del euskara, evitando el analfabetismo de miles de niños."
+  },
+  "en": {
+   "titulo": "'Neighborhood schools of Bizkaia. a decisive educational and cultural action'",
+   "resumen": "Exhibition on the creation of rural schools in Bizkaia between 1919 and 1937, which promoted education and the use of Basque, preventing illiteracy for thousands of children."
+  },
+  "temas": [
+   "cultura",
+   "libros",
+   "ninos"
+  ],
+  "a_cubierto": true
+ },
+ "59ba47ca26": {
+  "id": "7563988f91",
+  "es": {
+   "titulo": "Olentzero y Mari Domingi en Mirandola",
+   "resumen": "Experiencia navideña familiar en Mirandaola con Olentzero y Mari Domingi. Incluye un recorrido mágico, cuentos, personajes y dulces tradicionales."
+  },
+  "en": {
+   "titulo": "Olentzero and Mari Domingi in Mirandola",
+   "resumen": "Family Christmas experience in Mirandaola with Olentzero and Mari Domingi. Includes a magical tour, stories, characters, and traditional sweets."
+  },
+  "temas": [
+   "ninos",
+   "fiestas",
+   "navidad"
+  ],
+  "a_cubierto": null
+ },
+ "4b761fe84f": {
+  "id": "c6cf29e31e",
+  "es": {
+   "titulo": "Actividad familiar: Espacios verdes, lugares de silencio",
+   "resumen": "Encuentro semanal para conectar con el entorno a través del silencio y la reflexión. Una invitación a la armonía ecológica y existencial."
+  },
+  "en": {
+   "titulo": "Family activity: Green spaces, places of silence",
+   "resumen": "Weekly gathering to connect with the environment through silence and reflection. An invitation to ecological and existential harmony."
+  },
+  "temas": [
+   "naturaleza",
+   "actividades",
+   "ninos"
+  ],
+  "a_cubierto": true
+ },
+ "fe9967e230": {
+  "id": "09c45c6273",
+  "es": {
+   "titulo": "Asteklima 2026: \"Maíz local\"",
+   "resumen": "Exposición fotográfica sobre la importancia del maíz local en la agricultura y cultura culinaria vasca. Se muestran variedades en riesgo de desaparición."
+  },
+  "en": {
+   "titulo": "Asteklima 2026: \"Local Corn\"",
+   "resumen": "Photographic exhibition on the importance of local corn in Basque agriculture and culinary culture. Varieties at risk of disappearing are showcased."
+  },
+  "temas": [
+   "cultura",
+   "gastronomia",
+   "naturaleza"
+  ],
+  "a_cubierto": true
+ },
+ "97945868bb": {
+  "id": "0c2cbf98a6",
+  "es": {
+   "titulo": "English book club (2026-2027): \"Cat o’nine tales\"",
+   "resumen": "Club de lectura en inglés para nivel medio/avanzado. Se comentará 'Cat o’nine tales' de Jeffrey Archer, una colección de cuentos con giros inesperados."
+  },
+  "en": {
+   "titulo": "English book club (2026-2027): \"Cat o’nine tales\"",
+   "resumen": "English book club for intermediate/advanced levels. 'Cat o’nine tales' by Jeffrey Archer, a collection of stories with unexpected twists, will be discussed."
+  },
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "5000644972": {
+  "id": "edd44ee849",
+  "es": {
+   "titulo": "Ipuin Txokoa 2026-2027: Miriam Mendoza",
+   "resumen": "Sesión de cuentacuentos con Miriam Mendoza para niños a partir de 3 años. Se recomienda la asistencia de padres y madres. Aforo limitado."
+  },
+  "en": {
+   "titulo": "Ipuin Txokoa 2026-2027: Miriam Mendoza",
+   "resumen": "Storytelling session with Miriam Mendoza for children aged 3 and up. Parental attendance is recommended. Limited capacity."
+  },
+  "temas": [
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "a3dd94656f": {
+  "id": "ed0d032f33",
+  "es": {
+   "titulo": "\"Taller \"Cuerpo & Arte\" |SOMATIKA|\"",
+   "resumen": "Taller de 10 encuentros para explorar el cuerpo a través del movimiento, el arte y la creatividad. Combina danza, artes plásticas y mindfulness."
+  },
+  "en": {
+   "titulo": "\"Workshop \"Body & Art\" |SOMATIKA|\"",
+   "resumen": "10-session workshop to explore the body through movement, art, and creativity. It combines dance, visual arts, and mindfulness."
+  },
+  "temas": [
+   "actividades",
+   "cultura",
+   "deporte"
+  ],
+  "a_cubierto": true
+ },
+ "427690b332": {
+  "id": "2b0588ecd3",
+  "es": {
+   "titulo": "Club de lectura feminista \"Un respiro\"",
+   "resumen": "Únete a este club de lectura feminista mensual en la Biblioteca Municipal de Orozko. Dirigido a mujeres mayores de 16 años, se celebra de octubre a junio los lunes por la tarde. Se imparte en euskera y castellano."
+  },
+  "en": {
+   "titulo": "Feminist Book Club \"Un respiro\"",
+   "resumen": "Join this monthly feminist book club at the Orozko Municipal Library. Aimed at women over 16, it runs from October to June on Monday afternoons. Sessions are held in both Basque and Spanish."
+  },
+  "temas": [
+   "cultura",
+   "libros",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "b041476fbd": {
+  "id": "af4ee75580",
+  "es": {
+   "titulo": "Programa Santo Tomás 2026 en Bilbao",
+   "resumen": "Celebra el Día de Santo Tomás en Bilbao el 21 de diciembre. Disfruta de una feria rural con animales, productos locales, gastronomía como talo con chorizo y música tradicional. Es el inicio de las Navidades en la ciudad."
+  },
+  "en": {
+   "titulo": "Santo Tomás 2026 Program in Bilbao",
+   "resumen": "Celebrate Santo Tomás Day in Bilbao on December 21st. Enjoy a rural fair with farm animals, local products, food like 'talo con chorizo', and traditional music. It marks the start of the Christmas season."
+  },
+  "temas": [
+   "fiestas",
+   "gastronomia",
+   "cultura"
+  ],
+  "a_cubierto": false
+ },
+ "85f24aa9a7": {
+  "id": "5a88bcffc7",
+  "es": {
+   "titulo": "Intxaurrondo, historia en movimiento",
+   "resumen": "Descubre la historia de Intxaurrondo a través de una videoinstalación creada por alumnos de la escuela ESCIVI, utilizando el archivo fotográfico de IZBE. Consulta el horario en el Centro Cultural Larrotxene."
+  },
+  "en": {
+   "titulo": "Intxaurrondo, History in Motion",
+   "resumen": "Explore the history of Intxaurrondo through a video installation by ESCIVI school students, based on the IZBE photographic archive. Check the schedule at the Larrotxene Cultural Center."
+  },
+  "temas": [
+   "cultura",
+   "museos",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "40b3784f41": {
+  "id": "fb27c3c82f",
+  "es": {
+   "titulo": "Bilbao Musika: Verbena-romería tradicional",
+   "resumen": "Disfruta de una verbena-romería con música y danza tradicional en Bilborock. Una celebración vibrante para amenizar la noche."
+  },
+  "en": {
+   "titulo": "Bilbao Musika: Traditional Dance and Music Festival",
+   "resumen": "Enjoy a lively 'verbena-romería' featuring traditional music and dance at Bilborock. A vibrant celebration to liven up the evening."
+  },
+  "temas": [
+   "musica",
+   "fiestas",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "3b27f6e4cf": {
+  "id": "ba7d463cec",
+  "es": {
+   "titulo": "Club de lectura fácil: \"Cuentos de las mil y una noches (o casi)\"",
+   "resumen": "Participa en el club de lectura fácil de la Biblioteca de Legazpi, centrado en \"Cuentos de las mil y una noches (o casi)\" de Jordi Sierra i Fabra. Guiado por Mónica Leiva."
+  },
+  "en": {
+   "titulo": "Easy Reading Club: \"Tales from the Thousand and One Nights (or almost)\"",
+   "resumen": "Join the easy reading club at the Legazpi Library, focusing on Jordi Sierra i Fabra's \"Tales from the Thousand and One Nights (or almost)\". Guided by Mónica Leiva."
+  },
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "64a9c3a594": {
+  "id": "b3a81434ae",
+  "es": {
+   "titulo": "Música en la calle 2026: Coros en Vitoria-Gasteiz",
+   "resumen": "Los coros Izartza, Ametsak y Vicente García animarán las plazas de Vitoria-Gasteiz con su música. El programa forma parte de las actividades navideñas de la ciudad."
+  },
+  "en": {
+   "titulo": "Street Music 2026: Choirs in Vitoria-Gasteiz",
+   "resumen": "Choirs Izartza, Ametsak, and Vicente García will liven up the squares of Vitoria-Gasteiz with their music. This event is part of the city's Christmas program."
+  },
+  "temas": [
+   "musica",
+   "cultura",
+   "navidad"
+  ],
+  "a_cubierto": false
+ },
+ "6d2eb18944": {
+  "id": "295bbbf24f",
+  "es": {
+   "titulo": "ZONA PHOTOBOOK 2026: \"Fotografiar, doblar, pegar\"",
+   "resumen": "Taller en el Centro Cultural Montehermoso de Vitoria-Gasteiz para aprender a crear fotolibros con papel y pegamento. Transforma tus fotografías en narrativas visuales únicas."
+  },
+  "en": {
+   "titulo": "ZONA PHOTOBOOK 2026: \"Photograph, Fold, Glue\"",
+   "resumen": "Workshop at the Montehermoso Cultural Center in Vitoria-Gasteiz to learn how to create photobooks using only paper and glue. Transform your photographs into unique visual narratives."
+  },
+  "temas": [
+   "cultura",
+   "actividades",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "14f24abc18": {
+  "id": "afa1958d22",
+  "es": {
+   "titulo": "Bertso jaialdia: Santo Tomas eguna 2026 en Azpeitia",
+   "resumen": "Disfruta de un festival de bertsolaris (improvisadores de versos vascos) en Azpeitia con Juan Jose Eizmendi \"Loidisaletxe II\", Uxue Fernandez Lasa, Andoni Mujika \"Anatx\" y Aitor Sarriegi."
+  },
+  "en": {
+   "titulo": "Bertso Festival: Santo Tomas Day 2026 in Azpeitia",
+   "resumen": "Enjoy a festival of bertsolaris (Basque verse improvisers) in Azpeitia featuring Juan Jose Eizmendi \"Loidisaletxe II\", Uxue Fernandez Lasa, Andoni Mujika \"Anatx\", and Aitor Sarriegi."
+  },
+  "temas": [
+   "cultura",
+   "musica",
+   "fiestas"
+  ],
+  "a_cubierto": false
+ },
+ "d225d9dc5f": {
+  "id": "898774d935",
+  "es": {
+   "titulo": "Cuentacuentos: \"Olentzero eta lapurra\" en Artziniega",
+   "resumen": "Sesión de cuentacuentos para niños a partir de 4 años en la Biblioteca de Artziniega. Se narrará la historia \"Olentzero eta lapurra\" en dos pases."
+  },
+  "en": {
+   "titulo": "Storytelling: \"Olentzero eta lapurra\" in Artziniega",
+   "resumen": "Storytelling session for children aged 4 and up at the Artziniega Library. The story \"Olentzero eta lapurra\" will be told in two sessions."
+  },
+  "temas": [
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "bc3dd10ed0": {
+  "id": "9ff732f194",
+  "es": {
+   "titulo": "Monólogo \"ZE ESATONA?!\" de Janire Atxurra",
+   "resumen": "Asiste a la sesión del monólogo \"ZE ESATONA?!\" interpretado por Janire Atxurra en Ziortza-Bolibar. Una actuación llena de humor y reflexión."
+  },
+  "en": {
+   "titulo": "Janire Atxurra's Monologue \"ZE ESATONA?!\"",
+   "resumen": "Attend the performance of the monologue \"ZE ESATONA?!\" by Janire Atxurra in Ziortza-Bolibar. A show full of humor and reflection."
+  },
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "e5a5f59f00": {
+  "id": "50526eda40",
+  "es": {
+   "titulo": "Navidad 2026-2027 en Barakaldo: \"Kontukantari\"",
+   "resumen": "Espectáculo familiar \"Kontukantari\" en Barakaldo, que reinterpreta canciones populares con ritmos como reggae y rap. Incluye música, títeres y diversión para todas las edades."
+  },
+  "en": {
+   "titulo": "Christmas 2026-2027 in Barakaldo: \"Kontukantari\"",
+   "resumen": "Family show \"Kontukantari\" in Barakaldo, reinterpreting popular songs with rhythms like reggae and rap. It features music, puppets, and fun for all ages."
+  },
+  "temas": [
+   "ninos",
+   "musica",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "bb7826a97c": {
+  "id": "90003697a3",
+  "es": {
+   "titulo": "Navidad 2026-2027 en Barakaldo: \"HARMONIA NON ZAUDE?\"",
+   "resumen": "Los payasos Kiki y Koko necesitan ayuda para encontrar la armonía y continuar su espectáculo en Barakaldo. Una actividad interactiva para los más pequeños durante la Navidad."
+  },
+  "en": {
+   "titulo": "Christmas 2026-2027 in Barakaldo: \"HARMONIA NON ZAUDE?\"",
+   "resumen": "Clowns Kiki and Koko need help finding harmony to continue their show in Barakaldo. An interactive activity for children during the Christmas season."
+  },
+  "temas": [
+   "ninos",
+   "fiestas",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "8e105341fc": {
+  "id": "20449fb1f2",
+  "es": {
+   "titulo": "Programa Santo Tomás 2026 en Hondarribia (cancelado)",
+   "resumen": "El programa del Día de Santo Tomás en Hondarribia, previsto para el 21 de diciembre, incluía mercado, deporte rural, juegos infantiles y romerías. Ha sido cancelado."
+  },
+  "en": {
+   "titulo": "Santo Tomás 2026 Program in Hondarribia (canceled)",
+   "resumen": "The Santo Tomás Day program in Hondarribia, scheduled for December 21st, included a market, rural sports, children's games, and traditional dances. It has been canceled."
+  },
+  "temas": [
+   "fiestas",
+   "deporte",
+   "ninos"
+  ],
+  "a_cubierto": false
+ },
+ "698a5f63b5": {
+  "id": "8d76f080d4",
+  "es": {
+   "titulo": "Pello Añorga: \"Burumalo eta beste\" en Vitoria-Gasteiz",
+   "resumen": "El cuentacuentos Pello Añorga presenta \"Burumalo eta beste\" en Vitoria-Gasteiz, un espectáculo de narración oral para público familiar con un ambiente navideño."
+  },
+  "en": {
+   "titulo": "Pello Añorga: \"Burumalo eta beste\" in Vitoria-Gasteiz",
+   "resumen": "Storyteller Pello Añorga presents \"Burumalo eta beste\" in Vitoria-Gasteiz, an oral storytelling show for families with a Christmas atmosphere."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "5ec36e171b": {
+  "id": "e04c7e887b",
+  "es": {
+   "titulo": "Festival de Títeres Panpin Dantza 2026: \"Libre\" en Bilbao",
+   "resumen": "Dentro del Festival de Títeres Panpin Dantza, \"Libre\" es un espectáculo visual de máscaras y títeres en el Parque de la Floresta de Bilbao. Explora la libertad y los vínculos."
+  },
+  "en": {
+   "titulo": "Panpin Dantza Puppet Festival 2026: \"Libre\" in Bilbao",
+   "resumen": "As part of the Panpin Dantza Puppet Festival, \"Libre\" is a visual show with masks and puppets at La Floresta Park in Bilbao. It explores freedom and connections."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": false
+ },
+ "55cca463ef": {
+  "id": "4cc9a3258c",
+  "es": {
+   "titulo": "Musika Berria en Pamplona: Conciertos y plataforma",
+   "resumen": "La plataforma Musika Berria presenta su proyecto musical en Pamplona del 19 al 21 de diciembre. Descubre música vasca, aprende a usar la app y disfruta de conciertos en directo."
+  },
+  "en": {
+   "titulo": "Musika Berria in Pamplona: Concerts and Platform",
+   "resumen": "The Musika Berria platform presents its music project in Pamplona from December 19th to 21st. Discover Basque music, learn to use the app, and enjoy live concerts."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "7650b4cde6": {
+  "id": "9219888224",
+  "es": {
+   "titulo": "Bertso saioa: Nerea Elustondo y Andoitz Urdapilleta en Donostia",
+   "resumen": "Disfruta de una sesión de bertsolaris con Nerea Elustondo y Andoitz Urdapilleta Gurrutxaga en la Plaza de la Trinidad de Donostia, en el marco de las celebraciones de Santo Tomás."
+  },
+  "en": {
+   "titulo": "Bertso Session: Nerea Elustondo and Andoitz Urdapilleta in Donostia",
+   "resumen": "Enjoy a bertsolari session with Nerea Elustondo and Andoitz Urdapilleta Gurrutxaga at Plaza de la Trinidad in Donostia, as part of the Santo Tomás celebrations."
+  },
+  "temas": [
+   "musica",
+   "cultura",
+   "fiestas"
+  ],
+  "a_cubierto": false
+ },
+ "f047fa10e8": {
+  "id": "e6488f1c9c",
+  "es": {
+   "titulo": "Bertso jaialdia en Errenteria",
+   "resumen": "Festival de bertsolaris en Errenteria con Jare Antzizar, Inge Mitxelena, Egiar Otegi Torres y Eider Puy. Organizado por Zirriztu Bertso Eskola."
+  },
+  "en": {
+   "titulo": "Bertso Festival in Errenteria",
+   "resumen": "Bertsolari festival in Errenteria featuring Jare Antzizar, Inge Mitxelena, Egiar Otegi Torres, and Eider Puy. Organized by Zirriztu Bertso Eskola."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "4f02af76d7": {
+  "id": "d168867b39",
+  "es": {
+   "titulo": "Zinetxiki 2026: Sesión Oficial de Cortometrajes +7 en Bilbao",
+   "resumen": "El Museo de Bellas Artes de Bilbao acoge la Sesión Oficial de Cortometrajes +7 de Zinetxiki Zinemaldia, con una selección de animación para público infantil y juvenil."
+  },
+  "en": {
+   "titulo": "Zinetxiki 2026: Official Short Film Session +7 in Bilbao",
+   "resumen": "The Bilbao Fine Arts Museum hosts the Official Short Film Session +7 of Zinetxiki Film Festival, featuring a selection of animated shorts for children and young audiences."
+  },
+  "temas": [
+   "ninos",
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "659c8c5e58": {
+  "id": "5cbbee4e78",
+  "es": {
+   "titulo": "Pontx Pailazoa: Espectáculo infantil",
+   "resumen": "El payaso Pontx ofrece un espectáculo lleno de música, baile y travesuras en Sare. Una oportunidad para que los más pequeños disfruten y aprendan valores."
+  },
+  "en": {
+   "titulo": "Pontx the Clown: Children's Show",
+   "resumen": "The clown Pontx presents a show full of music, dance, and mischief in Sare. An opportunity for children to have fun and learn values."
+  },
+  "temas": [
+   "ninos",
+   "fiestas",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "0de2a81e0e": {
+  "id": "cf600083df",
+  "es": {
+   "titulo": "Cuentacuentos gratuito en Orozko",
+   "resumen": "Disfruta de una sesión de cuentacuentos gratuita y en euskera en el antiguo Gaztetxeko de Orozko el 21 de diciembre. Actividad familiar guiada por Alberto Bargos."
+  },
+  "en": {
+   "titulo": "Free Storytelling in Orozko",
+   "resumen": "Enjoy a free storytelling session in Basque at the old Gaztetxeko in Orozko on December 21st. A family activity guided by Alberto Bargos."
+  },
+  "temas": [
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "c7be9658c5": {
+  "id": "645df9e9e2",
+  "es": {
+   "titulo": "Programa Santo Tomás 2026 en Donostia / San Sebastián",
+   "resumen": "La Feria de Santo Tomás en Donostia / San Sebastián celebra el 21 de diciembre con 171 puestos de alimentación y artesanía. Disfruta de productos locales y actividades durante todo el día."
+  },
+  "en": {
+   "titulo": "Santo Tomás 2026 Program in Donostia / San Sebastián",
+   "resumen": "The Santo Tomás Fair in Donostia / San Sebastián takes place on December 21st with 171 food and craft stalls. Enjoy local products and activities throughout the day."
+  },
+  "temas": [
+   "fiestas",
+   "gastronomia",
+   "cultura"
+  ],
+  "a_cubierto": false
+ },
+ "719fb68ce7": {
+  "id": "2dddb9fe85",
+  "es": {
+   "titulo": "Musikagileak 2026: MIGUEL ÁNGEL ACEBO en Donostia",
+   "resumen": "Concierto de Miguel Ángel Acebo el 22 de diciembre en el Victoria Eugenia Club de Donostia, dentro del Circuito de Música Contemporánea. Explora la influencia de Alexander Scriabin."
+  },
+  "en": {
+   "titulo": "Musikagileak 2026: MIGUEL ÁNGEL ACEBO in Donostia",
+   "resumen": "Miguel Ángel Acebo concert on December 22nd at the Victoria Eugenia Club in Donostia, as part of the Contemporary Music Circuit. Explores the influence of Alexander Scriabin."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "b78bee64db": {
+  "id": "dc6fadafc4",
+  "es": {
+   "titulo": "Exposición fotográfica \"La mar\" en Amorebieta-Etxano",
+   "resumen": "Descubre \"La mar\", una exposición fotográfica en Zelaieta Zentroa que presenta paisajes costeros, atardeceres y fauna marina desde diversas perspectivas."
+  },
+  "en": {
+   "titulo": "Photographic Exhibition \"La mar\" in Amorebieta-Etxano",
+   "resumen": "Discover \"La mar\", a photographic exhibition at Zelaieta Zentroa showcasing coastal landscapes, sunsets, and marine fauna from various viewpoints."
+  },
+  "temas": [
+   "naturaleza",
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "6a9724f8d3": {
+  "id": "0a70deeff1",
+  "es": {
+   "titulo": "Rafa Sánchez de La Unión: \"Biografía\" en Bilbao",
+   "resumen": "Rafa Sánchez de La Unión presenta \"Biografía\", un espectáculo audiovisual que repasa su trayectoria personal y musical, acercando su figura más humana."
+  },
+  "en": {
+   "titulo": "Rafa Sánchez de La Unión: \"Biografía\" in Bilbao",
+   "resumen": "Rafa Sánchez de La Unión presents \"Biografía\", an audiovisual show reviewing his personal and musical career, revealing his more human side."
+  },
+  "temas": [
+   "musica",
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true
  }
 }
