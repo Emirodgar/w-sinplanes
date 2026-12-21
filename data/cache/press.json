@@ -3541,34 +3541,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "2a1f41f3eb": {
-  "url": "https://www.elnortedecastilla.es/culturas/libros/rut-pedreno-tomas-hijo-participaran-raya-ilustrada-20261104131051-nt.html",
-  "fuente": "El Norte de Castilla (Culturas)",
-  "src": "prensa-nortecastilla-culturas",
-  "publicado": "2026-11-04",
-  "es_plan": true,
-  "titulo": "Jornada gráfica luso-española 'La Raya Ilustrada' en Ciudad Rodrigo",
-  "resumen": "Rut Pedreño y Tomás Hijo participarán en 'La Raya Ilustrada', una jornada gráfica luso-española que se celebrará el 10 de noviembre en Ciudad Rodrigo y abordará la descentralización del mundo de la edición.",
-  "en": {
-   "titulo": "Luso-Spanish graphic event 'La Raya Ilustrada' in Ciudad Rodrigo",
-   "resumen": "Rut Pedreño and Tomás Hijo will participate in 'La Raya Ilustrada', a Luso-Spanish graphic event to be held on November 10 in Ciudad Rodrigo, addressing the decentralization of the publishing world."
-  },
-  "inicio": "2026-11-10",
-  "fin": "2026-11-10",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Ciudad Rodrigo",
-  "provincia": "Salamanca",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "libros"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
  "ce9c9f7752": {
   "url": "https://www.diariovasco.com/bidasoa/irun/natxo-felipe-oskorri-concierto-diciembre-irun-20261104121227-nt.html",
   "fuente": "El Diario Vasco (Culturas)",
@@ -3624,34 +3596,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.85
- },
- "2d6626c9fe": {
-  "url": "https://www.laverdad.es/culturas/accion-batas-blancas-alfonso-albacete-rueda-hospital-20261103181732-nt.html",
-  "fuente": "La Verdad (Culturas)",
-  "src": "prensa-laverdad-culturas",
-  "publicado": "2026-11-04",
-  "es_plan": true,
-  "titulo": "Alfonso Albacete rueda película en Murcia",
-  "resumen": "El cineasta Alfonso Albacete rueda esta semana en Murcia el filme 'Si te contara', con Cayetana Guillén Cuervo y Lolita, en localizaciones como el hospital Los Arcos y el Teatro Romea.",
-  "en": {
-   "titulo": "Alfonso Albacete shoots film in Murcia",
-   "resumen": "Filmmaker Alfonso Albacete is shooting the film 'Si te contara' this week in Murcia, featuring Cayetana Guillén Cuervo and Lolita, in locations such as Los Arcos hospital and the Romea Theatre."
-  },
-  "inicio": "2026-11-04",
-  "fin": "2026-11-10",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": "Región de Murcia",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.5
  },
  "501f321eb8": {
   "url": "https://www.elcomercio.es/area-metropolitana-asturias/cuencas/elvira-lindo-mieres-autora-manolito-gafotas-encuentro-20261104112209-nt.html",
@@ -4461,61 +4405,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "3b514374c5": {
-  "url": "https://www.lavanguardia.com/qf/planes/20261106/11677142/kyle-eastwood-frente-espejo-festival-jazz-barcelona.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-06",
-  "es_plan": true,
-  "titulo": "Kyle Eastwood en el Festival de Jazz de Barcelona",
-  "resumen": "El músico Kyle Eastwood actuará este martes en el Paral·lel 62 dentro del Festival de Jazz de Barcelona, presentando su último proyecto.",
-  "en": {
-   "titulo": "Kyle Eastwood at the Barcelona Jazz Festival",
-   "resumen": "Musician Kyle Eastwood will perform this Tuesday at Paral·lel 62 as part of the Barcelona Jazz Festival, presenting his latest project."
-  },
-  "inicio": "2026-11-10",
-  "fin": "2026-11-10",
-  "hora": null,
-  "lugar": "Paral·lel 62",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
- "de8ea91d1f": {
-  "url": "https://www.lavanguardia.com/cultura/20261108/11677274/carminho-voces-tienden-puentes-apostar-entendimiento-mutuo.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-08",
-  "es_plan": true,
-  "titulo": "Carminho actúa en el Liceu de Barcelona",
-  "resumen": "La fadista Carminho presenta su trabajo más experimental, 'Eu vou morrer de amor ou resistir', en el teatro del Liceu de Barcelona.",
-  "en": {
-   "titulo": "Carminho performs at Barcelona's Liceu",
-   "resumen": "Fado singer Carminho presents her most experimental work, 'Eu vou morrer de amor ou resistir', at Barcelona's Liceu theater."
-  },
-  "inicio": "2026-11-10",
-  "fin": "2026-11-10",
-  "hora": null,
-  "lugar": "Liceu",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
  "646c9bb1bc": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/08/monica-naranjo-52anos-siempre-tenido-buen-saque-desayuno-fruta-temporada-tostada-avena-queso-aceite-2066000.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -4711,34 +4600,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.9
- },
- "5e93fb1ba8": {
-  "url": "https://www.laverdad.es/culturas/diferentes-formas-poesia-sobre-escenario-20261107081254-nt.html",
-  "fuente": "La Verdad (Culturas)",
-  "src": "prensa-laverdad-culturas",
-  "publicado": "2026-11-08",
-  "es_plan": true,
-  "titulo": "IX Premios Azahar: Comedia, circo y teatro infantil entre los nominados",
-  "resumen": "Los IX Premios Azahar, que se entregan el próximo martes, reconocen diversas disciplinas escénicas como comedia, circo contemporáneo, teatro de objetos y infantil.",
-  "en": {
-   "titulo": "IX Azahar Awards: Comedy, circus, and children's theater among nominees",
-   "resumen": "The IX Azahar Awards, to be presented next Tuesday, recognize various stage disciplines including comedy, contemporary circus, object theater, and children's theater."
-  },
-  "inicio": "2026-11-10",
-  "fin": "2026-11-10",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": "Murcia",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "musica"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
  },
  "d5bcc7fd39": {
   "url": "https://www.eldiariomontanes.es/culturas/escritor-alejandro-gandara-cerrara-encuentros-2026-torre-20261108080935-nt.html",
@@ -4964,34 +4825,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "c2259ed635": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/09/papel-espana-eeuu-250-anos-2066887.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-09",
-  "es_plan": true,
-  "titulo": "Estreno documental 'El embajador que cambió la historia' en Washington",
-  "resumen": "Se estrena en Washington el documental 'El embajador que cambió la historia', de la cineasta aragonesa Mirella R. Abrisqueta. La película explora la contribución de España a la independencia de Estados Unidos, centrándose en el papel del conde de Aranda.",
-  "en": {
-   "titulo": "Documentary 'The Ambassador Who Changed History' premieres in Washington",
-   "resumen": "The documentary 'The Ambassador Who Changed History', by Aragonese filmmaker Mirella R. Abrisqueta, premieres in Washington. The film explores Spain's contribution to the independence of the United States, focusing on the role of the Count of Aranda."
-  },
-  "inicio": "2026-11-10",
-  "fin": "2026-11-10",
-  "hora": null,
-  "lugar": "Spanish Cultural Center de la Embajada de España",
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "libros"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
  },
  "4eb011e5d4": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/09/crimen-pazos-serie-fallos-sistema-asesinato-machista-2066888.html",
@@ -5300,60 +5133,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "790c822892": {
-  "url": "https://www.20minutos.es/musica/yandel-repite-su-exitoso-perreo-sinfonico-madrid_7058821_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-11-10",
-  "es_plan": true,
-  "titulo": "Yandel ofrece concierto sinfónico en Madrid",
-  "resumen": "El artista puertorriqueño Yandel presenta su concepto 'Sinfónico' en Madrid, interpretando sus grandes éxitos con una orquestación espectacular. El concierto forma parte del cierre de su gira española.",
-  "en": {
-   "titulo": "Yandel offers symphonic concert in Madrid",
-   "resumen": "Puerto Rican artist Yandel presents his 'Sinfónico' concept in Madrid, performing his greatest hits with spectacular orchestration. The concert is part of the closing of his Spanish tour."
-  },
-  "inicio": "2026-11-10",
-  "fin": "2026-11-10",
-  "hora": null,
-  "lugar": "Movistar Arena",
-  "municipio": "Madrid",
-  "provincia": "Madrid",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
- "aebd42b8a0": {
-  "url": "https://www.ara.cat/cultura/musica/carminho-ofereix-gran-nit-contrastos-emocionals-liceu_1_5905766.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-11-10",
-  "es_plan": true,
-  "titulo": "Carminho actúa en el Liceu de Barcelona",
-  "resumen": "La cantante portuguesa Carminho ofrece un concierto en el Liceu de Barcelona dentro del festival Suite, mezclando drama y alegría con su repertorio de fado.",
-  "en": {
-   "titulo": "Carminho performs at Barcelona's Liceu",
-   "resumen": "Portuguese singer Carminho gives a concert at Barcelona's Liceu as part of the Suite festival, blending drama and joy with her fado repertoire."
-  },
-  "inicio": "2026-11-10",
-  "fin": "2026-11-10",
-  "hora": null,
-  "lugar": "Liceu",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
  "e53da7cb19": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/10/gospel-aragones-prepara-una-nueva-explosion-voces-2066929.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -5407,62 +5186,6 @@
   "temas": [
    "cultura",
    "musica"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
- "326fb58195": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/10/aragon-tv-estrena-documental-sigena-historia-un-expolio-2067163.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-10",
-  "es_plan": true,
-  "titulo": "Aragón TV estrena el documental 'Sigena. Historia de un expolio'",
-  "resumen": "Aragón TV estrena el documental 'Sigena. Historia de un expolio' el 10 de noviembre a las 21:50, que repasa la historia del Monasterio de Sigena y la dispersión de su patrimonio.",
-  "en": {
-   "titulo": "Aragón TV premieres the documentary 'Sigena. History of a Spoil'",
-   "resumen": "Aragón TV premieres the documentary 'Sigena. History of a Spoil' on November 10th at 9:50 PM, which reviews the history of the Sigena Monastery and the dispersal of its heritage."
-  },
-  "inicio": "2026-11-10",
-  "fin": "2026-11-10",
-  "hora": "21:50",
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "museos"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
- "e8879148db": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/10/mirella-r-abrisqueta-estrena-washington-su-documental-sobre-un-gran-aragones-los-libros-texto-tampoco-se-abunda-mucho-2067015.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-10",
-  "es_plan": true,
-  "titulo": "Estreno de documental de Mirella R. Abrisqueta en Washington",
-  "resumen": "La cineasta aragonesa Mirella R. Abrisqueta estrena su documental 'El embajador que cambió la historia' el 10 de noviembre en Washington D.C., en el marco de las celebraciones del 250 aniversario de la Independencia de EE.UU.",
-  "en": {
-   "titulo": "Premiere of Mirella R. Abrisqueta's documentary in Washington",
-   "resumen": "Aragonese filmmaker Mirella R. Abrisqueta premieres her documentary 'The Ambassador Who Changed History' on November 10th in Washington D.C., as part of the celebrations for the 250th anniversary of U.S. Independence."
-  },
-  "inicio": "2026-11-10",
-  "fin": "2026-11-10",
-  "hora": null,
-  "lugar": "Spanish Cultural Center Embassy of Spain",
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
   ],
   "a_cubierto": true,
   "confianza": 0.9
@@ -5579,33 +5302,6 @@
   ],
   "a_cubierto": false,
   "confianza": 0.85
- },
- "f5b753b8ef": {
-  "url": "https://www.lasprovincias.es/culturas/tv/hoy-martes-television-superproduccion-historica-llevo-hollywood-20261109004426-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-10",
-  "es_plan": true,
-  "titulo": "Películas en televisión para hoy",
-  "resumen": "Consulta la cartelera de cine para hoy, 10 de noviembre, con una selección de películas que se emiten en televisión.",
-  "en": {
-   "titulo": "Movies on TV today",
-   "resumen": "Check the movie listings for today, November 10th, with a selection of films broadcast on television."
-  },
-  "inicio": "2026-11-10",
-  "fin": "2026-11-10",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
  },
  "e511623bbe": {
   "url": "https://www.laverdad.es/culturas/destacados-escritores-novela-policiaca-pasaran-semana-claras-20261110142522-nt.html",
@@ -6222,34 +5918,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.85
- },
- "75c44970a5": {
-  "url": "https://www.ideal.es/culturas/jorge-fernandez-bustos-duende-lirica-auditorio-caja-rural-20261111094726-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-11",
-  "es_plan": true,
-  "titulo": "Concierto de Mariola Cantarero en el Auditorio Caja Rural",
-  "resumen": "El Auditorio Caja Rural acoge un concierto de lírica y duende con la soprano Mariola Cantarero, acompañada por Juan Habichuela Nieto (guitarra), Antonio José Henares (piano), Eloy Heredia (flauta) y Miguel 'el Cheyenne' (percusión).",
-  "en": {
-   "titulo": "Mariola Cantarero Concert at Auditorio Caja Rural",
-   "resumen": "The Auditorio Caja Rural hosts a concert of lyricism and soul featuring soprano Mariola Cantarero, accompanied by Juan Habichuela Nieto (guitar), Antonio José Henares (piano), Eloy Heredia (flute), and Miguel 'el Cheyenne' (percussion)."
-  },
-  "inicio": "2026-11-10",
-  "fin": "2026-11-10",
-  "hora": null,
-  "lugar": "Auditorio Caja Rural",
-  "municipio": null,
-  "provincia": null,
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.5
  },
  "5235ddbcee": {
   "url": "https://www.diariovasco.com/culturas/libros/lucia-solla-sobral-hablamos-maltrato-fisico-psicologico-20261111000617-nt.html",
@@ -23446,13 +23114,6 @@
   "a_cubierto": true,
   "confianza": 0.7
  },
- "30b66f6b2d": {
-  "url": "https://www.lavanguardia.com/cultura/20261206/11702097/rosalia-conquista-premios-variety-agradece-angeles-abrirle-puertas.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-06",
-  "es_plan": false
- },
  "f0377946cd": {
   "url": "https://www.lavanguardia.com/cultura/20261206/11701755/biombos-disfraces-moduladores-voz-asi-preserva-identidad-mangakas-salon-manga-barcelona.html",
   "fuente": "La Vanguardia (Cultura)",
@@ -23480,27 +23141,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "bf2dd130dd": {
-  "url": "https://www.lavanguardia.com/cultura/20261206/11701688/mantilla-ideologia.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-06",
-  "es_plan": false
- },
- "b21d73ce3e": {
-  "url": "https://www.lavanguardia.com/cultura/20261206/11701686/magnifico-1492-tesoros-lorenzo-medici-vuelven-florencia.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-06",
-  "es_plan": false
- },
- "bd749cda2f": {
-  "url": "https://www.lavanguardia.com/cultura/20261206/11701659/cine-mato-estrella-pop-literario.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-06",
-  "es_plan": false
  },
  "81307704fb": {
   "url": "https://www.lavanguardia.com/cultura/20261206/11701343/santa-eulalia-cien-anos-alta-costura-nueve-panetone.html",
@@ -23615,13 +23255,6 @@
   "a_cubierto": true,
   "confianza": 0.7
  },
- "2c38c4b413": {
-  "url": "https://www.ara.cat/llengua/polemica-pot-millorar-subvencio-cultural_1_5934413.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-12-06",
-  "es_plan": false
- },
  "de799e0b1a": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/06/enrique-bunbury-59anos-padre-hermoso-cuestiona-enfrenta-morralla-arrastrando-2075104.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -23678,83 +23311,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "0400dd76ee": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/06/joaquin-sabina-77anos-auge-pequenos-nacionalismos-siento-patria-grande-lengua-espanola-2073630.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-06",
-  "es_plan": false
- },
- "6fb769ccdf": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/06/zaragoza-art-fair-alcanza-315-000-euros-ventas-2075091.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-06",
-  "es_plan": false
- },
- "805056cec5": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/06/las-cenizas-ingeniero-sonido-morrissey-estan-lata-bombillas-zaragoza-2075086.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-06",
-  "es_plan": false
- },
- "b7344e24b2": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/06/cristina-gutierrez-piloto-desierto-he-descubierto-muchas-cosas-mi-misma-2075065.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-06",
-  "es_plan": false
- },
- "18575abde3": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/06/cuadrilla-roscaderos-utebo-despedida-plaza-toros-zaragoza-2075010.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-06",
-  "es_plan": false
- },
- "9f748f2299": {
-  "url": "https://www.heraldo.es/ocio-y-cultura/alejandro-peiro-dennis-sanchez-campeones-roscaderos-zaragoza-visitan-plato-toro-2074708-2.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-06",
-  "es_plan": false
- },
- "fd7ff0e84e": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/06/pablo-rioja-presenta-libro-testigos-mal-zaragoza-exorcismos-2074441.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-06",
-  "es_plan": false
- },
- "5d3d370bc4": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/06/israel-amo-experto-musical-sobre-karol-g-haciendo-cosas-no-le-benefician-absoluto-2071404.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-06",
-  "es_plan": false
- },
- "1b2f332cd4": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/06/rosalia-conquista-los-premios-variety-agradece-los-angeles-por-abrirle-sus-puertas-2075102.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-06",
-  "es_plan": false
- },
- "667f58f7c7": {
-  "url": "https://www.elnortedecastilla.es/culturas/arte/galaxia-flamenca-lorca-sigue-expansion-20261204000309-ntrc.html",
-  "fuente": "El Norte de Castilla (Culturas)",
-  "src": "prensa-nortecastilla-culturas",
-  "publicado": "2026-12-06",
-  "es_plan": false
- },
- "3c2e675ecb": {
-  "url": "https://www.elcorreo.com/culturas/musica/max-ionata-hammond-trio-despidiendo-jazzon-fest-20261206082031-nt.html",
-  "fuente": "El Correo (Culturas)",
-  "src": "prensa-elcorreo-culturas",
-  "publicado": "2026-12-06",
-  "es_plan": false
- },
  "9822ad4c59": {
   "url": "https://www.elcorreo.com/culturas/tv/vascos-mundo-vuelve-pantalla-20261205001255-nt.html",
   "fuente": "El Correo (Culturas)",
@@ -23781,20 +23337,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "2c7c98a370": {
-  "url": "https://www.diariovasco.com/culturas/musica/mikel-erentxun-despide-enero-duncan-dhu-seis-20261206074741-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-12-06",
-  "es_plan": false
- },
- "310b7733ed": {
-  "url": "https://www.lasprovincias.es/culturas/tv/netflix-anuncia-estreno-pelicula-espanola-protagonizada-hugo-20261205001424-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-12-06",
-  "es_plan": false
  },
  "2eb3f24f75": {
   "url": "https://www.lasprovincias.es/culturas/tv/tve-emite-domingo-maraton-musicales-grease-mamma-20261205001341-nt.html",
@@ -23824,34 +23366,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "0c994210e4": {
-  "url": "https://www.eldiariomontanes.es/culturas/obras-trece-artistas-suman-coleccion-norte-camino-20261206074340-nt.html",
-  "fuente": "El Diario Montañés (Culturas)",
-  "src": "prensa-diariomontanes-culturas",
-  "publicado": "2026-12-06",
-  "es_plan": false
- },
- "c5fede1462": {
-  "url": "https://www.eldiariomontanes.es/culturas/enciclopedia-romanico-peninsula-iberica-alcanza-final-tras-20261206074345-nt.html",
-  "fuente": "El Diario Montañés (Culturas)",
-  "src": "prensa-diariomontanes-culturas",
-  "publicado": "2026-12-06",
-  "es_plan": false
- },
- "de5f631010": {
-  "url": "https://www.elcomercio.es/culturas/cine/actor-asturiano-mario-tardon-desposados-cines-20261206125319-nt.html",
-  "fuente": "El Comercio (Culturas)",
-  "src": "prensa-elcomercio-culturas",
-  "publicado": "2026-12-06",
-  "es_plan": false
- },
- "ebb20692e0": {
-  "url": "https://www.elcomercio.es/culturas/arte/exposicion-palacio-revillagigedo-gijon-legado-asturias-20261205083928-nt.html",
-  "fuente": "El Comercio (Culturas)",
-  "src": "prensa-elcomercio-culturas",
-  "publicado": "2026-12-06",
-  "es_plan": false
  },
  "b019431945": {
   "url": "https://www.20minutos.es/musica/josep-carreras-celebra-cumpleanos-concierto-duetos-australia_7070270_0.html",
@@ -25079,27 +24593,6 @@
   "a_cubierto": null,
   "confianza": 0.7
  },
- "b1823f129f": {
-  "url": "https://www.lavanguardia.com/cultura/20261206/11702281/fil-guadalajara-asistentes-millon.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-06",
-  "es_plan": false
- },
- "9e58e9846b": {
-  "url": "https://www.lavanguardia.com/cultura/20261206/11701320/empresas-destinar-parte-impuestos-financiar-espectaculos-peliculas.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-06",
-  "es_plan": false
- },
- "8dc573e2fe": {
-  "url": "https://www.lavanguardia.com/cultura/20261206/11702204/eric-sadin-libro-fil-guadalajara-ia.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-06",
-  "es_plan": false
- },
  "34100f74ab": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/06/piedra-zona-ensayo-oasis-musical-mas-pequeno-zaragoza-esta-gancho-2074977.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -25128,13 +24621,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "6fc486f153": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/06/critica-pelicula-club-kid-despues-las-fiestas-2075192.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-06",
-  "es_plan": false
  },
  "3fa5502767": {
   "url": "https://www.elcorreo.com/culturas/libros/kantari-herriari-retrato-generacion-traves-pantxoa-eta-20261206191504-nt.html",
