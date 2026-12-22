@@ -928,34 +928,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "ac919c5cf6": {
-  "url": "https://www.lavanguardia.com/cultura/20261024/11666814/liceu-sube-escena-i-capuleti-e-i-montecchi-version-politica.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-10-24",
-  "es_plan": true,
-  "titulo": "Ópera 'I Capuleti e i Montecchi' en el Liceu",
-  "resumen": "El Gran Teatre del Liceu de Barcelona presenta la ópera 'I Capuleti e i Montecchi' de Bellini del 30 de octubre al 11 de noviembre, en una nueva producción dirigida por Allex Aguilera.",
-  "en": {
-   "titulo": "Opera 'I Capuleti e i Montecchi' at the Liceu",
-   "resumen": "The Gran Teatre del Liceu in Barcelona presents the opera 'I Capuleti e i Montecchi' by Bellini from October 30 to November 11, in a new production directed by Allex Aguilera."
-  },
-  "inicio": "2026-10-30",
-  "fin": "2026-11-11",
-  "hora": null,
-  "lugar": "Gran Teatre del Liceu",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "musica"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
  "6ddcf49f10": {
   "url": "https://www.eldiariomontanes.es/culturas/ateneo-recorre-huella-robert-mitchum-seis-peliculas-20261024190412-nt.html",
   "fuente": "El Diario Montañés (Culturas)",
@@ -2702,34 +2674,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "5a6e7e57a9": {
-  "url": "https://www.20minutos.es/cultura/blogs/yaestaellistoquetodolosabe/haz-historia-haciendo-caca-mi-nuevo-libro-publicado-por-harpercollins-iberica_7042956_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-11-02",
-  "es_plan": true,
-  "titulo": "Presentación del libro \"Haz historia haciendo caca\" de Alfred López",
-  "resumen": "Alfred López presenta su nuevo libro \"Haz historia haciendo caca\", una obra con 100 curiosidades históricas. El libro, publicado por HarperCollins Ibérica, sale a la venta el 11 de noviembre.",
-  "en": {
-   "titulo": "Launch of the book \"Haz historia haciendo caca\" by Alfred López",
-   "resumen": "Alfred López presents his new book \"Haz historia haciendo caca\", a work with 100 historical curiosities. The book, published by HarperCollins Ibérica, goes on sale on November 11th."
-  },
-  "inicio": "2026-11-11",
-  "fin": "2026-11-11",
-  "hora": null,
-  "lugar": "librerías",
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "libros",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
  "1c9426b63f": {
   "url": "https://www.lavanguardia.com/local/girona/20261102/11674167/actriz-angels-gonyalons-pondra-voz-poesia-religiosa-joan-maragall.html",
   "fuente": "La Vanguardia (Cultura)",
@@ -4322,35 +4266,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "d23642da71": {
-  "url": "https://www.eldiariomontanes.es/culturas/muestra-collages-poeta-carlos-alcorta-reune-afinidades-20261107074933-nt.html",
-  "fuente": "El Diario Montañés (Culturas)",
-  "src": "prensa-diariomontanes-culturas",
-  "publicado": "2026-11-07",
-  "es_plan": true,
-  "titulo": "Exposición de collages de Carlos Alcorta en la Fundación Bruno Alonso",
-  "resumen": "La Fundación Bruno Alonso expondrá desde el próximo martes una muestra de collages del poeta y editor Carlos Alcorta.",
-  "en": {
-   "titulo": "Exhibition of collages by Carlos Alcorta at the Bruno Alonso Foundation",
-   "resumen": "The Bruno Alonso Foundation will exhibit a collection of collages by poet and editor Carlos Alcorta starting next Tuesday."
-  },
-  "inicio": "2026-11-11",
-  "fin": "2026-11-11",
-  "hora": null,
-  "lugar": "Fundación Bruno Alonso",
-  "municipio": null,
-  "provincia": "Cantabria",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "libros",
-   "museos"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
  "d7fdef9e0e": {
   "url": "https://www.20minutos.es/musica/u2-adelanta-un-fragmento-cancion-the-mirror-maker-dedicada-rosalia-for-all-the-dreams-damned-in-girl-rosalia-ole_7058378_0.html",
   "fuente": "20minutos (Cultura)",
@@ -5021,34 +4936,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "6cd1dc053c": {
-  "url": "https://www.elcomercio.es/culturas/opera-carmen-llega-londres-cines-oviedo-gijon-20261109123606-nt.html",
-  "fuente": "El Comercio (Culturas)",
-  "src": "prensa-elcomercio-culturas",
-  "publicado": "2026-11-09",
-  "es_plan": true,
-  "titulo": "La ópera 'Carmen' se retransmite en directo desde Londres a cines de Oviedo, Gijón y Paredes",
-  "resumen": "La ópera 'Carmen' de Bizet se podrá ver en directo desde el Royal Opera House de Londres en cines de Oviedo, Gijón y Paredes este martes. La retransmisión ofrecerá una perspectiva contemporánea de la obra.",
-  "en": {
-   "titulo": "The opera 'Carmen' is broadcast live from London to cinemas in Oviedo, Gijón, and Paredes",
-   "resumen": "Bizet's opera 'Carmen' will be broadcast live from London's Royal Opera House to cinemas in Oviedo, Gijón, and Paredes this Tuesday. The transmission will offer a contemporary perspective on the work."
-  },
-  "inicio": "2026-11-11",
-  "fin": "2026-11-11",
-  "hora": null,
-  "lugar": "cines",
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "musica"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
  "9b6cd88db2": {
   "url": "https://www.laverdad.es/culturas/ejemplo-tolerancia-falta-20261108220941-nt.html",
   "fuente": "La Verdad (Culturas)",
@@ -5442,33 +5329,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "466d96f4ef": {
-  "url": "https://www.europapress.es/cultura/musica-00129/noticia-bryan-adams-empapa-madrid-rock-noche-epica-nostalgia-grandes-clasicos-20261111004540.html",
-  "fuente": "Europa Press (Cultura)",
-  "src": "prensa-europapress-cultura",
-  "publicado": "2026-11-11",
-  "es_plan": true,
-  "titulo": "Bryan Adams en concierto en Madrid",
-  "resumen": "El cantante Bryan Adams ofreció un concierto en el Movistar Arena de Madrid repasando su trayectoria musical. El evento combinó sus grandes éxitos de rock con temas más recientes.",
-  "en": {
-   "titulo": "Bryan Adams in concert in Madrid",
-   "resumen": "Singer Bryan Adams performed a concert at the Movistar Arena in Madrid, reviewing his musical career. The event combined his greatest rock hits with more recent songs."
-  },
-  "inicio": "2026-11-11",
-  "fin": "2026-11-11",
-  "hora": null,
-  "lugar": "Movistar Arena",
-  "municipio": "Madrid",
-  "provincia": "Madrid",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
  "7be126727f": {
   "url": "https://www.europapress.es/cultura/teatroreal-01040/noticia-teatro-real-rinde-ovacion-siete-minutos-bodas-figaro-mozart-ensalzan-union-femenina-20261111002357.html",
   "fuente": "Europa Press (Cultura)",
@@ -5693,33 +5553,6 @@
   "a_cubierto": null,
   "confianza": 0.7
  },
- "2ec400b436": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/11/lola-herrera-91anos-admirado-felipe-gonzalez-admirado-toda-alma-ultimamente-entiendo-2066570.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-11",
-  "es_plan": true,
-  "titulo": "Lola Herrera en gira con la obra 'Camino a la Meca'",
-  "resumen": "La actriz Lola Herrera, a sus 91 años, sigue de gira por España con la obra de teatro 'Camino a la Meca'. La representación, que también cuenta con Natalia Dicenta y Carlos Olalla, ofrece una propuesta escénica que recorre el país.",
-  "en": {
-   "titulo": "Lola Herrera on Tour with the Play 'Camino a la Meca'",
-   "resumen": "Actress Lola Herrera, at 91 years old, continues her tour across Spain with the play 'Camino a la Meca'. The performance, also featuring Natalia Dicenta and Carlos Olalla, offers a theatrical production that travels the country."
-  },
-  "inicio": "2026-11-11",
-  "fin": "2026-11-11",
-  "hora": null,
-  "lugar": "Teatro",
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.7
- },
  "2575ccbc49": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/11/trestias-desembarca-teatro-las-esquinas-con-una-mezcla-humor-cabaret-2067480.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -5742,34 +5575,6 @@
   "gratis": false,
   "precio": null,
   "temas": [
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
- "c500cff6a1": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/11/miguel-mena-retrata-una-decada-convulsa-trilogia-los-80-2067443.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-11",
-  "es_plan": true,
-  "titulo": "Presentación de 'Trilogía de los 80' de Miguel Mena en Zaragoza",
-  "resumen": "El Rock & Blues Café de Zaragoza acogió la presentación de 'Trilogía de los 80', un volumen que reúne tres novelas de Miguel Mena. El autor conversó sobre su obra, que retrata una década convulsa.",
-  "en": {
-   "titulo": "Presentation of Miguel Mena's 'Trilogía de los 80' in Zaragoza",
-   "resumen": "The Rock & Blues Café in Zaragoza hosted the presentation of 'Trilogía de los 80', a volume collecting three novels by Miguel Mena. The author discussed his work, which portrays a turbulent decade."
-  },
-  "inicio": "2026-11-11",
-  "fin": "2026-11-11",
-  "hora": null,
-  "lugar": "Rock & Blues Café",
-  "municipio": "Zaragoza",
-  "provincia": "Zaragoza",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "libros",
    "cultura"
   ],
   "a_cubierto": true,
@@ -5803,35 +5608,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "2a4a85e5f8": {
-  "url": "https://www.diariosur.es/culturas/huelga-medio-gas-sector-cultural-museos-abren-20261111133339-nt.html",
-  "fuente": "Diario Sur (Culturas)",
-  "src": "prensa-diariosur-culturas",
-  "publicado": "2026-11-11",
-  "es_plan": true,
-  "titulo": "Sector cultural en huelga: museos abiertos, librerías cerradas",
-  "resumen": "El sector cultural experimenta una jornada de huelga con museos abiertos al público y librerías cerradas. Los teatros no tienen agenda y los cines mantienen sus sesiones.",
-  "en": {
-   "titulo": "Cultural Sector Strike: Museums Open, Bookstores Closed",
-   "resumen": "The cultural sector experiences a strike day with museums open to the public and bookstores closed. Theaters have no scheduled events, and cinemas maintain their screenings."
-  },
-  "inicio": "2026-11-11",
-  "fin": "2026-11-11",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "museos",
-   "libros"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
  "60498f63ab": {
   "url": "https://www.diariosur.es/culturas/festival-cueva-nerja-preve-volver-2027-tras-20261111115438-nt.html",
   "fuente": "Diario Sur (Culturas)",
@@ -5859,35 +5635,6 @@
    "fiestas"
   ],
   "a_cubierto": null,
-  "confianza": 0.85
- },
- "1797876dc9": {
-  "url": "https://www.ideal.es/culturas/almeria/centro-andaluz-fotografia-programa-tres-talleres-abre-20261111132951-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-11",
-  "es_plan": true,
-  "titulo": "Talleres y Club de Fotolibros en el Centro Andaluz de la Fotografía",
-  "resumen": "El Centro Andaluz de la Fotografía en Almería programa tres talleres y abre la inscripción para su Club de Fotolibros. También prorroga exposiciones y presenta una actuación por el Día del Flamenco.",
-  "en": {
-   "titulo": "Workshops and Photobook Club at the Andalusian Center of Photography",
-   "resumen": "The Andalusian Center of Photography in Almería is offering three workshops and opening registration for its Photobook Club. It is also extending exhibitions and presenting a performance for Flamenco Day."
-  },
-  "inicio": "2026-11-11",
-  "fin": "2026-11-11",
-  "hora": null,
-  "lugar": "Centro Andaluz de la Fotografía",
-  "municipio": "Almería",
-  "provincia": "Almería",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "actividades",
-   "museos"
-  ],
-  "a_cubierto": true,
   "confianza": 0.85
  },
  "c80f4ac795": {
@@ -5919,62 +5666,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "5235ddbcee": {
-  "url": "https://www.diariovasco.com/culturas/libros/lucia-solla-sobral-hablamos-maltrato-fisico-psicologico-20261111000617-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-11-11",
-  "es_plan": true,
-  "titulo": "Lucía Solla Sobral en el festival Literaktum de Donostia",
-  "resumen": "La autora del libro 'Comerás flores', Lucía Solla Sobral, participa en el festival Literaktum en Donostia para hablar sobre el maltrato psicológico.",
-  "en": {
-   "titulo": "Lucía Solla Sobral at the Literaktum festival in Donostia",
-   "resumen": "Author Lucía Solla Sobral, of the book 'Comerás flores', is participating in the Literaktum festival in Donostia to discuss psychological abuse."
-  },
-  "inicio": "2026-11-11",
-  "fin": "2026-11-11",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Donostia",
-  "provincia": "Gipuzkoa",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "libros"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "fd317ee088": {
-  "url": "https://www.diariovasco.com/culturas/cristina-iglesias-inaugura-nueva-york-esperan-citas-20261111000636-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-11-11",
-  "es_plan": true,
-  "titulo": "Cristina Iglesias inaugura exposiciones en Nueva York, Londres, Venecia y París",
-  "resumen": "La artista Cristina Iglesias tiene programadas inauguraciones en Nueva York, con futuras citas en Londres, Venecia y París, culminando con una gran muestra en la Fundación Cartier.",
-  "en": {
-   "titulo": "Cristina Iglesias inaugurates exhibitions in New York, London, Venice, and Paris",
-   "resumen": "Artist Cristina Iglesias has upcoming inaugurations scheduled in New York, with future dates in London, Venice, and Paris, culminating in a major exhibition at the Fondation Cartier."
-  },
-  "inicio": "2026-11-11",
-  "fin": "2026-11-11",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": "Gipuzkoa",
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "museos"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.7
- },
  "7e1b5f5b5b": {
   "url": "https://www.lasprovincias.es/culturas/teatro/obra-teatro-valenciana-conquistado-arturo-perezreverte-20261109004441-nt.html",
   "fuente": "Las Provincias (Culturas)",
@@ -6001,61 +5692,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.5
- },
- "383331ad25": {
-  "url": "https://www.lasprovincias.es/culturas/tv/simpson-fecha-estreno-37a-temporada-neox-20261110002001-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-11",
-  "es_plan": true,
-  "titulo": "Estreno de la 37ª temporada de 'Los Simpson' en Neox",
-  "resumen": "La mítica serie 'Los Simpson' estrena su 37ª temporada en Neox, prometiendo 15 nuevos episodios cargados de humor para sus seguidores.",
-  "en": {
-   "titulo": "Premiere of the 37th season of 'The Simpsons' on Neox",
-   "resumen": "The iconic series 'The Simpsons' premieres its 37th season on Neox, promising 15 new episodes full of humor for its fans."
-  },
-  "inicio": "2026-11-11",
-  "fin": "2026-11-11",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": "Comunitat Valenciana",
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "65e9af2d5a": {
-  "url": "https://www.lasprovincias.es/culturas/tv/tve-emite-hoy-miercoles-pelicula-espanola-hizo-20261110001932-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-11",
-  "es_plan": true,
-  "titulo": "Película española histórica en TVE este miércoles",
-  "resumen": "TVE emite hoy una película española que marcó un hito en los premios Goya, ofreciendo una opción cinematográfica para la noche del 11 de noviembre.",
-  "en": {
-   "titulo": "Historic Spanish film on TVE this Wednesday",
-   "resumen": "TVE is broadcasting a Spanish film today that made history at the Goya Awards, offering a cinematic option for the evening of November 11th."
-  },
-  "inicio": "2026-11-11",
-  "fin": "2026-11-11",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": "Comunitat Valenciana",
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "pantalla",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
  },
  "5615ded6d1": {
   "url": "https://www.laverdad.es/culturas/zorroclocos-lobos-regresa-sabado-cocheras-biblioteca-regional-20261111131645-nt.html",
@@ -6143,34 +5779,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "0379be8b76": {
-  "url": "https://www.elcomercio.es/culturas/arte/bellas-artes-une-exposicion-thyssen-dali-20261111102306-nt.html",
-  "fuente": "El Comercio (Culturas)",
-  "src": "prensa-elcomercio-culturas",
-  "publicado": "2026-11-11",
-  "es_plan": true,
-  "titulo": "El Bellas Artes se une a la exposición del Thyssen sobre Dalí y Freud",
-  "resumen": "El Museo Bellas Artes de Asturias se suma a la exposición del Thyssen sobre la influencia de Freud en Dalí, incorporando la obra 'Metamorfosis' de Francisco Fresno.",
-  "en": {
-   "titulo": "Bellas Artes joins the Thyssen exhibition on Dalí and Freud",
-   "resumen": "The Bellas Artes Museum of Asturias is joining the Thyssen exhibition on the influence of Freud on Dalí, incorporating Francisco Fresno's work 'Metamorfosis'."
-  },
-  "inicio": "2026-11-11",
-  "fin": "2026-11-11",
-  "hora": null,
-  "lugar": "Museo Bellas Artes",
-  "municipio": null,
-  "provincia": "Asturias",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "museos"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
  "e6808c08d7": {
   "url": "https://www.20minutos.es/cultura/galeria-las-colecciones-reales-reune-estuches-cofres-arquetas-una-muestra-sobre-arte-guardar_7059521_0.html",
   "fuente": "20minutos (Cultura)",
@@ -6195,118 +5803,6 @@
   "temas": [
    "cultura",
    "museos"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.95
- },
- "09de3ef48d": {
-  "url": "https://elpais.com/cultura/2026-11-10/el-arte-de-la-miseria-humana-del-colombiano-miguel-angel-rojas-la-exposicion-que-probablemente-no-se-podria-ver-ahora-en-su-pais.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-10",
-  "es_plan": true,
-  "titulo": "Exposición de Miguel Ángel Rojas en el Museo Reina Sofía",
-  "resumen": "El Museo Reina Sofía inaugura una retrospectiva del artista conceptual colombiano Miguel Ángel Rojas. La exposición aborda temas como migraciones, educación y derechos humanos, y se presenta como un 'presente eterno'.",
-  "en": {
-   "titulo": "Miguel Ángel Rojas Exhibition at the Reina Sofía Museum",
-   "resumen": "The Reina Sofía Museum inaugurates a retrospective of the Colombian conceptual artist Miguel Ángel Rojas. The exhibition addresses themes such as migration, education, and human rights, and is presented as an 'eternal present'."
-  },
-  "inicio": "2026-11-11",
-  "fin": "2026-11-11",
-  "hora": null,
-  "lugar": "Museo Reina Sofía",
-  "municipio": "Madrid",
-  "provincia": "Madrid",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "museos"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.95
- },
- "a6f8b7287f": {
-  "url": "https://elpais.com/suscripciones/elpaismas/experiencias/2026-11-10/gana-entradas-para-mantener-fuera-del-alcance-de-los-ninos.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-10",
-  "es_plan": true,
-  "titulo": "Obra 'Mantener fuera del alcance de los niños' en el Teatro de La Abadía",
-  "resumen": "El Teatro de La Abadía estrena 'Mantener fuera del alcance de los niños', una obra de María Velasco que explora el terror de la exclusión y el sentimiento de no pertenecer, con participación de Al-Blanco y Mario Patrón.",
-  "en": {
-   "titulo": "Play 'Keep Out of Reach of Children' at La Abadía Theatre",
-   "resumen": "La Abadía Theatre premieres 'Keep Out of Reach of Children', a play by María Velasco exploring the terror of exclusion and the feeling of not belonging, featuring Al-Blanco and Mario Patrón."
-  },
-  "inicio": "2026-11-11",
-  "fin": "2026-11-11",
-  "hora": null,
-  "lugar": "Teatro de La Abadía",
-  "municipio": "Madrid",
-  "provincia": "Madrid",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "actividades"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.95
- },
- "a0d11debfe": {
-  "url": "https://elpais.com/suscripciones/elpaismas/experiencias/2026-11-10/visita-la-exposicion-de-charlotte-perriand-en-la-fundacio-joan-miro.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-10",
-  "es_plan": true,
-  "titulo": "Exposición de Charlotte Perriand en la Fundació Joan Miró",
-  "resumen": "La Fundació Joan Miró presenta la primera gran exposición en España dedicada a la influyente diseñadora Charlotte Perriand. La muestra reivindica la dimensión moderna de su obra.",
-  "en": {
-   "titulo": "Charlotte Perriand Exhibition at Fundació Joan Miró",
-   "resumen": "The Fundació Joan Miró presents the first major exhibition in Spain dedicated to the influential designer Charlotte Perriand. The exhibition highlights the modern dimension of her work."
-  },
-  "inicio": "2026-11-11",
-  "fin": "2026-11-11",
-  "hora": null,
-  "lugar": "Fundació Joan Miró",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "museos"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.95
- },
- "c2c239c256": {
-  "url": "https://www.lavanguardia.com/cultura/20261110/11681052/xirgu-teatre-lliure-institut-del-teatre-it.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-10",
-  "es_plan": true,
-  "titulo": "Estreno de la obra 'Xirgu' en el Teatre Lliure",
-  "resumen": "El Teatre Lliure estrena 'Xirgu', una obra que reivindica la figura de la actriz y directora teatral Margarida Xirgu, exiliada tras la Guerra Civil. El espectáculo coincide con el 50 aniversario del teatro.",
-  "en": {
-   "titulo": "Premiere of the Play 'Xirgu' at Teatre Lliure",
-   "resumen": "Teatre Lliure premieres 'Xirgu', a play that vindicates the figure of actress and theater director Margarida Xirgu, exiled after the Civil War. The show coincides with the theater's 50th anniversary."
-  },
-  "inicio": "2026-11-11",
-  "fin": "2026-11-11",
-  "hora": null,
-  "lugar": "Teatre Lliure",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "actividades"
   ],
   "a_cubierto": true,
   "confianza": 0.95
@@ -23903,13 +23399,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "36c286eaef": {
-  "url": "https://www.20minutos.es/artes/un-hombre-usa-llave-taquilla-para-liarse-rayajos-con-un-cuadro-guido-reni-pinacoteca-nacional-bolonia_7070598_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-12-07",
-  "es_plan": false
- },
  "64e775daf9": {
   "url": "https://www.20minutos.es/cultura/stonehenge-permitira-celebrar-bodas-civiles-entre-sus-piedras-milenarias-partir-2027-por-un-precio-nada-modico_7070585_0.html",
   "fuente": "20minutos (Cultura)",
@@ -23937,34 +23426,6 @@
   ],
   "a_cubierto": false,
   "confianza": 0.9
- },
- "3a0a426da5": {
-  "url": "https://www.20minutos.es/cultura/vandalismo-monumento-historico-asi-son-las-nuevas-polemicas-vidrieras-notre-dame_7070540_1.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-12-07",
-  "es_plan": false
- },
- "18d62ce3ef": {
-  "url": "https://www.20minutos.es/cultura/banksy-reaparece-londres-con-un-grafiti-dedicado-actor-michael-caine-tras-su-muerte_7070553_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-12-07",
-  "es_plan": false
- },
- "a06d359689": {
-  "url": "https://www.20minutos.es/cultura/macron-presenta-notre-dame-las-polemicas-nuevas-vidrieras-contemporaneas-son-vandalismo_7070501_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-12-07",
-  "es_plan": false
- },
- "31f76c75ed": {
-  "url": "https://elpais.com/us/entretenimiento/2026-12-07/nominaciones-a-los-globos-de-oro-2027.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-07",
-  "es_plan": false
  },
  "dae478ec21": {
   "url": "https://elpais.com/cultura/2026-12-07/discurso-de-anne-carson-previo-a-la-entrega-del-nobel-de-literatura-tipos-de-quien.html",
@@ -23994,20 +23455,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "f0a01ae062": {
-  "url": "https://elpais.com/espana/catalunya/2026-12-07/el-ayuntamiento-de-barcelona-defiende-la-beca-narrar-barcelona-pero-admite-que-no-ha-habido-concurso.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-07",
-  "es_plan": false
- },
- "ee2b6d371a": {
-  "url": "https://elpais.com/cultura/cine/2026-12-07/la-bola-negra-mejor-pelicula-internacional-en-premios-del-cine-independiente-britanico.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-07",
-  "es_plan": false
- },
  "9fdd65ac9a": {
   "url": "https://elpais.com/cultura/cine/2026-12-07/la-pelicula-naza-que-explica-los-metodos-de-exterminio-israelies-se-estrena-gratis-en-la-web-del-diario-britanico-the-guardian.html",
   "fuente": "El País (Cultura)",
@@ -24036,62 +23483,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "4598d00445": {
-  "url": "https://elpais.com/cultura/2026-12-07/trece-anos-de-confesiones-en-un-solo-libro-la-infidelidad-es-el-secreto-nacional.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-07",
-  "es_plan": false
- },
- "04d06f304f": {
-  "url": "https://www.lavanguardia.com/cultura/20261207/11702754/nominaciones-la-bola-negra-javis-globos-de-oro-2027.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-07",
-  "es_plan": false
- },
- "23f60b14ae": {
-  "url": "https://www.lavanguardia.com/cultura/20261207/11702683/grant-gee-bill-evans-lou-reed-compraron-heroina-camellos.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-07",
-  "es_plan": false
- },
- "dcb7c8e22c": {
-  "url": "https://www.lavanguardia.com/cultura/20261207/11702687/inscripcion-perdida-coliseo-roma-honra-emperador-senado-intento-borrar-historia.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-07",
-  "es_plan": false
- },
- "65685f8768": {
-  "url": "https://www.lavanguardia.com/cultura/20261207/11702444/teatro-clasico-catalan-gran-ausente.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-07",
-  "es_plan": false
- },
- "84911556f4": {
-  "url": "https://www.lavanguardia.com/cultura/20261207/11702239/pintar-imaginar-reflexionar.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-07",
-  "es_plan": false
- },
- "cbee68a8d1": {
-  "url": "https://www.lavanguardia.com/cultura/20261207/11702220/rincon-negro-distancias-cortas.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-07",
-  "es_plan": false
- },
- "f899c2d445": {
-  "url": "https://www.lavanguardia.com/cultura/20261207/11693073/cine-espanol-cuenta.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-07",
-  "es_plan": false
- },
  "036e901d13": {
   "url": "https://www.ara.cat/cultura/patrimoni/macron-inaugura-sis-vitralls-contemporanis-notre-dame-paris_25_5935626.html",
   "fuente": "Ara (Cultura)",
@@ -24119,34 +23510,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "5045f68faf": {
-  "url": "https://diumenge.ara.cat/diumenge/mateo-florez-l-inventor-noranta-anys-s-fet-viral-radiografia-bisturi_130_5924931.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-12-07",
-  "es_plan": false
- },
- "91f3ad7a39": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/07/isabel-gemio-infancia-fue-silencios-calles-tierra-padres-campesinos-trabajaban-sin-descanso-2072356.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-07",
-  "es_plan": false
- },
- "7ee953f23e": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/07/bola-negra-logra-cinco-nominaciones-los-globos-oro-penelope-cruz-competira-con-invitado-2075335.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-07",
-  "es_plan": false
- },
- "1f17d02a85": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/07/banksy-reaparece-londres-obra-dedicada-actor-michael-caine-tras-muerte-2075346.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-07",
-  "es_plan": false
  },
  "d0e13cb151": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/07/mariano-lavida-cartomago-aragones-sufrimiento-ayuda-crecer-persona-artista-2075269.html",
@@ -24259,20 +23622,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "8cbe259370": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/07/joan-manuel-serrat-82anos-madre-era-aragonesa-trabajaba-mula-oficialmente-llama-sus-labores-2072324.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-07",
-  "es_plan": false
- },
- "bdf4f5fee3": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/07/entrevista-eugenio-monesma-gente-joven-empieza-regresar-medio-rural-2074702.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-07",
-  "es_plan": false
- },
  "bd41ef7896": {
   "url": "https://www.diariosur.es/planes/siempre-pondra-musica-navidad-solidaria-fundacion-malaga-20261207130225-nt.html",
   "fuente": "Diario Sur (Culturas)",
@@ -24301,13 +23650,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.95
- },
- "fd55212b83": {
-  "url": "https://www.diariosur.es/culturas/musica/nueva-generacion-ojeda-clan-familiar-musica-fiesta-20261204054510-nt.html",
-  "fuente": "Diario Sur (Culturas)",
-  "src": "prensa-diariosur-culturas",
-  "publicado": "2026-12-07",
-  "es_plan": false
  },
  "4fadc074d9": {
   "url": "https://www.ideal.es/culturas/almeria/talento-made-almeria-brillo-anoche-opera-lelisir-20261207142130-nt.html",
@@ -24366,48 +23708,6 @@
   "a_cubierto": true,
   "confianza": 0.95
  },
- "a0e98c163b": {
-  "url": "https://www.ideal.es/culturas/jaen/gran-teatro-mensaje-controvertido-merecido-premio-els-20261206113804-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-12-07",
-  "es_plan": false
- },
- "3fcf360fc2": {
-  "url": "https://www.elcorreo.com/culturas/tv/movistar-pone-fecha-estreno-bola-negra-plataforma-20261207121958-nt.html",
-  "fuente": "El Correo (Culturas)",
-  "src": "prensa-elcorreo-culturas",
-  "publicado": "2026-12-07",
-  "es_plan": false
- },
- "05a6fddb24": {
-  "url": "https://www.elcorreo.com/culturas/musica/quinto-concierto-banda-mascotas-20261207005000-nt.html",
-  "fuente": "El Correo (Culturas)",
-  "src": "prensa-elcorreo-culturas",
-  "publicado": "2026-12-07",
-  "es_plan": false
- },
- "e13ef5d861": {
-  "url": "https://www.diariovasco.com/culturas/cine/movistar-plus-confirma-fecha-estreno-bola-negra-20261207155143-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-12-07",
-  "es_plan": false
- },
- "4a48d3de02": {
-  "url": "https://www.diariovasco.com/alto-urola/zumarraga/anne-zufiaur-premio-aquellos-culpa-heroina-sida-20261207112950-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-12-07",
-  "es_plan": false
- },
- "314c9db426": {
-  "url": "https://www.lasprovincias.es/culturas/tv/gran-hermano-cuarto-milenio-programa-visto-domingo-20261207121435-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-12-07",
-  "es_plan": false
- },
  "a09a5b96a9": {
   "url": "https://www.lasprovincias.es/culturas/primer-dia-granda-campana-san-nicolas-bendijo-20261205155037-nt.html",
   "fuente": "Las Provincias (Culturas)",
@@ -24436,13 +23736,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.95
- },
- "9f4b6f50c0": {
-  "url": "https://www.lasprovincias.es/culturas/musica/nina-pastori-conquista-roig-arena-inigualable-voz-20261207001007-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-12-07",
-  "es_plan": false
  },
  "085aa47f13": {
   "url": "https://www.lasprovincias.es/culturas/tv/pelicula-ganadora-cuatro-oscars-emite-lunes-abierto-20261206003216-nt.html",
@@ -24500,13 +23793,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.85
- },
- "5a9d43685d": {
-  "url": "https://www.laverdad.es/culturas/orquesta-sinfonica-region-murcia-bate-record-15000-20261207120426-nt.html",
-  "fuente": "La Verdad (Culturas)",
-  "src": "prensa-laverdad-culturas",
-  "publicado": "2026-12-07",
-  "es_plan": false
  },
  "2d7de09a80": {
   "url": "https://www.eldiariomontanes.es/culturas/alberto-santamaria-reune-anos-escritura-poetica-antologia-20261207180343-nt.html",
@@ -25163,20 +24449,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "6d193635a3": {
-  "url": "https://elpais.com/cultura/2026-12-07/banksy-rinde-homenaje-a-michael-caine-en-londres.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-07",
-  "es_plan": false
- },
- "7cfeed7520": {
-  "url": "https://www.lavanguardia.com/cultura/20261207/11702890/sirera-llevara-antifraude-beca-narrar-barcelona-adjudicarse-convocatoria-publica.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-07",
-  "es_plan": false
- },
  "c4e0e17062": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/07/claudia-ainhoa-rescatadoras-oficios-salvados-mujeres-podcast-entrelazadas-zaragoza-2074411.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -25205,13 +24477,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.85
- },
- "0c55384136": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/07/critica-cine-noche-paz-violencia-navidena-2075387.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-07",
-  "es_plan": false
  },
  "61c35d112c": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/07/monica-naranjo-52anos-desayuno-fruta-temporada-medio-litro-te-pan-avena-aceite-queso-blanco-2066000.html",
@@ -25242,13 +24507,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "965bd0a3a0": {
-  "url": "https://www.diariosur.es/culturas/vivio-eclipse-total-sol-1870-malaga-terror-20261207184135-nt.html",
-  "fuente": "Diario Sur (Culturas)",
-  "src": "prensa-diariosur-culturas",
-  "publicado": "2026-12-07",
-  "es_plan": false
- },
  "1bb3558e9e": {
   "url": "https://www.diariovasco.com/culturas/musica/oreja-van-gogh-dara-once-conciertos-puerto-20261207185059-nt.html",
   "fuente": "El Diario Vasco (Culturas)",
@@ -25276,20 +24534,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.5
- },
- "634c71d936": {
-  "url": "https://www.lasprovincias.es/culturas/tv/lionel-corral-lionel-corral-bernal-pelicula-20261207204501-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-12-07",
-  "es_plan": false
- },
- "c075d5e669": {
-  "url": "https://www.lasprovincias.es/culturas/musica/cuantos-anos-javier-pedro-pecos-20250121182918-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-12-07",
-  "es_plan": false
  },
  "87ef5c73e9": {
   "url": "https://www.laverdad.es/culturas/catorce-saxofones-massotti-sax-ensemble-lanzan-actos-20261207190139-nt.html",
