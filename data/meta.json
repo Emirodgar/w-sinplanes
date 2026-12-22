@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-22T11:38:40.823Z",
+  "generated": "2026-12-22T13:03:02.930Z",
   "today": "2026-12-22",
-  "events": 14874,
+  "events": 14902,
   "review": 16,
   "ai": {
-    "calls": 0,
-    "seconds": 36,
+    "calls": 15,
+    "seconds": 248,
     "tripped": false
   },
   "sources": [
@@ -48,7 +48,7 @@
     {
       "id": "prensa-20minutos-cultura",
       "status": "ok",
-      "count": 13,
+      "count": 14,
       "candidatos": true
     },
     {
@@ -96,7 +96,7 @@
     {
       "id": "prensa-ideal-culturas",
       "status": "ok",
-      "count": 22,
+      "count": 26,
       "candidatos": true
     },
     {
@@ -108,13 +108,13 @@
     {
       "id": "prensa-elcorreo-culturas",
       "status": "ok",
-      "count": 14,
+      "count": 15,
       "candidatos": true
     },
     {
       "id": "prensa-diariovasco-culturas",
       "status": "ok",
-      "count": 14,
+      "count": 15,
       "candidatos": true
     },
     {
