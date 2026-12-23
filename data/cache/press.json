@@ -35595,5 +35595,873 @@
   "src": "prensa-heraldo-ocio",
   "publicado": "2026-12-21",
   "es_plan": false
+ },
+ "e0c32df48d": {
+  "url": "https://www.europapress.es/cultura/cine-00128/noticia-nueva-aventura-jumanji-ano-cero-nacimiento-cristo-llegan-cines-navidad-20261223100049.html",
+  "fuente": "Europa Press (Cultura)",
+  "src": "prensa-europapress-cultura",
+  "publicado": "2026-12-23",
+  "es_plan": true,
+  "titulo": "Estrenos de cine en Navidad: 'Jumanji' y 'Año Cero'",
+  "resumen": "La cartelera navideña trae dos grandes estrenos: la nueva aventura de la saga 'Jumanji: Mundo abierto' y la historia del nacimiento de Cristo en 'Año cero: El nacimiento de Cristo'.",
+  "en": {
+   "titulo": "Christmas Cinema Releases: 'Jumanji' and 'Year Zero'",
+   "resumen": "The Christmas movie lineup features two major releases: the new adventure in the 'Jumanji: Open World' saga and the story of Christ's birth in 'Year Zero: The Birth of Christ'."
+  },
+  "inicio": "2026-12-25",
+  "fin": "2026-12-25",
+  "hora": null,
+  "lugar": "cines",
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "c68b3caada": {
+  "url": "https://www.20minutos.es/musica/the-ghost-behind-vuelve-musica-convierte-misteriosa-desaparicion-agatha-christie-su-nuevo-single_7077120_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "c004f45bea": {
+  "url": "https://www.20minutos.es/musica/rosalia-inaugura-navidad-cantando-bailando-con-un-jersey-festivo-pueden-ser-alegres-pero-otras-veces-un-poco-crueles_7077015_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-23",
+  "es_plan": true,
+  "titulo": "Rosalía estrena película de su gira 'The LUX Tour' en Navidad",
+  "resumen": "Rosalía celebra la Navidad con el anuncio del estreno de la película de su gira mundial, 'ROSALÍA, The LUX Tour - Live from Miami', el 24 de diciembre en Prime Video y Amazon Music. El film recoge su concierto de cierre en Miami.",
+  "en": {
+   "titulo": "Rosalía Premieres 'The LUX Tour' Concert Film for Christmas",
+   "resumen": "Rosalía celebrates Christmas by announcing the premiere of her world tour film, 'ROSALÍA, The LUX Tour - Live from Miami', on December 24th on Prime Video and Amazon Music. The film captures her closing concert in Miami."
+  },
+  "inicio": "2026-12-24",
+  "fin": "2026-12-24",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "4c9eb8a1ab": {
+  "url": "https://www.20minutos.es/musica/the-guardian-se-rinde-ante-aitana-mete-su-lista-mejor-cultura-europea-2026_7076989_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "6d84d9ca8b": {
+  "url": "https://www.20minutos.es/cultura/blogs/yaestaellistoquetodolosabe/cual-es-origen-diferencia-entre-decir-feliz-navidad-felices-fiestas-felices-pascuas_7076029_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "96c7e1d28e": {
+  "url": "https://www.20minutos.es/libros/fernando-j-munez-los-tiempos-que-corren-necesitamos-heroes-mas-que-nunca_7065929_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "1d630bdc2a": {
+  "url": "https://www.20minutos.es/cultura/blogs/motel-margot/exorcismos-siglo-xxi-vinetas-terror-sur_7033077_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "8d3f7a1653": {
+  "url": "https://elpais.com/us/entretenimiento/2026-12-23/muere-clint-eastwood-el-heroe-de-hollywood-a-los-96-anos.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "24a9d29cdb": {
+  "url": "https://elpais.com/cultura/cine/2026-12-23/quince-grandes-peliculas-de-clint-eastwood-y-donde-verlas.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "e2ae9beda4": {
+  "url": "https://elpais.com/cultura/2026-12-23/carmen-benedet-sigue-tejiendo-en-el-espacio-astral-su-particular-cartografia-del-arte.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "02090f6e49": {
+  "url": "https://elpais.com/cultura/cine/2026-12-23/clint-eastwood-tambien-un-titan-en-poner-en-valor-el-jazz-en-la-cultura-estadounidense.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "cc04a004b8": {
+  "url": "https://elpais.com/cultura/2026-12-23/clint-se-fue-a-los-cielos.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "c7a520a366": {
+  "url": "https://elpais.com/cultura/2026-12-23/cuando-el-verde-se-vuelve-gris-una-exposicion-donde-los-colores-se-transforman.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "fca17c2df4": {
+  "url": "https://www.lavanguardia.com/cultura/20261223/11715608/clint-eastwood-hombre-sabia-hacia.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "5d8a2e3cf8": {
+  "url": "https://www.lavanguardia.com/cultura/20261223/11715411/mejores-peliculas-clint-eastwood-actor.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "62b409639b": {
+  "url": "https://www.lavanguardia.com/cultura/cine/20261223/11715437/vida-clint-eastwood-imagenes.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "1a5e88f522": {
+  "url": "https://www.lavanguardia.com/cultura/20261223/11715427/clint-eastwood-entrevista-muere.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "c44ce95b31": {
+  "url": "https://www.lavanguardia.com/cultura/20261223/11715409/anda-alegrame-dia-iconica-frase-clint-eastwood-dejo-historia-cine.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "28530751eb": {
+  "url": "https://www.lavanguardia.com/hemeroteca/20261223/9314814/jose-luis-guarner.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "0dd50b688a": {
+  "url": "https://www.lavanguardia.com/cultura/20261223/11715376/amor-nathan-fielder.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "181ee1aa7c": {
+  "url": "https://www.lavanguardia.com/cultura/20261223/11715390/muere-clint-eastwood-leyenda-cine-96-anos.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "af848ce7ad": {
+  "url": "https://www.ara.cat/cultura/cinema/clint-eastwood-invicte_129_5952078.html",
+  "fuente": "Ara (Cultura)",
+  "src": "prensa-ara-cultura",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "87a1cc1b83": {
+  "url": "https://www.ara.cat/media/rtve-plantara-eurovisio-nou-participacio-d-israel_1_5952187.html",
+  "fuente": "Ara (Cultura)",
+  "src": "prensa-ara-cultura",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "0e95d9d5c6": {
+  "url": "https://www.ara.cat/societat/barcelona/sobreexcavacio-mala-interpretacio-dels-senyals-causes-l-esvoranc-putxet_1_5952317.html",
+  "fuente": "Ara (Cultura)",
+  "src": "prensa-ara-cultura",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "b968d733d6": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/23/cuales-son-las-mejores-peliculas-clint-eastwood-repaso-12-sus-mayores-exitos-2079529.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "5af964d4ea": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/23/luna-navidad-espectaculo-astronomico-superluna-brillante-2026-2079583.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-23",
+  "es_plan": true,
+  "titulo": "La superluna más grande y brillante de 2026",
+  "resumen": "La Navidad de 2026 estará marcada por un espectáculo astronómico: la superluna más grande y brillante del año. El 24 de diciembre, la Luna se encontrará a una distancia de 356.700 km de la Tierra, ofreciendo un tamaño y brillo mayores de lo habitual.",
+  "en": {
+   "titulo": "The largest and brightest supermoon of 2026",
+   "resumen": "Christmas 2026 will be marked by an astronomical spectacle: the largest and brightest supermoon of the year. On December 24th, the Moon will be at a distance of 356,700 km from Earth, offering a larger and brighter appearance than usual."
+  },
+  "inicio": "2026-12-23",
+  "fin": "2026-12-24",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": true,
+  "precio": null,
+  "temas": [
+   "naturaleza",
+   "actividades"
+  ],
+  "a_cubierto": false,
+  "confianza": 0.85
+ },
+ "dc35a4e119": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/23/notario-balaguer-que-tambien-es-actor-zaragozano-javier-lazaro-ayuso-lleva-artiga-utebo-2079566.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-23",
+  "es_plan": true,
+  "titulo": "Javier Lázaro Ayuso lleva 'Artiga' a Utebo",
+  "resumen": "El actor y notario Javier Lázaro Ayuso presenta la obra teatral 'Artiga' en el Teatro Miguel Fleta de Utebo el sábado 26 de diciembre a las 19:00. La obra reflexiona sobre los conflictos entre un padre y su hijo adolescente.",
+  "en": {
+   "titulo": "Javier Lázaro Ayuso brings 'Artiga' to Utebo",
+   "resumen": "Actor and notary Javier Lázaro Ayuso presents the play 'Artiga' at the Miguel Fleta Theater in Utebo on Saturday, December 26th at 7:00 PM. The play reflects on the conflicts between a father and his teenage son."
+  },
+  "inicio": "2026-12-26",
+  "fin": "2026-12-26",
+  "hora": "19:00",
+  "lugar": "Teatro Miguel Fleta",
+  "municipio": "Utebo",
+  "provincia": "Zaragoza",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "168b1e9c8c": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/23/victor-manuel-79anos-santiago-abascal-vox-bocazas-gente-toxica-2079556.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-23",
+  "es_plan": true,
+  "titulo": "Concierto de Víctor Manuel en Albacete",
+  "resumen": "Víctor Manuel cerrará su gira de 2026 con un concierto en Albacete el próximo 27 de diciembre. El cantautor asturiano presentará su disco 'Solo a solas conmigo' y repasará sus grandes éxitos.",
+  "en": {
+   "titulo": "Víctor Manuel Concert in Albacete",
+   "resumen": "Víctor Manuel will close his 2026 tour with a concert in Albacete on December 27th. The Asturian singer-songwriter will present his album 'Solo a solas conmigo' and review his greatest hits."
+  },
+  "inicio": "2026-12-27",
+  "fin": "2026-12-27",
+  "hora": null,
+  "lugar": null,
+  "municipio": "Albacete",
+  "provincia": "Albacete",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "54aa0a7ca6": {
+  "url": "https://www.heraldo.es/ocio-y-cultura/muere-legendario-actor-director-estadounidense-clint-eastwood-los-96-anos-2079517-2.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "aaceeabad0": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/23/muere-legendario-actor-director-estadounidense-clint-eastwood-2079498.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "e10a20c861": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/23/adios-clint-eastwood-vaquero-nuevo-oeste-que-acabo-con-cine-para-machos-2079499.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "7c53fff5d6": {
+  "url": "https://www.heraldo.es/ocio-y-cultura/fotos-muere-legendario-actor-director-cine-clint-eastwood-2079504-1.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "2f8dab2fad": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/23/juan-aguirre-amaral-5anos-pillaron-fumando-zaragoza-verano-bota-vino-abuelo-2079501.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-23",
+  "es_plan": true,
+  "titulo": "Concierto de Amaral en Madrid",
+  "resumen": "Amaral cierra su gira 'Dolce vita' con un concierto en el Movistar Arena de Madrid el 28 de diciembre. Las entradas están agotadas.",
+  "en": {
+   "titulo": "Amaral Concert in Madrid",
+   "resumen": "Amaral concludes their 'Dolce vita' tour with a concert at the Movistar Arena in Madrid on December 28th. Tickets are sold out."
+  },
+  "inicio": "2026-12-28",
+  "fin": "2026-12-28",
+  "hora": null,
+  "lugar": "Movistar Arena",
+  "municipio": "Madrid",
+  "provincia": "Madrid",
+  "ambito": "local",
+  "gratis": false,
+  "precio": "entradas agotadas",
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "bbe4bc011d": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/23/kaseo-46anos-zaragoza-ciudad-conservadora-militares-curas-mantener-compostura-2079500.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-23",
+  "es_plan": true,
+  "titulo": "Gira de Kase.O con 'Camisa de fuerza'",
+  "resumen": "Kase.O inicia en enero la gira de presentación de su disco 'Camisa de fuerza', que recorrerá España y América.",
+  "en": {
+   "titulo": "Kase.O's Tour with 'Camisa de fuerza'",
+   "resumen": "Kase.O begins the presentation tour for his album 'Camisa de fuerza' in January, which will travel through Spain and America."
+  },
+  "inicio": "2027-01-16",
+  "fin": "2027-01-16",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.7
+ },
+ "20fcd79a0f": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/23/mario-vaquerizo-vamos-comprar-edificio-dos-locales-gran-via-pensando-nuestro-futuro-2063830.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "6a39090a72": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/23/paloma-san-basilio-76anos-desayuno-comida-preferida-dia-tomo-mucha-proteina-nueces-huevo-pasado-agua-lino-dorado-zumo-naranja-tostada-integral-2077791.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "c835722a41": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/23/miriam-moreno-saxofonista-amaral-todo-mundo-estaba-contento-emocione-tantas-sonrisas-2079050.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "a981613780": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/23/sara-carbonero-ensena-decoracion-navidena-fiestas-dificiles-tras-ano-muy-duro-2079380.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "539339c6e8": {
+  "url": "https://www.elnortedecastilla.es/culturas/tv/espana-participara-festival-eurovision-2027-presencia-israel-20261223120210-ntrc.html",
+  "fuente": "El Norte de Castilla (Culturas)",
+  "src": "prensa-nortecastilla-culturas",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "f1a1e51a2f": {
+  "url": "https://www.elnortedecastilla.es/culturas/tv/angel-martin-gusta-pensar-show-competir-discurso-20261223001614-ntrc.html",
+  "fuente": "El Norte de Castilla (Culturas)",
+  "src": "prensa-nortecastilla-culturas",
+  "publicado": "2026-12-23",
+  "es_plan": true,
+  "titulo": "Estreno de 'Somos monos' de Ángel Martín",
+  "resumen": "El cómico Ángel Martín estrena el 24 de diciembre en Movistar Plus su espectáculo 'Somos monos', que reflexiona sobre la dependencia tecnológica.",
+  "en": {
+   "titulo": "Premiere of Ángel Martín's 'Somos monos'",
+   "resumen": "Comedian Ángel Martín premieres his show 'Somos monos' on Movistar Plus on December 24th, reflecting on technological dependence."
+  },
+  "inicio": "2026-12-24",
+  "fin": "2026-12-24",
+  "hora": null,
+  "lugar": "Movistar Plus",
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "564d0c9e9f": {
+  "url": "https://www.elnortedecastilla.es/culturas/arte/sensual-macabra-batalla-tiempo-hans-baldung-grien-20261223001442-ntrc.html",
+  "fuente": "El Norte de Castilla (Culturas)",
+  "src": "prensa-nortecastilla-culturas",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "9fb038ff5f": {
+  "url": "https://www.ideal.es/culturas/premio-gordo-chumbera-20261223134011-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-23",
+  "es_plan": true,
+  "titulo": "Zambomba en La Chumbera",
+  "resumen": "El martes 22 de diciembre se celebra una zambomba en el auditorio municipal La Chumbera, una de las últimas de la temporada.",
+  "en": {
+   "titulo": "Zambomba at La Chumbera",
+   "resumen": "On Tuesday, December 22nd, a 'zambomba' (flamenco gathering) will be held at the municipal auditorium La Chumbera, one of the last of the season."
+  },
+  "inicio": "2026-12-22",
+  "fin": "2026-12-22",
+  "hora": null,
+  "lugar": "Auditorio municipal La Chumbera",
+  "municipio": "Granada",
+  "provincia": "Granada",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "fiestas"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "94626b471a": {
+  "url": "https://www.ideal.es/culturas/informe-avalo-victoria-granada-2031-conexion-cienciacultura-20261223092515-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "4e6cbf5048": {
+  "url": "https://www.ideal.es/culturas/musica/granadan-graffiti-20261223122500-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "44ada77a68": {
+  "url": "https://www.ideal.es/culturas/almeria/camara-almeria-acoge-presentacion-hollywood-descubierto-nuevo-20261223121425-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-23",
+  "es_plan": true,
+  "titulo": "Presentación de libro 'Hollywood al descubierto' en Almería",
+  "resumen": "Presentación del libro 'Hollywood al descubierto' del diplomático Inocencio Arias en la Cámara de Almería el 29 de diciembre.",
+  "en": {
+   "titulo": "Book presentation 'Hollywood al descubierto' in Almería",
+   "resumen": "Presentation of the book 'Hollywood al descubierto' by diplomat Inocencio Arias at the Chamber of Commerce of Almería on December 29th."
+  },
+  "inicio": "2026-12-29",
+  "fin": "2026-12-29",
+  "hora": "19:00",
+  "lugar": "Cámara de Almería",
+  "municipio": "Almería",
+  "provincia": "Almería",
+  "ambito": "local",
+  "gratis": true,
+  "precio": null,
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "9dc80a8261": {
+  "url": "https://www.ideal.es/culturas/almeria/almenara-ofrecera-decimo-concierto-especial-navidad-martes-20261223120905-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-23",
+  "es_plan": true,
+  "titulo": "Concierto Especial de Navidad en Almenara",
+  "resumen": "Almenara celebra su décimo Concierto Especial de Navidad el martes 29 de diciembre en el Teatro Maestro Padilla. El evento contará con la colaboración de Laura Diepstraten y tendrá un carácter solidario.",
+  "en": {
+   "titulo": "Special Christmas Concert in Almenara",
+   "resumen": "Almenara celebrates its tenth Special Christmas Concert on Tuesday, December 29th at the Maestro Padilla Theater. The event will feature the collaboration of Laura Diepstraten and will have a charitable purpose."
+  },
+  "inicio": "2026-12-29",
+  "fin": "2026-12-29",
+  "hora": null,
+  "lugar": "Maestro Padilla",
+  "municipio": "Almería",
+  "provincia": "Almería",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura",
+   "fiestas"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "b771a0215c": {
+  "url": "https://www.elcorreo.com/culturas/cine/dia-cerca-clint-20261223115036-nt.html",
+  "fuente": "El Correo (Culturas)",
+  "src": "prensa-elcorreo-culturas",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "47e4a67baa": {
+  "url": "https://www.diariovasco.com/costa-urola/azkoitia/olatz-salvador-musikaria-baztartxon-izango-larunbat-honetan-20261223125558-nt.html",
+  "fuente": "El Diario Vasco (Culturas)",
+  "src": "prensa-diariovasco-culturas",
+  "publicado": "2026-12-23",
+  "es_plan": true,
+  "titulo": "Olatz Salvador actuará en Baztartxo este sábado",
+  "resumen": "La música Olatz Salvador ofrecerá un concierto en Baztartxo este sábado. Las entradas tienen un precio de 12 euros y se pueden adquirir a través de entradium.com o la agenda de azkoitia.eus.",
+  "en": {
+   "titulo": "Olatz Salvador will perform at Baztartxo this Saturday",
+   "resumen": "Musician Olatz Salvador will perform a concert at Baztartxo this Saturday. Tickets cost 12 euros and can be purchased through entradium.com or the azkoitia.eus agenda."
+  },
+  "inicio": "2026-12-26",
+  "fin": "2026-12-26",
+  "hora": null,
+  "lugar": "Baztartxo",
+  "municipio": "Azkoitia",
+  "provincia": "Gipuzkoa",
+  "ambito": "local",
+  "gratis": false,
+  "precio": "12 euros",
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "63e9dfe840": {
+  "url": "https://www.diariovasco.com/culturas/cine/clint-eastwood-fallece-20261223064607-nt.html",
+  "fuente": "El Diario Vasco (Culturas)",
+  "src": "prensa-diariovasco-culturas",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "bf2c73a745": {
+  "url": "https://www.lasprovincias.es/culturas/tv/cuatro-emite-miercoles-peliculas-navidenas-exitosas-famoso-20261222005938-nt.html",
+  "fuente": "Las Provincias (Culturas)",
+  "src": "prensa-lasprovincias-culturas",
+  "publicado": "2026-12-23",
+  "es_plan": true,
+  "titulo": "Película navideña en Cuatro este miércoles",
+  "resumen": "La cadena Cuatro emite este miércoles, 23 de diciembre, una exitosa película navideña protagonizada por un famoso actor de 'Stranger Things'.",
+  "en": {
+   "titulo": "Christmas movie on Cuatro this Wednesday",
+   "resumen": "The channel Cuatro is broadcasting a successful Christmas movie this Wednesday, December 23rd, starring a famous actor from 'Stranger Things'."
+  },
+  "inicio": "2026-12-23",
+  "fin": "2026-12-23",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "pantalla",
+   "cultura",
+   "navidad"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "f80c117c33": {
+  "url": "https://www.lasprovincias.es/culturas/musica/imparable-auge-entradas-falsas-valencia-20261223001940-nt.html",
+  "fuente": "Las Provincias (Culturas)",
+  "src": "prensa-lasprovincias-culturas",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "0a6c71ad6c": {
+  "url": "https://www.eldiariomontanes.es/culturas/borzage-abre-hoy-embajadores-nuevo-ciclo-amor-20261223073201-nt.html",
+  "fuente": "El Diario Montañés (Culturas)",
+  "src": "prensa-diariomontanes-culturas",
+  "publicado": "2026-12-23",
+  "es_plan": true,
+  "titulo": "Ciclo 'Amor en tiempos de guerra' en Embajadores",
+  "resumen": "El ciclo de cine 'Amor en tiempos de guerra' comienza hoy en Embajadores con el estreno en España de la copia restaurada del filme 'Hasta que nos encontremos de nuevo'.",
+  "en": {
+   "titulo": "'Love in Times of War' film series in Embajadores",
+   "resumen": "The film series 'Love in Times of War' begins today in Embajadores with the Spanish premiere of the restored copy of the film 'Until We Meet Again'."
+  },
+  "inicio": "2026-12-23",
+  "fin": "2026-12-23",
+  "hora": null,
+  "lugar": "Embajadores",
+  "municipio": null,
+  "provincia": null,
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.5
+ },
+ "b5730157a5": {
+  "url": "https://www.eldiariomontanes.es/culturas/navidad-centro-botin-abre-hoy-libros-gigantes-20261223072601-nt.html",
+  "fuente": "El Diario Montañés (Culturas)",
+  "src": "prensa-diariomontanes-culturas",
+  "publicado": "2026-12-23",
+  "es_plan": true,
+  "titulo": "Navidad del Centro Botín con libros gigantes",
+  "resumen": "El Centro Botín celebra la Navidad con una programación especial que incluye la instalación 'Escena infinita', con grandes objetos navideños, en su auditorio.",
+  "en": {
+   "titulo": "Botín Centre Christmas with giant books",
+   "resumen": "The Botín Centre celebrates Christmas with a special program that includes the installation 'Infinite Scene', featuring large Christmas objects, in its auditorium."
+  },
+  "inicio": "2026-12-23",
+  "fin": "2026-12-23",
+  "hora": null,
+  "lugar": "Centro Botín",
+  "municipio": "Santander",
+  "provincia": "Cantabria",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "navidad",
+   "actividades"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "9baef8d92f": {
+  "url": "https://www.20minutos.es/libros/espana-sera-pais-invitado-feria-libro-monterrey-mexico-con-generacion-27-como-bandera_7076793_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-22",
+  "es_plan": true,
+  "titulo": "España, país invitado en la Feria del Libro de Monterrey 2027",
+  "resumen": "España será el país invitado de honor en la 35ª Feria Internacional del Libro de Monterrey (México) del 25 de septiembre al 3 de octubre de 2027, con la Generación del 27 como eje central.",
+  "en": {
+   "titulo": "Spain, guest country at the Monterrey Book Fair 2027",
+   "resumen": "Spain will be the guest of honor at the 35th Monterrey International Book Fair (Mexico) from September 25th to October 3rd, 2027, with the Generation of '27 as the central theme."
+  },
+  "inicio": "2027-09-25",
+  "fin": "2027-10-03",
+  "hora": null,
+  "lugar": "Feria Internacional del Libro de Monterrey",
+  "municipio": "Monterrey",
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.95
+ },
+ "b73b0c4f3d": {
+  "url": "https://www.20minutos.es/musica/puertorriqueno-wisin-se-incorpora-cartel-iconica-occident-sevilla-fest_7076765_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-22",
+  "es_plan": true,
+  "titulo": "Wisin se une al cartel de Icónica Occident Sevilla Fest",
+  "resumen": "El artista puertorriqueño Wisin se incorpora al cartel de Icónica Occident Sevilla Fest con un concierto el próximo 3 de julio, dedicado a los ritmos del reguetón.",
+  "en": {
+   "titulo": "Wisin joins the lineup of Icónica Occident Sevilla Fest",
+   "resumen": "Puerto Rican artist Wisin joins the lineup of Icónica Occident Sevilla Fest with a concert on July 3rd, dedicated to reggaeton rhythms."
+  },
+  "inicio": "2027-07-03",
+  "fin": "2027-07-03",
+  "hora": null,
+  "lugar": null,
+  "municipio": "Sevilla",
+  "provincia": "Sevilla",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "8a4b330089": {
+  "url": "https://elpais.com/cultura/2026-12-22/roca-rey-sufre-una-abertura-entre-las-dos-auriculas-del-corazon-de-la-que-ha-sido-operado-en-madrid.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-22",
+  "es_plan": false
+ },
+ "612eb11388": {
+  "url": "https://www.lavanguardia.com/cultura/20261222/11715077/experiencia-singular-concierto-navideno-fundacio-salvat.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-22",
+  "es_plan": true,
+  "titulo": "Concierto navideño de la Fundació Salvat",
+  "resumen": "La Fundació Salvat celebra su concierto navideño de 2027 con los solistas de la Beca Salvat y el maestro Van Mechelen.",
+  "en": {
+   "titulo": "Salvat Foundation Christmas Concert",
+   "resumen": "The Salvat Foundation celebrates its 2027 Christmas concert with the Salvat Scholarship soloists and maestro Van Mechelen."
+  },
+  "inicio": "2027-12-23",
+  "fin": "2027-12-23",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": null,
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura",
+   "navidad"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.5
+ },
+ "1ef44c759b": {
+  "url": "https://www.lavanguardia.com/neo/20261222/11715065/videojuegos-primer-trailer-pelicula-the-legend-of-zelda.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-22",
+  "es_plan": true,
+  "titulo": "Estreno de la película de 'The Legend of Zelda'",
+  "resumen": "La adaptación cinematográfica de 'The Legend of Zelda' se estrenará el 30 de abril de 2027. Ya se ha lanzado el primer tráiler oficial de esta película de acción real.",
+  "en": {
+   "titulo": "'The Legend of Zelda' movie premiere",
+   "resumen": "The live-action film adaptation of 'The Legend of Zelda' will premiere on April 30, 2027. The first official trailer for the movie has been released."
+  },
+  "inicio": "2027-04-30",
+  "fin": "2027-04-30",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "pantalla",
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.95
+ },
+ "48e7d1d614": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/22/asi-es-nueva-sala-4dx-cines-aragonia-este-precio-entradas-2079457.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-22",
+  "es_plan": true,
+  "titulo": "Nueva sala 4DX en cines Aragonia (Zaragoza)",
+  "resumen": "Los cines Aragonia de Zaragoza estrenan este miércoles su sala 4DX, la más grande de Europa, con la película 'Vengadores: Doomsday'.",
+  "en": {
+   "titulo": "New 4DX screen at Aragonia cinemas (Zaragoza)",
+   "resumen": "The Aragonia cinemas in Zaragoza are premiering their 4DX screen this Wednesday, the largest in Europe, with the film 'Avengers: Doomsday'."
+  },
+  "inicio": "2026-12-23",
+  "fin": "2026-12-23",
+  "hora": null,
+  "lugar": "Cines Aragonia",
+  "municipio": "Zaragoza",
+  "provincia": "Zaragoza",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "pantalla",
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "d5ce1105bf": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/22/aragones-aaron-palacio-volvera-torear-morante-puebla-madrid-2079312.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-22",
+  "es_plan": true,
+  "titulo": "Aarón Palacio toreará en Madrid en 2027",
+  "resumen": "El torero aragonés Aarón Palacio participará en la Feria de San Isidro de Madrid el 20 de mayo de 2027, compartiendo cartel con Morante de la Puebla.",
+  "en": {
+   "titulo": "Aarón Palacio will fight bulls in Madrid in 2027",
+   "resumen": "Aragonese bullfighter Aarón Palacio will participate in the San Isidro Fair in Madrid on May 20, 2027, sharing the bill with Morante de la Puebla."
+  },
+  "inicio": "2027-05-20",
+  "fin": "2027-05-20",
+  "hora": null,
+  "lugar": "Las Ventas",
+  "municipio": "Madrid",
+  "provincia": "Madrid",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "deporte",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
  }
 }
