@@ -450,35 +450,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "490133fbf3": {
-  "url": "https://www.20minutos.es/musica/rosalia-daddy-yankee-entre-los-artistas-que-actuaran-los-latin-grammy-2026_7051210_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-10-20",
-  "es_plan": true,
-  "titulo": "Latin Grammy 2026 en Las Vegas",
-  "resumen": "La 27ª edición de los Latin Grammy se celebrará el 12 de noviembre en Las Vegas, con actuaciones confirmadas de Rosalía, Daddy Yankee y Juanes, entre otros.",
-  "en": {
-   "titulo": "Latin Grammy 2026 in Las Vegas",
-   "resumen": "The 27th edition of the Latin Grammy Awards will be held on November 12th in Las Vegas, with confirmed performances by Rosalía, Daddy Yankee, and Juanes, among others."
-  },
-  "inicio": "2026-11-12",
-  "fin": "2026-11-12",
-  "hora": null,
-  "lugar": "MGM Grand Garden Arena",
-  "municipio": "Las Vegas",
-  "provincia": null,
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.5
- },
  "d482de30db": {
   "url": "https://www.20minutos.es/musica/alcala-norte-presentara-su-nuevo-disco-cinco-conciertos-entre-espana-ciudad-mexico_7051015_0.html",
   "fuente": "20minutos (Cultura)",
@@ -1180,34 +1151,6 @@
    "cultura"
   ],
   "a_cubierto": null,
-  "confianza": 0.9
- },
- "41d65995ed": {
-  "url": "https://www.lavanguardia.com/cultura/20261026/11668746/liceu-reubica-funciones-previstas-11-noviembre-dia-huelga-general.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-10-26",
-  "es_plan": true,
-  "titulo": "El Liceu de Barcelona traslada una función por huelga general",
-  "resumen": "El Gran Teatre del Liceu de Barcelona ha reprogramado la ópera 'I Capuleti e i Montecchi' del 11 al 12 de noviembre debido a la huelga general convocada en todo el país.",
-  "en": {
-   "titulo": "Barcelona's Liceu Opera House Reschedules Performance Due to General Strike",
-   "resumen": "The Gran Teatre del Liceu in Barcelona has rescheduled the opera 'I Capuleti e i Montecchi' from November 11th to November 12th due to a nationwide general strike."
-  },
-  "inicio": "2026-11-12",
-  "fin": "2026-11-12",
-  "hora": "19:30",
-  "lugar": "Gran Teatre del Liceu",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": true,
   "confianza": 0.9
  },
  "297cb7901a": {
@@ -2054,34 +1997,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "d2c2292ebb": {
-  "url": "https://elpais.com/cultura/2026-10-31/lisette-oropesa-da-una-leccion-de-bel-canto-con-bellini-en-el-liceu.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-10-31",
-  "es_plan": true,
-  "titulo": "Lisette Oropesa triunfa en 'I Capuleti e i Montecchi' en el Liceu",
-  "resumen": "La soprano Lisette Oropesa protagoniza 'I Capuleti e i Montecchi' de Bellini en el Gran Teatre del Liceu de Barcelona. La producción, dirigida por Allex Aguilera, estará en cartel hasta el 12 de noviembre.",
-  "en": {
-   "titulo": "Lisette Oropesa triumphs in 'I Capuleti e i Montecchi' at the Liceu",
-   "resumen": "Soprano Lisette Oropesa stars in Bellini's 'I Capuleti e i Montecchi' at the Gran Teatre del Liceu in Barcelona. The production, directed by Allex Aguilera, will be showing until November 12th."
-  },
-  "inicio": "2026-10-30",
-  "fin": "2026-11-12",
-  "hora": null,
-  "lugar": "Gran Teatre del Liceu",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "musica"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
  "280312b048": {
   "url": "https://www.lavanguardia.com/cultura/20261031/11670117/branford-marsalis-samara-joy-kyle-eastwood-puro-jazz-brl.html",
   "fuente": "La Vanguardia (Cultura)",
@@ -2109,34 +2024,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.85
- },
- "feb75d2243": {
-  "url": "https://www.lavanguardia.com/cultura/20261031/11672493/odio-pasion-tragedia-liceu-opera-bellini.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-10-31",
-  "es_plan": true,
-  "titulo": "Estreno de 'I Capuleti e i Montecchi' en el Liceu",
-  "resumen": "El Gran Teatre del Liceu de Barcelona estrena la ópera 'I Capuleti e i Montecchi' de Bellini. La obra, que trata sobre odios, pasiones y tragedias, se presenta como un reflejo de la actualidad.",
-  "en": {
-   "titulo": "Premiere of 'I Capuleti e i Montecchi' at the Liceu",
-   "resumen": "The Gran Teatre del Liceu in Barcelona premieres Bellini's opera 'I Capuleti e i Montecchi'. The work, dealing with hatred, passion, and tragedy, is presented as a reflection of current events."
-  },
-  "inicio": "2026-10-30",
-  "fin": "2026-11-12",
-  "hora": null,
-  "lugar": "Gran Teatre del Liceu",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "musica"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
  },
  "11dba22871": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/31/jose-sacristan-89anos-detestables-actitudes-miserables-santiago-abascal-accidente-ferroviario-2064584.html",
@@ -2247,34 +2134,6 @@
    "cultura",
    "musica",
    "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "024c391a5e": {
-  "url": "https://elpais.com/suscripciones/elpaismas/2026-10-30/ibermusica-trae-a-la-filarmonica-checa-al-auditorio-nacional.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-10-30",
-  "es_plan": true,
-  "titulo": "Ibermúsica trae a la Filarmónica Checa a Madrid",
-  "resumen": "Concierto de la Filarmónica Checa dirigida por Semyon Bychkov en el Auditorio Nacional de Música de Madrid, con obras de Smetana, Strauss y Rachmaninoff.",
-  "en": {
-   "titulo": "Ibermúsica brings the Czech Philharmonic to Madrid",
-   "resumen": "Concert by the Czech Philharmonic conducted by Semyon Bychkov at the National Music Auditorium in Madrid, featuring works by Smetana, Strauss, and Rachmaninoff."
-  },
-  "inicio": "2026-11-12",
-  "fin": "2026-11-12",
-  "hora": null,
-  "lugar": "Auditorio Nacional de Música",
-  "municipio": "Madrid",
-  "provincia": "Madrid",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
   ],
   "a_cubierto": null,
   "confianza": 0.85
@@ -2673,34 +2532,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "1c9426b63f": {
-  "url": "https://www.lavanguardia.com/local/girona/20261102/11674167/actriz-angels-gonyalons-pondra-voz-poesia-religiosa-joan-maragall.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-02",
-  "es_plan": true,
-  "titulo": "Àngels Gonyalons recita poesía religiosa de Joan Maragall en Girona y Vic",
-  "resumen": "La actriz Àngels Gonyalons interpretará la poesía religiosa de Joan Maragall en dos espectáculos: este martes en la Catedral de Girona y el 12 de noviembre en Vic.",
-  "en": {
-   "titulo": "Àngels Gonyalons recites Joan Maragall's religious poetry in Girona and Vic",
-   "resumen": "Actress Àngels Gonyalons will perform Joan Maragall's religious poetry in two shows: this Tuesday at Girona Cathedral and on November 12th in Vic."
-  },
-  "inicio": "2026-11-03",
-  "fin": "2026-11-12",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "libros"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.5
  },
  "0909c0fd69": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/02/jose-sacristan-89anos-detestables-actitudes-miserables-santiago-abascal-terrible-accidente-ferroviario-espanoles-votan-2064584.html",
@@ -3541,35 +3372,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "501f321eb8": {
-  "url": "https://www.elcomercio.es/area-metropolitana-asturias/cuencas/elvira-lindo-mieres-autora-manolito-gafotas-encuentro-20261104112209-nt.html",
-  "fuente": "El Comercio (Culturas)",
-  "src": "prensa-elcomercio-culturas",
-  "publicado": "2026-11-04",
-  "es_plan": true,
-  "titulo": "Elvira Lindo en Mieres: 'Así suenan los libros con...'",
-  "resumen": "La autora de 'Manolito Gafotas', Elvira Lindo, participará en el ciclo 'Así suenan los libros con...' en Mieres el 12 de noviembre. Conversará con Miguel Barrero en el auditorio Teodoro Cuesta, con música en directo.",
-  "en": {
-   "titulo": "Elvira Lindo in Mieres: 'This is how books sound with...'",
-   "resumen": "The author of 'Manolito Gafotas', Elvira Lindo, will participate in the 'This is how books sound with...' series in Mieres on November 12th. She will converse with Miguel Barrero at the Teodoro Cuesta auditorium, with live music."
-  },
-  "inicio": "2026-11-12",
-  "fin": "2026-11-12",
-  "hora": null,
-  "lugar": "Auditorio Teodoro Cuesta",
-  "municipio": "Mieres",
-  "provincia": "Asturias",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "libros",
-   "musica"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
  "ea873bc529": {
   "url": "https://www.larioja.com/culturas/empieza-sonar-actual-2027-20261104133309-nt.html",
   "fuente": "La Rioja (Culturas)",
@@ -3987,34 +3789,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "e4965c86bd": {
-  "url": "https://www.lasprovincias.es/culturas/tv/carles-porta-estrena-nuevo-true-crime-movistar-20261021001810-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-05",
-  "es_plan": true,
-  "titulo": "Estreno de 'Sicario' de Carles Porta en Movistar Plus",
-  "resumen": "El nuevo documental de 'true crime' de Carles Porta, titulado 'Sicario', se estrena en Movistar Plus el próximo 12 de noviembre.",
-  "en": {
-   "titulo": "Carles Porta's 'Sicario' Premieres on Movistar Plus",
-   "resumen": "Carles Porta's new true crime documentary, 'Sicario', will premiere on Movistar Plus on November 12th."
-  },
-  "inicio": "2026-11-12",
-  "fin": "2026-11-12",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "pantalla",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
  "d9893fd727": {
   "url": "https://www.elcomercio.es/aviles/melendi-vuelve-jugar-casa-anuncia-concierto-aviles-entradas-20261105125952-nt.html",
   "fuente": "El Comercio (Culturas)",
@@ -4042,34 +3816,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.9
- },
- "ee1c4f4d4b": {
-  "url": "https://www.elcomercio.es/culturas/arte/jose-ramon-cuervoarango-llega-instituto-cervantes-roma-20261104081016-nt.html",
-  "fuente": "El Comercio (Culturas)",
-  "src": "prensa-elcomercio-culturas",
-  "publicado": "2026-11-05",
-  "es_plan": true,
-  "titulo": "Exposición fotográfica de José Ramón Cuervo-Arango en Roma",
-  "resumen": "El fotógrafo José Ramón Cuervo-Arango inaugura la exposición 'Bonum, Verum et Pulchrum' el 12 de noviembre en el Instituto Cervantes de Roma.",
-  "en": {
-   "titulo": "Photography Exhibition by José Ramón Cuervo-Arango in Rome",
-   "resumen": "Photographer José Ramón Cuervo-Arango will inaugurate the exhibition 'Bonum, Verum et Pulchrum' on November 12th at the Instituto Cervantes in Rome."
-  },
-  "inicio": "2026-11-12",
-  "fin": "2026-11-12",
-  "hora": null,
-  "lugar": "Instituto Cervantes",
-  "municipio": "Roma",
-  "provincia": null,
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "museos"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.5
  },
  "b24d360425": {
   "url": "https://elpais.com/cultura/2026-11-06/the-xx-pixies-the-war-on-drugs-y-amelie-lens-lideran-el-primer-adelanto-del-bilbao-bbk-live.html",
@@ -4628,35 +4374,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "00e42b1b1a": {
-  "url": "https://www.diariosur.es/culturas/vuelve-rebelion-fabrica-ocho-artistas-malaga-20261106214005-nt.html",
-  "fuente": "Diario Sur (Culturas)",
-  "src": "prensa-diariosur-culturas",
-  "publicado": "2026-11-07",
-  "es_plan": true,
-  "titulo": "Exposición efímera 'Rebelión en la Fábrica' en Málaga",
-  "resumen": "Segunda edición de la muestra 'pop up' \"Rebelión en la Fábrica\" el 12 de noviembre en Cervezas Victoria (Málaga). Ocho artistas presentarán piezas de gran formato en una acción en vivo.",
-  "en": {
-   "titulo": "Ephemeral exhibition 'Rebelión en la Fábrica' in Málaga",
-   "resumen": "Second edition of the 'pop up' exhibition \"Rebelión en la Fábrica\" on November 12th at Cervezas Victoria (Málaga). Eight artists will present large-format pieces in a live action."
-  },
-  "inicio": "2026-11-12",
-  "fin": "2026-11-12",
-  "hora": null,
-  "lugar": "Cervezas Victoria",
-  "municipio": "Málaga",
-  "provincia": "Málaga",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "actividades",
-   "museos"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
  "4fd83ce8d3": {
   "url": "https://www.ideal.es/culturas/consulta-otorrino-escenario-doble-vida-enrique-puerta-20261107170959-nt.html",
   "fuente": "Ideal (Culturas)",
@@ -5134,34 +4851,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "7283ed358d": {
-  "url": "https://www.ideal.es/culturas/elliott-murphy-abre-granada-nueva-gira-espanola-20261110134424-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-10",
-  "es_plan": true,
-  "titulo": "Elliott Murphy en concierto en Granada",
-  "resumen": "Elliott Murphy inicia su gira española en Granada el jueves 12 de noviembre. El músico neoyorquino actuará a las 21:00 horas en el Teatro CajaGranada.",
-  "en": {
-   "titulo": "Elliott Murphy in concert in Granada",
-   "resumen": "Elliott Murphy begins his Spanish tour in Granada on Thursday, November 12th. The New York musician will perform at 9:00 PM at the Teatro CajaGranada."
-  },
-  "inicio": "2026-11-12",
-  "fin": "2026-11-12",
-  "hora": "21:00",
-  "lugar": "Teatro CajaGranada",
-  "municipio": "Granada",
-  "provincia": "Granada",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
  "460118d4f7": {
   "url": "https://www.ideal.es/culturas/almeria/guajira-celebra-dia-flamenco-pies-alcazaba-cante-20261110111012-nt.html",
   "fuente": "Ideal (Culturas)",
@@ -5188,34 +4877,6 @@
    "musica"
   ],
   "a_cubierto": false,
-  "confianza": 0.85
- },
- "e511623bbe": {
-  "url": "https://www.laverdad.es/culturas/destacados-escritores-novela-policiaca-pasaran-semana-claras-20261110142522-nt.html",
-  "fuente": "La Verdad (Culturas)",
-  "src": "prensa-laverdad-culturas",
-  "publicado": "2026-11-10",
-  "es_plan": true,
-  "titulo": "Escritores de novela policiaca en Las Claras",
-  "resumen": "Ciclo de novela policiaca en Las Claras de la Fundación Cajamurcia con destacados autores como Alicia Giménez Bartlett y Marta Robles. Comienza este miércoles.",
-  "en": {
-   "titulo": "Crime Novel Writers at Las Claras",
-   "resumen": "A cycle of crime novels at Las Claras of the Cajamurcia Foundation featuring prominent authors like Alicia Giménez Bartlett and Marta Robles. It begins this Wednesday."
-  },
-  "inicio": "2026-11-12",
-  "fin": "2026-11-12",
-  "hora": null,
-  "lugar": "Las Claras",
-  "municipio": null,
-  "provincia": "Murcia",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "libros"
-  ],
-  "a_cubierto": true,
   "confianza": 0.85
  },
  "32125732de": {
@@ -6117,91 +5778,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "6278e23469": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/12/cdan-recupera-arte-textil-maria-sarrate-eclipsado-durante-anos-por-figura-jose-beulas-2067991.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-12",
-  "es_plan": true,
-  "titulo": "Exposición de arte textil de María Sarrate en el CDAN de Huesca",
-  "resumen": "El Centro de Arte y Naturaleza (CDAN) de Huesca inaugura la exposición 'María Sarrate Tejedora', dedicada a los tapices de la artista, y la muestra 'A media lumbre'.",
-  "en": {
-   "titulo": "Exhibition of textile art by María Sarrate at CDAN in Huesca",
-   "resumen": "The Center for Art and Nature (CDAN) in Huesca inaugurates the exhibition 'María Sarrate Tejedora', dedicated to the artist's tapestries, and the exhibition 'A media lumbre'."
-  },
-  "inicio": "2026-11-12",
-  "fin": "2026-11-12",
-  "hora": "19:00",
-  "lugar": "Centro de Arte y Naturaleza (CDAN)",
-  "municipio": "Huesca",
-  "provincia": "Huesca",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "museos"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
- "0e2effe9ac": {
-  "url": "https://www.heraldo.es/ocio-y-cultura/fotos-cdan-recupera-los-tapices-maria-sarrate-presenta-su-nueva-temporada-expositiva-2067996-1.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-12",
-  "es_plan": true,
-  "titulo": "El CDAN de Huesca presenta tapices de María Sarrate y nueva temporada",
-  "resumen": "El CDAN de Huesca reivindica la obra de María Sarrate con una exposición de sus tapices y estrena 'A media lumbre', conectando oficios tradicionales con la naturaleza.",
-  "en": {
-   "titulo": "CDAN Huesca presents María Sarrate's tapestries and new exhibition season",
-   "resumen": "CDAN Huesca highlights María Sarrate's work with an exhibition of her tapestries and premieres 'A media lumbre', connecting traditional crafts with nature."
-  },
-  "inicio": "2026-11-12",
-  "fin": "2026-11-12",
-  "hora": null,
-  "lugar": "Centro de Arte y Naturaleza (CDAN)",
-  "municipio": "Huesca",
-  "provincia": "Huesca",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "museos",
-   "naturaleza"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
- "0679b7af38": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/12/julio-jose-iglesias-encanta-gente-diga-quiera-gustaria-primero-vieran-show-antes-opinar-2066110.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-12",
-  "es_plan": true,
-  "titulo": "Julio Iglesias Jr. rinde homenaje a su padre en gira por España",
-  "resumen": "Julio Iglesias Jr. recorre España con una gira de homenaje a los clásicos de su padre, interpretando 29 canciones en dos horas, mayormente en español.",
-  "en": {
-   "titulo": "Julio Iglesias Jr. pays tribute to his father on a tour in Spain",
-   "resumen": "Julio Iglesias Jr. is touring Spain with a tribute show to his father's classics, performing 29 songs in two hours, mostly in Spanish."
-  },
-  "inicio": "2026-11-12",
-  "fin": "2026-11-12",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.7
- },
  "59c24a9eb0": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/12/fantasia-romance-misterio-protagonizan-segunda-edicion-zarabook-fest-2067965.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -6285,62 +5861,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.9
- },
- "faa07d5c7f": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/12/lola-herrera-tengo-91-anos-rabia-vivir-sociedad-escucha-personas-mayores-rechaza-2067335.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-12",
-  "es_plan": true,
-  "titulo": "Lola Herrera de gira con la obra 'Camino a la Meca'",
-  "resumen": "La actriz Lola Herrera, a sus 91 años, continúa de gira por España con la obra de teatro 'Camino a la Meca', que se representará próximamente en varias localidades.",
-  "en": {
-   "titulo": "Lola Herrera on tour with the play 'Camino a la Meca'",
-   "resumen": "Actress Lola Herrera, at 91 years old, continues touring Spain with the play 'Camino a la Meca', which will soon be performed in several towns."
-  },
-  "inicio": "2026-11-12",
-  "fin": "2026-11-12",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "actividades"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "ee58bb4702": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/12/latin-grammy-arrancan-jueves-vegas-rosalia-karol-favoritas-2067886.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-12",
-  "es_plan": true,
-  "titulo": "Los Latin Grammy 2026 se celebran en Las Vegas",
-  "resumen": "La 27ª edición de los Latin Grammy tendrá lugar este jueves en Las Vegas, con Rosalía y Karol G como favoritas. La gala, que se transmitirá en vivo, contará con actuaciones de varios artistas y un homenaje a Willy Colón.",
-  "en": {
-   "titulo": "The 2026 Latin Grammy Awards are held in Las Vegas",
-   "resumen": "The 27th edition of the Latin Grammy Awards will take place this Thursday in Las Vegas, with Rosalía and Karol G as favorites. The gala, which will be broadcast live, will feature performances by various artists and a tribute to Willy Colón."
-  },
-  "inicio": "2026-11-12",
-  "fin": "2026-11-12",
-  "hora": "17:00",
-  "lugar": "MGM Grand Garden Arena",
-  "municipio": "Las Vegas",
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
  },
  "7f6c872b96": {
   "url": "https://www.diariosur.es/culturas/libros/javier-castillo-presentara-aula-sur-ultima-novela-20261112132303-nt.html",
@@ -6540,62 +6060,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "12edc7726b": {
-  "url": "https://www.lasprovincias.es/culturas/tv/hoy-jueves-television-oscarizada-hipnotica-pelicula-emma-20261111003503-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-12",
-  "es_plan": true,
-  "titulo": "Película oscarizada con Emma Stone en televisión este 12 de noviembre",
-  "resumen": "Este jueves 12 de noviembre se emite una película oscarizada protagonizada por Emma Stone. Podrás verla desde casa.",
-  "en": {
-   "titulo": "Oscar-winning film with Emma Stone on television this November 12th",
-   "resumen": "This Thursday, November 12th, an Oscar-winning film starring Emma Stone will be broadcast. You can watch it from home."
-  },
-  "inicio": "2026-11-12",
-  "fin": "2026-11-12",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "pantalla",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
- "50035a60a3": {
-  "url": "https://www.laverdad.es/culturas/festival-distopia-arranca-jueves-tres-proyecciones-20261112131532-nt.html",
-  "fuente": "La Verdad (Culturas)",
-  "src": "prensa-laverdad-culturas",
-  "publicado": "2026-11-12",
-  "es_plan": true,
-  "titulo": "Festival Distopía: tres proyecciones y mesa redonda medioambiental",
-  "resumen": "El festival Distopía comienza este jueves con tres proyecciones. Por la mañana se ha celebrado una mesa redonda sobre retos medioambientales para empresas de la Región.",
-  "en": {
-   "titulo": "Distopía Festival: three screenings and an environmental roundtable",
-   "resumen": "The Distopía festival begins this Thursday with three screenings. In the morning, a roundtable discussion was held on environmental challenges for companies in the Region."
-  },
-  "inicio": "2026-11-12",
-  "fin": "2026-11-12",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": "Región de Murcia",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "actividades"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.5
- },
  "872447bb61": {
   "url": "https://www.laverdad.es/culturas/festival-determinantes-aunara-teatro-danza-monologos-mesas-20261112131503-nt.html",
   "fuente": "La Verdad (Culturas)",
@@ -6678,35 +6142,6 @@
    "cultura",
    "pantalla",
    "actividades"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
- "13a66e8753": {
-  "url": "https://www.eldiariomontanes.es/culturas/gran-casino-sardinero-fundacion-racing-reunen-treintena-20261112073610-nt.html",
-  "fuente": "El Diario Montañés (Culturas)",
-  "src": "prensa-diariomontanes-culturas",
-  "publicado": "2026-11-12",
-  "es_plan": true,
-  "titulo": "Exposición solidaria 'Racing, una mirada creativa' en Santander",
-  "resumen": "El Gran Casino Sardinero y la Fundación Racing inauguran hoy la exposición solidaria 'Racing, una mirada creativa', que reúne obras de arte y balones intervenidos en torno al fútbol.",
-  "en": {
-   "titulo": "Charity exhibition 'Racing, a creative look' in Santander",
-   "resumen": "The Gran Casino Sardinero and the Racing Foundation inaugurate the charity exhibition 'Racing, a creative look' today, featuring artworks and intervened footballs related to football."
-  },
-  "inicio": "2026-11-12",
-  "fin": "2026-11-12",
-  "hora": "19:30",
-  "lugar": "Gran Casino Sardinero",
-  "municipio": "Santander",
-  "provincia": "Cantabria",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "deporte",
-   "museos"
   ],
   "a_cubierto": true,
   "confianza": 0.9
@@ -24078,62 +23513,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "e297452349": {
-  "url": "https://www.20minutos.es/cultura/muere-frank-miller-leyenda-comic-creador-sin-city-300-los-69-anos_7070863_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-12-08",
-  "es_plan": false
- },
- "473bf594ce": {
-  "url": "https://www.20minutos.es/musica/bad-bunny-icono-ano-2026-para-revista-time_7070829_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-12-08",
-  "es_plan": false
- },
- "6ed5cced0e": {
-  "url": "https://www.20minutos.es/musica/maluma-se-pone-salsero-junto-grupo-niche-una-version-loco-x-volver_7070798_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-12-08",
-  "es_plan": false
- },
- "bc7f5fa922": {
-  "url": "https://www.20minutos.es/cultura/por-que-decimos-mejor-pero-no-mejor-cuando-no-hay-un-sustantivo-detras_7067586_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-12-08",
-  "es_plan": false
- },
- "058e2327d7": {
-  "url": "https://elpais.com/cultura/2026-12-08/muere-a-los-69-anos-el-genio-del-comic-frank-miller-creador-de-batman-el-caballero-oscuro-regresa-sin-city-o-300.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-08",
-  "es_plan": false
- },
- "33844e6277": {
-  "url": "https://elpais.com/cultura/del-tirador-a-la-ciudad/2026-12-08/andre-ricard-lo-tiene-usted-en-su-casa.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-08",
-  "es_plan": false
- },
- "6b8d70ee7c": {
-  "url": "https://www.lavanguardia.com/cultura/20261208/11703316/martirio-fausto-tenebrosas-ensonaciones-castellucci.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-08",
-  "es_plan": false
- },
- "f660cdabf4": {
-  "url": "https://www.lavanguardia.com/cultura/20261208/11703302/junts-exigira-dimision-cese-concejal-xavier-marce-beca-narrar-barcelona.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-08",
-  "es_plan": false
- },
  "9709cbb905": {
   "url": "https://www.lavanguardia.com/cultura/20261208/11703308/allau-tnc-senor-serrano.html",
   "fuente": "La Vanguardia (Cultura)",
@@ -24160,13 +23539,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.85
- },
- "d061e7dd79": {
-  "url": "https://www.lavanguardia.com/cultura/20261208/11703280/bad-bunny-icono-ano-2026-revista-time.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-08",
-  "es_plan": false
  },
  "29782ef06d": {
   "url": "https://www.lavanguardia.com/cultura/cine/20261208/11703274/vengadores-inspiran-primer-trailer-simpson-futuro-pelicula.html",
@@ -24226,34 +23598,6 @@
   "a_cubierto": true,
   "confianza": 0.5
  },
- "660d9940ce": {
-  "url": "https://www.lavanguardia.com/cultura/20261208/11702931/parastoo-ahmadi-encarcelados-alzar-voz-iran-azotadas-cantar-velo.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-08",
-  "es_plan": false
- },
- "215dd60b17": {
-  "url": "https://llegim.ara.cat/comic/mor-frank-miller-dibuixant-creador-300-continuador-batman_1_5936738.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-12-08",
-  "es_plan": false
- },
- "cc5b18a531": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/08/critica-cine-desposados-bodas-no-fueron-2075547.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-08",
-  "es_plan": false
- },
- "374294ffe2": {
-  "url": "https://www.ideal.es/culturas/jaen/artista-santistebeno-miguel-angel-mercado-gana-certamen-20261208130256-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-12-08",
-  "es_plan": false
- },
  "187e4ea780": {
   "url": "https://www.ideal.es/culturas/almeria/almerienses-turistas-agotan-plazas-ruta-teatralizada-recuerdos-20261208113557-nt.html",
   "fuente": "Ideal (Culturas)",
@@ -24281,20 +23625,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "55a45430e8": {
-  "url": "https://www.ideal.es/culturas/edificio-emblematico-centro-granada-tres-generaciones-familia-20261208000003-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-12-08",
-  "es_plan": false
- },
- "284d119ada": {
-  "url": "https://www.elcorreo.com/culturas/musica/katan-quintet-espana-musica-nunca-prioridad-20261208162607-nt.html",
-  "fuente": "El Correo (Culturas)",
-  "src": "prensa-elcorreo-culturas",
-  "publicado": "2026-12-08",
-  "es_plan": false
  },
  "56e03fd05c": {
   "url": "https://www.elcorreo.com/culturas/musica/mocedades-agota-entradas-tres-conciertos-bilbao-20261208100253-nt.html",
@@ -24324,13 +23654,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "24a7d25739": {
-  "url": "https://www.elcorreo.com/culturas/musica/maren-creo-enfado-cantado-euskera-duda-20261208002046-nt.html",
-  "fuente": "El Correo (Culturas)",
-  "src": "prensa-elcorreo-culturas",
-  "publicado": "2026-12-08",
-  "es_plan": false
- },
  "d6d4656a4d": {
   "url": "https://www.diariovasco.com/culturas/musica/mocedades-agota-entradas-tres-fechas-teatro-campos-20261208112514-nt.html",
   "fuente": "El Diario Vasco (Culturas)",
@@ -24359,13 +23682,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "dfe44badb6": {
-  "url": "https://www.lasprovincias.es/culturas/tv/movistar-plus-anuncia-llegada-bola-negra-catalogo-20261207003035-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-12-08",
-  "es_plan": false
- },
  "c6595d5a2c": {
   "url": "https://www.lasprovincias.es/culturas/tv/vengadores-podra-ver-abierto-television-martes-20261207003128-nt.html",
   "fuente": "Las Provincias (Culturas)",
@@ -24392,34 +23708,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.85
- },
- "34c605f830": {
-  "url": "https://www.laverdad.es/culturas/musica/ganadora-2025-anuncia-concierto-murcia-20261208153233-nt.html",
-  "fuente": "La Verdad (Culturas)",
-  "src": "prensa-laverdad-culturas",
-  "publicado": "2026-12-08",
-  "es_plan": false
- },
- "e76b566963": {
-  "url": "https://www.laverdad.es/culturas/musica/musico-angel-calvo-imagina-plano-metro-murcia-20261208123924-nt.html",
-  "fuente": "La Verdad (Culturas)",
-  "src": "prensa-laverdad-culturas",
-  "publicado": "2026-12-08",
-  "es_plan": false
- },
- "ac0d658aa3": {
-  "url": "https://www.laverdad.es/culturas/musica/concierto-literariomusical-paraninfo-universidad-murcia-massotti-sax-20261208212147-nt.html",
-  "fuente": "La Verdad (Culturas)",
-  "src": "prensa-laverdad-culturas",
-  "publicado": "2026-12-08",
-  "es_plan": false
- },
- "36acc525f1": {
-  "url": "https://www.eldiariomontanes.es/culturas/retratos-indirectos-teresa-moro-asoman-galeria-siboney-20261208074733-nt.html",
-  "fuente": "El Diario Montañés (Culturas)",
-  "src": "prensa-diariomontanes-culturas",
-  "publicado": "2026-12-08",
-  "es_plan": false
  },
  "b0e8073dfb": {
   "url": "https://www.eldiariomontanes.es/culturas/teatro-expres-afronta-recta-final-dos-estrenos-20261208074625-nt.html",
