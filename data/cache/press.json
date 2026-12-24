@@ -534,34 +534,6 @@
   "a_cubierto": true,
   "confianza": 0.95
  },
- "869563180f": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/20/sketches-of-latin-miles-suple-isaiah-sharkey-festival-jazz-zaragoza-2061143.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-10-20",
-  "es_plan": true,
-  "titulo": "Sketches Of Latin Miles en el Festival de Jazz de Zaragoza",
-  "resumen": "El proyecto musical Sketches Of Latin Miles actuará el 13 de noviembre en la sala Multiusos del Auditorio de Zaragoza, sustituyendo al concierto del guitarrista Isaiah Sharkey.",
-  "en": {
-   "titulo": "Sketches Of Latin Miles at the Zaragoza Jazz Festival",
-   "resumen": "The musical project Sketches Of Latin Miles will perform on November 13 at the Multiusos Hall of the Zaragoza Auditorium, replacing the concert by guitarist Isaiah Sharkey."
-  },
-  "inicio": "2026-11-13",
-  "fin": "2026-11-13",
-  "hora": null,
-  "lugar": "Sala Multiusos del Auditorio de Zaragoza Princesa Leonor",
-  "municipio": "Zaragoza",
-  "provincia": "Zaragoza",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
  "6e0e6ac81d": {
   "url": "https://www.ideal.es/culturas/festival-grafic-llena-granada-arte-diciembre-20261020194732-nt.html",
   "fuente": "Ideal (Culturas)",
@@ -1912,62 +1884,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "83e144ffa3": {
-  "url": "https://www.lasprovincias.es/culturas/acontecimiento-regresa-rambleta-tras-sold-out-nueva-20261027125038-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-10-30",
-  "es_plan": true,
-  "titulo": "'El acontecimiento' en La Rambleta",
-  "resumen": "La obra teatral 'El acontecimiento', basada en el libro de Annie Ernaux, regresa a La Rambleta el 13 de noviembre tras agotar entradas.",
-  "en": {
-   "titulo": "'The Event' at La Rambleta",
-   "resumen": "The theatrical play 'The Event', based on Annie Ernaux's book, returns to La Rambleta on November 13 after selling out."
-  },
-  "inicio": "2026-11-13",
-  "fin": "2026-11-13",
-  "hora": null,
-  "lugar": "La Rambleta",
-  "municipio": null,
-  "provincia": "Valencia",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "libros"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
- "e365a9f62a": {
-  "url": "https://www.20minutos.es/musica/u2-conmemora-medio-siglo-musica-con-carnaval-luz-nuestra-forma-componer-nunca-sigue-una-formula_7055221_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-10-29",
-  "es_plan": true,
-  "titulo": "U2 lanza nuevo álbum 'Carnaval de Luz' el 13 de noviembre",
-  "resumen": "U2 celebra sus 50 años con el lanzamiento de su nuevo álbum 'Carnaval de Luz' el próximo 13 de noviembre. El disco incluye una canción inspirada en Rosalía.",
-  "en": {
-   "titulo": "U2 releases new album 'Carnaval de Luz' on November 13th",
-   "resumen": "U2 celebrates its 50 years with the release of their new album 'Carnaval de Luz' on November 13th. The album includes a song inspired by Rosalía."
-  },
-  "inicio": "2026-11-13",
-  "fin": "2026-11-13",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
  "0a9d432a67": {
   "url": "https://www.20minutos.es/artes/descubre-universo-freudiano-dali-thyssen-junto-hugaceo-crujiente-quizas-que-nos-caiga-mal-nos-hace-entender-su-obra_7054919_0.html",
   "fuente": "20minutos (Cultura)",
@@ -2104,35 +2020,6 @@
   "precio": null,
   "temas": [
    "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "a0e821cc5c": {
-  "url": "https://www.20minutos.es/musica/leticia-sabater-se-pone-recatada-protagoniza-videoclip-pelicula-me-entiendes-te-explico_7055455_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-10-30",
-  "es_plan": true,
-  "titulo": "Leticia Sabater en videoclip de película",
-  "resumen": "Estreno del videoclip de la película '¿Me entiendes o te lo explico?', protagonizado por Leticia Sabater, antes de su llegada a cines.",
-  "en": {
-   "titulo": "Leticia Sabater in movie music video",
-   "resumen": "Release of the music video for the film 'Do you understand me or should I explain?', starring Leticia Sabater, before its cinema release."
-  },
-  "inicio": "2026-11-13",
-  "fin": "2026-11-13",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "musica",
    "pantalla"
   ],
   "a_cubierto": null,
@@ -2444,62 +2331,6 @@
   "temas": [
    "musica",
    "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
- "740db3cfb4": {
-  "url": "https://www.diariovasco.com/culturas/musica/ultimo-regalo-dolly-parton-reencuentro-20261101000850-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-11-01",
-  "es_plan": true,
-  "titulo": "Nuevo disco de U2 con colaboración de Dolly Parton",
-  "resumen": "U2 lanzará su primer disco inédito en casi una década el día 13 de noviembre, que incluirá un dueto con Dolly Parton.",
-  "en": {
-   "titulo": "New U2 album with Dolly Parton collaboration",
-   "resumen": "U2 will release their first new album in almost a decade on November 13th, which will include a duet with Dolly Parton."
-  },
-  "inicio": "2026-11-13",
-  "fin": "2026-11-13",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": "Gipuzkoa",
-  "ambito": "nacional",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica",
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.7
- },
- "3c2361e29a": {
-  "url": "https://www.elcomercio.es/festival-cine-gijon/ficx-director-entrevista-edicion-musculo-programacion-peliculas-20261031180901-nt.html",
-  "fuente": "El Comercio (Culturas)",
-  "src": "prensa-elcomercio-culturas",
-  "publicado": "2026-11-01",
-  "es_plan": true,
-  "titulo": "Festival Internacional de Cine de Gijón (FICX)",
-  "resumen": "El Festival Internacional de Cine de Gijón (FICX) arranca el 13 de noviembre con una programación diversa que incluye estrenos y cine mundial, con un fuerte peso del audiovisual español.",
-  "en": {
-   "titulo": "Gijón International Film Festival (FICX)",
-   "resumen": "The Gijón International Film Festival (FICX) begins on November 13th with a diverse program featuring premieres and world cinema, with a significant presence of Spanish audiovisual productions."
-  },
-  "inicio": "2026-11-13",
-  "fin": "2026-11-13",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Gijón",
-  "provincia": "Asturias",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
   ],
   "a_cubierto": true,
   "confianza": 0.85
@@ -3651,33 +3482,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "9c71c8239d": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/05/alejandro-talavante-debut-38anos-toreamos-sentirnos-vivos-2065843.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-05",
-  "es_plan": true,
-  "titulo": "Alejandro Talavante debuta en México el 13 de noviembre",
-  "resumen": "El torero Alejandro Talavante debutará en México el 13 de noviembre en la plaza Oriente de San Miguel de Allende, Guanajuato. Al día siguiente, actuará en la plaza de toros de Tlaxcala.",
-  "en": {
-   "titulo": "Alejandro Talavante debuts in Mexico on November 13th",
-   "resumen": "Bullfighter Alejandro Talavante will debut in Mexico on November 13th at the Plaza Oriente in San Miguel de Allende, Guanajuato. The following day, he will perform at the Tlaxcala bullring."
-  },
-  "inicio": "2026-11-13",
-  "fin": "2026-11-13",
-  "hora": null,
-  "lugar": "Plaza Oriente",
-  "municipio": "San Miguel de Allende",
-  "provincia": "Guanajuato",
-  "ambito": "nacional",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "deporte"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
  "bfe17da7f3": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/05/jose-sacristan-llegado-89anos-salud-potable-vida-parece-tomadura-pelo-2065835.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -3983,33 +3787,6 @@
    "cultura"
   ],
   "a_cubierto": true,
-  "confianza": 0.85
- },
- "6d24db9c68": {
-  "url": "https://www.lasprovincias.es/culturas/musica/vendera-entradas-fans-taquilla-20261105132124-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-07",
-  "es_plan": true,
-  "titulo": "U2: Venta anticipada de entradas para conciertos en España",
-  "resumen": "U2 ofrecerá venta anticipada de entradas a fans seleccionados a partir del 9 de noviembre, antes de la venta general el día 13.",
-  "en": {
-   "titulo": "U2: Early ticket sales for concerts in Spain",
-   "resumen": "U2 will offer early ticket sales to selected fans starting November 9th, before the general sale on the 13th."
-  },
-  "inicio": "2026-11-09",
-  "fin": "2026-11-13",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": "Comunitat Valenciana",
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica"
-  ],
-  "a_cubierto": null,
   "confianza": 0.85
  },
  "d7fdef9e0e": {
@@ -4458,34 +4235,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "4eb011e5d4": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/09/crimen-pazos-serie-fallos-sistema-asesinato-machista-2066888.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-09",
-  "es_plan": true,
-  "titulo": "Estreno miniserie 'El crimen de Pazos' en Netflix",
-  "resumen": "Netflix estrena el 13 de noviembre la miniserie 'El crimen de Pazos', que analiza los fallos del sistema en un asesinato machista ocurrido en Orense en 2015. La ficción, basada en un caso real, reflexiona sobre la protección de las víctimas.",
-  "en": {
-   "titulo": "Miniseries 'El crimen de Pazos' premieres on Netflix",
-   "resumen": "Netflix premieres the miniseries 'El crimen de Pazos' on November 13th, analyzing systemic failures in a femicide case that occurred in Orense in 2015. The fiction, based on a true story, reflects on victim protection."
-  },
-  "inicio": "2026-11-13",
-  "fin": "2026-11-13",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
  "690ebfafcc": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/09/pancho-varona-maradona-gran-rex-muerto-miedo-joaquin-sabina-invitaba-genio-asustado-2066737.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -4569,34 +4318,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "9ddf8aa029": {
-  "url": "https://www.ideal.es/culturas/almeria/tom-berenger-emma-suarez-paula-echevarria-enrique-20261109124605-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-09",
-  "es_plan": true,
-  "titulo": "Festival Internacional de Cine de Almería",
-  "resumen": "El Festival Internacional de Cine de Almería presenta su programación y anuncia sus homenajeados, entre los que se encuentran Tom Berenger y Emma Suárez. El festival arranca el viernes.",
-  "en": {
-   "titulo": "Almería International Film Festival",
-   "resumen": "The Almería International Film Festival presents its program and announces its honorees, including Tom Berenger and Emma Suárez. The festival kicks off on Friday."
-  },
-  "inicio": "2026-11-13",
-  "fin": "2026-11-13",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Almería",
-  "provincia": "Almería",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "pantalla",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
  "7f5f6fc725": {
   "url": "https://www.laverdad.es/culturas/fundacion-pedro-cano-celebra-xvi-aniversario-llegada-20261109142738-nt.html",
   "fuente": "La Verdad (Culturas)",
@@ -4651,62 +4372,6 @@
    "museos"
   ],
   "a_cubierto": null,
-  "confianza": 0.85
- },
- "9b6cd88db2": {
-  "url": "https://www.laverdad.es/culturas/ejemplo-tolerancia-falta-20261108220941-nt.html",
-  "fuente": "La Verdad (Culturas)",
-  "src": "prensa-laverdad-culturas",
-  "publicado": "2026-11-08",
-  "es_plan": true,
-  "titulo": "Estreno de 'El señor Ibrahim y las flores del Corán' en el Teatro Romea",
-  "resumen": "Nacho Vilar Producciones estrena este jueves en el Teatro Romea la obra 'El señor Ibrahim y las flores del Corán', descrita como una tierna historia y un ejemplo de tolerancia.",
-  "en": {
-   "titulo": "Premiere of 'Mr. Ibrahim and the Flowers of the Quran' at the Romea Theater",
-   "resumen": "Nacho Vilar Producciones premieres the play 'Mr. Ibrahim and the Flowers of the Quran' this Thursday at the Romea Theater, described as a tender story and an example of tolerance."
-  },
-  "inicio": "2026-11-13",
-  "fin": "2026-11-13",
-  "hora": null,
-  "lugar": "Teatro Romea",
-  "municipio": null,
-  "provincia": "Murcia",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "libros"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
- "ce096c1e31": {
-  "url": "https://www.lavanguardia.com/encatala/20261106/11677056/lovecraft-esplendor-horror-cosmic-festival-42.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-06",
-  "es_plan": true,
-  "titulo": "Jornada dedicada a H.P. Lovecraft en el Festival 42 de Barcelona",
-  "resumen": "El Festival 42 de Barcelona dedica una jornada este viernes a divulgar la figura de H.P. Lovecraft y el horror cósmico. La actividad busca acercar a nuevos lectores al influyente escritor.",
-  "en": {
-   "titulo": "Day dedicated to H.P. Lovecraft at Festival 42 in Barcelona",
-   "resumen": "Festival 42 in Barcelona dedicates a day this Friday to promoting the figure of H.P. Lovecraft and cosmic horror. The activity aims to introduce new readers to the influential writer."
-  },
-  "inicio": "2026-11-13",
-  "fin": "2026-11-13",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "libros"
-  ],
-  "a_cubierto": true,
   "confianza": 0.85
  },
  "ad7b08ba8b": {
@@ -4905,34 +4570,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "760ec04160": {
-  "url": "https://www.laverdad.es/culturas/musica/cantoria-realiza-primera-gira-latinoamerica-20261110113248-nt.html",
-  "fuente": "La Verdad (Culturas)",
-  "src": "prensa-laverdad-culturas",
-  "publicado": "2026-11-10",
-  "es_plan": true,
-  "titulo": "Cantoría: Primera gira por Latinoamérica",
-  "resumen": "La formación Cantoría inicia su primera gira por Latinoamérica con un concierto el 13 de noviembre en el Auditorio Vaz Ferreira de Montevideo.",
-  "en": {
-   "titulo": "Cantoría: First Tour in Latin America",
-   "resumen": "The group Cantoría begins its first tour in Latin America with a concert on November 13th at the Vaz Ferreira Auditorium in Montevideo."
-  },
-  "inicio": "2026-11-13",
-  "fin": "2026-11-13",
-  "hora": null,
-  "lugar": "Auditorio Vaz Ferreira",
-  "municipio": "Montevideo",
-  "provincia": null,
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.5
  },
  "f3f2f25fa2": {
   "url": "https://www.lavanguardia.com/cultura/20261109/11680255/ultima-exposicion-robert-llimos-abre-can-framis.html",
@@ -5157,35 +4794,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "0dc9eb039a": {
-  "url": "https://www.lavanguardia.com/local/catalunya/20261111/11678252/torello-epicentro-cine-montana.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-11",
-  "es_plan": true,
-  "titulo": "Festival BBVA de Cine de Montaña en Torelló",
-  "resumen": "El Festival BBVA de Cine de Montaña de Torelló celebra su 44ª edición a partir del 13 de noviembre, con 58 películas y actividades complementarias. Es el festival de cine de montaña más veterano de España.",
-  "en": {
-   "titulo": "BBVA Mountain Film Festival in Torelló",
-   "resumen": "The BBVA Mountain Film Festival in Torelló celebrates its 44th edition starting November 13, with 58 films and complementary activities. It is Spain's oldest mountain film festival."
-  },
-  "inicio": "2026-11-13",
-  "fin": "2026-11-13",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Torelló",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla",
-   "naturaleza"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
  "377d85182c": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/11/victor-manuel-79anos-hecho-santiago-abascal-tras-accidente-ferroviario-urda-gente-mala-toxica-2066567.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -5213,33 +4821,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.7
- },
- "2575ccbc49": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/11/trestias-desembarca-teatro-las-esquinas-con-una-mezcla-humor-cabaret-2067480.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-11",
-  "es_plan": true,
-  "titulo": "Estreno de 'Trestias' en el Teatro de las Esquinas de Zaragoza",
-  "resumen": "El Teatro de las Esquinas de Zaragoza estrena este fin de semana 'Trestias', una comedia dirigida por Joan Gràcia (Tricicle) que promete humor y cabaret con la participación activa del público.",
-  "en": {
-   "titulo": "'Trestias' Premieres at Zaragoza's Teatro de las Esquinas",
-   "resumen": "Zaragoza's Teatro de las Esquinas premieres 'Trestias' this weekend, a comedy directed by Joan Gràcia (Tricicle) promising humor and cabaret with active audience participation."
-  },
-  "inicio": "2026-11-11",
-  "fin": "2026-11-13",
-  "hora": null,
-  "lugar": "Teatro de las Esquinas",
-  "municipio": "Zaragoza",
-  "provincia": "Zaragoza",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
  },
  "833859dfb2": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/11/ana-maorad-objeto-es-una-excusa-para-sacar-que-llevas-dentro-2067341.html",
@@ -5326,33 +4907,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.85
- },
- "7e1b5f5b5b": {
-  "url": "https://www.lasprovincias.es/culturas/teatro/obra-teatro-valenciana-conquistado-arturo-perezreverte-20261109004441-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-11",
-  "es_plan": true,
-  "titulo": "Estreno de 'Los duelistas' en Les Arts de Valencia",
-  "resumen": "La obra de teatro valenciana 'Los duelistas', inspirada en la novela de Joseph Conrad y dirigida por Gutiérrez Caba, se estrena este jueves en Les Arts de Valencia.",
-  "en": {
-   "titulo": "Premiere of 'Los duelistas' at Les Arts in Valencia",
-   "resumen": "The Valencian play 'Los duelistas', inspired by Joseph Conrad's novel and directed by Gutiérrez Caba, premieres this Thursday at Les Arts in Valencia."
-  },
-  "inicio": "2026-11-13",
-  "fin": "2026-11-13",
-  "hora": null,
-  "lugar": "Les Arts",
-  "municipio": null,
-  "provincia": "Comunitat Valenciana",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.5
  },
  "5615ded6d1": {
   "url": "https://www.laverdad.es/culturas/zorroclocos-lobos-regresa-sabado-cocheras-biblioteca-regional-20261111131645-nt.html",
@@ -5663,35 +5217,6 @@
    "libros"
   ],
   "a_cubierto": true,
-  "confianza": 0.9
- },
- "c9d29f0424": {
-  "url": "https://www.ara.cat/cultura/passa-music-pop-rock-capbussa-cancons-tradicio-oral-cantut-mazoni_1_5907011.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-11-12",
-  "es_plan": true,
-  "titulo": "Mazoni estrena espectáculo sobre la mentira en el festival Càntut",
-  "resumen": "El músico Mazoni estrena un nuevo espectáculo basado en canciones populares sobre la mentira, que se presentará el 13 de noviembre en el festival Càntut de Cassà de la Selva y el 9 de diciembre en Barcelona.",
-  "en": {
-   "titulo": "Mazoni premieres show about lies at Càntut festival",
-   "resumen": "Musician Mazoni premieres a new show based on popular songs about lies, which will be presented on November 13 at the Càntut festival in Cassà de la Selva and on December 9 in Barcelona."
-  },
-  "inicio": "2026-11-13",
-  "fin": "2026-11-13",
-  "hora": null,
-  "lugar": "Festival Càntut",
-  "municipio": "Cassà de la Selva",
-  "provincia": "Girona",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura",
-   "fiestas"
-  ],
-  "a_cubierto": null,
   "confianza": 0.9
  },
  "f82bace433": {
@@ -6231,148 +5756,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "5d33961c16": {
-  "url": "https://elpais.com/cultura/2026-11-13/habla-magda-goebbels-soy-la-mujer-que-mato-a-sus-hijos-el-1-de-mayo-de-1945.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-13",
-  "es_plan": true,
-  "titulo": "Estreno de la obra teatral 'Magda' en Madrid",
-  "resumen": "La obra teatral 'Magda', que se estrena este viernes en Madrid, disecciona el fanatismo de Magda Goebbels, esposa de Joseph Goebbels, a través de la interpretación de María Morales.",
-  "en": {
-   "titulo": "Premiere of the play 'Magda' in Madrid",
-   "resumen": "The play 'Magda', premiering this Friday in Madrid, dissects the fanaticism of Magda Goebbels, wife of Joseph Goebbels, through the performance of María Morales."
-  },
-  "inicio": "2026-11-13",
-  "fin": "2026-11-13",
-  "hora": null,
-  "lugar": "Centro Dramático Nacional",
-  "municipio": "Madrid",
-  "provincia": "Madrid",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "libros"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
- "ae1b35a636": {
-  "url": "https://elpais.com/cultura/cine/2026-11-13/scrooge-y-los-fantasmas-de-la-navidad-la-mala-gente-de-dickens-en-version-terror-y-con-johnny-depp.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-13",
-  "es_plan": true,
-  "titulo": "Estreno de 'Scrooge y los fantasmas de la Navidad' con Johnny Depp",
-  "resumen": "La película de terror 'Scrooge y los fantasmas de la Navidad', dirigida por Ti West y protagonizada por Johnny Depp, se estrena el 13 de noviembre. Adapta el clásico de Dickens con un enfoque de terror.",
-  "en": {
-   "titulo": "Premiere of 'Scrooge and the Ghosts of Christmas' with Johnny Depp",
-   "resumen": "The horror film 'Scrooge and the Ghosts of Christmas', directed by Ti West and starring Johnny Depp, premieres on November 13th. It adapts the Dickens classic with a horror approach."
-  },
-  "inicio": "2026-11-13",
-  "fin": "2026-11-13",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla",
-   "libros"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
- "2d04fb21d2": {
-  "url": "https://elpais.com/cultura/cine/2026-11-13/la-violinista-valioso-melodrama-belico-de-animacion-que-supone-un-triunfo-para-espana.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-13",
-  "es_plan": true,
-  "titulo": "Estreno de la película de animación 'La violinista'",
-  "resumen": "La película de animación 'La violinista', coproducida por España y Singapur, se estrena el 13 de noviembre. El filme de Raúl García es un melodrama bélico ambientado en la Segunda Guerra Mundial.",
-  "en": {
-   "titulo": "Premiere of the animated film 'The Violinist'",
-   "resumen": "The animated film 'The Violinist', co-produced by Spain and Singapore, premieres on November 13th. Raúl García's film is a war melodrama set during World War II."
-  },
-  "inicio": "2026-11-13",
-  "fin": "2026-11-13",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
- "c6b89fcbfc": {
-  "url": "https://elpais.com/cultura/cine/2026-11-13/el-nino-el-duelo-como-patria.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-13",
-  "es_plan": true,
-  "titulo": "Estreno de la película 'El niño' de Mariano Barroso",
-  "resumen": "La película 'El niño', dirigida por Mariano Barroso y basada en la novela de Fernando Aramburu, se estrena el 13 de noviembre. Aborda el duelo en una familia vasca tras una tragedia.",
-  "en": {
-   "titulo": "Premiere of the film 'El niño' by Mariano Barroso",
-   "resumen": "The film 'El niño', directed by Mariano Barroso and based on Fernando Aramburu's novel, premieres on November 13th. It addresses grief in a Basque family after a tragedy."
-  },
-  "inicio": "2026-11-13",
-  "fin": "2026-11-13",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla",
-   "libros"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
- "5bba004798": {
-  "url": "https://elpais.com/cultura/cine/2026-11-13/jaleos-el-vibrante-disparate-sobre-el-flamenco-de-isaki-lacuesta-y-pedro-g-romero.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-13",
-  "es_plan": true,
-  "titulo": "Estreno de 'Jaleos', documental sobre flamenco",
-  "resumen": "Se estrena 'Jaleos', un documental musical dirigido por Isaki Lacuesta y Pedro G. Romero. La película, de 79 minutos, explora el espíritu libre del flamenco a través de archivos y relatos orales.",
-  "en": {
-   "titulo": "Premiere of 'Jaleos', a documentary about flamenco",
-   "resumen": "'Jaleos', a musical documentary directed by Isaki Lacuesta and Pedro G. Romero, premieres. The 79-minute film explores the free spirit of flamenco through archives and oral accounts."
-  },
-  "inicio": "2026-11-13",
-  "fin": "2026-11-13",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "musica"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
  "a6ef8ea889": {
   "url": "https://www.lavanguardia.com/cultura/20261113/11682851/flotats-memorias-actor-son-personajes-habitado.html",
   "fuente": "La Vanguardia (Cultura)",
@@ -6401,63 +5784,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "e7fe2b88ad": {
-  "url": "https://www.lavanguardia.com/cultura/teatro/20261113/11682642/rita-dos-hermanos-decision-vital.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-13",
-  "es_plan": true,
-  "titulo": "Estreno de 'Rita' en el Espai Texas",
-  "resumen": "El Espai Texas presenta 'Rita', una tragicomedia sobre la decisión de sacrificar a una perra enferma. La obra explora los vínculos familiares y las diferentes formas de afrontar los problemas.",
-  "en": {
-   "titulo": "Premiere of 'Rita' at Espai Texas",
-   "resumen": "Espai Texas presents 'Rita', a tragicomedy about the decision to euthanize a sick dog. The play explores family bonds and different ways of facing problems."
-  },
-  "inicio": "2026-11-13",
-  "fin": "2026-11-13",
-  "hora": null,
-  "lugar": "Espai Texas",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "actividades"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
- "79514f9841": {
-  "url": "https://www.lavanguardia.com/qf/planes/20261113/11682640/gaudi-despertar-geni-viaje-musical-infancia-arquitecto-poliorama.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-13",
-  "es_plan": true,
-  "titulo": "Musical 'Gaudí, el despertar del geni' en el Poliorama",
-  "resumen": "El Teatre Poliorama acoge el musical 'Gaudí, el despertar del geni', que narra la infancia del arquitecto Antoni Gaudí. La obra se presenta como una forma de acercarse a su legado.",
-  "en": {
-   "titulo": "'Gaudí, el despertar del geni' musical at Poliorama",
-   "resumen": "Teatre Poliorama hosts the musical 'Gaudí, el despertar del geni', which narrates the childhood of architect Antoni Gaudí. The work is presented as a way to approach his legacy."
-  },
-  "inicio": "2026-11-13",
-  "fin": "2026-11-13",
-  "hora": null,
-  "lugar": "Teatre Poliorama",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "musica",
-   "actividades"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
  "bd1ab2dbdd": {
   "url": "https://www.lavanguardia.com/qf/20261113/11682639/festival-l-alternativa-reivindicara-independencia-creativa-proyecciones-toda-ciudad.html",
   "fuente": "La Vanguardia (Cultura)",
@@ -6477,62 +5803,6 @@
   "municipio": "Barcelona",
   "provincia": "Barcelona",
   "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
- "acac1d32c1": {
-  "url": "https://www.lavanguardia.com/cultura/cine/20261113/11682638/tren-fluvial-sueno-gran-ciudad.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-13",
-  "es_plan": true,
-  "titulo": "Estreno de 'El tren fluvial', un viaje iniciático",
-  "resumen": "Se estrena 'El tren fluvial', película dirigida por Lorenzo Ferro y Lucas Vignale, que narra el viaje iniciático de un niño desde su pueblo a la capital, inspirada en la temática de los trenes en el cine.",
-  "en": {
-   "titulo": "Premiere of 'El tren fluvial', a coming-of-age journey",
-   "resumen": "'El tren fluvial', directed by Lorenzo Ferro and Lucas Vignale, premieres. It tells the coming-of-age journey of a child from his hometown to the capital, inspired by the theme of trains in cinema."
-  },
-  "inicio": "2026-11-13",
-  "fin": "2026-11-13",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
- "07051a451e": {
-  "url": "https://www.lavanguardia.com/cultura/20261113/11682357/wild-horse-nine-mas-verdadera-verdad-otros-estrenos-semana.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-13",
-  "es_plan": true,
-  "titulo": "Estrenos de cine del 13 de noviembre",
-  "resumen": "Se estrenan varias películas este viernes 13 de noviembre, incluyendo 'Jaleos', 'Los rivales de Amziah King', 'El tren fluvial', 'Scrooge y los fantasmas de la Navidad', 'Victorian psycho' y 'La violinista'.",
-  "en": {
-   "titulo": "Cinema premieres on November 13th",
-   "resumen": "Several films premiere this Friday, November 13th, including 'Jaleos', 'Los rivales de Amziah King', 'El tren fluvial', 'Scrooge y los fantasmas de la Navidad', 'Victorian psycho', and 'La violinista'."
-  },
-  "inicio": "2026-11-13",
-  "fin": "2026-11-13",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
   "gratis": null,
   "precio": null,
   "temas": [
@@ -6569,63 +5839,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "96ac27f010": {
-  "url": "https://www.lavanguardia.com/cultura/cine/20261113/11681426/scrooge-mas-siniestro-lleva-rostro-johnny-depp.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-13",
-  "es_plan": true,
-  "titulo": "Estreno de 'Scrooge y los fantasmas de la Navidad' con Johnny Depp",
-  "resumen": "Llega a los cines 'Scrooge y los fantasmas de la Navidad', una adaptación del clásico de Charles Dickens dirigida por Ti West y protagonizada por Johnny Depp, que explora el lado más sombrío del personaje.",
-  "en": {
-   "titulo": "Premiere of 'Scrooge y los fantasmas de la Navidad' with Johnny Depp",
-   "resumen": "'Scrooge y los fantasmas de la Navidad', an adaptation of the Charles Dickens classic directed by Ti West and starring Johnny Depp, which explores the character's darker side, is released in cinemas."
-  },
-  "inicio": "2026-11-13",
-  "fin": "2026-11-13",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla",
-   "navidad"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
- "47f48292f2": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/13/maria-moliner-ramon-sender-librerias-zaragoza-encuentros-imposibles-2068309.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-13",
-  "es_plan": true,
-  "titulo": "Encuentros literarios en Zaragoza por el Día de las Librerías",
-  "resumen": "Con motivo del Día de las Librerías, se celebran encuentros en Zaragoza para acercarse a la obra de María Moliner y Ramón J. Sender. María Moliner estará en la Casa del Libro este viernes 13 de noviembre.",
-  "en": {
-   "titulo": "Literary encounters in Zaragoza for Bookstore Day",
-   "resumen": "On the occasion of Bookstore Day, encounters are held in Zaragoza to explore the work of María Moliner and Ramón J. Sender. María Moliner will be at Casa del Libro this Friday, November 13th."
-  },
-  "inicio": "2026-11-13",
-  "fin": "2026-11-13",
-  "hora": "17:30",
-  "lugar": "Casa del Libro",
-  "municipio": "Zaragoza",
-  "provincia": "Zaragoza",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "libros"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
  "e36f851427": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/13/festival-cine-zaragoza-vuelve-con-talento-aragones-como-protagonista-2068338.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -6650,34 +5863,6 @@
   "temas": [
    "cultura",
    "musica"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
- "245590f87d": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/13/llega-los-cines-cielo-sigue-siendo-para-siempre-producida-desde-zaragoza-2068312.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-13",
-  "es_plan": true,
-  "titulo": "Estreno de \"El cielo sigue siendo para siempre\" en cines",
-  "resumen": "La productora zaragozana Siloé Films estrena el 13 de noviembre en cines de toda España \"El cielo es para siempre\", un docudrama dirigido por Ricardo del Pozo.",
-  "en": {
-   "titulo": "Premiere of \"The Sky is Forever\" in cinemas",
-   "resumen": "The Zaragoza-based production company Siloé Films premieres \"The Sky is Forever\" on November 13th in cinemas across Spain, a docudrama directed by Ricardo del Pozo."
-  },
-  "inicio": "2026-11-13",
-  "fin": "2026-11-13",
-  "hora": null,
-  "lugar": "Cines",
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "libros"
   ],
   "a_cubierto": null,
   "confianza": 0.9
@@ -6708,62 +5893,6 @@
    "cultura"
   ],
   "a_cubierto": null,
-  "confianza": 0.85
- },
- "f85628e697": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/13/patricia-esteban-encuentro-oscuridad-muy-favorecedora-me-divierto-mucho-entre-las-sombras-2068136.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-13",
-  "es_plan": true,
-  "titulo": "Presentación del libro \"Extrañas\" de Patricia Esteban",
-  "resumen": "La escritora zaragozana Patricia Esteban Erlés presenta su nuevo libro de cuentos, \"Extrañas\", este viernes a las 19:00 en la Biblioteca de Aragón.",
-  "en": {
-   "titulo": "Presentation of the book \"Extrañas\" by Patricia Esteban",
-   "resumen": "Zaragoza-based writer Patricia Esteban Erlés presents her new collection of short stories, \"Extrañas\", this Friday at 7:00 PM at the Library of Aragon."
-  },
-  "inicio": "2026-11-13",
-  "fin": "2026-11-13",
-  "hora": "19:00",
-  "lugar": "Biblioteca de Aragón",
-  "municipio": "Zaragoza",
-  "provincia": "Zaragoza",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "libros",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
- "8105bdf2eb": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/13/linea-fondo-una-reflexion-sobre-salud-mental-presion-exito-teatro-mercado-2068122.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-13",
-  "es_plan": true,
-  "titulo": "Línea de fondo: Teatro sobre salud mental y presión del éxito",
-  "resumen": "La obra 'Línea de fondo' se presenta en el Teatro Mercado, abordando la historia de una joven tenista de élite que debe gestionar una lesión y la presión social y personal.",
-  "en": {
-   "titulo": "Line of Defense: Theater on mental health and success pressure",
-   "resumen": "The play 'Line of Defense' is presented at the Teatro Mercado, addressing the story of a young elite tennis player who must manage an injury and social/personal pressure."
-  },
-  "inicio": "2026-11-13",
-  "fin": "2026-11-13",
-  "hora": null,
-  "lugar": "Teatro Mercado",
-  "municipio": null,
-  "provincia": "Zaragoza",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "deporte"
-  ],
-  "a_cubierto": true,
   "confianza": 0.85
  },
  "d48feeb535": {
@@ -6820,34 +5949,6 @@
    "musica"
   ],
   "a_cubierto": true,
-  "confianza": 0.85
- },
- "2fd6ba0e5a": {
-  "url": "https://www.ideal.es/culturas/jaen/isabel-san-sebastian-presenta-linares-novela-venganza-20261113130745-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-13",
-  "es_plan": true,
-  "titulo": "Isabel San Sebastián presenta su libro en Linares",
-  "resumen": "Isabel San Sebastián presentará su libro 'La venganza del apóstol' en Linares, dentro de las V Jornadas de Novela Histórica. La clausura contará con Antonio Pérez Henares.",
-  "en": {
-   "titulo": "Isabel San Sebastián presents her book in Linares",
-   "resumen": "Isabel San Sebastián will present her book 'La venganza del apóstol' in Linares, as part of the V Historical Novel Conference. The closing will feature Antonio Pérez Henares."
-  },
-  "inicio": "2026-11-13",
-  "fin": "2026-11-13",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Linares",
-  "provincia": "Jaén",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "libros",
-   "cultura"
-  ],
-  "a_cubierto": null,
   "confianza": 0.85
  },
  "885e4e9e39": {
@@ -6952,34 +6053,6 @@
   "hora": null,
   "lugar": null,
   "municipio": "Errenteria",
-  "provincia": "Gipuzkoa",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "82acc7138e": {
-  "url": "https://www.diariovasco.com/culturas/musica/lagunak-sessions-presenta-trabajo-colectivo-blues-hotsak-20261113075245-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-11-13",
-  "es_plan": true,
-  "titulo": "Lagunak Sessions en Blues Hotsak, Eibar",
-  "resumen": "El proyecto Lagunak Sessions presenta su trabajo colectivo en el marco de Blues Hotsak en Eibar, como antesala del festival de Soraluze.",
-  "en": {
-   "titulo": "Lagunak Sessions at Blues Hotsak, Eibar",
-   "resumen": "The Lagunak Sessions project presents its collective work within the Blues Hotsak event in Eibar, as a prelude to the Soraluze festival."
-  },
-  "inicio": "2026-11-13",
-  "fin": "2026-11-13",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Eibar",
   "provincia": "Gipuzkoa",
   "ambito": "local",
   "gratis": null,
@@ -7300,34 +6373,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "93d93f4c9e": {
-  "url": "https://elpais.com/cultura/2026-11-13/las-memorias-de-nacho-duato-desencadenado-entre-el-novio-que-dejo-por-ver-una-pelicula-de-torrente-y-el-lado-duro-de-la-vida.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-13",
-  "es_plan": true,
-  "titulo": "Presentación del libro de memorias de Nacho Duato en Valencia",
-  "resumen": "El coreógrafo Nacho Duato presenta su libro de memorias 'Habla como un hombre' en el Paraninfo de La Nau de la Universitat de València, escrito junto a la poeta Lupe Bohorques.",
-  "en": {
-   "titulo": "Presentation of Nacho Duato's memoir book in Valencia",
-   "resumen": "Choreographer Nacho Duato presents his memoir book 'Habla como un hombre' at the Paraninfo de La Nau of the University of Valencia, written with poet Lupe Bohorques."
-  },
-  "inicio": "2026-11-13",
-  "fin": "2026-11-13",
-  "hora": null,
-  "lugar": "Paraninfo de La Nau",
-  "municipio": "Valencia",
-  "provincia": "Valencia",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "libros",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
  "6f09dacca1": {
   "url": "https://www.lavanguardia.com/cultura/20261113/11683624/ozuna-trueno-dei-v-cabezas-cartel-proximo-share.html",
   "fuente": "La Vanguardia (Cultura)",
@@ -7356,62 +6401,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "972d351548": {
-  "url": "https://www.ara.cat/cultura/musica/conservatori-liceu-acollira-tres-concerts-cicle-constel-lacions-musica-d-albert-guinovart_25_5909760.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-11-13",
-  "es_plan": true,
-  "titulo": "Conciertos de Albert Guinovart en el Liceu",
-  "resumen": "El Conservatori del Liceu acoge tres conciertos del ciclo 'Constel·lacions' dedicados a la música de Albert Guinovart. El compositor estrenará una obra para oboe, piano y orquesta de cámara.",
-  "en": {
-   "titulo": "Albert Guinovart concerts at Liceu",
-   "resumen": "The Liceu Conservatory hosts three concerts of the 'Constel·lacions' cycle dedicated to Albert Guinovart's music. The composer will premiere a work for oboe, piano, and chamber orchestra."
-  },
-  "inicio": "2026-11-13",
-  "fin": "2026-11-13",
-  "hora": null,
-  "lugar": "Conservatori del Liceu",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "7585439c4e": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/13/premios-pregoneros-fiestas-tubo-zaragoza-2026-2068531.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-13",
-  "es_plan": true,
-  "titulo": "Fiestas del Tubo de Zaragoza",
-  "resumen": "Las fiestas del Tubo en Zaragoza han comenzado con la entrega de premios de honor a La Banda del Canal, Casa Pascualillo, Dionisio Sánchez y el equipo femenino de Casademont, marcando el inicio de un fin de semana festivo y gastronómico.",
-  "en": {
-   "titulo": "Tubo de Zaragoza Festivals",
-   "resumen": "The Tubo festivals in Zaragoza have begun with the awarding of honorary prizes to La Banda del Canal, Casa Pascualillo, Dionisio Sánchez, and the Casademont women's team, marking the start of a festive and gastronomic weekend."
-  },
-  "inicio": "2026-11-13",
-  "fin": "2026-11-13",
-  "hora": null,
-  "lugar": "El Tubo",
-  "municipio": "Zaragoza",
-  "provincia": "Zaragoza",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "fiestas",
-   "gastronomia"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
  "8d90abfae3": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/13/andres-roca-rey-30anos-vivo-solo-casa-campo-porque-necesito-concentrarme-centrado-mi-2066723.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -7435,35 +6424,6 @@
   "precio": null,
   "temas": [
    "deporte"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "4c1c68c28e": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/13/zaragoza-art-fair-entrega-sus-premios-adquisicion-obra-social-categoria-profesional-2068455.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-13",
-  "es_plan": true,
-  "titulo": "Zaragoza Art Fair entrega sus premios de adquisición",
-  "resumen": "La Zaragoza Art Fair (ZAF) ha celebrado la entrega de sus premios de adquisición, obra social y categoría profesional, promoviendo el arte contemporáneo.",
-  "en": {
-   "titulo": "Zaragoza Art Fair presents its acquisition awards",
-   "resumen": "The Zaragoza Art Fair (ZAF) has held the presentation of its acquisition, social work, and professional category awards, promoting contemporary art."
-  },
-  "inicio": "2026-11-13",
-  "fin": "2026-11-13",
-  "hora": null,
-  "lugar": "Zaragoza Art Fair",
-  "municipio": "Zaragoza",
-  "provincia": "Zaragoza",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "museos",
-   "actividades"
   ],
   "a_cubierto": null,
   "confianza": 0.85
@@ -23852,34 +22812,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "d1197b110c": {
-  "url": "https://www.20minutos.es/libros/paco-cerda-premio-libro-europeo-reivindica-origen-su-familia-inmigrante-europa-no-es-capaz-sonar-un-futuro-ilusionante_7071381_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-12-09",
-  "es_plan": false
- },
- "cc6e7e025b": {
-  "url": "https://www.20minutos.es/artes/salen-subasta-por-primera-vez-juntos-espana-dos-cuadros-murillo-uno-zurbaran_7071349_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-12-09",
-  "es_plan": false
- },
- "ed8c57588f": {
-  "url": "https://www.20minutos.es/libros/tarantino-publica-su-segunda-novela-las-aventuras-cliff-booth-basada-pelicula-que-protagoniza-brad-pitt_7071341_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-12-09",
-  "es_plan": false
- },
- "e204954c61": {
-  "url": "https://www.20minutos.es/libros/batman-daredevil-300-sin-city-los-grandes-comics-frank-miller-historia-que-dejo-incompleta_7071111_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-12-09",
-  "es_plan": false
- },
  "eafeb9908f": {
   "url": "https://www.20minutos.es/musica/hombres-g-celebraran-un-concierto-estadio-metropolitano-madrid-aqui-empezo-todo_7071119_0.html",
   "fuente": "20minutos (Cultura)",
@@ -23936,13 +22868,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "d7863c42f0": {
-  "url": "https://www.20minutos.es/cultura/blogs/yaestaellistoquetodolosabe/origen-frase-sobre-odio-que-une-mas-que-amor-amistad_7039325_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-12-09",
-  "es_plan": false
  },
  "cc385c9978": {
   "url": "https://www.20minutos.es/musica/entrevista-ultrsaligera-disco-lapsus_7066191_0.html",
@@ -24001,27 +22926,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "983a6cccbf": {
-  "url": "https://elpais.com/cultura/2026-12-09/el-consejo-de-ministros-apoya-a-urtasun-y-llevara-ante-el-constitucional-el-veto-ideologico-de-castilla-y-leon-en-las-ayudas-al-cine.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-09",
-  "es_plan": false
- },
- "30785f214f": {
-  "url": "https://elpais.com/cultura/2026-12-09/quentin-tarantino-aprovecha-su-novela-las-aventuras-de-cliff-booth-para-volar-mejor-y-mas-lejos-de-la-pelicula.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-09",
-  "es_plan": false
- },
- "fd0193e1be": {
-  "url": "https://elpais.com/cultura/2026-12-09/un-ano-sin-jorge-ilegal-murio-con-las-botas-del-rock-puestas.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-09",
-  "es_plan": false
- },
  "e0bac019e3": {
   "url": "https://elpais.com/cultura/2026-12-09/lawrence-weschler-periodista-en-venezuela-tendran-que-contarse-las-verdades-pero-no-ocurrira-con-trump.html",
   "fuente": "El País (Cultura)",
@@ -24050,13 +22954,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "3c343b4dd4": {
-  "url": "https://elpais.com/cultura/cine/2026-12-09/mario-casas-actor-los-prejuicios-sobre-mi-ya-no-me-preocupan.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-09",
-  "es_plan": false
  },
  "5158f8d162": {
   "url": "https://elpais.com/suscripciones/elpaismas/experiencias/2026-12-09/descubre-el-museo-oculto-del-reina-sofia.html",
@@ -24087,41 +22984,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "d0abdc02d2": {
-  "url": "https://www.lavanguardia.com/local/maresme/20261209/11704342/propuesta-parlament-busca-recuperar-teatro-casino-masnou.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-09",
-  "es_plan": false
- },
- "ce43b34f39": {
-  "url": "https://www.lavanguardia.com/cultura/20261209/11704307/vacunas-debate-escuela-eureka.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-09",
-  "es_plan": false
- },
- "02b18cf77b": {
-  "url": "https://www.lavanguardia.com/cultura/20261209/11704301/magia-disney-brujeria-hechizo.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-09",
-  "es_plan": false
- },
- "562cb56a9e": {
-  "url": "https://www.lavanguardia.com/cultura/20261209/11704058/consejo-ministros-acuerda-impugnar-tc-ordenes-convocatoria-ayudas-cine-castilla-leon.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-09",
-  "es_plan": false
- },
- "67c080cf9a": {
-  "url": "https://www.lavanguardia.com/cultura/20261209/11703932/cine-espanol-logra-cifra-historica-taquilla-gracias-exito-bola-negra-torrente-presidente.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-09",
-  "es_plan": false
- },
  "214c84f60b": {
   "url": "https://www.lavanguardia.com/cultura/libros/20261209/11703940/escritora-brasilena-ana-paula-maia-distinguida-premio-pepe-carvalho-2027.html",
   "fuente": "La Vanguardia (Cultura)",
@@ -24150,13 +23012,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "d0a5f6167c": {
-  "url": "https://www.lavanguardia.com/cultura/20261209/11703937/comics-imprescindibles-frank-miller-batman-daredevil-sin-city-300.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-09",
-  "es_plan": false
- },
  "7f2659871f": {
   "url": "https://www.lavanguardia.com/cultura/20261209/11703760/carmen-machi-presentara-goya-pamplona.html",
   "fuente": "La Vanguardia (Cultura)",
@@ -24184,27 +23039,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "e982f2c776": {
-  "url": "https://www.lavanguardia.com/cultura/20261209/11703383/pascal-quignard-tesoro-oculto-novela-padre-anorexia-vida-interiorerdiendo.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-09",
-  "es_plan": false
- },
- "9efe6a5569": {
-  "url": "https://www.lavanguardia.com/cultura/20261209/11703336/navidad-clasica-vuelve-casa-matices-liceu-palau-barcelona.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-09",
-  "es_plan": false
- },
- "783be729ec": {
-  "url": "https://www.lavanguardia.com/cultura/20261209/11703412/cascanueces-cruza-charco-liceu-ballet-karlsruhe.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-09",
-  "es_plan": false
  },
  "8d18039aa2": {
   "url": "https://www.ara.cat/cultura/cinema/oriol-paulo-nombre-otro-remakes-mal-panxa-pel-licula_128_5936312.html",
@@ -24319,27 +23153,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "4e00bd7df6": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/09/vicente-valles-mili-aprendi-conducir-camiones-sabia-conducir-coches-saque-carne-18anos-2075776.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-09",
-  "es_plan": false
- },
- "58033e9569": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/09/miki-nadal-canta-jota-television-celebrar-patrimonio-humanidad-2075779.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-09",
-  "es_plan": false
- },
- "47bdc4ba0b": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/09/monumento-zaragoza-los-deportados-aragoneses-mauthausen-vuelve-ser-vandalizado-2075749.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-09",
-  "es_plan": false
- },
  "1996d0d053": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/09/mago-conquisto-hormiguero-burbujas-record-guinness-visita-zaragoza-cuando-espectaculo-donde-conseguir-entradas-2075706.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -24453,13 +23266,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "e32ed3d4d1": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/09/critica-teatro-locas-sin-cobertura-humor-curica-sana-2075686.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-09",
-  "es_plan": false
- },
  "bd6261c19e": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/09/las-novias-presentan-su-nuevo-disco-directo-sala-oasis-2075684.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -24487,27 +23293,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "6402b100d8": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/09/ortega-cano-siempre-he-tenido-deseo-pintar-desde-nino-hace-mucho-tiempo-2073666.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-09",
-  "es_plan": false
- },
- "066467f3e0": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/09/morante-puebla-47anos-nino-salia-calle-sonaba-don-quijote-siempre-torero-2075627.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-09",
-  "es_plan": false
- },
- "7fb9c09de2": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/09/joan-manuel-serrat-82anos-compuse-primeras-canciones-aragon-becario-sueldo-escaso-2075455.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-09",
-  "es_plan": false
  },
  "2cab70129a": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/09/enrique-bunbury-continua-guerra-contra-moviles-conciertos-telefonos-2075624.html",
@@ -24565,13 +23350,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "34dc01a578": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/09/isabel-gemio-padres-campesinos-trabajaban-sin-descanso-infancia-fue-silencios-calles-tierra-sin-libros-casa-2072356.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-09",
-  "es_plan": false
- },
  "64a6961232": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/09/musica-ida-vuelta-entre-zaragoza-america-celebra-vida-eduardo-balsa-2075604.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -24599,13 +23377,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.9
- },
- "193f345f4a": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/09/miguel-angel-tapia-asesor-auditorio-zaragoza-sala-mozart-incompleta-falta-organo-2075571.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-09",
-  "es_plan": false
  },
  "8d43291735": {
   "url": "https://www.ideal.es/culturas/jaen/circo-navideno-llega-plaza-santa-maria-jaen-20261209171027-nt.html",
@@ -24691,13 +23462,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "c0a197bb15": {
-  "url": "https://www.ideal.es/culturas/almeria/estefania-marchal-chef-alinea-recibir-bib-gourmand-20261210141417-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-12-09",
-  "es_plan": false
- },
  "637db547f0": {
   "url": "https://www.ideal.es/culturas/almeria/doble-concierto-ara-malikian-almeria-viernes-gira-20261209141153-nt.html",
   "fuente": "Ideal (Culturas)",
@@ -24755,13 +23519,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "e18997965f": {
-  "url": "https://www.ideal.es/culturas/duo-bagliettovitale-campeones-mundiales-hugo-mastrolorenzo-agustina-20261209133312-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-12-09",
-  "es_plan": false
- },
  "89f1294e30": {
   "url": "https://www.elcorreo.com/culturas/mejores-planes-culturales-fin-semana-bizkaia-20261209191953-nt.html",
   "fuente": "El Correo (Culturas)",
@@ -24817,20 +23574,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.9
- },
- "61da3390f2": {
-  "url": "https://www.elcorreo.com/culturas/azoka-dice-agur-2027-tras-cinco-jornadas-20261208175847-nt.html",
-  "fuente": "El Correo (Culturas)",
-  "src": "prensa-elcorreo-culturas",
-  "publicado": "2026-12-09",
-  "es_plan": false
- },
- "a7f2e39ebc": {
-  "url": "https://www.elcorreo.com/culturas/musica/bos-lleva-oferta-didactica-bebes-presos-20261208002837-nt.html",
-  "fuente": "El Correo (Culturas)",
-  "src": "prensa-elcorreo-culturas",
-  "publicado": "2026-12-09",
-  "es_plan": false
  },
  "e0e8593fa8": {
   "url": "https://www.diariovasco.com/culturas/musica/leonard-cohen-kursaal-20261209133544-nt.html",

@@ -1,23 +1,24 @@
 {
-  "generated": "2026-12-23T12:46:25.678Z",
-  "today": "2026-12-23",
-  "events": 15093,
-  "review": 18,
+  "generated": "2026-12-24T11:29:36.629Z",
+  "today": "2026-12-24",
+  "events": 15178,
+  "review": 17,
   "ai": {
-    "calls": 16,
-    "seconds": 242,
+    "calls": 0,
+    "seconds": 47,
     "tripped": false
   },
   "sources": [
     {
       "id": "madrid-agenda",
-      "status": "ok",
-      "count": 1092
+      "nombre": "Agenda de actividades del Ayuntamiento de Madrid",
+      "status": "error",
+      "detail": "Bad control character in string literal in JSON at position 299022 (line 6373 column 58)"
     },
     {
       "id": "jcyl-agenda",
       "status": "ok",
-      "count": 316
+      "count": 321
     },
     {
       "id": "euskadi-kulturklik",
@@ -27,7 +28,7 @@
     {
       "id": "coruna-agenda",
       "status": "ok",
-      "count": 144
+      "count": 149
     },
     {
       "id": "tmdb-estrenos",
@@ -48,19 +49,19 @@
     {
       "id": "prensa-20minutos-cultura",
       "status": "ok",
-      "count": 17,
+      "count": 16,
       "candidatos": true
     },
     {
       "id": "prensa-elpais-cultura",
       "status": "ok",
-      "count": 15,
+      "count": 17,
       "candidatos": true
     },
     {
       "id": "prensa-lavanguardia-cultura",
       "status": "ok",
-      "count": 32,
+      "count": 36,
       "candidatos": true
     },
     {
@@ -72,13 +73,13 @@
     {
       "id": "prensa-heraldo-ocio",
       "status": "ok",
-      "count": 21,
+      "count": 19,
       "candidatos": true
     },
     {
       "id": "prensa-nortecastilla-culturas",
       "status": "ok",
-      "count": 11,
+      "count": 9,
       "candidatos": true
     },
     {
@@ -90,19 +91,19 @@
     {
       "id": "prensa-diariosur-culturas",
       "status": "ok",
-      "count": 12,
+      "count": 14,
       "candidatos": true
     },
     {
       "id": "prensa-ideal-culturas",
       "status": "ok",
-      "count": 37,
+      "count": 38,
       "candidatos": true
     },
     {
       "id": "prensa-hoy-culturas",
       "status": "ok",
-      "count": 10,
+      "count": 9,
       "candidatos": true
     },
     {
@@ -120,13 +121,13 @@
     {
       "id": "prensa-lasprovincias-culturas",
       "status": "ok",
-      "count": 30,
+      "count": 31,
       "candidatos": true
     },
     {
       "id": "prensa-laverdad-culturas",
       "status": "ok",
-      "count": 19,
+      "count": 17,
       "candidatos": true
     },
     {
@@ -138,7 +139,7 @@
     {
       "id": "prensa-elcomercio-culturas",
       "status": "ok",
-      "count": 12,
+      "count": 14,
       "candidatos": true
     },
     {
