@@ -35206,5 +35206,874 @@
   ],
   "a_cubierto": null,
   "confianza": 0.9
+ },
+ "296c795537": {
+  "url": "https://www.20minutos.es/libros/carlos-amor-publica-amarte-palabra-censura-no-es-buena-aliada-ni-cultura-ni-vida_7070730_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-24",
+  "es_plan": false
+ },
+ "ed5f5aa60e": {
+  "url": "https://elpais.com/cultura/cine/2026-12-24/you-can-see-everything-el-hipnotismo-de-los-farsantes.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-24",
+  "es_plan": true,
+  "titulo": "Estreno de 'You Can See Everything'",
+  "resumen": "La película documental híbrida 'You Can See Everything', dirigida por Nathan Fielder y Lance Oppenheim, se estrena el 25 de diciembre. Explora la mentira y la manipulación a través de la figura de Elizabeth Holmes.",
+  "en": {
+   "titulo": "Premiere of 'You Can See Everything'",
+   "resumen": "The hybrid documentary film 'You Can See Everything', directed by Nathan Fielder and Lance Oppenheim, premieres on December 25th. It explores lies and manipulation through the figure of Elizabeth Holmes."
+  },
+  "inicio": "2026-12-25",
+  "fin": "2026-12-25",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "12b9747606": {
+  "url": "https://elpais.com/cultura/cine/2026-12-24/jumanji-mundo-abierto-aventuras-mascadas-para-treintaneros-de-12-anos.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-24",
+  "es_plan": true,
+  "titulo": "Estreno de 'Jumanji: mundo abierto'",
+  "resumen": "La nueva entrega de la saga, 'Jumanji: mundo abierto', se estrena el 25 de diciembre. La película de aventuras busca conectar con la nostalgia del público.",
+  "en": {
+   "titulo": "Premiere of 'Jumanji: Open World'",
+   "resumen": "The new installment of the saga, 'Jumanji: Open World', premieres on December 25th. The adventure film aims to connect with the audience's nostalgia."
+  },
+  "inicio": "2026-12-25",
+  "fin": "2026-12-25",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "pantalla",
+   "cultura",
+   "ninos"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "2477e3b765": {
+  "url": "https://elpais.com/cultura/cine/2026-12-24/sucedera-esta-noche-lo-que-mas-me-gusta-de-nanni-moretti-no-esta-aqui.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-24",
+  "es_plan": true,
+  "titulo": "Estreno de 'Sucederá esta noche'",
+  "resumen": "La película 'Sucederá esta noche', dirigida por Nanni Moretti, se estrena el 25 de diciembre. Un drama amoroso que llega a España, Italia y Francia.",
+  "en": {
+   "titulo": "Premiere of 'It Will Happen Tonight'",
+   "resumen": "The film 'It Will Happen Tonight', directed by Nanni Moretti, premieres on December 25th. A romantic drama arriving in Spain, Italy, and France."
+  },
+  "inicio": "2026-12-25",
+  "fin": "2026-12-25",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "001376633a": {
+  "url": "https://www.lavanguardia.com/cultura/20261224/11716283/publico-novela-terror-2013-12-anos-detienen-crimen-supuestamente-inspiro-pies-cabeza.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-24",
+  "es_plan": false
+ },
+ "c0a60ad1a5": {
+  "url": "https://www.lavanguardia.com/cultura/20261224/11716168/clint-eastwood-the-end.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-24",
+  "es_plan": false
+ },
+ "0f00dd7f81": {
+  "url": "https://www.lavanguardia.com/qf/20261224/11715626/andre-reyes-gipsy-kings-llegan-palau-musica-catalana-perder-compostura.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-24",
+  "es_plan": true,
+  "titulo": "André Reyes y Gipsy Kings en el Festival Mil·lenni",
+  "resumen": "André Reyes y Gipsy Kings actuarán el 27 de diciembre en el Palau de la Música Catalana dentro del 28.º Festival Mil·lenni, presentando su rumba flamenca.",
+  "en": {
+   "titulo": "André Reyes and Gipsy Kings at Mil·lenni Festival",
+   "resumen": "André Reyes and Gipsy Kings will perform on December 27th at the Palau de la Música Catalana as part of the 28th Mil·lenni Festival, presenting their flamenco rumba."
+  },
+  "inicio": "2026-12-27",
+  "fin": "2026-12-27",
+  "hora": null,
+  "lugar": "Palau de la Música Catalana",
+  "municipio": "Barcelona",
+  "provincia": "Barcelona",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "fiestas",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "29c476c57e": {
+  "url": "https://www.lavanguardia.com/qf/20261224/11715582/anos-electronicos-resuenan-palau-sant-jordi-mano-obk.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-24",
+  "es_plan": true,
+  "titulo": "OBK en el Sant Jordi Club",
+  "resumen": "La banda OBK actuará el 30 de diciembre en el Sant Jordi Club de Barcelona, presentando sus éxitos y temas de su nuevo álbum 'Vértigo'.",
+  "en": {
+   "titulo": "OBK at Sant Jordi Club",
+   "resumen": "The band OBK will perform on December 30th at the Sant Jordi Club in Barcelona, presenting their hits and songs from their new album 'Vértigo'."
+  },
+  "inicio": "2026-12-30",
+  "fin": "2026-12-30",
+  "hora": null,
+  "lugar": "Sant Jordi Club",
+  "municipio": "Barcelona",
+  "provincia": "Barcelona",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "1549ee6465": {
+  "url": "https://www.lavanguardia.com/cultura/teatro/20261224/11714156/angels-gonyalons-vuelve-romea-version-musical-retrat-dorian-gray.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-24",
+  "es_plan": false
+ },
+ "c2ede72cd6": {
+  "url": "https://www.ara.cat/media/15-millors-series-2026-pots-recuperar_1_5937531.html",
+  "fuente": "Ara (Cultura)",
+  "src": "prensa-ara-cultura",
+  "publicado": "2026-12-24",
+  "es_plan": false
+ },
+ "578ea39349": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/24/miriam-moreno-saxofonista-amaral-todo-mundo-estaba-contento-emocione-tantas-sonrisas-2079050.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-24",
+  "es_plan": false
+ },
+ "d51ec30f8f": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/24/frase-josefina-aldecoa-educacion-ninos-padres-estab-obsesionados-libertad-hijos-quieren-reprimir-forma-comportarse-2072927.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-24",
+  "es_plan": false
+ },
+ "943aaf21c8": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/24/melendi-47anos-espana-mitad-todo-dinero-ganas-llevan-impuestos-ven-costuras-accidentes-tren-invasion-ceuta-2076800.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-24",
+  "es_plan": false
+ },
+ "f082871f3d": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/24/enrique-bunbury-59anos-relacion-otroas-integrantes-heroes-silencio-mejorado-paso-tiempo-motivos-2079162.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-24",
+  "es_plan": false
+ },
+ "92e0eb1bb5": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/24/victor-manuel-79anos-pusieron-dos-bombas-puerta-casa-cantidad-explosivo-2079809.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-24",
+  "es_plan": true,
+  "titulo": "Víctor Manuel finaliza su gira 2026 en Albacete",
+  "resumen": "Víctor Manuel concluirá su gira de 2026 el 27 de diciembre con un concierto en el Teatro Circo de Albacete. Presenta su disco 'Solo a solas conmigo' y el libro-disco 'Desde el Pozu Barreo'.",
+  "en": {
+   "titulo": "Víctor Manuel concludes his 2026 tour in Albacete",
+   "resumen": "Víctor Manuel will conclude his 2026 tour on December 27th with a concert at the Teatro Circo in Albacete. He is presenting his album 'Solo a solas conmigo' and the book-disc 'Desde el Pozu Barreo'."
+  },
+  "inicio": "2026-12-27",
+  "fin": "2026-12-27",
+  "hora": null,
+  "lugar": "Teatro Circo",
+  "municipio": "Albacete",
+  "provincia": "Albacete",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "1348c79e5e": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/24/morante-puebla-47anos-valor-toreros-mide-agujeros-cornadas-duele-pecho-cogida-agosto-2079808.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-24",
+  "es_plan": false
+ },
+ "ddb5e257b5": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/24/david-jose-munoz-estopa-nochevieja-coincidimos-todos-nuestra-mesa-no-habla-politica-ni-futbol-estamos-cantando-villancicos-2078305.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-24",
+  "es_plan": false
+ },
+ "57b751d6f4": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/24/anne-igartiburu-nochebuena-montamos-buena-reunimos-toda-familia-cocino-yo-menu-sopa-pescado-cordero-pescado-horno-2078981.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-24",
+  "es_plan": false
+ },
+ "e6a71de8f5": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/24/javier-bardem-sobre-educacion-hijos-penelope-cruz-nuestra-casa-hay-algo-no-negociable-uno-dos-tiene-estar-siempre-ellos-2077289.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-24",
+  "es_plan": false
+ },
+ "4fb8c67741": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/24/ana-boyer-pasamos-navidad-madrid-encaja-ambas-partes-juntamos-dos-familias-normalmente-casa-madre-2079604.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-24",
+  "es_plan": false
+ },
+ "b4f9b5ad86": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/24/bibiana-fernandez-navidades-tanger-recuerdo-dulce-borrachuelos-abuela-angeles-2079388.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-24",
+  "es_plan": false
+ },
+ "61418b1827": {
+  "url": "https://www.elnortedecastilla.es/culturas/tv/rtve-repite-clasicos-frente-apuesta-contenida-televisiones-20261224000330-ntrc.html",
+  "fuente": "El Norte de Castilla (Culturas)",
+  "src": "prensa-nortecastilla-culturas",
+  "publicado": "2026-12-24",
+  "es_plan": false
+ },
+ "b71756b3f2": {
+  "url": "https://www.elcorreo.com/culturas/cine/ninos-diablos-20261223000643-nt.html",
+  "fuente": "El Correo (Culturas)",
+  "src": "prensa-elcorreo-culturas",
+  "publicado": "2026-12-24",
+  "es_plan": false
+ },
+ "13c2f638fe": {
+  "url": "https://www.diariovasco.com/bidasoa/irun/merina-gris-txama-encabezan-conciertos-juveniles-primer-20261223212045-nt.html",
+  "fuente": "El Diario Vasco (Culturas)",
+  "src": "prensa-diariovasco-culturas",
+  "publicado": "2026-12-24",
+  "es_plan": true,
+  "titulo": "Conciertos juveniles en Irun Zuzenean: Merina Gris y La Txama",
+  "resumen": "La sala Irun Zuzenean presenta conciertos juveniles en el primer cuatrimestre, destacando Merina Gris y La Txama en marzo, y música urbana con Faenna en abril.",
+  "en": {
+   "titulo": "Youth concerts at Irun Zuzenean: Merina Gris and La Txama",
+   "resumen": "The Irun Zuzenean venue presents youth concerts in the first semester, featuring Merina Gris and La Txama in March, and urban music with Faenna in April."
+  },
+  "inicio": "2027-03-13",
+  "fin": "2027-03-13",
+  "hora": null,
+  "lugar": "Irun Zuzenean",
+  "municipio": "Irun",
+  "provincia": "Gipuzkoa",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "08c4385485": {
+  "url": "https://www.diariovasco.com/culturas/libros/dolores-redondo-napoles-enamorado-hallazgos-ano-20261224000149-nt.html",
+  "fuente": "El Diario Vasco (Culturas)",
+  "src": "prensa-diariovasco-culturas",
+  "publicado": "2026-12-24",
+  "es_plan": false
+ },
+ "39736b7311": {
+  "url": "https://www.lasprovincias.es/culturas/musica/entrevista-grupo-valenciano-bombai-debut-roig-arena-20261224155012-nt.html",
+  "fuente": "Las Provincias (Culturas)",
+  "src": "prensa-lasprovincias-culturas",
+  "publicado": "2026-12-24",
+  "es_plan": false
+ },
+ "956a3d9cd0": {
+  "url": "https://www.lasprovincias.es/culturas/tv/programacion-nochebuena--cine-famosos-20261223122428-nt.html",
+  "fuente": "Las Provincias (Culturas)",
+  "src": "prensa-lasprovincias-culturas",
+  "publicado": "2026-12-24",
+  "es_plan": true,
+  "titulo": "Programación de Nochebuena 2026: cine, famosos y música en TV",
+  "resumen": "La programación de Nochebuena incluye 'Telepasión' y Raphael en La 1, 'First Dates' en Telecinco y un especial musical 'Cantem! Hits' en À Punt.",
+  "en": {
+   "titulo": "Christmas Eve 2026 Programming: movies, celebrities, and music on TV",
+   "resumen": "Christmas Eve programming includes 'Telepasión' and Raphael on La 1, 'First Dates' on Telecinco, and a musical special 'Cantem! Hits' on À Punt."
+  },
+  "inicio": "2026-12-24",
+  "fin": "2026-12-24",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "pantalla",
+   "musica",
+   "fiestas"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "fc572c0be1": {
+  "url": "https://www.lasprovincias.es/culturas/tv/cinta-romantica-excelencia-julia-roberts-richard-gere-20261223235952-nt.html",
+  "fuente": "Las Provincias (Culturas)",
+  "src": "prensa-lasprovincias-culturas",
+  "publicado": "2026-12-24",
+  "es_plan": true,
+  "titulo": "Película romántica clásica de Julia Roberts y Richard Gere en TV",
+  "resumen": "Se emitirá una película romántica clásica protagonizada por Julia Roberts y Richard Gere en la víspera de Navidad, este jueves 24 de diciembre.",
+  "en": {
+   "titulo": "Classic romantic movie with Julia Roberts and Richard Gere on TV",
+   "resumen": "A classic romantic film starring Julia Roberts and Richard Gere will be broadcast on Christmas Eve, this Thursday, December 24th."
+  },
+  "inicio": "2026-12-24",
+  "fin": "2026-12-24",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "70b28af8a4": {
+  "url": "https://www.lasprovincias.es/culturas/tv/hora-mensaje-rey-felipe-television-20261223123738-nt.html",
+  "fuente": "Las Provincias (Culturas)",
+  "src": "prensa-lasprovincias-culturas",
+  "publicado": "2026-12-24",
+  "es_plan": true,
+  "titulo": "Mensaje del Rey Felipe VI en Nochebuena 2026",
+  "resumen": "El Rey Felipe VI dirigirá su tradicional mensaje a los españoles la noche de este jueves 24 de diciembre. Dos cadenas de televisión no emitirán el discurso.",
+  "en": {
+   "titulo": "King Felipe VI's Christmas Eve Message 2026",
+   "resumen": "King Felipe VI will deliver his traditional message to Spaniards on the night of Thursday, December 24th. Two television channels will not broadcast the speech."
+  },
+  "inicio": "2026-12-24",
+  "fin": "2026-12-24",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "b8c5f96f3d": {
+  "url": "https://www.laverdad.es/culturas/cine/aventuras-limites-jumanji-mundo-abierto-20261224130129-nt.html",
+  "fuente": "La Verdad (Culturas)",
+  "src": "prensa-laverdad-culturas",
+  "publicado": "2026-12-24",
+  "es_plan": false
+ },
+ "283cf741dc": {
+  "url": "https://www.elcomercio.es/culturas/musica/xune-elipe-lider-dixebra-rockn-roll-refugio-20261223084349-nt.html",
+  "fuente": "El Comercio (Culturas)",
+  "src": "prensa-elcomercio-culturas",
+  "publicado": "2026-12-24",
+  "es_plan": true,
+  "titulo": "Concierto de Dixebra en Oviedo",
+  "resumen": "La banda Dixebra celebra el fin de año con un concierto en la sala Tribeca Live de Oviedo. Este evento precede a la gira de su cuarenta aniversario que comenzará el próximo año.",
+  "en": {
+   "titulo": "Dixebra Concert in Oviedo",
+   "resumen": "The band Dixebra celebrates the end of the year with a concert at the Tribeca Live venue in Oviedo. This event precedes their fortieth anniversary tour starting next year."
+  },
+  "inicio": "2026-12-27",
+  "fin": "2026-12-27",
+  "hora": null,
+  "lugar": "Tribeca Live",
+  "municipio": "Oviedo",
+  "provincia": "Asturias",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "f0e575c25c": {
+  "url": "https://www.larioja.com/culturas/musica/holika-anuncia-primeros-artistas-2027-20261224121653-nt.html",
+  "fuente": "La Rioja (Culturas)",
+  "src": "prensa-larioja-culturas",
+  "publicado": "2026-12-24",
+  "es_plan": true,
+  "titulo": "Festival Holika en Calahorra",
+  "resumen": "El festival Holika anuncia sus primeros artistas para la edición de 2027, que se celebrará en Calahorra del 1 al 4 de julio. Contará con una destacada selección de DJs.",
+  "en": {
+   "titulo": "Holika Festival in Calahorra",
+   "resumen": "The Holika festival announces its first artists for the 2027 edition, taking place in Calahorra from July 1st to 4th. It will feature a notable selection of DJs."
+  },
+  "inicio": "2027-07-01",
+  "fin": "2027-07-04",
+  "hora": null,
+  "lugar": null,
+  "municipio": "Calahorra",
+  "provincia": "La Rioja",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "fiestas"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "75a737eeba": {
+  "url": "https://www.larioja.com/culturas/agenda-cultural-rioja-diciembre-20261224111826-nt.html",
+  "fuente": "La Rioja (Culturas)",
+  "src": "prensa-larioja-culturas",
+  "publicado": "2026-12-24",
+  "es_plan": true,
+  "titulo": "Agenda cultural de La Rioja",
+  "resumen": "La Rioja presenta una agenda cultural con más de setenta propuestas de ocio para la semana del 24 al 30 de diciembre, incluyendo actividades en salas, teatros y ayuntamientos.",
+  "en": {
+   "titulo": "Cultural Agenda of La Rioja",
+   "resumen": "La Rioja presents a cultural agenda with over seventy leisure proposals for the week of December 24th to 30th, including activities in venues, theaters, and town halls."
+  },
+  "inicio": "2026-12-24",
+  "fin": "2026-12-30",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": "La Rioja",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "ee08ad3ffb": {
+  "url": "https://www.larioja.com/culturas/jesus-vicente-aguirre-concierto-san-asensio-20261224221404-nt.html",
+  "fuente": "La Rioja (Culturas)",
+  "src": "prensa-larioja-culturas",
+  "publicado": "2026-12-24",
+  "es_plan": true,
+  "titulo": "Concierto conmemorativo en San Asensio",
+  "resumen": "El cantautor Jesús Vicente Aguirre ofrecerá un concierto conmemorativo el martes 29 de diciembre en San Asensio, recordando una actuación de hace 50 años.",
+  "en": {
+   "titulo": "Commemorative Concert in San Asensio",
+   "resumen": "Singer-songwriter Jesús Vicente Aguirre will perform a commemorative concert on Tuesday, December 29th in San Asensio, recalling a performance from 50 years ago."
+  },
+  "inicio": "2026-12-29",
+  "fin": "2026-12-29",
+  "hora": null,
+  "lugar": null,
+  "municipio": "San Asensio",
+  "provincia": "La Rioja",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "76a167611b": {
+  "url": "https://www.20minutos.es/musica/antonio-banderas-canta-navidad-un-concierto-malaga-que-quiere-convertir-tradicion_7077384_0.html",
+  "fuente": "20minutos (Cultura)",
+  "src": "prensa-20minutos-cultura",
+  "publicado": "2026-12-23",
+  "es_plan": true,
+  "titulo": "Concierto de Navidad de Antonio Banderas en Málaga",
+  "resumen": "Antonio Banderas presenta su primer concierto de Navidad en el Teatro Soho Caixabank de Málaga, con funciones del 25 al 28 de diciembre. El espectáculo busca convertirse en una tradición anual.",
+  "en": {
+   "titulo": "Antonio Banderas Christmas Concert in Malaga",
+   "resumen": "Antonio Banderas presents his first Christmas concert at the Teatro Soho Caixabank in Malaga, with performances from December 25th to 28th. The show aims to become an annual tradition."
+  },
+  "inicio": "2026-12-25",
+  "fin": "2026-12-28",
+  "hora": null,
+  "lugar": "Teatro Soho Caixabank",
+  "municipio": "Málaga",
+  "provincia": "Málaga",
+  "ambito": "local",
+  "gratis": false,
+  "precio": "entradas agotadas",
+  "temas": [
+   "musica",
+   "cultura",
+   "navidad"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "57d6c23822": {
+  "url": "https://elpais.com/cultura/cine/2026-12-23/clint-eastwood-el-filosofo-pistolero-el-cineasta-que-supero-a-sus-maestros.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "307952f8ba": {
+  "url": "https://elpais.com/cultura/cine/2026-12-23/el-dia-mas-triste-en-el-cementerio-de-el-bueno-el-feo-y-el-malo-ha-muerto-clint-eastwood.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "0f259b847d": {
+  "url": "https://www.lavanguardia.com/cultura/musica/20261223/11715866/the-tyets-els-catarres-sopa-cabra-buhos-presumen-musculo-musica-catalan-120-aniversario-racc.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-23",
+  "es_plan": true,
+  "titulo": "Macroconcierto RACC en Barcelona",
+  "resumen": "El Palau Sant Jordi de Barcelona acoge un macroconcierto con The Tyets, Els Catarres, Sopa de Cabra y Buhos para celebrar el 120.º aniversario del RACC. Es el último recital del año en el pabellón.",
+  "en": {
+   "titulo": "RACC Macroconcert in Barcelona",
+   "resumen": "The Palau Sant Jordi in Barcelona hosts a macroconcert featuring The Tyets, Els Catarres, Sopa de Cabra, and Buhos to celebrate the RACC's 120th anniversary. It's the last recital of the year at the venue."
+  },
+  "inicio": "2026-12-23",
+  "fin": "2026-12-23",
+  "hora": null,
+  "lugar": "Palau Sant Jordi",
+  "municipio": "Barcelona",
+  "provincia": "Barcelona",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "447e9f8b27": {
+  "url": "https://www.lavanguardia.com/cultura/20261223/11716020/clint-eastwood-herencias-clasicismo.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "d3868f109c": {
+  "url": "https://www.lavanguardia.com/cultura/20261223/11715979/gaudi-proyecto-urbanizacion-torno-torre-bellesguard-anticipaba-park-gueell.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "2bfac05b4e": {
+  "url": "https://www.lavanguardia.com/cultura/20261223/11711313/hakuna-inspiracion-llega-cielo.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-23",
+  "es_plan": true,
+  "titulo": "Concierto de Hakuna Group Music en Barcelona",
+  "resumen": "Hakuna Group Music, formación de pop espiritual, actuará en el Palau Sant Jordi de Barcelona el 9 de enero. El grupo, compuesto por más de 500 voluntarios, busca llenar el recinto.",
+  "en": {
+   "titulo": "Hakuna Group Music Concert in Barcelona",
+   "resumen": "Hakuna Group Music, a religious-based musical group, will perform at the Palau Sant Jordi in Barcelona on January 9th. The group, composed of over 500 volunteers, aims to fill the venue."
+  },
+  "inicio": "2027-01-09",
+  "fin": "2027-01-09",
+  "hora": null,
+  "lugar": "Palau Sant Jordi",
+  "municipio": "Barcelona",
+  "provincia": "Barcelona",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "1abc327e17": {
+  "url": "https://www.lavanguardia.com/cultura/20261223/11715845/como-seria-concierto-ano-nuevo-hubieran-inventado-catalanes-peyu-arnau-tordera-banda-barcelona.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-23",
+  "es_plan": true,
+  "titulo": "Concierto de Año Nuevo en L'Auditori de Barcelona",
+  "resumen": "L'Auditori de Barcelona presenta un Concierto de Año Nuevo los días 29 y 30 de diciembre, diseñado por Marcel Ortega y Arnau Tordera, con la Banda Municipal de Barcelona.",
+  "en": {
+   "titulo": "New Year's Concert at L'Auditori in Barcelona",
+   "resumen": "L'Auditori de Barcelona presents a New Year's Concert on December 29th and 30th, designed by Marcel Ortega and Arnau Tordera, featuring the Banda Municipal de Barcelona."
+  },
+  "inicio": "2026-12-29",
+  "fin": "2026-12-30",
+  "hora": null,
+  "lugar": "L'Auditori",
+  "municipio": "Barcelona",
+  "provincia": "Barcelona",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura",
+   "navidad"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "a198e047ac": {
+  "url": "https://www.ara.cat/politica/cayetana-alvarez-toledo-ja-nova-presidenta-congres_1_5952113.html",
+  "fuente": "Ara (Cultura)",
+  "src": "prensa-ara-cultura",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "17838d735a": {
+  "url": "https://www.ara.cat/media/series/matar-catala-l-aranes-passada_129_5952564.html",
+  "fuente": "Ara (Cultura)",
+  "src": "prensa-ara-cultura",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "5daa49c5bd": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/23/chris-hemsworth-despide-thor-vengadores-doomsday-2079747.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "f69a3d17c8": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/23/manolo-garcia-no-sabia-era-ducha-nuestra-casa-era-humilde-no-teniamos-agua-corriente-tenia-ir-fuente-publica-cacharros-2079632.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "65b2be3c45": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/23/1-lider-audiencia-2026-con-revuelta-mundial-como-motores-2079629.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "dc83021c43": {
+  "url": "https://www.diariosur.es/culturas/pata-teatro-cumple-tradicion-navidena-cinco-funciones-20261223183955-nt.html",
+  "fuente": "Diario Sur (Culturas)",
+  "src": "prensa-diariosur-culturas",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "2b468b896a": {
+  "url": "https://www.diariosur.es/culturas/malaga-escenifica-apuesta-auditorio-lanzar-segunda-licitacion-20261223162725-nt.html",
+  "fuente": "Diario Sur (Culturas)",
+  "src": "prensa-diariosur-culturas",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "36a23f9b49": {
+  "url": "https://www.diariosur.es/culturas/musica/festival-cueva-nerja-vuelve-tras-dos-anos-20261223152103-nt.html",
+  "fuente": "Diario Sur (Culturas)",
+  "src": "prensa-diariosur-culturas",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "01ff677495": {
+  "url": "https://www.ideal.es/culturas/eugenia-montijo-200-anos-nacimiento-pena-gloria-20261223235350-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "1fa3845269": {
+  "url": "https://www.ideal.es/culturas/almeria/fito-fitipaldis-zenet-miguel-campello-nina-pastori-20261223143653-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "16914c741c": {
+  "url": "https://www.ideal.es/culturas/almeria/finana-recrea-domingo-llegada-reyes-catolicos-municipio-20261223144454-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-23",
+  "es_plan": true,
+  "titulo": "Fiñana recrea este domingo la llegada de los Reyes Católicos al municipio en 1489",
+  "resumen": "Fiñana celebra este domingo su duodécima recreación histórica de la llegada de los Reyes Católicos en 1489, con cortejo real, representaciones y actividades para todas las edades.",
+  "en": {
+   "titulo": "Fiñana recreates this Sunday the arrival of the Catholic Monarchs to the municipality in 1489",
+   "resumen": "Fiñana celebrates this Sunday its twelfth historical reenactment of the arrival of the Catholic Monarchs in 1489, with a royal procession, performances, and activities for all ages."
+  },
+  "inicio": "2026-12-27",
+  "fin": "2026-12-27",
+  "hora": null,
+  "lugar": null,
+  "municipio": "Fiñana",
+  "provincia": "Almería",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "fiestas",
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "4a553bd4c6": {
+  "url": "https://www.ideal.es/culturas/jaen/cultivando-sentidos-dinamiza-vida-cultural-varios-municipios-20261223180714-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "f8662e6bf8": {
+  "url": "https://www.ideal.es/culturas/jaen/jaen-celebra-anos-harry-potter-concierto-sinfonico-20261223174533-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-23",
+  "es_plan": true,
+  "titulo": "Jaén celebra los 25 años de Harry Potter con un concierto sinfónico el 2 de enero",
+  "resumen": "Jaén conmemora el 25 aniversario de Harry Potter con un concierto sinfónico el 2 de enero en el Teatro Infanta Leonor, interpretado por la Hesperian Symphony Orchestra.",
+  "en": {
+   "titulo": "Jaén celebrates 25 years of Harry Potter with a symphonic concert on January 2nd",
+   "resumen": "Jaén commemorates the 25th anniversary of Harry Potter with a symphonic concert on January 2nd at the Infanta Leonor Theatre, performed by the Hesperian Symphony Orchestra."
+  },
+  "inicio": "2027-01-02",
+  "fin": "2027-01-02",
+  "hora": "19:30",
+  "lugar": "Teatro Infanta Leonor",
+  "municipio": "Jaén",
+  "provincia": "Jaén",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.85
+ },
+ "0af1e47654": {
+  "url": "https://www.ideal.es/culturas/almeria/seis-obras-daran-vida-festival-teatro-infantil-20261223171119-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-23",
+  "es_plan": true,
+  "titulo": "Seis obras darán vida al Festival de Teatro Infantil de Almería del 2 al 4 de enero",
+  "resumen": "El Festival de Teatro Infantil de Almería se celebrará del 2 al 4 de enero con seis obras, incluyendo funciones matinales gratuitas en la Plaza de la Constitución y otras de pago.",
+  "en": {
+   "titulo": "Six plays will bring the Almería Children's Theatre Festival to life from January 2nd to 4th",
+   "resumen": "The Almería Children's Theatre Festival will take place from January 2nd to 4th with six plays, including free morning performances in Plaza de la Constitución and paid ones."
+  },
+  "inicio": "2027-01-02",
+  "fin": "2027-01-04",
+  "hora": null,
+  "lugar": null,
+  "municipio": "Almería",
+  "provincia": "Almería",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "ecf0357488": {
+  "url": "https://www.ideal.es/culturas/almeria/adios-clint-eastwood-estrella-mundial-comenzo-brillar-20261223143558-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "b57264242d": {
+  "url": "https://www.elcorreo.com/culturas/musica/conciertos-finde-oreja-van-gogh-fito-fitipaldis-20261223175556-nt.html",
+  "fuente": "El Correo (Culturas)",
+  "src": "prensa-elcorreo-culturas",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "7b566eb107": {
+  "url": "https://www.lasprovincias.es/culturas/teatro/sonido-musica-20261223191654-nt.html",
+  "fuente": "Las Provincias (Culturas)",
+  "src": "prensa-lasprovincias-culturas",
+  "publicado": "2026-12-23",
+  "es_plan": false
+ },
+ "55324280a1": {
+  "url": "https://www.lasprovincias.es/culturas/teatro/museo-san-pio-ofrece-joya-20261223184118-nt.html",
+  "fuente": "Las Provincias (Culturas)",
+  "src": "prensa-lasprovincias-culturas",
+  "publicado": "2026-12-23",
+  "es_plan": false
  }
 }

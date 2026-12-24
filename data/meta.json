@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-24T11:29:36.629Z",
+  "generated": "2026-12-24T12:52:01.222Z",
   "today": "2026-12-24",
-  "events": 15178,
+  "events": 15208,
   "review": 17,
   "ai": {
-    "calls": 0,
-    "seconds": 47,
+    "calls": 13,
+    "seconds": 194,
     "tripped": false
   },
   "sources": [
@@ -127,7 +127,7 @@
     {
       "id": "prensa-laverdad-culturas",
       "status": "ok",
-      "count": 17,
+      "count": 18,
       "candidatos": true
     },
     {
@@ -145,7 +145,7 @@
     {
       "id": "prensa-larioja-culturas",
       "status": "ok",
-      "count": 17,
+      "count": 18,
       "candidatos": true
     },
     {
