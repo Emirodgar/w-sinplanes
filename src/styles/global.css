@@ -35,6 +35,7 @@ body {
   color: var(--ink);
   font: 400 var(--s0)/1.5 var(--f);
   letter-spacing: -0.011em;
+  overflow-wrap: break-word; /* una palabra larga (alemán) se parte antes que ensanchar la página en móvil */
   -webkit-font-smoothing: antialiased;
 }
 img { max-width: 100%; height: auto; }
