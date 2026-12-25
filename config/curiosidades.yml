@@ -1607,3 +1607,323 @@ curiosidades:
       de: "Die Sonde Voyager 1 hat am 19. November 2026 einen Abstand von einem Lichttag zur Erde erreicht. Die NASA bietet eine interaktive 3D-Visualisierung, um ihre Position zu verfolgen."
       it: "La sonda Voyager 1 ha raggiunto il 19 novembre 2026 una distanza di un giorno-luce dalla Terra. La NASA offre una visualizzazione interattiva in 3D per seguirne la posizione."
       pt: "A sonda Voyager 1 atingiu a 19 de novembro de 2026 uma distância de um dia-luz da Terra. A NASA oferece uma visualização interativa em 3D para acompanhar a sua posição."
+
+  - id: pele-gol-perdido-deepmind
+    titulo:
+      es: "El gol perdido de Pelé, reconstruido con IA"
+      en: "Pelé’s lost goal, reconstructed with AI"
+      fr: "Le but perdu de Pelé, reconstitué par l’IA"
+      de: "Pelés verlorenes Tor, mit KI rekonstruiert"
+      it: "Il gol perduto di Pelé, ricostruito con l’IA"
+      pt: "O golo perdido de Pelé, reconstruído com IA"
+    fuente: Google DeepMind
+    enlace: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/reconstructing-peles-lost-goal/
+    imagen: pele-gol-perdido-deepmind.jpg
+    imagen_alt: { es: "Un partido en el estadio de la Rua Javari, en São Paulo, visto desde detrás de la valla", en: "A match at the Rua Javari stadium in São Paulo, seen from behind the fence" }
+    credito: "Imagen: Nadelschwein / Wikimedia Commons (CC BY 3.0)"
+    descripcion:
+      es: "Google DeepMind recrea el «gol de la Rua Javari», que Pelé marcó en São Paulo en 1959 y que ninguna cámara llegó a filmar."
+      en: "Google DeepMind recreates the “Rua Javari goal”, which Pelé scored in São Paulo in 1959 and no camera ever filmed."
+      fr: "Google DeepMind recrée le « but de la Rua Javari », marqué par Pelé à São Paulo en 1959 et qu’aucune caméra n’a filmé."
+      de: "Google DeepMind stellt das „Tor der Rua Javari“ nach, das Pelé 1959 in São Paulo erzielte und das keine Kamera festhielt."
+      it: "Google DeepMind ricrea il «gol della Rua Javari», segnato da Pelé a San Paolo nel 1959 e mai ripreso da una telecamera."
+      pt: "A Google DeepMind recria o «golo da Rua Javari», que Pelé marcou em São Paulo em 1959 e que nenhuma câmara filmou."
+    detalle:
+      es:
+        - "El 2 de agosto de 1959, Pelé encadenó tres sombreros sobre los defensas y el portero sin que el balón tocara el suelo. Durante más de 60 años, la jugada solo existió en la memoria de quienes estaban en el estadio."
+        - "Para reconstruirla, el equipo trabajó con la familia de Pelé, historiadores, periodistas y testigos, y reunió más de 3.600 imágenes históricas. Después rodó la jugada en el propio estadio, con balones de cuero y uniformes de época, y usó modelos de IA para recrear al jugador y el ambiente de 1959."
+        - "El artículo, en inglés, explica el proceso paso a paso. La reconstrucción se expone en el Museo Pelé de Santos (Brasil)."
+      en:
+        - "On 2 August 1959, Pelé flicked the ball over defenders and goalkeeper three times in a row without letting it touch the ground. For more than 60 years, the move lived only in the memory of those who were at the stadium."
+        - "To reconstruct it, the team worked with Pelé’s family, historians, journalists and eyewitnesses, and gathered more than 3,600 historical images. They then filmed the move at the stadium itself, with leather balls and period kits, and used AI models to recreate the player and the atmosphere of 1959."
+        - "The article explains the process step by step. The reconstruction is on display at the Pelé Museum in Santos, Brazil."
+      fr:
+        - "Le 2 août 1959, Pelé enchaîne trois coups du sombrero sur les défenseurs et le gardien sans que le ballon touche le sol. Pendant plus de 60 ans, l’action n’a existé que dans la mémoire des spectateurs présents."
+        - "Pour la reconstituer, l’équipe a travaillé avec la famille de Pelé, des historiens, des journalistes et des témoins, et réuni plus de 3 600 images historiques. Elle a ensuite filmé l’action dans le stade même, avec des ballons en cuir et des tenues d’époque, puis utilisé des modèles d’IA pour recréer le joueur et l’ambiance de 1959."
+        - "L’article, en anglais, explique le processus étape par étape. La reconstitution est exposée au musée Pelé de Santos (Brésil)."
+      de:
+        - "Am 2. August 1959 hob Pelé den Ball dreimal hintereinander über Verteidiger und Torwart, ohne dass er den Boden berührte. Mehr als 60 Jahre lang lebte die Szene nur in der Erinnerung der Menschen, die im Stadion waren."
+        - "Für die Rekonstruktion arbeitete das Team mit Pelés Familie, Historikern, Journalisten und Augenzeugen zusammen und trug über 3.600 historische Bilder zusammen. Danach drehte es die Szene im selben Stadion mit Lederbällen und Trikots im Stil der Zeit und nutzte KI-Modelle, um den Spieler und die Atmosphäre von 1959 nachzubilden."
+        - "Der englischsprachige Artikel erklärt den Ablauf Schritt für Schritt. Die Rekonstruktion ist im Pelé-Museum in Santos (Brasilien) zu sehen."
+      it:
+        - "Il 2 agosto 1959 Pelé superò difensori e portiere con tre sombreri consecutivi, senza che il pallone toccasse terra. Per oltre 60 anni l’azione è vissuta solo nella memoria di chi era allo stadio."
+        - "Per ricostruirla, il team ha lavorato con la famiglia di Pelé, storici, giornalisti e testimoni, raccogliendo più di 3.600 immagini storiche. Ha poi girato l’azione nello stesso stadio, con palloni di cuoio e divise d’epoca, e ha usato modelli di IA per ricreare il giocatore e l’atmosfera del 1959."
+        - "L’articolo, in inglese, spiega il processo passo dopo passo. La ricostruzione è esposta al Museo Pelé di Santos (Brasile)."
+      pt:
+        - "A 2 de agosto de 1959, Pelé fez três chapéus seguidos aos defesas e ao guarda-redes sem que a bola tocasse no chão. Durante mais de 60 anos, a jogada só existiu na memória de quem estava no estádio."
+        - "Para a reconstruir, a equipa trabalhou com a família de Pelé, historiadores, jornalistas e testemunhas, e reuniu mais de 3600 imagens históricas. Depois filmou a jogada no próprio estádio, com bolas de couro e equipamentos de época, e usou modelos de IA para recriar o jogador e o ambiente de 1959."
+        - "O artigo, em inglês, explica o processo passo a passo. A reconstrução está exposta no Museu Pelé, em Santos (Brasil)."
+
+  - id: natgeo-gaudi-sagrada-familia
+    titulo:
+      es: "Cómo construyó Gaudí la Sagrada Família"
+      en: "How Gaudí built the Sagrada Família"
+      fr: "Comment Gaudí a construit la Sagrada Família"
+      de: "Wie Gaudí die Sagrada Família baute"
+      it: "Come Gaudí costruì la Sagrada Família"
+      pt: "Como Gaudí construiu a Sagrada Família"
+    fuente: National Geographic
+    enlace: https://www.nationalgeographic.com/culture/graphics/how-antoni-gaudi-built-sagrada-familia-barcelona
+    imagen: natgeo-gaudi-sagrada-familia.jpg
+    imagen_alt: { es: "La Sagrada Família, con la cruz en lo alto de la torre central y varias grúas, vista desde un estanque arbolado", en: "The Sagrada Família, with the cross on top of its central tower and several cranes, seen across a tree-lined pond" }
+    credito: "Imagen: Canaan / Wikimedia Commons (CC BY-SA 4.0)"
+    descripcion:
+      es: "Una guía de National Geographic, en inglés, sobre la gran visión de Gaudí para su basílica de Barcelona y el trabajo que aún queda por hacer."
+      en: "A National Geographic guide to Gaudí’s grand vision for his Barcelona basilica and the work that still remains."
+      fr: "Un guide de National Geographic, en anglais, sur la grande vision de Gaudí pour sa basilique de Barcelone et les travaux qui restent à faire."
+      de: "Ein englischsprachiger Guide von National Geographic zu Gaudís großer Vision für seine Basilika in Barcelona und zu den Arbeiten, die noch ausstehen."
+      it: "Una guida di National Geographic, in inglese, alla grande visione di Gaudí per la sua basilica di Barcellona e ai lavori che restano da fare."
+      pt: "Um guia da National Geographic, em inglês, sobre a grande visão de Gaudí para a sua basílica de Barcelona e o trabalho que ainda falta fazer."
+    detalle:
+      es:
+        - "Se publicó en el número de junio de 2026, cuando se cumplían cien años de la muerte del arquitecto."
+        - "Ese mismo año se completó la torre de Jesucristo, la central, que con 172,5 metros convierte a la Sagrada Família en la iglesia más alta del mundo. El templo, sin embargo, todavía no está terminado."
+      en:
+        - "It was published in the June 2026 issue, a hundred years after the architect’s death."
+        - "That same year saw the completion of the central Tower of Jesus Christ, which at 172.5 metres makes the Sagrada Família the tallest church in the world. The basilica itself, however, is still unfinished."
+      fr:
+        - "Il est paru dans le numéro de juin 2026, cent ans après la mort de l’architecte."
+        - "La même année a été achevée la tour centrale, celle de Jésus-Christ, qui fait de la Sagrada Família, avec ses 172,5 mètres, l’église la plus haute du monde. L’édifice n’est pourtant pas encore terminé."
+      de:
+        - "Er erschien in der Ausgabe vom Juni 2026, hundert Jahre nach dem Tod des Architekten."
+        - "Im selben Jahr wurde der zentrale Jesus-Christus-Turm vollendet, der die Sagrada Família mit 172,5 Metern zur höchsten Kirche der Welt macht. Fertig ist die Basilika allerdings noch nicht."
+      it:
+        - "È uscita nel numero di giugno 2026, a cento anni dalla morte dell’architetto."
+        - "Nello stesso anno è stata completata la torre centrale, quella di Gesù Cristo, che con i suoi 172,5 metri fa della Sagrada Família la chiesa più alta del mondo. La basilica, però, non è ancora finita."
+      pt:
+        - "Foi publicado na edição de junho de 2026, cem anos depois da morte do arquiteto."
+        - "Nesse mesmo ano ficou concluída a torre central, a de Jesus Cristo, que com 172,5 metros faz da Sagrada Família a igreja mais alta do mundo. A basílica, no entanto, ainda não está terminada."
+
+  - id: google-arts-10-museos-gigantes
+    titulo:
+      es: "Diez de los museos más gigantescos del mundo"
+      en: "Ten of the world’s most gigantic museums"
+      fr: "Dix des musées les plus gigantesques du monde"
+      de: "Zehn der gigantischsten Museen der Welt"
+      it: "Dieci dei musei più giganteschi del mondo"
+      pt: "Dez dos museus mais gigantescos do mundo"
+    fuente: Google Arts & Culture
+    enlace: https://artsandculture.google.com/story/QAVBEdLUd2eQKA
+    imagen: google-arts-10-museos-gigantes.jpg
+    imagen_alt: { es: "El patio del Louvre y su pirámide de cristal iluminados de noche", en: "The Louvre courtyard and its glass pyramid lit up at night" }
+    credito: "Imagen: Benh Lieu Song / Wikimedia Commons (CC BY-SA 3.0)"
+    descripcion:
+      es: "Un recorrido virtual de Google Arts & Culture por diez museos enormes, por superficie o por colección, del Louvre al Museo Nacional de Corea."
+      en: "A virtual tour by Google Arts & Culture of ten museums that are huge in floor area or collection, from the Louvre to the National Museum of Korea."
+      fr: "Une visite virtuelle de Google Arts & Culture dans dix musées immenses par leur surface ou leur collection, du Louvre au Musée national de Corée."
+      de: "Ein virtueller Rundgang von Google Arts & Culture durch zehn Museen, die durch Fläche oder Sammlung riesig sind, vom Louvre bis zum Koreanischen Nationalmuseum."
+      it: "Un percorso virtuale di Google Arts & Culture in dieci musei enormi per superficie o collezione, dal Louvre al Museo nazionale di Corea."
+      pt: "Um percurso virtual do Google Arts & Culture por dez museus enormes, pela área ou pela coleção, do Louvre ao Museu Nacional da Coreia."
+    detalle:
+      es:
+        - "La lista completa: Louvre (París), Hermitage (San Petersburgo), Metropolitan (Nueva York), Museos Vaticanos, Museo Nacional de Antropología (Ciudad de México), Museo Nacional de Tokio, Museo Nacional de Corea (Seúl), Victoria and Albert y British Museum (Londres) y Neues Museum (Berlín)."
+        - "Se recorre bajando por la página y arrastrando las imágenes con el ratón para mirar alrededor. Solo el Louvre tiene casi 73.000 metros cuadrados de exposición."
+      en:
+        - "The full list: the Louvre (Paris), the Hermitage (Saint Petersburg), the Metropolitan (New York), the Vatican Museums, the National Museum of Anthropology (Mexico City), Tokyo National Museum, the National Museum of Korea (Seoul), the Victoria and Albert and the British Museum (London) and the Neues Museum (Berlin)."
+        - "You scroll down the page and click and drag the images to look around. The Louvre alone has nearly 73,000 square metres of exhibition space."
+      fr:
+        - "La liste complète : le Louvre (Paris), l’Ermitage (Saint-Pétersbourg), le Metropolitan (New York), les musées du Vatican, le Musée national d’anthropologie (Mexico), le Musée national de Tokyo, le Musée national de Corée (Séoul), le Victoria and Albert et le British Museum (Londres) et le Neues Museum (Berlin)."
+        - "On fait défiler la page et on fait glisser les images avec la souris pour regarder autour de soi. Le Louvre compte à lui seul près de 73 000 mètres carrés d’exposition."
+      de:
+        - "Die vollständige Liste: Louvre (Paris), Eremitage (Sankt Petersburg), Metropolitan (New York), Vatikanische Museen, Nationalmuseum für Anthropologie (Mexiko-Stadt), Nationalmuseum Tokio, Koreanisches Nationalmuseum (Seoul), Victoria and Albert und British Museum (London) sowie Neues Museum (Berlin)."
+        - "Man scrollt durch die Seite und zieht die Bilder mit der Maus, um sich umzusehen. Allein der Louvre hat fast 73.000 Quadratmeter Ausstellungsfläche."
+      it:
+        - "L’elenco completo: Louvre (Parigi), Ermitage (San Pietroburgo), Metropolitan (New York), Musei Vaticani, Museo nazionale di antropologia (Città del Messico), Museo nazionale di Tokyo, Museo nazionale di Corea (Seul), Victoria and Albert e British Museum (Londra) e Neues Museum (Berlino)."
+        - "Si scorre la pagina e si trascinano le immagini con il mouse per guardarsi intorno. Il solo Louvre ha quasi 73.000 metri quadrati di esposizione."
+      pt:
+        - "A lista completa: Louvre (Paris), Hermitage (São Petersburgo), Metropolitan (Nova Iorque), Museus do Vaticano, Museu Nacional de Antropologia (Cidade do México), Museu Nacional de Tóquio, Museu Nacional da Coreia (Seul), Victoria and Albert e British Museum (Londres) e Neues Museum (Berlim)."
+        - "Percorre-se descendo a página e arrastando as imagens com o rato para olhar em volta. Só o Louvre tem quase 73 000 metros quadrados de exposição."
+
+  - id: nyt-100-mejores-series-siglo-xxi
+    titulo:
+      es: "Las 100 mejores series del siglo XXI, según el New York Times"
+      en: "The 100 best TV shows of the 21st century, according to The New York Times"
+      fr: "Les 100 meilleures séries du XXIe siècle, selon le New York Times"
+      de: "Die 100 besten Serien des 21. Jahrhunderts laut New York Times"
+      it: "Le 100 migliori serie del XXI secolo secondo il New York Times"
+      pt: "As 100 melhores séries do século XXI, segundo o New York Times"
+    fuente: The New York Times
+    enlace: https://www.nytimes.com/interactive/2026/arts/television/best-tv-shows-21st-century.html
+    imagen: nyt-100-mejores-series-siglo-xxi.jpg
+    imagen_alt: { es: "Un televisor antiguo con patas junto a una pared desgastada", en: "A vintage television set on legs against a worn wall" }
+    credito: "Imagen: Sven Scheuermeier / Wikimedia Commons (CC0)"
+    descripcion:
+      es: "Más de 500 actores, guionistas, productores y otros profesionales de la televisión eligen las mejores series del siglo. En lo más alto, «Breaking Bad»."
+      en: "More than 500 actors, writers, producers and other television professionals choose the best shows of the century. At the top: “Breaking Bad”."
+      fr: "Plus de 500 acteurs, scénaristes, producteurs et autres professionnels de la télévision choisissent les meilleures séries du siècle. Tout en haut : « Breaking Bad »."
+      de: "Mehr als 500 Fernsehschaffende aus Schauspiel, Drehbuch und Produktion wählen die besten Serien des Jahrhunderts. Ganz oben: „Breaking Bad“."
+      it: "Più di 500 attori, sceneggiatori, produttori e altri professionisti della televisione scelgono le migliori serie del secolo. In cima c’è «Breaking Bad»."
+      pt: "Mais de 500 atores, argumentistas, produtores e outros profissionais da televisão escolhem as melhores séries do século. No topo está «Breaking Bad»."
+    detalle:
+      es:
+        - "Publicada en septiembre de 2026, sirve tanto para encontrar qué ver como para discutir: entre las ausencias más comentadas están «Fargo», «Hannibal» y «Yellowstone»."
+        - "La lista está en inglés y puede requerir suscripción al periódico."
+      en:
+        - "Published in September 2026, it is as good for finding something to watch as for starting an argument: the most talked-about omissions include “Fargo”, “Hannibal” and “Yellowstone”."
+        - "Access may require a subscription to the newspaper."
+      fr:
+        - "Publiée en septembre 2026, elle sert autant à trouver quoi regarder qu’à débattre : parmi les absences les plus commentées figurent « Fargo », « Hannibal » et « Yellowstone »."
+        - "La liste est en anglais et peut nécessiter un abonnement au journal."
+      de:
+        - "Die im September 2026 veröffentlichte Liste liefert Ideen zum Anschauen und Stoff zum Streiten: Zu den meistdiskutierten Lücken gehören „Fargo“, „Hannibal“ und „Yellowstone“."
+        - "Sie ist auf Englisch und erfordert möglicherweise ein Abo der Zeitung."
+      it:
+        - "Pubblicata a settembre 2026, serve sia a trovare cosa guardare sia a discutere: tra le assenze più commentate ci sono «Fargo», «Hannibal» e «Yellowstone»."
+        - "La lista è in inglese e può richiedere l’abbonamento al giornale."
+      pt:
+        - "Publicada em setembro de 2026, serve tanto para descobrir o que ver como para discutir: entre as ausências mais comentadas estão «Fargo», «Hannibal» e «Yellowstone»."
+        - "A lista está em inglês e pode exigir assinatura do jornal."
+
+  - id: bbc-20-destinos-2027
+    titulo:
+      es: "Los 20 mejores destinos para viajar en 2027, según la BBC"
+      en: "The 20 best places to travel in 2027, according to the BBC"
+      fr: "Les 20 meilleures destinations de voyage en 2027, selon la BBC"
+      de: "Die 20 besten Reiseziele für 2027 laut BBC"
+      it: "Le 20 migliori mete di viaggio del 2027 secondo la BBC"
+      pt: "Os 20 melhores destinos para viajar em 2027, segundo a BBC"
+    fuente: BBC Travel
+    enlace: https://www.bbc.com/travel/article/20261111-the-20-best-places-to-travel-in-2027
+    imagen: bbc-20-destinos-2027.jpg
+    imagen_alt: { es: "La iglesia de San Juan Bautista y el puente de piedra junto al lago Bohinj, en Eslovenia", en: "The church of St John the Baptist and the stone bridge by Lake Bohinj, Slovenia" }
+    credito: "Imagen: Mihael Grmek / Wikimedia Commons (CC BY-SA 3.0)"
+    descripcion:
+      es: "La BBC se sale de los destinos de siempre y propone 20 lugares para 2027, de Madagascar a Cerdeña, con atención al turismo que beneficia a la población local."
+      en: "The BBC looks beyond the usual destinations and suggests 20 places for 2027, from Madagascar to Sardinia, with an eye on tourism that benefits local people."
+      fr: "La BBC sort des destinations habituelles et propose 20 lieux pour 2027, de Madagascar à la Sardaigne, en privilégiant un tourisme utile aux populations locales."
+      de: "Die BBC blickt über die üblichen Ziele hinaus und empfiehlt 20 Orte für 2027, von Madagaskar bis Sardinien, mit Blick auf Tourismus, der den Menschen vor Ort nützt."
+      it: "La BBC va oltre le solite mete e propone 20 luoghi per il 2027, dal Madagascar alla Sardegna, con attenzione al turismo che giova alle comunità locali."
+      pt: "A BBC sai dos destinos do costume e propõe 20 lugares para 2027, de Madagáscar à Sardenha, com atenção ao turismo que beneficia a população local."
+    detalle:
+      es:
+        - "La selección, sin orden de preferencia, es de los editores de BBC Travel junto a periodistas y expertos en turismo sostenible."
+        - "En Europa aparecen Borgoña (Francia), Bohinj (Eslovenia), la isla de Unst (Escocia), Cerdeña (Italia) y la región de Harghita (Rumanía). Más lejos, la ciudad de Quebec, Salvador de Bahía, Ghana, Meghalaya (India) o la Cordillera Blanca (Perú). España no está en la lista."
+      en:
+        - "The selection, in no particular order, was made by BBC Travel’s editors with journalists and sustainable-tourism experts."
+        - "Europe is represented by Burgundy (France), Bohinj (Slovenia), the island of Unst (Scotland), Sardinia (Italy) and the Harghita region (Romania). Further afield are Quebec City, Salvador (Brazil), Ghana, Meghalaya (India) and the Cordillera Blanca (Peru). Spain is not on the list."
+      fr:
+        - "La sélection, sans ordre de préférence, a été établie par la rédaction de BBC Travel avec des journalistes et des experts du tourisme durable."
+        - "En Europe figurent la Bourgogne (France), Bohinj (Slovénie), l’île d’Unst (Écosse), la Sardaigne (Italie) et la région de Harghita (Roumanie). Plus loin, la ville de Québec, Salvador de Bahia, le Ghana, le Meghalaya (Inde) ou la Cordillère Blanche (Pérou). L’Espagne n’est pas dans la liste."
+      de:
+        - "Die Auswahl ohne Rangfolge trafen die Redaktion von BBC Travel sowie Journalisten und Fachleute für nachhaltigen Tourismus."
+        - "In Europa sind das Burgund (Frankreich), Bohinj (Slowenien), die Insel Unst (Schottland), Sardinien (Italien) und die Region Harghita (Rumänien) dabei. Weiter weg liegen Québec, Salvador da Bahia, Ghana, Meghalaya (Indien) oder die Cordillera Blanca (Peru). Spanien fehlt auf der Liste."
+      it:
+        - "La selezione, senza ordine di preferenza, è della redazione di BBC Travel insieme a giornalisti ed esperti di turismo sostenibile."
+        - "In Europa compaiono la Borgogna (Francia), Bohinj (Slovenia), l’isola di Unst (Scozia), la Sardegna (Italia) e la regione di Harghita (Romania). Più lontano, la città di Québec, Salvador de Bahia, il Ghana, il Meghalaya (India) o la Cordillera Blanca (Perù). La Spagna non è in lista."
+      pt:
+        - "A seleção, sem ordem de preferência, é dos editores da BBC Travel com jornalistas e especialistas em turismo sustentável."
+        - "Na Europa surgem a Borgonha (França), Bohinj (Eslovénia), a ilha de Unst (Escócia), a Sardenha (Itália) e a região de Harghita (Roménia). Mais longe, a cidade do Quebeque, Salvador da Bahia, o Gana, Meghalaya (Índia) ou a Cordilheira Branca (Peru). Espanha não está na lista."
+
+  - id: natgeo-fotos-del-ano-2026
+    titulo:
+      es: "Las fotos del año 2026 de National Geographic"
+      en: "National Geographic’s Pictures of the Year 2026"
+      fr: "Les photos de l’année 2026 de National Geographic"
+      de: "Die Bilder des Jahres 2026 von National Geographic"
+      it: "Le foto dell’anno 2026 di National Geographic"
+      pt: "As fotografias do ano 2026 da National Geographic"
+    fuente: National Geographic
+    enlace: https://www.nationalgeographic.com/photography/graphics/pictures-of-the-year-2026
+    imagen: natgeo-fotos-del-ano-2026.jpg
+    imagen_alt: { es: "Un tiburón de Groenlandia nadando cerca del fondo marino", en: "A Greenland shark swimming near the seabed" }
+    credito: "Imagen: NOAA Okeanos Explorer Program / Wikimedia Commons (dominio público)"
+    descripcion:
+      es: "Una galería con 25 fotografías elegidas entre más de un millón de imágenes tomadas durante el año por los fotógrafos de National Geographic."
+      en: "A gallery of 25 photographs chosen from more than a million images taken over the year by National Geographic’s photographers."
+      fr: "Une galerie de 25 photographies choisies parmi plus d’un million d’images prises pendant l’année par les photographes de National Geographic."
+      de: "Eine Galerie mit 25 Fotografien, ausgewählt aus mehr als einer Million Bildern, die die Fotografinnen und Fotografen von National Geographic im Lauf des Jahres aufgenommen haben."
+      it: "Una galleria di 25 fotografie scelte tra più di un milione di immagini scattate durante l’anno dai fotografi di National Geographic."
+      pt: "Uma galeria com 25 fotografias escolhidas entre mais de um milhão de imagens captadas durante o ano pelos fotógrafos da National Geographic."
+    detalle:
+      es:
+        - "Entre ellas hay escenas que casi nunca se ven, como el desove de unas morenas fotografiado por Tony Wu en Kagoshima (Japón), o un tiburón de Groenlandia de Kiliii Yüyan."
+      en:
+        - "They include scenes almost never seen, such as moray eels spawning, photographed by Tony Wu in Kagoshima, Japan, and a Greenland shark by Kiliii Yüyan."
+      fr:
+        - "On y trouve des scènes presque jamais vues, comme la reproduction de murènes photographiée par Tony Wu à Kagoshima (Japon) ou un requin du Groenland par Kiliii Yüyan."
+      de:
+        - "Darunter sind Szenen, die man fast nie zu sehen bekommt, etwa laichende Muränen, fotografiert von Tony Wu in Kagoshima (Japan), oder ein Grönlandhai von Kiliii Yüyan."
+      it:
+        - "Ci sono scene che non si vedono quasi mai, come la riproduzione delle murene fotografata da Tony Wu a Kagoshima (Giappone) o uno squalo della Groenlandia di Kiliii Yüyan."
+      pt:
+        - "Há cenas que quase nunca se veem, como a desova de moreias fotografada por Tony Wu em Kagoshima (Japão) ou um tubarão-da-gronelândia de Kiliii Yüyan."
+
+  - id: santander-open-academy-cursos
+    titulo:
+      es: "Santander Open Academy: cursos gratuitos de acceso directo"
+      en: "Santander Open Academy: free direct-access courses"
+      fr: "Santander Open Academy : cours gratuits en accès direct"
+      de: "Santander Open Academy: kostenlose Kurse mit Direktzugang"
+      it: "Santander Open Academy: corsi gratuiti ad accesso diretto"
+      pt: "Santander Open Academy: cursos gratuitos de acesso direto"
+    fuente: Santander Open Academy
+    enlace: https://www.santanderopenacademy.com/es/courses.html
+    imagen: santander-open-academy-cursos.jpg
+    imagen_alt: { es: "Una persona toma notas en un cuaderno frente a un portátil", en: "A person taking notes in a notebook in front of a laptop" }
+    credito: "Imagen: Shixart1985 / Wikimedia Commons (CC BY 2.0)"
+    descripcion:
+      es: "Cursos online gratuitos de idiomas, tecnología, herramientas digitales o bienestar que puedes empezar al momento, sin ser cliente del banco ni tener una titulación."
+      en: "Free online courses in languages, technology, digital tools or wellbeing that you can start right away, without being a customer of the bank or holding a degree."
+      fr: "Des cours en ligne gratuits de langues, technologie, outils numériques ou bien-être à commencer tout de suite, sans être client de la banque ni avoir de diplôme."
+      de: "Kostenlose Onlinekurse zu Sprachen, Technologie, digitalen Tools oder Wohlbefinden, die sofort starten – ohne Bankkunde zu sein oder einen Abschluss zu haben."
+      it: "Corsi online gratuiti di lingue, tecnologia, strumenti digitali o benessere da iniziare subito, senza essere clienti della banca né avere un titolo di studio."
+      pt: "Cursos online gratuitos de línguas, tecnologia, ferramentas digitais ou bem-estar que podes começar de imediato, sem ser cliente do banco nem ter um diploma."
+    detalle:
+      es:
+        - "Los cursos de acceso directo no tienen límite de inscripción ni proceso de selección: basta con registrarse y validar el correo. Al terminar se obtiene un certificado de Santander Open Academy."
+        - "En el mismo catálogo hay también programas y becas con plazas limitadas, así que conviene fijarse en el tipo de curso antes de apuntarse."
+      en:
+        - "Direct-access courses have no enrolment limit and no selection process: just register and confirm your email. On completion you get a Santander Open Academy certificate."
+        - "The same catalogue also lists programmes and scholarships with limited places, so check the type of course before signing up."
+      fr:
+        - "Les cours en accès direct n’ont ni limite d’inscription ni sélection : il suffit de s’inscrire et de valider son adresse e-mail. À la fin, on obtient un certificat de Santander Open Academy."
+        - "Le même catalogue propose aussi des programmes et des bourses à places limitées : mieux vaut vérifier le type de cours avant de s’inscrire."
+      de:
+        - "Kurse mit Direktzugang haben weder Teilnehmerlimit noch Auswahlverfahren: Registrieren und E-Mail-Adresse bestätigen genügt. Am Ende gibt es ein Zertifikat der Santander Open Academy."
+        - "Im selben Katalog stehen auch Programme und Stipendien mit begrenzten Plätzen, daher lohnt sich vor der Anmeldung ein Blick auf die Kursart."
+      it:
+        - "I corsi ad accesso diretto non hanno limiti di iscrizione né selezione: basta registrarsi e confermare l’e-mail. Alla fine si ottiene un certificato di Santander Open Academy."
+        - "Lo stesso catalogo comprende anche programmi e borse a posti limitati, quindi conviene controllare il tipo di corso prima di iscriversi."
+      pt:
+        - "Os cursos de acesso direto não têm limite de inscrições nem processo de seleção: basta registar-se e validar o e-mail. No fim obtém-se um certificado da Santander Open Academy."
+        - "O mesmo catálogo inclui também programas e bolsas com vagas limitadas, por isso convém ver o tipo de curso antes da inscrição."
+
+  - id: nyt-100-libros-destacados-2026
+    titulo:
+      es: "Los 100 libros destacados de 2026 del New York Times"
+      en: "The New York Times’ 100 Notable Books of 2026"
+      fr: "Les 100 livres marquants de 2026 du New York Times"
+      de: "Die 100 bemerkenswerten Bücher 2026 der New York Times"
+      it: "I 100 libri notevoli del 2026 del New York Times"
+      pt: "Os 100 livros de destaque de 2026 do New York Times"
+    fuente: The New York Times
+    enlace: https://www.nytimes.com/2026/11/23/books/review/notable-books.html
+    imagen: nyt-100-libros-destacados-2026.jpg
+    imagen_alt: { es: "Una pila de libros junto a una lámpara encendida sobre una mesa", en: "A stack of books beside a lit lamp on a table" }
+    credito: "Imagen: chuttersnap / Wikimedia Commons (CC0)"
+    descripcion:
+      es: "La selección anual de ficción y no ficción del equipo del New York Times: cien ideas para tu próxima lectura."
+      en: "The annual pick of fiction and nonfiction by New York Times staff: a hundred ideas for your next read."
+      fr: "La sélection annuelle de fiction et d’essais de la rédaction du New York Times : cent idées pour votre prochaine lecture."
+      de: "Die jährliche Auswahl an Belletristik und Sachbüchern der New-York-Times-Redaktion: hundert Ideen für die nächste Lektüre."
+      it: "La selezione annuale di narrativa e saggistica della redazione del New York Times: cento idee per la prossima lettura."
+      pt: "A seleção anual de ficção e não ficção da equipa do New York Times: cem ideias para a tua próxima leitura."
+    detalle:
+      es:
+        - "Entre los elegidos están «John of John», de Douglas Stuart; «American Hagwon», de Min Jin Lee, y «The Disappearers», de Marlon James."
+        - "La lista está en inglés y puede requerir suscripción al periódico; algunos títulos quizá no tengan aún traducción."
+      en:
+        - "Among those chosen are “John of John” by Douglas Stuart, “American Hagwon” by Min Jin Lee and “The Disappearers” by Marlon James."
+        - "Access may require a subscription to the newspaper."
+      fr:
+        - "Parmi les titres retenus : « John of John » de Douglas Stuart, « American Hagwon » de Min Jin Lee et « The Disappearers » de Marlon James."
+        - "La liste est en anglais et peut nécessiter un abonnement au journal ; certains titres ne sont peut-être pas encore traduits."
+      de:
+        - "Ausgewählt wurden unter anderem „John of John“ von Douglas Stuart, „American Hagwon“ von Min Jin Lee und „The Disappearers“ von Marlon James."
+        - "Die Liste ist auf Englisch und erfordert möglicherweise ein Abo der Zeitung; manche Titel sind vielleicht noch nicht übersetzt."
+      it:
+        - "Tra i titoli scelti ci sono «John of John» di Douglas Stuart, «American Hagwon» di Min Jin Lee e «The Disappearers» di Marlon James."
+        - "La lista è in inglese e può richiedere l’abbonamento al giornale; alcuni titoli potrebbero non essere ancora tradotti."
+      pt:
+        - "Entre os escolhidos estão «John of John», de Douglas Stuart, «American Hagwon», de Min Jin Lee, e «The Disappearers», de Marlon James."
+        - "A lista está em inglês e pode exigir assinatura do jornal; alguns títulos talvez ainda não tenham tradução."
