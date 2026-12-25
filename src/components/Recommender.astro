@@ -1,0 +1,251 @@
+---
+// Recomendador de la portada: tres preguntas (dónde, cuándo, con quién) y unas pocas propuestas con su motivo. El tiempo (Open-Meteo, sin clave)
+// se mira siempre. Los planes de los próximos días van incrustados y se elige en el navegador con src/lib/recomendar.js, que es donde está la lógica.
+// En localStorage: provincia, compañía, edades y lo que el visitante marca como hecho. No sale de su navegador.
+import { t, url, INTL_LOCALE } from '../i18n/ui.js';
+import { RECO } from '../i18n/recomendador.js';
+import { SOL } from '../lib/sol.js';
+import { plans, TODAY, geo, slugify, isDated, isPlace, isCourse, overlaps, span, ptitle, inLang } from '../lib/data.js';
+import { isProposal, priceOf, agesOf, placeIndoor, eventIndoor, nearestProvince, groupOf, AGES } from '../lib/recomendar.js';
+import capitals from '../../config/provincias-geo.json';
+
+const { lang } = Astro.props;
+const L = t[lang];
+const S = L.today;
+const R = RECO[lang];
+
+const addDays = (iso, n) => { const d = new Date(iso + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
+// Margen de un día por detrás por si el despliegue diario se retrasa: el navegador filtra con la fecha real de Madrid.
+const from = addDays(TODAY, -1);
+const days = Array.from({ length: 10 }, (_, i) => addDays(from, i));
+
+const ccaaOf = new Map(geo.flatMap((c) => c.provincias.map((pv) => [pv, c.slug])));
+const provinceOf = (p) => {
+  const pl = p.place || {};
+  if (pl.scope !== 'local') return null;
+  if (pl.provincia) return ccaaOf.has(pl.provincia) ? pl.provincia : null;
+  return pl.lat && pl.lon ? nearestProvince(pl.lat, pl.lon, capitals) : null; // la agenda de Euskadi trae coordenadas, pero no provincia
+};
+
+const groups = new Map();
+for (const p of inLang(plans, lang)) {
+  const fixed = isPlace(p) && p.group !== 'rutas'; // las rutas duran varios días
+  if (!fixed && !(p.kind === 'evento' && isDated(p) && overlaps(p, from, days.at(-1)) && !isCourse(p) && isProposal(p, span(p)))) continue;
+  const pr = provinceOf(p);
+  if (!pr) continue;
+  const it = { id: p.slug, t: ptitle(p, lang), pr, g: groupOf(p.topics) };
+  if (fixed) it.p = 1; else { it.s = p.start; it.e = p.end || p.start; it.d = span(p); }
+  if (p.time) it.h = p.time;
+  const indoor = fixed ? placeIndoor(p) : eventIndoor(p);
+  if (indoor != null) it.i = indoor ? 1 : 0;
+  const price = priceOf(p), ages = agesOf(p);
+  if (price != null) it.c = price;
+  if (ages) it.a = ages;
+  if (p.topics?.includes('ninos')) it.k = 1;
+  if (p.trend) it.tr = 1;
+  if (p.place.venue) it.v = p.place.venue;
+  if (p.place.municipio && p.place.municipio.toLowerCase() !== pr.toLowerCase()) it.mu = p.place.municipio;
+  if (!groups.has(pr)) groups.set(pr, []);
+  groups.get(pr).push(it);
+}
+// Para que la portada no engorde con Madrid, de cada día se guardan los mejores de cada clase: en general, con niños, gratis y baratos.
+const rank = (a, b) => ((a.d <= 3 ? 0 : 1) - (b.d <= 3 ? 0 : 1)) || ((b.tr || 0) - (a.tr || 0)) || a.d - b.d || a.s.localeCompare(b.s);
+const CUTS = [[7, () => true], [4, (x) => x.k], [3, (x) => x.c === 0 && !x.k], [2, (x) => x.c > 0 && x.c <= 10]];
+const items = [];
+for (const list of groups.values()) {
+  const dated = list.filter((x) => !x.p).sort(rank), keep = new Set(list.filter((x) => x.p));
+  for (const day of days) for (const [n, ok] of CUTS) dated.filter((x) => x.s <= day && x.e >= day && ok(x)).slice(0, n).forEach((x) => keep.add(x));
+  items.push(...keep);
+}
+const provs = Object.fromEntries([...groups].map(([pv, list]) => [pv, { ll: capitals[pv], k: list.length, h: url.province(lang, ccaaOf.get(pv), slugify(pv)) }]));
+const data = { items, provs, base: url.plan(lang, '~'), loc: INTL_LOCALE[lang], today: TODAY, r: R, s: { city: S.cityPlaceholder, intro: R.intro, until: S.until, more: S.more, far: S.far, denied: L.nearDenied, loading: L.nearLoading, free: L.free_, indoor: L.indoor, sun: SOL[lang] } };
+---
+<section class="today reco" data-search-hide aria-labelledby="reco-h">
+  <h2 id="reco-h">{R.heading}</h2>
+  <p class="muted" id="reco-intro">{R.intro}</p>
+
+  <form id="reco-form" hidden>
+    <div class="reco-q">
+      <label class="reco-label" for="reco-city">{R.where}</label>
+      <div class="reco-opts">
+        <select id="reco-city"></select>
+        <button class="button button--ghost" type="button" id="reco-geo">{L.nearButton}</button>
+      </div>
+    </div>
+    <div class="reco-q" role="group" aria-labelledby="reco-l-when">
+      <span class="reco-label" id="reco-l-when">{R.when}</span>
+      <div class="reco-opts">
+        <button class="chip" type="button" data-day="today">{S.dayToday}</button>
+        <button class="chip" type="button" data-day="tomorrow">{S.dayTomorrow}</button>
+        <button class="chip" type="button" data-day="weekend">{S.dayWeekend}</button>
+      </div>
+    </div>
+    <div class="reco-q" role="group" aria-labelledby="reco-l-who">
+      <span class="reco-label" id="reco-l-who">{R.who}</span>
+      <div class="reco-opts">{['solo', 'pareja', 'amigos', 'ninos'].map((k) => <button class="chip" type="button" data-who={k}>{R[k]}</button>)}</div>
+    </div>
+    <div class="reco-q" role="group" aria-labelledby="reco-l-ages" id="reco-ages" hidden>
+      <span class="reco-label" id="reco-l-ages">{R.ages}</span>
+      <div class="reco-opts">{Object.keys(AGES).map((k) => <button class="chip" type="button" data-age={k}>{R.years.replace('{a}', k.replace('-', '–'))}</button>)}</div>
+    </div>
+    <div class="reco-q" role="group" aria-labelledby="reco-l-budget" id="reco-budget" hidden>
+      <span class="reco-label" id="reco-l-budget">{R.budget}</span>
+      <div class="reco-opts">{['any', 'cheap', 'free'].map((k) => <button class="chip" type="button" data-budget={k}>{R[k]}</button>)}</div>
+    </div>
+  </form>
+
+  <div id="reco-panel" hidden>
+    <h3 id="reco-title" tabindex="-1"></h3>
+    <p class="muted" id="reco-wx"></p>
+    <div id="reco-sun"></div>
+    <p class="notice" id="reco-note" hidden></p>
+    <div id="reco-out" aria-live="polite"></div>
+    <div class="today-actions">
+      <button class="button" type="button" id="reco-others">{R.others}</button>
+      <a class="more-link" id="reco-more" href="#"></a>
+    </div>
+    <p class="muted reco-done" id="reco-done" hidden><span></span> <button type="button" id="reco-undo">{R.undo}</button></p>
+  </div>
+  <script type="application/json" id="reco-data" set:html={JSON.stringify(data).replace(/</g, '\\u003c')} />
+  <noscript><p class="muted">{S.noscript}</p></noscript>
+</section>
+
+<script>
+  import { sunHtml } from '../lib/sol.js';
+  import { recommend, rangeOf, LATE, AGES } from '../lib/recomendar.js';
+  const { items, provs, base, loc, today: built, r, s } = JSON.parse(document.getElementById('reco-data').textContent);
+  const $ = (id) => document.getElementById(id);
+  const esc = (x) => String(x ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const fill = (tpl, v) => tpl.replace(/\{(\w+)\}/g, (m, k) => (v[k] ?? m));
+  const store = {
+    get: (k) => { try { return localStorage.getItem(k); } catch { return null; } },
+    set: (k, v) => { try { if (v) localStorage.setItem(k, v); else localStorage.removeItem(k); } catch { /* sin almacenamiento, seguimos */ } },
+  };
+  // La fecha y la hora se toman en el navegador (Madrid): si el despliegue diario se retrasa, la web no se queda anclada al día anterior.
+  const todayIso = () => { try { return new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Madrid' }); } catch { return built; } };
+  const nowHm = () => { try { return new Date().toLocaleTimeString('en-GB', { timeZone: 'Europe/Madrid', hour: '2-digit', minute: '2-digit' }); } catch { return ''; } };
+  const fmt = (iso, o) => new Intl.DateTimeFormat(loc, { ...o, timeZone: 'UTC' }).format(new Date(iso + 'T12:00:00Z'));
+  const short = (iso) => fmt(iso, { day: 'numeric', month: 'short', ...(iso.slice(0, 4) !== todayIso().slice(0, 4) ? { year: 'numeric' } : {}) });
+  const cap = (x) => x.charAt(0).toUpperCase() + x.slice(1);
+
+  const names = Object.keys(provs).sort((a, b) => a.localeCompare(b, 'es'));
+  $('reco-city').innerHTML = `<option value="">${esc(s.city)}</option>` + names.map((n) => `<option>${esc(n)}</option>`).join('');
+  $('reco-form').hidden = false;
+
+  const doneList = () => (store.get('sp-done') || '').split('|').filter(Boolean);
+  const saved = store.get('sp-city'), who0 = store.get('sp-who');
+  const st = {
+    city: saved && provs[saved] ? saved : null,
+    day: nowHm() >= LATE ? 'tomorrow' : 'today',
+    who: ['solo', 'pareja', 'amigos', 'ninos'].includes(who0) ? who0 : null,
+    ages: (store.get('sp-ages') || '').split('|').filter((a) => AGES[a]),
+    budget: 'any', seen: new Set(), shown: [], ended: false,
+  };
+
+  // Previsión por provincia (en su capital). Se pide una vez y se reutiliza.
+  const cache = {};
+  const forecast = (city) => (cache[city] ||= fetch(`https://api.open-meteo.com/v1/forecast?latitude=${provs[city].ll[0]}&longitude=${provs[city].ll[1]}&daily=precipitation_probability_max,temperature_2m_max,sunrise,sunset&timezone=auto&forecast_days=9`)
+    .then((x) => x.json()).then((j) => j.daily || null).catch(() => null));
+
+  const card = ({ x, day, why }, several) => {
+    const when = [several ? cap(fmt(day, { weekday: 'long' })) : '', x.h || '', !x.p && x.d > 0 ? s.until.replace('{d}', short(x.e)) : ''].filter(Boolean).join(', ');
+    const meta = [when, [x.v, x.mu].filter(Boolean).join(', ')].filter(Boolean).map((m) => `<span>${esc(m)}</span>`).join('')
+      + (x.c === 0 ? `<span class="tag">${esc(s.free)}</span>` : '') + (x.i === 1 ? `<span class="tag">${esc(s.indoor)}</span>` : '');
+    // Dos motivos bastan; el aviso de horario de los lugares fijos se dice siempre.
+    const keys = [...why.filter(([k]) => k !== 'place').slice(0, 2), ...why.filter(([k]) => k === 'place')];
+    const text = keys.map(([k, v]) => fill(r.why[k], { ...v, d: v.d && short(v.d), c: v.c?.toLocaleString(loc) })).join(' ');
+    return `<li><a class="title" href="${esc(base.replace('~', x.id))}">${esc(x.t)}</a>${meta ? `<span class="plan-meta">${meta}</span>` : ''}
+      <p class="reco-why">${esc(text)}</p>
+      <button class="reco-did" type="button" data-done="${esc(x.id)}" aria-label="${esc(fill(r.doneLabel, { t: x.t }))}">${esc(r.done)}</button></li>`;
+  };
+
+  const press = (attr, on) => document.querySelectorAll(`#reco-form [data-${attr}]`).forEach((b) => b.setAttribute('aria-pressed', String(on(b.dataset[attr]))));
+  let seq = 0;
+  async function render() {
+    const mine = ++seq, city = st.city;
+    press('day', (v) => v === st.day); press('who', (v) => v === st.who); press('age', (v) => st.ages.includes(v)); press('budget', (v) => v === st.budget);
+    $('reco-city').value = city || '';
+    $('reco-ages').hidden = st.who !== 'ninos';
+    $('reco-budget').hidden = !city;
+    $('reco-panel').hidden = !city;
+    if (!city) return;
+    $('reco-intro').hidden = true;
+    const t0 = todayIso(), [from, to] = rangeOf(st.day, t0, nowHm());
+    // Se espera a la previsión para no enseñar unas propuestas y cambiarlas al momento; si tarda, se sigue sin ella.
+    const daily = await Promise.race([forecast(city), new Promise((ok) => setTimeout(ok, 2500, null))]);
+    if (mine !== seq) return;
+    const wx = {};
+    (daily?.time || []).forEach((d, i) => { if (d >= from && d <= to && daily.temperature_2m_max[i] != null) wx[d] = { p: daily.precipitation_probability_max[i] ?? 0, t: Math.round(daily.temperature_2m_max[i]) }; });
+
+    const done = doneList();
+    const ask = () => recommend(items, { city, from, to, today: t0, now: nowHm(), who: st.who, ages: st.ages, budget: st.budget === 'any' ? null : st.budget, wx, done: new Set(done), skip: st.seen, n: 4 });
+    let list = ask();
+    st.ended = !list.length && st.seen.size > 0;
+    if (st.ended) { st.seen.clear(); list = ask(); }
+    st.shown = list.map((p) => p.x.id);
+
+    $('reco-title').textContent = fill(r.title, { city });
+    const known = Object.entries(wx);
+    $('reco-wx').textContent = known.length ? known.map(([d, w]) => fill(r.day, { day: cap(fmt(d, { weekday: 'long' })), ...w })).join(' · ') : r.noWx;
+    $('reco-sun').innerHTML = from === to && wx[from] ? sunHtml(daily, daily.time.indexOf(from), s.sun) : '';
+    $('reco-note').hidden = !st.ended || !list.length;
+    $('reco-note').textContent = r.end;
+    $('reco-out').innerHTML = list.length ? `<ol class="plan-list">${list.map((c) => card(c, from !== to)).join('')}</ol>` : `<p class="empty">${esc(fill(r.empty, { city }))}</p>`;
+    $('reco-others').hidden = list.length < 4 && !st.seen.size;
+    $('reco-more').href = provs[city].h;
+    $('reco-more').textContent = s.more.replace('{city}', city);
+    $('reco-done').hidden = !done.length;
+    $('reco-done').querySelector('span').textContent = fill(r.undone, { n: done.length });
+  }
+
+  // Cualquier respuesta nueva empieza de cero la tanda de propuestas.
+  const change = (o) => { Object.assign(st, o); st.seen.clear(); store.set('sp-city', st.city); store.set('sp-who', st.who); store.set('sp-ages', st.ages.join('|')); render(); };
+  $('reco-form').addEventListener('submit', (e) => e.preventDefault());
+  $('reco-city').addEventListener('change', (e) => change({ city: e.target.value || null }));
+  $('reco-form').addEventListener('click', (e) => {
+    const b = e.target.closest('.chip'); if (!b) return;
+    const { day, who, age, budget } = b.dataset;
+    if (day) change({ day });
+    else if (who) change({ who: st.who === who ? null : who });
+    else if (age) change({ ages: st.ages.includes(age) ? st.ages.filter((a) => a !== age) : [...st.ages, age] });
+    else if (budget) change({ budget });
+  });
+  $('reco-others').addEventListener('click', async () => { st.shown.forEach((id) => st.seen.add(id)); await render(); $('reco-title').focus(); });
+  $('reco-out').addEventListener('click', async (e) => {
+    const b = e.target.closest('[data-done]'); if (!b) return;
+    store.set('sp-done', [...doneList(), b.dataset.done].slice(-300).join('|'));
+    await render(); $('reco-title').focus(); // el botón pulsado ya no existe
+  });
+  $('reco-undo').addEventListener('click', async () => { store.set('sp-done', ''); await render(); $('reco-title').focus(); });
+
+  const km = ([a, b], c, d) => { const q = Math.PI / 180; return 12742 * Math.asin(Math.sqrt(Math.sin(((c - a) * q) / 2) ** 2 + Math.cos(a * q) * Math.cos(c * q) * Math.sin(((d - b) * q) / 2) ** 2)); };
+  $('reco-geo').addEventListener('click', () => {
+    const say = (x) => { $('reco-intro').hidden = false; $('reco-intro').textContent = x; };
+    if (!navigator.geolocation) { say(s.denied); return; }
+    say(s.loading);
+    navigator.geolocation.getCurrentPosition(({ coords: c }) => {
+      const [best] = names.map((n) => [n, km(provs[n].ll, c.latitude, c.longitude)]).sort((a, b) => a[1] - b[1]);
+      // Si la provincia más cercana queda lejos, mejor decirlo que enseñar planes de otra punta de España.
+      if (best && best[1] <= 150) { say(s.intro); change({ city: best[0] }); } else say(s.far);
+    }, () => say(s.denied), { timeout: 10000, maximumAge: 600000 });
+  });
+  render();
+</script>
+
+<style is:global>
+  .reco form { display: grid; gap: 1.1rem; margin-top: 1.25rem; }
+  .reco form[hidden], .reco [hidden] { display: none; }
+  .reco-q { display: grid; gap: 0.5rem; }
+  .reco-label { font-weight: 600; letter-spacing: -0.02em; }
+  .reco-opts { display: flex; flex-wrap: wrap; gap: 0.625rem; align-items: center; }
+  @media (min-width: 46rem) { .reco-q { grid-template-columns: 13rem minmax(0, 1fr); align-items: center; } }
+  #reco-panel { margin-top: 1.75rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+  #reco-title { margin-bottom: 0.35rem; }
+  #reco-title:focus { outline: none; }
+  #reco-wx { font-size: 0.9375rem; margin-bottom: 0.75rem; }
+  .reco .plan-list li { position: relative; }
+  .reco-why { margin: 0; font-size: 0.9375rem; }
+  .reco-did, .reco-done button { font: inherit; font-size: 0.875rem; justify-self: start; min-height: 2rem; padding: 0.25rem 0; border: 0; background: none; color: var(--ink-soft); text-decoration: underline; text-underline-offset: 0.2em; text-decoration-color: var(--line); cursor: pointer; }
+  .reco-did:hover, .reco-done button:hover { color: var(--ink); text-decoration-color: currentColor; }
+  .reco-done { font-size: 0.875rem; margin: 1rem 0 0; }
+</style>

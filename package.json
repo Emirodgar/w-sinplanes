@@ -5,7 +5,7 @@
     "pipeline": "node scripts/pipeline.mjs",
     "site-data": "node scripts/site-data.mjs",
     "check-sources": "node scripts/check-sources.mjs",
-    "test": "node --test scripts/test/listados.test.mjs",
+    "test": "node --test scripts/test/listados.test.mjs scripts/test/recomendador.test.mjs",
     "check-skeleton": "node scripts/check-skeleton.mjs",
     "predev": "node scripts/site-data.mjs",
     "dev": "astro dev",

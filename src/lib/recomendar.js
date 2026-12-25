@@ -1,0 +1,195 @@
+// Recomendador de la portada: de los planes de una zona, elige unos pocos que encajen con las circunstancias y dice por qué.
+// Sin dependencias: lo usan el servidor (qué planes sirven), el navegador (elegir) y las pruebas.
+// Los motivos salen siempre de un dato del plan o de la previsión. Si no hay dato, no se dice.
+
+const text = (p) => [p.title?.es, p.summary?.es].filter(Boolean).join(' ');
+
+/* ---------- Servidor: qué planes valen y qué sabemos de ellos ---------- */
+
+const OFF = /\banulad[oa]s?\b|\bcancelad[oa]s?\b|\bsuspendid[oa]s?\b|\baplazad[oa]s?\b|\bagotad[oa]s?\b/i;
+// Están en las agendas, pero no son algo a lo que ir hoy: hay que apuntarse antes, duran un trimestre o no son un plan.
+const NOT_A_PLAN = /\b(residencias?|convocatorias?|concurso|certamen|inscripci[óo]n|matr[íi]cula|clubs?|clubes|curso|cursos|campamentos?|colonias|ludotecas?|bebeteca|intercambio de libros|voluntariado|actividades mensuales|tertulia)\b/i;
+const OPEN_DAILY = /exposici[óo]n|muestra|museo|bel[ée]n|nacimiento|luces|iluminaci[óo]n|mercad|pista de hielo|inmersiv|musical/i;
+
+/** ¿Se puede proponer un plan con fecha para un día concreto? `days`: lo que dura (0 = un solo día). */
+export function isProposal(p, days) {
+  if (OFF.test(p.title?.es || '') || OFF.test(p.price || '')) return false;
+  if (NOT_A_PLAN.test(p.title?.es || '')) return false;
+  // Lo que dura semanas y no es una exposición o similar suele ser un taller de un día a la semana, y la agenda no dice cuál.
+  return days <= 14 || (!p.time && days <= 400 && OPEN_DAILY.test(text(p)));
+}
+
+const FREE = /^\s*(gratis|gratuit[oa]s?|(entrada|acceso|actividad(es)?) (libre|gratuit[oa]s?))/i;
+export const isFree = (p) => p.free === true || FREE.test(p.price || '');
+/** Precio más bajo publicado, en euros; null si la fuente no lo dice. */
+export function priceOf(p) {
+  if (isFree(p)) return 0;
+  const n = [...String(p.price || '').matchAll(/(\d+(?:[.,]\d+)?)(?=\s*(?:€|euros?|[/a-]\s*\d))/gi)].map((m) => parseFloat(m[1].replace(',', '.')));
+  return n.length ? Math.min(...n) : null;
+}
+
+/** Edades recomendadas [desde, hasta] si el texto las dice; null si no. */
+export function agesOf(p) {
+  const s = text(p);
+  let m = s.match(/\b(\d{1,2})\s*(?:a|y|-|–|hasta)\s*(?:los\s*)?(\d{1,2})\s*(años|meses)/i);
+  if (m && +m[1] <= +m[2]) return m[3].toLowerCase() === 'meses' ? [0, Math.max(1, Math.floor(m[2] / 12))] : [+m[1], +m[2]];
+  m = s.match(/\b(?:a partir de|desde|mayores de|más de)\s+(?:los\s+)?(\d{1,2})\s*años/i);
+  if (m) return [+m[1], 99];
+  return /\bbeb[ée]s?\b/i.test(s) ? [0, 3] : null;
+}
+
+/** A cubierto o no, según la agenda. Si dice «al aire libre» de algo que es claramente de interior, no nos fiamos. */
+export function eventIndoor(p) {
+  if (p.indoor === false && /exposici[óo]n|museo|biblioteca|cine\b|centro cultural|casa de cultura|aretoa/i.test(`${p.title?.es || ''} ${p.place?.venue || ''}`)) return null;
+  return p.indoor ?? null;
+}
+
+/** Los lugares fijos no dicen si son a cubierto: se deduce solo cuando el nombre no deja dudas. */
+export function placeIndoor(p) {
+  const name = p.title?.es || '';
+  if (/^(cueva|gruta)\b/i.test(name)) return true;
+  if (p.topics?.some((t) => t === 'parques' || t === 'naturaleza')) return false;
+  if (/^(plaza|puerta|barrio|puente|parque|jard[íi]n|muralla)/i.test(name)) return false;
+  if (/^(museo|teatro-museo|catedral|concatedral|bas[íi]lica|iglesia|galer[íi]a|colecci[óo]n|instituto|centre pompidou|centro bot[íi]n|centro gallego|iaacc|domus)\b/i.test(name)) return true;
+  return null;
+}
+
+const km = (a, b, c, d) => {
+  const r = Math.PI / 180, x = Math.sin(((c - a) * r) / 2) ** 2 + Math.cos(a * r) * Math.cos(c * r) * Math.sin(((d - b) * r) / 2) ** 2;
+  return 12742 * Math.asin(Math.sqrt(x));
+};
+/** Provincia cuya capital queda más cerca de un punto, si está a `max` km o menos. `capitals`: { provincia: [lat, lon] }. */
+export function nearestProvince(la, lo, capitals, max = 60) {
+  let best = null, bd = max;
+  for (const [name, [a, b]] of Object.entries(capitals)) { const d = km(la, lo, a, b); if (d <= bd) { bd = d; best = name; } }
+  return best;
+}
+
+const GROUPS = [['deporte', 'deporte'], ['gastronomia', 'gastronomia'], ['parques', 'naturaleza'], ['naturaleza', 'naturaleza'], ['museos', 'museos'], ['musica', 'musica'], ['navidad', 'fiestas'], ['fiestas', 'fiestas'], ['libros', 'libros'], ['pantalla', 'cine']];
+export const groupOf = (topics = []) => GROUPS.find(([t]) => topics.includes(t))?.[1] || 'cultura';
+
+/* ---------- Navegador: elegir ---------- */
+
+export const AGES = { '0-3': [0, 3], '4-7': [4, 7], '8-12': [8, 12], '13+': [13, 17] };
+export const CHEAP = 10;
+const LIKES = {
+  solo: ['museos', 'libros', 'cine', 'naturaleza', 'cultura'],
+  pareja: ['musica', 'gastronomia', 'museos', 'naturaleza'],
+  amigos: ['fiestas', 'gastronomia', 'deporte', 'musica'],
+};
+const hash = (s) => { let h = 7; for (const c of s) h = (h * 31 + c.charCodeAt(0)) >>> 0; return (h % 1000) / 1000; };
+const cycle = (title) => (title.includes(':') ? title.split(':')[0] : ''); // «Ciclo 2026: grupo A» y «Ciclo 2026: grupo B»
+const daysBetween = (a, b) => Math.round((Date.parse(b + 'T12:00:00Z') - Date.parse(a + 'T12:00:00Z')) / 864e5);
+
+/** Cómo afecta el tiempo de un día: 'rain' | 'heat' | 'cold' invitan a quedarse a cubierto; 'good', a salir; null, da igual o no se sabe. */
+export function weatherKind(w) {
+  if (!w) return null;
+  if (w.p >= 60) return 'rain';
+  if (w.t >= 35) return 'heat';
+  if (w.t <= 5) return 'cold';
+  return w.p <= 25 && w.t >= 12 ? 'good' : null;
+}
+
+/** Días que abarca una respuesta, con la misma regla de fin de semana que weekendRange(). Ya de noche, el fin de semana empieza mañana. */
+export function rangeOf(when, today, now = '') {
+  const add = (n) => new Date(Date.parse(today + 'T12:00:00Z') + n * 864e5).toISOString().slice(0, 10);
+  if (when === 'today') return [today, today];
+  if (when === 'tomorrow') return [add(1), add(1)];
+  const d = new Date(today + 'T12:00:00Z').getUTCDay();
+  if (d === 0) return [today, today];
+  return [d >= 5 ? add(now >= LATE ? 1 : 0) : add(5 - d), add(7 - d)];
+}
+export const LATE = '21:00'; // a partir de aquí, el día ya casi no tiene nada que ofrecer
+
+/**
+ * Elige hasta `n` propuestas variadas. Cada item: { id, t, pr, s, e, d, h, i, c, k, a, g, p, tr }
+ * (p = lugar fijo, sin fecha; c = precio, 0 gratis; a = edades; g = grupo; tr = en tendencia).
+ * Devuelve [{ x, day, why: [[clave, valores]] }], con los motivos por orden de peso.
+ */
+export function recommend(items, { city, from, to, today, now = '', who = null, ages = [], budget = null, wx = {}, done = new Set(), skip = new Set(), n = 4 }) {
+  const scored = [];
+  for (const x of items) {
+    if (x.pr !== city || done.has(x.id) || skip.has(x.id)) continue;
+    if (!x.p && (x.s > to || x.e < from)) continue;
+    const isToday = from === today && to === today;
+    if (isToday && x.d === 0 && x.h && now && x.h < now) continue; // ya ha empezado
+    if (budget === 'free' && x.c !== 0) continue;
+    if (budget === 'cheap' && !(x.c != null && x.c <= CHEAP)) continue;
+
+    const why = [];
+    let score = hash(x.id + today) + (x.tr ? 0.5 : 0);
+
+    // Con quién
+    if (who === 'ninos') {
+      const bands = ages.map((a) => AGES[a]).filter(Boolean);
+      if (x.a && x.a[0] >= 18) continue;
+      if (x.a && bands.length) {
+        if (!bands.every(([lo, hi]) => x.a[0] <= hi && x.a[1] >= lo)) continue;
+        score += 3;
+      }
+      // Un plan con fecha que no está marcado como infantil no se propone con niños, salvo con adolescentes.
+      const teen = bands.length > 0 && bands.every(([lo]) => lo >= 13);
+      if (!x.k && !x.p && !teen) continue;
+      if (x.k) score += 3; else if (x.g === 'naturaleza') score += 1.5;
+      if (x.a) why.push([x.a[1] >= 18 ? 'ageFrom' : 'age', { a: x.a[0], b: x.a[1] }, 6]);
+      else if (x.k) why.push(['kids', {}, 2]);
+    } else if (who) {
+      if (x.a && x.a[1] < 18) continue;
+      if (x.k) score -= 3;
+      if (LIKES[who]?.includes(x.g)) { score += 1.5; why.push([who, {}, 1]); }
+    }
+
+    // Qué día y con qué tiempo: si dura varios, el día del rango que mejor le vaya.
+    const first = x.p || x.s < from ? from : x.s, last = x.p || x.e > to ? to : x.e;
+    const fit = (day) => {
+      const k = weatherKind(wx[day]);
+      if (k === 'good') return x.i === 0 ? 2 : 0;
+      if (!k) return 0;
+      return x.i === 1 ? 3 : x.i === 0 ? -4 : 0;
+    };
+    let day = first;
+    for (let i = 1; i <= daysBetween(first, last); i++) {
+      const c = new Date(Date.parse(first + 'T12:00:00Z') + i * 864e5).toISOString().slice(0, 10);
+      if (fit(c) > fit(day)) day = c;
+    }
+    const f = fit(day), kind = weatherKind(wx[day]);
+    score += f;
+    if (f > 0) why.push([kind === 'good' ? 'dry' : kind, { p: wx[day].p, t: wx[day].t }, 5]);
+
+    // Oportunidad
+    if (x.p) { score -= 1; if (x.i !== 0 || !why.length) why.push(['place', {}, 0]); }
+    else if (x.d === 0) { score += 3; why.push(['once', {}, 3]); }
+    else {
+      score += x.d <= 14 ? 1 : 0;
+      const left = daysBetween(day, x.e);
+      if (left === 0) { score += 2; why.push(['last', {}, 4]); }
+      else if (left <= 3) { score += 1; why.push(['ends', { d: x.e }, 4]); }
+    }
+    // De noche, lo que no tiene hora (museos, exposiciones, parques) seguramente está cerrado.
+    if (isToday && now >= '18:30' && !x.h) score -= 5;
+
+    if (x.c === 0) { score += 0.5; why.push(['free', {}, budget ? 5 : 1.5]); }
+    else if (x.c != null && x.c <= CHEAP) why.push(['cheap', { c: x.c }, budget ? 5 : 2]);
+
+    scored.push({ x, day, score, why: why.sort((a, b) => b[2] - a[2]).map(([k, v]) => [k, v]) });
+  }
+
+  // Variedad: cada propuesta del mismo tipo o del mismo sitio que otra ya elegida pierde puntos.
+  const out = [];
+  while (out.length < n && scored.length) {
+    let bi = 0, bs = -Infinity;
+    scored.forEach((c, i) => {
+      let s = c.score;
+      for (const o of out) {
+        if (o.x.g === c.x.g) s -= 2;
+        if (c.x.v && o.x.v === c.x.v) s -= 3;
+        if (cycle(c.x.t) && cycle(c.x.t) === cycle(o.x.t)) s -= 5;
+      }
+      if (s > bs) { bs = s; bi = i; }
+    });
+    const [{ x, day, why }] = scored.splice(bi, 1);
+    if (out.some((o) => o.x.t === x.t)) continue; // la misma función en otro día u otro centro
+    out.push({ x, day, why });
+  }
+  return out;
+}

@@ -1,0 +1,115 @@
+// npm test · El recomendador de la portada propone lo que encaja y da motivos ciertos.
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { isProposal, priceOf, agesOf, placeIndoor, eventIndoor, nearestProvince, rangeOf, recommend } from '../../src/lib/recomendar.js';
+import { RECO } from '../../src/i18n/recomendador.js';
+import { readJSON } from '../lib/util.mjs';
+
+const D = '2027-03-06', D2 = '2027-03-07';
+const item = (id, o = {}) => ({ id, t: id, pr: 'Madrid', s: D, e: D, d: 0, c: null, g: 'cultura', ...o });
+const place = (id, o = {}) => ({ id, t: id, pr: 'Madrid', p: 1, c: null, g: 'museos', ...o });
+const run = (items, o = {}) => recommend(items, { city: 'Madrid', from: D, to: D, today: '2027-03-05', ...o });
+const ids = (r) => r.map((x) => x.x.id);
+const why = (r, id) => r.find((x) => x.x.id === id).why.map(([k]) => k);
+const p = (es, o = {}) => ({ title: { es }, ...o });
+
+test('anulados, agotados, residencias y talleres semanales no se proponen', () => {
+  assert.equal(isProposal(p("Exposición 'Instantes' (ANULADA)"), 25), false);
+  assert.equal(isProposal(p('Concierto', { price: '27 / 30 € (AGOTADAS)' }), 0), false);
+  assert.equal(isProposal(p('Club de lectura en Alemán', { time: '18:00' }), 300), false);
+  assert.equal(isProposal(p('Meditación para principiantes', { time: '19:00' }), 200), false);
+  assert.equal(isProposal(p("Exposición 'El arte de guardar'"), 100), true);
+  assert.equal(isProposal(p('Teatro de títeres', { time: '12:00' }), 0), true);
+});
+test('precio: gratis aunque la fuente lo marque como de pago, y null si no se sabe', () => {
+  assert.equal(priceOf({ free: false, price: 'Acceso gratuito previa retirada' }), 0);
+  assert.equal(priceOf({ price: '12/14€' }), 12);
+  assert.equal(priceOf({ price: '6,00€-4,50€' }), 4.5);
+  assert.equal(priceOf({ price: 'Desde 14,90 euros' }), 14.9);
+  assert.equal(priceOf({ price: 'Tarifas del museo' }), null);
+  assert.equal(priceOf({ price: null }), null);
+});
+test('edades: solo si el texto las dice', () => {
+  assert.deepEqual(agesOf(p('Taller para niños de 8 a 12 años')), [8, 12]);
+  assert.deepEqual(agesOf(p('Recomendada a partir de 4 años')), [4, 99]);
+  assert.deepEqual(agesOf(p('Música para bebés')), [0, 3]);
+  assert.equal(agesOf(p('Belén con más de 120 figuras')), null);
+});
+test('lugares fijos: a cubierto solo si el nombre lo deja claro', () => {
+  assert.equal(placeIndoor(p('Museo Nacional del Prado', { topics: ['museos'] })), true);
+  assert.equal(placeIndoor(p('Parque del Buen Retiro', { topics: ['naturaleza', 'museos'] })), false);
+  assert.equal(placeIndoor(p('Gruta de las Maravillas', { topics: ['naturaleza'] })), true);
+  assert.equal(placeIndoor(p('Torre de Bujaco', { topics: ['museos'] })), null);
+});
+test('sin provincia pero con coordenadas: la capital más cercana', () => {
+  const caps = readJSON('config/provincias-geo.json');
+  assert.equal(nearestProvince(43.2569, -2.9234, caps), 'Bizkaia');
+  assert.equal(nearestProvince(42.8176, -1.6485, caps), 'Navarra');
+  assert.equal(nearestProvince(48.85, 2.35, caps), null);
+  assert.deepEqual(readJSON('config/geo.json').flatMap((c) => c.provincias).filter((n) => !caps[n]), []);
+});
+test('si llueve, a cubierto primero y con ese motivo; el aire libre, al final', () => {
+  const r = run([item('fuera', { i: 0 }), item('dentro', { i: 1 })], { wx: { [D]: { p: 80, t: 15 } } });
+  assert.deepEqual(ids(r), ['dentro', 'fuera']);
+  assert.ok(why(r, 'dentro').includes('rain'));
+  assert.ok(!why(r, 'fuera').some((k) => ['rain', 'dry'].includes(k)));
+});
+test('sin previsión no se habla del tiempo', () => {
+  assert.ok(!why(run([item('a', { i: 1 })]), 'a').some((k) => ['rain', 'heat', 'cold', 'dry'].includes(k)));
+});
+test('fin de semana: un plan de varios días va al día con mejor tiempo', () => {
+  const r = run([item('parque', { i: 0, e: D2, d: 1 })], { to: D2, wx: { [D]: { p: 90, t: 14 }, [D2]: { p: 5, t: 18 } } });
+  assert.equal(r[0].day, D2);
+});
+test('con niños: fuera lo de otra edad y lo que no es infantil; con hermanos, válido para todos', () => {
+  const list = [item('bebes', { k: 1, a: [0, 3] }), item('seis', { k: 1, a: [6, 12] }), item('todos', { k: 1, a: [3, 99] }), item('adultos')];
+  assert.deepEqual(ids(run(list, { who: 'ninos', ages: ['8-12'] })).sort(), ['seis', 'todos']);
+  assert.deepEqual(ids(run(list, { who: 'ninos', ages: ['0-3', '8-12'] })), ['todos']);
+});
+test('sin niños no se propone lo que es solo para ellos', () => {
+  assert.deepEqual(ids(run([item('taller', { k: 1, a: [6, 12] }), item('concierto')], { who: 'pareja' })), ['concierto']);
+});
+test('presupuesto: lo que no publica precio no pasa por gratis ni por barato', () => {
+  const list = [item('gratis', { c: 0 }), item('barato', { c: 6 }), item('caro', { c: 30 }), item('nosesabe')];
+  assert.deepEqual(ids(run(list, { budget: 'free' })), ['gratis']);
+  assert.deepEqual(ids(run(list, { budget: 'cheap' })).sort(), ['barato', 'gratis']);
+  assert.equal(run(list).length, 4);
+});
+test('hoy no se ofrece lo que ya ha empezado, y de noche lo que tiene hora va antes que un museo', () => {
+  const o = { today: D, now: '19:00' };
+  assert.deepEqual(ids(run([item('pasado', { h: '18:00' }), place('museo'), item('noche', { h: '21:00' })], o)), ['noche', 'museo']);
+});
+test('lo hecho y lo ya enseñado no vuelve, y no se repite el mismo título', () => {
+  const list = [item('a'), item('b'), item('c', { t: 'b' })];
+  assert.deepEqual(ids(run(list, { done: new Set(['a']) })).length, 1);
+  assert.deepEqual(ids(run([item('a'), item('b')], { skip: new Set(['b']) })), ['a']);
+});
+test('variedad: no salen cuatro conciertos si hay otra cosa', () => {
+  const list = [...Array(6)].map((_, i) => item('m' + i, { g: 'musica' })).concat(item('ruta', { g: 'naturaleza' }), item('libro', { g: 'libros' }));
+  const g = run(list).map((r) => r.x.g);
+  assert.ok(g.includes('naturaleza') && g.includes('libros'));
+});
+test('variedad: dos sesiones del mismo ciclo no van juntas si hay otra cosa', () => {
+  const r = run([item('a', { t: 'Ciclo: uno' }), item('b', { t: 'Ciclo: dos' }), item('c')], { n: 2 });
+  assert.ok(ids(r).includes('c'));
+});
+test('una exposición «al aire libre» no se da por buena', () => {
+  assert.equal(eventIndoor(p('Exposición Ertibil', { indoor: false })), null);
+  assert.equal(eventIndoor(p('Danza en la plaza', { indoor: false })), false);
+});
+test('fin de semana: el viernes incluye hoy, pero de noche empieza el sábado', () => {
+  assert.deepEqual(rangeOf('weekend', '2027-03-05', '12:00'), ['2027-03-05', '2027-03-07']);
+  assert.deepEqual(rangeOf('weekend', '2027-03-05', '23:00'), ['2027-03-06', '2027-03-07']);
+  assert.deepEqual(rangeOf('weekend', '2027-03-03', '23:00'), ['2027-03-05', '2027-03-07']);
+  assert.deepEqual(rangeOf('weekend', '2027-03-07', '23:00'), ['2027-03-07', '2027-03-07']);
+});
+test('cada motivo tiene texto en los seis idiomas y las mismas claves', () => {
+  const src = readFileSync(new URL('../../src/lib/recomendar.js', import.meta.url), 'utf8');
+  const keys = Object.keys(RECO.es.why).sort();
+  for (const [lang, r] of Object.entries(RECO)) {
+    assert.deepEqual(Object.keys(r).sort(), Object.keys(RECO.es).sort(), lang);
+    assert.deepEqual(Object.keys(r.why).sort(), keys, lang);
+  }
+  for (const k of keys) assert.ok(src.includes(`'${k}'`) || src.includes(`${k}:`), k);
+});
