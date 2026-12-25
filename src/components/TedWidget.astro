@@ -2,17 +2,16 @@
 // Charla TED del día: la elige el build (scripts/lib/ted.mjs), igual para todos los visitantes. Sin charlas, no sale.
 // Solo imagen, resumen propio y enlace a TED (con subtítulos en el idioma de la página si los hay): no se carga su reproductor.
 import ted from '../../data/ted.json';
-import { t } from '../i18n/ui.js';
+import { t, url } from '../i18n/ui.js';
 import { pickText } from '../lib/data.js';
+import { tedLink } from '../lib/ted.js';
 
 const { lang } = Astro.props;
 const L = t[lang];
 const c = ted.hoy;
 const title = c && pickText(c.titulo, lang);
 const text = c && pickText(c.resumen, lang);
-const subs = c?.subtitulos?.find((l) => l.split('-')[0] === lang);
-const href = c && `https://www.ted.com/talks/${c.charla}${subs ? `?language=${subs}` : ''}`;
-const audio = subs ? L.ted.subs : L.ted.audio;
+const { href, audio } = c ? tedLink(L, lang, c) : {};
 ---
 {c && (
   <section class="widget daily daily--ted" aria-labelledby="w-ted" data-search-hide>
@@ -33,6 +32,6 @@ const audio = subs ? L.ted.subs : L.ted.audio;
         <p class="book-synopsis daily-text" lang={text.lang !== lang ? text.lang : undefined}>{text.text}</p>
       </div>
     </div>
-    <a class="more" href={href} rel="noopener">{L.ted.more}</a>
+    <a class="more" href={url.ted(lang)}>{L.ted.all}</a>
   </section>
 )}

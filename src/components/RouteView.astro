@@ -4,6 +4,7 @@ import PlanView from './PlanView.astro';
 import ListView from './ListView.astro';
 import BooksView from './BooksView.astro';
 import PodcastsView from './PodcastsView.astro';
+import TedView from './TedView.astro';
 import RacesView from './RacesView.astro';
 import CuriositiesView from './CuriositiesView.astro';
 import CuriosityView from './CuriosityView.astro';
@@ -67,6 +68,7 @@ const split = (list) => ({ seasonal: list.filter((p) => p.kind === 'estacional')
 {r.type === 'movies' && <MoviesView lang={lang} route={r} />}
 
 {r.type === 'podcasts' && <PodcastsView lang={lang} route={r} />}
+{r.type === 'ted' && <TedView lang={lang} route={r} />}
 
 {r.type === 'curiosities' && <CuriositiesView lang={lang} route={r} />}
 

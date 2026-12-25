@@ -1,0 +1,88 @@
+---
+// Todas las charlas TED de config/ted.yml, con buscador y filtro por tema. No está en el menú: se llega desde la tarjeta de la portada.
+import Base from '../layouts/Base.astro';
+import ted from '../../data/ted.json';
+import { t } from '../i18n/ui.js';
+import { pickText, norm } from '../lib/data.js';
+import { tedLink } from '../lib/ted.js';
+
+const { lang, route } = Astro.props;
+const L = t[lang];
+const S = L.ted;
+// Primero la de hoy; el resto, en el orden del fichero.
+const list = ted.hoy ? [ted.hoy, ...ted.todas.filter((c) => c.id !== ted.hoy.id)] : [];
+const label = (id) => pickText(ted.temas[id], lang).text;
+const topics = Object.keys(ted.temas).filter((id) => list.some((c) => c.tema === id));
+const jsonld = {
+  '@context': 'https://schema.org', '@type': 'ItemList', name: S.title,
+  itemListElement: list.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: pickText(c.titulo, lang).text, url: tedLink(L, lang, c).href })),
+};
+---
+<Base lang={lang} title={S.title} description={S.intro} route={route} jsonld={jsonld}>
+  <header class="page-head">
+    <h1>{S.title}</h1>
+    <p>{S.intro}</p>
+  </header>
+
+  <div class="books-tools" data-ted>
+    <div class="search" role="search">
+      <label class="visually-hidden" for="ted-q">{S.searchLabel}</label>
+      <input id="ted-q" type="search" autocomplete="off" enterkeyhint="search" placeholder={S.search} />
+    </div>
+    <ul class="chips books-genres" aria-label={S.topics}>
+      <li><button type="button" class="chip" data-topic="" aria-pressed="true">{S.allTopics}</button></li>
+      {topics.map((id) => <li><button type="button" class="chip" data-topic={id} aria-pressed="false">{label(id)}</button></li>)}
+    </ul>
+  </div>
+
+  <ul class="books-grid ted-grid">
+    {list.map((c, i) => {
+      const title = pickText(c.titulo, lang);
+      const text = pickText(c.resumen, lang);
+      const { href, audio } = tedLink(L, lang, c);
+      return (
+        <li class="book-card ted-card" data-topic={c.tema} data-q={norm(`${title.text} ${c.titulo.en} ${c.ponente} ${label(c.tema)}`)}>
+          <a class="ted-cover" href={href} rel="noopener" tabindex="-1" aria-hidden="true">
+            <img src={c.imagen} alt="" width="560" height="315" loading={i > 2 ? 'lazy' : undefined} decoding="async" />
+          </a>
+          <div class="book-card-body">
+            {i === 0 && <p class="book-eyebrow">{S.today}</p>}
+            <h2 class="book-title" lang={title.lang !== lang ? title.lang : undefined}>{title.text}</h2>
+            <p class="book-author">{c.ponente} · {c.minutos} min{audio && ` · ${audio}`}</p>
+            <p class="book-synopsis" lang={text.lang !== lang ? text.lang : undefined}>{text.text}</p>
+            <p class="book-tags"><span>{label(c.tema)}</span></p>
+            <a class="button button--ghost" href={href} rel="noopener" aria-label={`${S.more}: ${title.text}`}>{S.more}</a>
+          </div>
+        </li>
+      );
+    })}
+  </ul>
+  <p class="empty" hidden data-ted-empty>{L.searchNone}</p>
+  <p class="ted-credit">{S.credit} <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license noopener">CC BY-NC-ND 4.0</a>. <a href="https://www.ted.com/talks" rel="noopener">TED.com</a></p>
+</Base>
+
+<script>
+  const root = document.querySelector('[data-ted]');
+  const input = root.querySelector('input');
+  const empty = document.querySelector('[data-ted-empty]');
+  const cards = [...document.querySelectorAll('.ted-card')];
+  const chips = [...root.querySelectorAll('[data-topic]')];
+  const norm = (s) => String(s).normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+  let topic = '';
+  const run = () => {
+    const words = norm(input.value).split(/\s+/).filter(Boolean);
+    let shown = 0;
+    for (const c of cards) {
+      const ok = words.every((w) => c.dataset.q.includes(w)) && (!topic || c.dataset.topic === topic);
+      c.hidden = !ok;
+      if (ok) shown++;
+    }
+    empty.hidden = shown > 0;
+  };
+  input.addEventListener('input', run);
+  chips.forEach((chip) => chip.addEventListener('click', () => {
+    topic = chip.dataset.topic;
+    chips.forEach((c) => c.setAttribute('aria-pressed', String(c === chip)));
+    run();
+  }));
+</script>

@@ -5,11 +5,11 @@ import { ROOT } from './util.mjs';
 
 const dayNum = (iso) => Math.floor(Date.parse(iso.slice(0, 10)) / 864e5);
 
-/** Charla TED del día (ISO): una por día desde `inicio`, por orden de lista y sin repetir hasta recorrerla. Sin charlas, null. */
+/** Charlas TED. `hoy` (ISO): una por día desde `inicio`, por orden de lista y sin repetir hasta recorrerla; sin charlas, null. */
 export function buildTed(today, cfgPath = path.join(ROOT, 'config/ted.yml')) {
-  const { inicio, charlas } = yamlLoad(readFileSync(cfgPath, 'utf8')) || {};
-  if (!charlas?.length) return { hoy: null };
+  const { inicio, temas = {}, charlas } = yamlLoad(readFileSync(cfgPath, 'utf8')) || {};
+  if (!charlas?.length) return { hoy: null, todas: [], temas };
   const n = charlas.length;
   const i = dayNum(today) - dayNum(inicio || today);
-  return { hoy: charlas[((i % n) + n) % n] };
+  return { hoy: charlas[((i % n) + n) % n], todas: charlas, temas };
 }

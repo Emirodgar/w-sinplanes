@@ -25,12 +25,12 @@ export const monthName = (l, m) => (MONTH_LABELS[l]?.[m - 1]) ?? (l === 'en' ? c
 
 // Segmentos de URL traducidos. El español va en la raíz; el resto con prefijo de idioma.
 const SEG = {
-  es: { plan: 'plan', sports: 'deportes', topics: 'temas', places: 'lugares', calendar: 'calendario', museums: 'museos', routes: 'rutas', parks: 'parques', books: 'libros', series: 'series', movies: 'peliculas', podcasts: 'podcasts', races: 'carreras', curiosities: 'curiosidades' },
-  en: { plan: 'plan', sports: 'sports', topics: 'topics', places: 'places', calendar: 'calendar', museums: 'museums', routes: 'routes', parks: 'parks', books: 'books', series: 'series', movies: 'movies', podcasts: 'podcasts', races: 'races', curiosities: 'curiosities' },
-  fr: { plan: 'plan', sports: 'sports', topics: 'themes', places: 'lieux', calendar: 'calendrier', museums: 'musees', routes: 'itineraires', parks: 'parcs', books: 'livres', series: 'series', movies: 'films', podcasts: 'podcasts', races: 'courses', curiosities: 'curiosites' },
-  de: { plan: 'plan', sports: 'sport', topics: 'themen', places: 'orte', calendar: 'kalender', museums: 'museen', routes: 'routen', parks: 'naturparks', books: 'buecher', series: 'serien', movies: 'filme', podcasts: 'podcasts', races: 'laeufe', curiosities: 'kuriositaeten' },
-  it: { plan: 'piano', sports: 'sport', topics: 'temi', places: 'luoghi', calendar: 'calendario', museums: 'musei', routes: 'itinerari', parks: 'parchi', books: 'libri', series: 'serie', movies: 'film', podcasts: 'podcast', races: 'corse', curiosities: 'curiosita' },
-  pt: { plan: 'plano', sports: 'desportos', topics: 'temas', places: 'locais', calendar: 'calendario', museums: 'museus', routes: 'rotas', parks: 'parques', books: 'livros', series: 'series', movies: 'filmes', podcasts: 'podcasts', races: 'corridas', curiosities: 'curiosidades' },
+  es: { plan: 'plan', sports: 'deportes', topics: 'temas', places: 'lugares', calendar: 'calendario', museums: 'museos', routes: 'rutas', parks: 'parques', books: 'libros', series: 'series', movies: 'peliculas', podcasts: 'podcasts', ted: 'charlas-ted', races: 'carreras', curiosities: 'curiosidades' },
+  en: { plan: 'plan', sports: 'sports', topics: 'topics', places: 'places', calendar: 'calendar', museums: 'museums', routes: 'routes', parks: 'parks', books: 'books', series: 'series', movies: 'movies', podcasts: 'podcasts', ted: 'ted-talks', races: 'races', curiosities: 'curiosities' },
+  fr: { plan: 'plan', sports: 'sports', topics: 'themes', places: 'lieux', calendar: 'calendrier', museums: 'musees', routes: 'itineraires', parks: 'parcs', books: 'livres', series: 'series', movies: 'films', podcasts: 'podcasts', ted: 'conferences-ted', races: 'courses', curiosities: 'curiosites' },
+  de: { plan: 'plan', sports: 'sport', topics: 'themen', places: 'orte', calendar: 'kalender', museums: 'museen', routes: 'routen', parks: 'naturparks', books: 'buecher', series: 'serien', movies: 'filme', podcasts: 'podcasts', ted: 'ted-talks', races: 'laeufe', curiosities: 'kuriositaeten' },
+  it: { plan: 'piano', sports: 'sport', topics: 'temi', places: 'luoghi', calendar: 'calendario', museums: 'musei', routes: 'itinerari', parks: 'parchi', books: 'libri', series: 'serie', movies: 'film', podcasts: 'podcast', ted: 'ted-talks', races: 'corse', curiosities: 'curiosita' },
+  pt: { plan: 'plano', sports: 'desportos', topics: 'temas', places: 'locais', calendar: 'calendario', museums: 'museus', routes: 'rotas', parks: 'parques', books: 'livros', series: 'series', movies: 'filmes', podcasts: 'podcasts', ted: 'palestras-ted', races: 'corridas', curiosities: 'curiosidades' },
 };
 const pre = (l) => (l === DEFAULT_LANG ? '/' : `/${l}/`);
 const topicSlug = (l, tp) => (l === DEFAULT_LANG ? tp.id : tp.slugs[l]);
@@ -49,6 +49,7 @@ export const url = {
   parks: (l) => `${pre(l)}${SEG[l].parks}/`,
   books: (l) => `${pre(l)}${SEG[l].books}/`,
   podcasts: (l) => `${pre(l)}${SEG[l].podcasts}/`,
+  ted: (l) => `${pre(l)}${SEG[l].ted}/`,
   races: (l) => `${pre(l)}${SEG[l].races}/`,
   curiosities: (l) => `${pre(l)}${SEG[l].curiosities}/`,
   curiosity: (l, id) => `${pre(l)}${SEG[l].curiosities}/${id}/`,
@@ -78,6 +79,7 @@ export function routeUrl(l, r) {
     case 'parks': return url.parks(l);
     case 'books': return url.books(l);
     case 'podcasts': return url.podcasts(l);
+    case 'ted': return url.ted(l);
     case 'races': return url.races(l);
     case 'curiosities': return url.curiosities(l);
     case 'curiosity': return url.curiosity(l, r.id);
@@ -130,7 +132,7 @@ export const t = {
       daily: 'Recomendaciones para hoy', dailySeries: 'Serie', dailyBook: 'Libro', dailyPodcast: 'Podcast', dailyMovie: 'Película', dailyMore: { series: 'Ver más series', book: 'Ver más libros', podcast: 'Escuchar más podcasts', movie: 'Ver más películas' }, matchToday: 'Hoy hay partido', matchTime: 'Hora peninsular', matchday: 'Jornada', matchStage: 'Fase', matchVenue: 'Estadio', matchMore: 'Ver ficha', matchStages: { PLAYOFFS: 'Play-off', LAST_16: 'Octavos de final', QUARTER_FINALS: 'Cuartos de final', SEMI_FINALS: 'Semifinales', FINAL: 'Final' }, matchPos: 'Puesto', matchPts: 'pts', matchSports: 'Más deportes',
     },
     trendingIntro: 'Planes relacionados con lo que más se busca en Google estos días.',
-    ted: { heading: 'Charla TED', audio: 'en inglés', subs: 'en inglés, con subtítulos en español', more: 'Ver la charla en TED' },
+    ted: { heading: 'Charla TED', audio: 'en inglés', subs: 'en inglés, con subtítulos en español', more: 'Ver la charla en TED', all: 'Ver más charlas TED', title: 'Charlas TED recomendadas', intro: 'Media hora como mucho, una idea y alguien que sabe contarla. Aquí están todas las charlas TED que recomendamos en la portada, una distinta cada día.', today: 'Charla de hoy', search: 'Buscar por título o ponente', searchLabel: 'Buscar charlas', topics: 'Tema', allTopics: 'Todas', credit: 'Las charlas son de TED y se comparten con licencia' },
     nearButton: 'Usar mi ubicación',
     nearLoading: 'Buscando planes cerca…',
     nearDenied: 'No tenemos acceso a tu ubicación. Puedes buscar por provincia en Lugares.',
@@ -220,7 +222,7 @@ export const t = {
       daily: 'Picks for today', dailySeries: 'Series', dailyBook: 'Book', dailyPodcast: 'Podcast', dailyMovie: 'Movie', dailyMore: { series: 'More series', book: 'More books', podcast: 'Listen to more podcasts', movie: 'More movies' }, matchToday: 'Match today', matchTime: 'Mainland Spain time', matchday: 'Matchday', matchStage: 'Stage', matchVenue: 'Stadium', matchMore: 'See details', matchStages: { PLAYOFFS: 'Play-offs', LAST_16: 'Round of 16', QUARTER_FINALS: 'Quarter-finals', SEMI_FINALS: 'Semi-finals', FINAL: 'Final' }, matchPos: 'Position', matchPts: 'pts', matchSports: 'More sport',
     },
     trendingIntro: 'Plans related to what people are searching for on Google right now.',
-    ted: { heading: 'TED Talk', audio: '', subs: '', more: 'Watch the talk on TED' },
+    ted: { heading: 'TED Talk', audio: '', subs: '', more: 'Watch the talk on TED', all: 'More TED Talks', title: 'Recommended TED Talks', intro: 'Half an hour or less, one idea and someone who knows how to tell it. Here are all the TED Talks we recommend on the home page, a different one each day.', today: 'Today’s talk', search: 'Search by title or speaker', searchLabel: 'Search talks', topics: 'Topic', allTopics: 'All', credit: 'The talks belong to TED and are shared under licence' },
     nearButton: 'Use my location',
     nearLoading: 'Looking for plans nearby…',
     nearDenied: 'We can’t access your location. You can browse by province in Places.',
@@ -310,7 +312,7 @@ export const t = {
       daily: 'À découvrir aujourd’hui', dailySeries: 'Série', dailyBook: 'Livre', dailyPodcast: 'Podcast', dailyMovie: 'Film', dailyMore: { series: 'Plus de séries', book: 'Plus de livres', podcast: 'Écouter plus de podcasts', movie: 'Plus de films' }, matchToday: 'Match aujourd’hui', matchTime: 'Heure d’Espagne', matchday: 'Journée', matchStage: 'Phase', matchVenue: 'Stade', matchMore: 'Voir la fiche', matchStages: { PLAYOFFS: 'Barrages', LAST_16: 'Huitièmes de finale', QUARTER_FINALS: 'Quarts de finale', SEMI_FINALS: 'Demi-finales', FINAL: 'Finale' }, matchPos: 'Classement', matchPts: 'pts', matchSports: 'Plus de sport',
     },
     trendingIntro: 'Des idées liées à ce que l’on recherche le plus sur Google en ce moment.',
-    ted: { heading: 'Conférence TED', audio: 'en anglais', subs: 'en anglais, sous-titres français', more: 'Voir la conférence sur TED' },
+    ted: { heading: 'Conférence TED', audio: 'en anglais', subs: 'en anglais, sous-titres français', more: 'Voir la conférence sur TED', all: 'Plus de conférences TED', title: 'Conférences TED recommandées', intro: 'Moins d’une demi-heure, une idée et quelqu’un qui sait la raconter. Voici toutes les conférences TED que nous recommandons en page d’accueil, une différente chaque jour.', today: 'La conférence du jour', search: 'Rechercher par titre ou intervenant', searchLabel: 'Rechercher des conférences', topics: 'Thème', allTopics: 'Toutes', credit: 'Les conférences appartiennent à TED et sont partagées sous licence' },
     nearButton: 'Utiliser ma position',
     nearLoading: 'Recherche d’idées à proximité…',
     nearDenied: 'Nous n’avons pas accès à votre position. Vous pouvez chercher par province dans Lieux.',
@@ -400,7 +402,7 @@ export const t = {
       daily: 'Tipps für heute', dailySeries: 'Serie', dailyBook: 'Buch', dailyPodcast: 'Podcast', dailyMovie: 'Film', dailyMore: { series: 'Mehr Serien', book: 'Mehr Bücher', podcast: 'Mehr Podcasts hören', movie: 'Mehr Filme' }, matchToday: 'Heute Spiel', matchTime: 'Uhrzeit (Spanien)', matchday: 'Spieltag', matchStage: 'Phase', matchVenue: 'Stadion', matchMore: 'Zur Seite', matchStages: { PLAYOFFS: 'Play-offs', LAST_16: 'Achtelfinale', QUARTER_FINALS: 'Viertelfinale', SEMI_FINALS: 'Halbfinale', FINAL: 'Finale' }, matchPos: 'Platz', matchPts: 'Pkt.', matchSports: 'Mehr Sport',
     },
     trendingIntro: 'Tipps passend zu dem, wonach auf Google gerade am meisten gesucht wird.',
-    ted: { heading: 'TED-Talk', audio: 'auf Englisch', subs: 'auf Englisch, deutsche Untertitel', more: 'Talk auf TED ansehen' },
+    ted: { heading: 'TED-Talk', audio: 'auf Englisch', subs: 'auf Englisch, deutsche Untertitel', more: 'Talk auf TED ansehen', all: 'Mehr TED-Talks', title: 'Empfohlene TED-Talks', intro: 'Höchstens eine halbe Stunde, eine Idee und jemand, der sie gut erzählt. Hier findest du alle TED-Talks, die wir auf der Startseite empfehlen, jeden Tag einen anderen.', today: 'Talk des Tages', search: 'Nach Titel oder Sprecher suchen', searchLabel: 'Talks suchen', topics: 'Thema', allTopics: 'Alle', credit: 'Die Talks gehören TED und stehen unter der Lizenz' },
     nearButton: 'Meinen Standort verwenden',
     nearLoading: 'Suche nach Tipps in der Nähe …',
     nearDenied: 'Wir haben keinen Zugriff auf deinen Standort. Du kannst unter Orte nach Provinz suchen.',
@@ -490,7 +492,7 @@ export const t = {
       daily: 'Consigli per oggi', dailySeries: 'Serie', dailyBook: 'Libro', dailyPodcast: 'Podcast', dailyMovie: 'Film', dailyMore: { series: 'Altre serie', book: 'Altri libri', podcast: 'Ascolta altri podcast', movie: 'Altri film' }, matchToday: 'Oggi c’è una partita', matchTime: 'Ora della Spagna', matchday: 'Giornata', matchStage: 'Fase', matchVenue: 'Stadio', matchMore: 'Vedi scheda', matchStages: { PLAYOFFS: 'Spareggi', LAST_16: 'Ottavi di finale', QUARTER_FINALS: 'Quarti di finale', SEMI_FINALS: 'Semifinali', FINAL: 'Finale' }, matchPos: 'Posizione', matchPts: 'pt.', matchSports: 'Altri sport',
     },
     trendingIntro: 'Idee legate a ciò che si cerca di più su Google in questi giorni.',
-    ted: { heading: 'TED Talk', audio: 'in inglese', subs: 'in inglese, con sottotitoli in italiano', more: 'Guarda il talk su TED' },
+    ted: { heading: 'TED Talk', audio: 'in inglese', subs: 'in inglese, con sottotitoli in italiano', more: 'Guarda il talk su TED', all: 'Altri TED Talk', title: 'TED Talk consigliati', intro: 'Meno di mezz’ora, un’idea e qualcuno che sa raccontarla. Ecco tutti i TED Talk che consigliamo in home page, uno diverso ogni giorno.', today: 'Il talk di oggi', search: 'Cerca per titolo o relatore', searchLabel: 'Cerca talk', topics: 'Tema', allTopics: 'Tutti', credit: 'I talk appartengono a TED e sono condivisi con licenza' },
     nearButton: 'Usa la mia posizione',
     nearLoading: 'Ricerca di idee nelle vicinanze…',
     nearDenied: 'Non possiamo accedere alla tua posizione. Puoi cercare per provincia in Luoghi.',
@@ -580,7 +582,7 @@ export const t = {
       daily: 'Sugestões para hoje', dailySeries: 'Série', dailyBook: 'Livro', dailyPodcast: 'Podcast', dailyMovie: 'Filme', dailyMore: { series: 'Ver mais séries', book: 'Ver mais livros', podcast: 'Ouvir mais podcasts', movie: 'Ver mais filmes' }, matchToday: 'Hoje há jogo', matchTime: 'Hora de Espanha', matchday: 'Jornada', matchStage: 'Fase', matchVenue: 'Estádio', matchMore: 'Ver ficha', matchStages: { PLAYOFFS: 'Play-offs', LAST_16: 'Oitavos de final', QUARTER_FINALS: 'Quartos de final', SEMI_FINALS: 'Meias-finais', FINAL: 'Final' }, matchPos: 'Posição', matchPts: 'pts', matchSports: 'Mais desporto',
     },
     trendingIntro: 'Ideias relacionadas com o que mais se pesquisa no Google nestes dias.',
-    ted: { heading: 'Palestra TED', audio: 'em inglês', subs: 'em inglês, com legendas em português', more: 'Ver a palestra no TED' },
+    ted: { heading: 'Palestra TED', audio: 'em inglês', subs: 'em inglês, com legendas em português', more: 'Ver a palestra no TED', all: 'Ver mais palestras TED', title: 'Palestras TED recomendadas', intro: 'Menos de meia hora, uma ideia e alguém que a sabe contar. Aqui estão todas as palestras TED que recomendamos na página inicial, uma diferente por dia.', today: 'A palestra de hoje', search: 'Pesquisar por título ou orador', searchLabel: 'Pesquisar palestras', topics: 'Tema', allTopics: 'Todas', credit: 'As palestras são da TED e partilhadas com a licença' },
     nearButton: 'Usar a minha localização',
     nearLoading: 'A procurar ideias por perto…',
     nearDenied: 'Não temos acesso à sua localização. Pode procurar por província em Locais.',

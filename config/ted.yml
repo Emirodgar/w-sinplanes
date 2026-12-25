@@ -1,5 +1,5 @@
-# Charla TED del día (portada)
-# ----------------------------
+# Charla TED del día (portada) y página con todas (/charlas-ted/)
+# ---------------------------------------------------------------
 # Sale una charla al día, por orden de lista, y no se repite hasta recorrerla entera.
 # Añade charlas siempre AL FINAL: durante la primera vuelta así no cambia el orden ya previsto.
 # Con la lista vacía, el bloque no se muestra.
@@ -10,6 +10,7 @@
 #
 # Campos de cada charla:
 #   id          identificador (sin espacios)
+#   tema        uno de la lista de `temas` de abajo (filtro de la página)
 #   charla      lo que va detrás de ted.com/talks/ en su URL
 #   ponente     quien la da
 #   minutos     duración redondeada
@@ -23,9 +24,18 @@
 # inicio: día en que sale la primera charla de la lista.
 inicio: "2026-12-25"
 
+temas:
+  mente: { es: "Cerebro y mente", en: "Brain and mind", fr: "Cerveau et esprit", de: "Gehirn und Geist", it: "Cervello e mente", pt: "Cérebro e mente" }
+  vida: { es: "Vida y bienestar", en: "Life and wellbeing", fr: "Vie et bien-être", de: "Leben und Wohlbefinden", it: "Vita e benessere", pt: "Vida e bem-estar" }
+  creatividad: { es: "Música y creatividad", en: "Music and creativity", fr: "Musique et créativité", de: "Musik und Kreativität", it: "Musica e creatività", pt: "Música e criatividade" }
+  comunicacion: { es: "Comunicación", en: "Communication", fr: "Communication", de: "Kommunikation", it: "Comunicazione", pt: "Comunicação" }
+  sociedad: { es: "Sociedad y educación", en: "Society and education", fr: "Société et éducation", de: "Gesellschaft und Bildung", it: "Società e istruzione", pt: "Sociedade e educação" }
+  naturaleza: { es: "Naturaleza", en: "Nature", fr: "Nature", de: "Natur", it: "Natura", pt: "Natureza" }
+
 charlas:
 
   - id: jacob-collier
+    tema: creatividad
     charla: jacob_collier_and_vso_school_of_music_orchestra_you_know_this_song_but_the_orchestra_doesn_t
     ponente: "Jacob Collier"
     minutos: 14
@@ -45,6 +55,7 @@ charlas:
       pt: "A orquestra não sabe o que vai tocar e Jacob Collier constrói ao vivo uma canção que todos conhecem."
 
   - id: james-veitch
+    tema: comunicacion
     charla: james_veitch_this_is_what_happens_when_you_reply_to_spam_email
     ponente: "James Veitch"
     minutos: 10
@@ -66,6 +77,7 @@ charlas:
       pt: "O humorista James Veitch decidiu responder a um e-mail de burla. A conversa torna-se cada vez mais absurda."
 
   - id: mark-rober
+    tema: sociedad
     charla: mark_rober_my_60_million_science_experiment
     ponente: "Mark Rober"
     minutos: 14
@@ -86,6 +98,7 @@ charlas:
       pt: "Mark Rober, antigo engenheiro da NASA e youtuber, conta como quer tornar a ciência cativante na escola, com lasers e explosões de espuma."
 
   - id: tim-urban
+    tema: mente
     charla: tim_urban_inside_the_mind_of_a_master_procrastinator
     ponente: "Tim Urban"
     minutos: 14
@@ -107,6 +120,7 @@ charlas:
       pt: "Uma viagem muito divertida pela cabeça de quem deixa tudo para a última hora, macaco incluído."
 
   - id: tom-sullam
+    tema: naturaleza
     charla: tom_sullam_the_award_for_best_comedy_wildlife_photo_goes_to
     ponente: "Tom Sullam"
     minutos: 7
@@ -126,6 +140,7 @@ charlas:
       pt: "O cofundador dos Comedy Wildlife Awards mostra fotografias hilariantes de animais e explica por que rir ajuda a cuidar da natureza."
 
   - id: robert-waldinger
+    tema: vida
     charla: robert_waldinger_what_makes_a_good_life_lessons_from_the_longest_study_on_happiness
     ponente: "Robert Waldinger"
     minutos: 13
@@ -147,6 +162,7 @@ charlas:
       pt: "O que nos mantém saudáveis e felizes? Segundo um estudo de 75 anos, as boas relações, mais do que a fama ou o dinheiro."
 
   - id: alex-rosenthal
+    tema: mente
     charla: alex_rosenthal_can_you_picture_things_in_your_mind_i_can_t
     ponente: "Alex Rosenthal"
     minutos: 8
@@ -167,6 +183,7 @@ charlas:
       pt: "Há quem feche os olhos e não veja nada. Alex Rosenthal explica como é viver sem imagens mentais."
 
   - id: david-gallo
+    tema: naturaleza
     charla: david_gallo_underwater_astonishments
     ponente: "David Gallo"
     minutos: 5
@@ -188,6 +205,7 @@ charlas:
       pt: "Cinco minutos debaixo de água com um choco que muda de cor, um polvo que desaparece e peixes que brilham no escuro."
 
   - id: christian-busch
+    tema: vida
     charla: christian_busch_is_luck_random_or_can_you_cultivate_it
     ponente: "Christian Busch"
     minutos: 13
@@ -207,6 +225,7 @@ charlas:
       pt: "Christian Busch estuda a sorte há mais de dez anos e explica como favorecer os acasos felizes."
 
   - id: sir-ken-robinson
+    tema: sociedad
     charla: sir_ken_robinson_do_schools_kill_creativity
     ponente: "Ken Robinson"
     minutos: 19
@@ -228,6 +247,7 @@ charlas:
       pt: "A palestra TED mais famosa sobre educação: com muito humor, Ken Robinson defende uma escola que cuide da criatividade."
 
   - id: maya-higa
+    tema: naturaleza
     charla: maya_higa_the_wildlife_sanctuary_you_can_visit_from_anywhere
     ponente: "Maya Higa"
     minutos: 9
@@ -247,6 +267,7 @@ charlas:
       pt: "Maya Higa transmite em direto a vida de dezenas de animais resgatados para aproximar o público da conservação."
 
   - id: benjamin-zander
+    tema: creatividad
     charla: benjamin_zander_the_transformative_power_of_classical_music
     ponente: "Benjamin Zander"
     minutos: 20
@@ -268,6 +289,7 @@ charlas:
       pt: "O maestro Benjamin Zander senta-se ao piano para convencer qualquer pessoa de que a música clássica também é para ela."
 
   - id: sandra-matz
+    tema: sociedad
     charla: sandra_matz_is_ai_turning_us_all_into_the_same_person
     ponente: "Sandra Matz"
     minutos: 14
@@ -287,6 +309,7 @@ charlas:
       pt: "Se pedirmos conselhos à IA para tudo, acabaremos por escolher o mesmo? Sandra Matz explica como ela estreita os nossos horizontes."
 
   - id: julian-treasure
+    tema: comunicacion
     charla: julian_treasure_how_to_speak_so_that_people_want_to_listen
     ponente: "Julian Treasure"
     minutos: 10
@@ -308,6 +331,7 @@ charlas:
       pt: "Exercícios de voz e conselhos práticos de um especialista em som para que o ouçam quando fala."
 
   - id: hans-rosling
+    tema: sociedad
     charla: hans_rosling_the_best_stats_you_ve_ever_seen
     ponente: "Hans Rosling"
     minutos: 20
@@ -329,6 +353,7 @@ charlas:
       pt: "Hans Rosling narra as estatísticas do mundo como se fossem um jogo e desfaz alguns mitos pelo caminho."
 
   - id: keke-palmer
+    tema: vida
     charla: keke_palmer_how_i_set_myself_free
     ponente: "Keke Palmer"
     minutos: 13
@@ -348,6 +373,7 @@ charlas:
       pt: "A atriz Keke Palmer reflete sobre o preço de estar sempre a representar, também fora do palco."
 
   - id: matt-cutts
+    tema: vida
     charla: matt_cutts_try_something_new_for_30_days
     ponente: "Matt Cutts"
     minutos: 3
@@ -369,6 +395,7 @@ charlas:
       pt: "Em três minutos, uma ideia simples para começar aquilo que anda a adiar: experimentar durante 30 dias."
 
   - id: bill-mckibben
+    tema: naturaleza
     charla: bill_mckibben_our_last_best_chance_to_cool_the_earth
     ponente: "Bill McKibben"
     minutos: 11
@@ -387,6 +414,7 @@ charlas:
       pt: "O ambientalista Bill McKibben explica por que a descida do preço da energia limpa é uma boa notícia para o clima."
 
   - id: celeste-headlee
+    tema: comunicacion
     charla: celeste_headlee_10_ways_to_have_a_better_conversation
     ponente: "Celeste Headlee"
     minutos: 11
@@ -408,6 +436,7 @@ charlas:
       pt: "Uma veterana da rádio resume em dez regras como ter conversas que valham a pena. A chave está em ouvir."
 
   - id: chimamanda-ngozi
+    tema: sociedad
     charla: chimamanda_ngozi_adichie_the_danger_of_a_single_story
     ponente: "Chimamanda Ngozi Adichie"
     minutos: 19
@@ -429,6 +458,7 @@ charlas:
       pt: "A romancista Chimamanda Ngozi Adichie alerta para o que perdemos quando só conhecemos uma versão de uma pessoa ou de um país."
 
   - id: joshua-foer
+    tema: mente
     charla: joshua_foer_feats_of_memory_anyone_can_do
     ponente: "Joshua Foer"
     minutos: 20
@@ -450,6 +480,7 @@ charlas:
       pt: "O jornalista Joshua Foer explica o palácio da memória, a técnica para decorar baralhos inteiros e listas enormes."
 
   - id: brene-brown
+    tema: vida
     charla: brene_brown_the_power_of_vulnerability
     ponente: "Brené Brown"
     minutos: 20
@@ -471,6 +502,7 @@ charlas:
       pt: "Brené Brown conta, com humor e na primeira pessoa, o que descobriu ao investigar as ligações humanas."
 
   - id: pico-iyer
+    tema: vida
     charla: pico_iyer_the_art_of_stillness
     ponente: "Pico Iyer"
     minutos: 15
@@ -492,6 +524,7 @@ charlas:
       pt: "Depois de uma vida a viajar, o escritor Pico Iyer recomenda um destino invulgar: lado nenhum."
 
   - id: wendy-suzuki
+    tema: mente
     charla: wendy_suzuki_the_brain_changing_benefits_of_exercise
     ponente: "Wendy Suzuki"
     minutos: 13
@@ -512,6 +545,7 @@ charlas:
       pt: "A neurocientista Wendy Suzuki explica o que o exercício faz ao cérebro, do humor à memória."
 
   - id: elizabeth-gilbert
+    tema: creatividad
     charla: elizabeth_gilbert_your_elusive_creative_genius
     ponente: "Elizabeth Gilbert"
     minutos: 19
@@ -533,6 +567,7 @@ charlas:
       pt: "A autora de «Comer, Orar, Amar» propõe tirar peso à palavra génio para criar com menos medo."
 
   - id: matt-walker
+    tema: mente
     charla: matt_walker_sleep_is_your_superpower
     ponente: "Matt Walker"
     minutos: 19
@@ -554,6 +589,7 @@ charlas:
       pt: "O cientista Matt Walker explica o que ganhamos quando dormimos bem e o que arriscamos quando não o fazemos."
 
   - id: susan-cain
+    tema: vida
     charla: susan_cain_the_power_of_introverts
     ponente: "Susan Cain"
     minutos: 19
@@ -575,6 +611,7 @@ charlas:
       pt: "Num mundo que premeia os mais sociáveis, Susan Cain defende o muito que trazem as pessoas introvertidas."
 
   - id: jill-bolte
+    tema: mente
     charla: jill_bolte_taylor_my_stroke_of_insight
     ponente: "Jill Bolte Taylor"
     minutos: 18
@@ -596,6 +633,7 @@ charlas:
       pt: "A neuroanatomista Jill Bolte Taylor conta o seu próprio AVC e como sentiu o cérebro a desligar-se aos poucos."
 
   - id: simon-sinek
+    tema: sociedad
     charla: simon_sinek_how_great_leaders_inspire_action
     ponente: "Simon Sinek"
     minutos: 18
@@ -617,6 +655,7 @@ charlas:
       pt: "Simon Sinek explica, com exemplos como a Apple ou os irmãos Wright, por que convém começar pelo porquê."
 
   - id: adam-grant
+    tema: creatividad
     charla: adam_grant_the_surprising_habits_of_original_thinkers
     ponente: "Adam Grant"
     minutos: 15

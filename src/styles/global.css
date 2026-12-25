@@ -371,6 +371,13 @@ p { margin: 0 0 1em; max-width: var(--measure); }
 .daily-card .book-author { margin-bottom: 0.5rem; }
 .ted-cover { width: clamp(7.5rem, 38%, 11rem); }
 .ted-cover img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: var(--r-md); background: var(--fill); }
+.ted-card { flex-direction: column; }
+.ted-card .ted-cover { width: 100%; }
+.ted-card .book-card-body { display: flex; flex-direction: column; flex: 1; width: 100%; }
+.ted-card .button { align-self: flex-start; margin-top: auto; }
+.ted-card .book-tags { margin-bottom: 1.1rem; }
+@media (min-width: 72rem) { .ted-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.ted-credit { margin: -2rem 0 4rem; font-size: 0.875rem; color: var(--ink-soft); }
 .daily-text { display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden; font-size: 0.875rem; }
 
 /* Partido de hoy (solo portada): widget alargado, un partido por tarjeta */
