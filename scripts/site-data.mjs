@@ -12,6 +12,7 @@ import { ROOT, todayISO, addDays } from './lib/util.mjs';
 import { buildSeasonalPlans } from './lib/seasonal.mjs';
 import { applyCachedTranslations } from './lib/translate.mjs';
 import { applyTrends, readHistory } from './lib/trends.mjs';
+import { markDuplicates } from './lib/duplicados.mjs';
 import { buildBooks } from './lib/libros.mjs';
 import { buildPodcasts } from './lib/podcasts.mjs';
 import { buildTed } from './lib/ted.mjs';
@@ -26,7 +27,7 @@ const skeleton = applyCachedTranslations(buildSeasonalPlans(today));
 const events = readJSON('data/events.json', []).filter((p) => p.start <= addDays(today, HORIZON_DAYS)); // los pasados se conservan (noindex, con aviso)
 const meta = readJSON('data/meta.json', {});
 
-const plans = applyTrends([...skeleton, ...events], readHistory(), today)
+const plans = applyTrends(markDuplicates([...skeleton, ...events]), readHistory(), today)
   .sort((a, b) => (a.start || '9999').localeCompare(b.start || '9999'));
 
 mkdirSync(path.join(ROOT, 'data'), { recursive: true });
@@ -60,4 +61,4 @@ writeFileSync(path.join(ROOT, 'data/site.json'), JSON.stringify({
   today, generated: new Date().toISOString(), total: plans.length, skeleton: skeleton.length, events: events.length,
   dataUpdated: meta.generated || null,
 }, null, 2));
-console.log(`[site-data] ${today}: ${skeleton.length} planes de esqueleto + ${events.length} eventos${meta.generated ? ` (datos de ${meta.generated.slice(0, 10)})` : ' (sin datos de crons todavía)'}.`);
+console.log(`[site-data] ${today}: ${skeleton.length} planes de esqueleto + ${events.length} eventos${meta.generated ? ` (datos de ${meta.generated.slice(0, 10)})` : ' (sin datos de crons todavía)'}, ${plans.filter((p) => p.dup).length} duplicados fuera de los listados.`);

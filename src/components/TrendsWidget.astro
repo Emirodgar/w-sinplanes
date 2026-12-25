@@ -1,7 +1,7 @@
 ---
 import { t, url, INTL_LOCALE } from '../i18n/ui.js';
 import { tendencias } from '../i18n/tendencias.js';
-import { trending, inLang, fmtWhen, fmtPlace, ptitle, textLang } from '../lib/data.js';
+import { trending, inLang, fmtWhen, fmtPlace, ptitle, textLang, until } from '../lib/data.js';
 
 const { lang } = Astro.props;
 const L = t[lang];
@@ -18,7 +18,7 @@ const pct = (p) => Math.max(12, Math.round((p.trend / max) * 100));
     <p class="muted">{L.trendingIntro}</p>
     <ul class="plan-list">
       {list.map((p) => (
-        <li>
+        <li data-until={until(p)}>
           <a class="title" href={url.plan(lang, p.slug)} lang={textLang(lang, p)}>{ptitle(p, lang)}</a>
           <span class="trend-bar" aria-hidden="true"><span style={`width:${pct(p)}%`}></span></span>
           <span class="plan-meta">

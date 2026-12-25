@@ -6,7 +6,9 @@ import { monthName, INTL_LOCALE, t } from '../i18n/ui.js';
 
 export { meta, topics, geo };
 export const TODAY = meta.today;
-export const plans = plansRaw;
+/** Todos los planes, para generar sus páginas. Los listados usan `plans`, sin los duplicados (scripts/lib/duplicados.mjs). */
+export const allPlans = plansRaw;
+export const plans = plansRaw.filter((p) => !p.dup);
 
 export const slugify = (s = '') => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 const addDays = (iso, n) => { const d = new Date(iso + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
@@ -110,16 +112,17 @@ export function fmtWhen(lang, p) {
   }
   const short = { day: 'numeric', month: 'short' };
   const same = !p.end || p.end === p.start;
-  // Si el plan acaba en otro año, se indica: "17 jul – 17 jul" sin año parece un error.
+  // Si el plan no es de este año o acaba en otro, se indica: "22 de diciembre" (del año que viene) parece ya pasado.
   const long = { ...short, year: 'numeric' };
-  const crossYear = !same && p.end.slice(0, 4) !== p.start.slice(0, 4);
-  const base = same ? fmtDay(lang, p.start) : `${fmtDay(lang, p.start, crossYear ? long : short)} – ${fmtDay(lang, p.end, crossYear ? long : short)}`;
+  const crossYear = [p.start, p.end || p.start].some((d) => d.slice(0, 4) !== TODAY.slice(0, 4));
+  const base = same ? fmtDay(lang, p.start, { weekday: 'long', day: 'numeric', month: 'long', ...(crossYear ? { year: 'numeric' } : {}) }) : `${fmtDay(lang, p.start, p.start.slice(0, 4) !== p.end.slice(0, 4) ? long : short)} – ${fmtDay(lang, p.end, crossYear ? long : short)}`;
   return p.time ? `${base}, ${p.time}` : base;
 }
 export function fmtPlace(p, allSpain) {
   const pl = p.place || {};
   if (pl.scope !== 'local') return allSpain;
-  return [pl.municipio, pl.provincia !== pl.municipio ? pl.provincia : null].filter(Boolean).join(', ');
+  if (norm(pl.municipio || '') === norm(pl.provincia || '')) return pl.provincia || ''; // "MADRID, Madrid" → "Madrid"
+  return [pl.municipio, pl.provincia].filter(Boolean).join(', ');
 }
 export const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 
@@ -143,6 +146,27 @@ export const trending = (n = 5) => {
 
 /** Reordena de forma estable: lo que está en tendencia sube; a igualdad, se mantiene el orden por fecha. */
 export const boost = (list) => [...list].sort((a, b) => (b.trend || 0) - (a.trend || 0));
+
+/**
+ * Elige `n` planes de una lista ya ordenada repartiéndolos por España: primero uno por provincia y, si no llega, se completa
+ * en el mismo orden. Madrid publica casi la mitad de la agenda y, sin esto, ocupa la portada. `used` evita repetir plan entre widgets.
+ */
+export function spread(list, n = 5, used = new Set()) {
+  const free = list.filter((p) => !used.has(p.slug));
+  const seen = new Set();
+  const first = free.filter((p) => {
+    const k = p.place?.scope === 'local' && norm(p.place.provincia || p.place.municipio || '');
+    return !k || (!seen.has(k) && seen.add(k));
+  });
+  const chosen = new Set([...first, ...free].slice(0, Math.max(n, 0)));
+  for (const p of free) if (chosen.size < n) chosen.add(p);
+  const out = free.filter((p) => chosen.has(p));
+  out.forEach((p) => used.add(p.slug));
+  return out;
+}
+
+/** Hasta cuándo sigue vigente, para que el navegador retire lo que caduque después del build: día final o, si es de un día con hora, esa hora. */
+export const until = (p) => (!isDated(p) ? undefined : p.time && (!p.end || p.end === p.start) ? `${p.start} ${p.time}` : p.end || p.start);
 
 /** Texto normalizado sobre el que se busca: título, lugar, tema y fecha. */
 export const searchText = (lang, p, whenText, placeText) =>

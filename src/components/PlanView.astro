@@ -4,7 +4,7 @@ import CalendarMenu from './CalendarMenu.astro';
 import PlanMap from './PlanMap.astro';
 import { calendarDates } from '../lib/calendar.js';
 import { t, url, LANGS, HREFLANG } from '../i18n/ui.js';
-import { TODAY, fmtWhen, fmtPlace, topicById, isPast, isPlace, textLang, slugify, ptitle, psummary, availLangs, nextSteps, plans } from '../lib/data.js';
+import { TODAY, fmtWhen, fmtPlace, topicById, isPast, isPlace, textLang, slugify, ptitle, psummary, availLangs, nextSteps, plans, until, hasText } from '../lib/data.js';
 
 const { lang, plan: p } = Astro.props;
 const L = t[lang];
@@ -42,15 +42,17 @@ const baseJsonld = isPlace(p) ? (pl.scope !== 'local' ? null : {
 const extra = !tl ? p.content?.[lang] || null : null;
 const faq = extra?.faq || [];
 const history = p.history || [];
-const related = (p.related || []).map((slug) => plans.find((x) => x.slug === slug)).filter(Boolean);
+const related = (p.related || []).map((slug) => plans.find((x) => x.slug === slug)).filter((x) => x && !isPast(x));
 const { soon, evergreen } = past ? nextSteps(p, lang, { exclude: related.map((r) => r.slug) }) : { soon: [], evergreen: [] };
 const faqLd = faq.length ? {
   '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: HREFLANG[lang],
   mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.p, acceptedAnswer: { '@type': 'Answer', text: f.r } })),
 } : null;
+// Duplicado de otro plan: la página se conserva, pero la buena para Google es la otra (si existe en este idioma).
+const main = p.dup && plans.find((x) => x.slug === p.dup && x.slug !== p.slug && hasText(x, lang));
 const jsonld = [baseJsonld, faqLd].filter(Boolean);
 ---
-<Base lang={lang} title={title} description={summary || [title, fmtWhen(lang, p), fmtPlace(p, L.allSpain)].filter(Boolean).join(' · ')} route={{ type: 'plan', slug: p.slug }} avail={availLangs(p, LANGS)} noindex={!!tl} jsonld={jsonld.length ? jsonld : null} image={extra && p.image ? p.image : null}>
+<Base canonical={main ? url.plan(lang, main.slug) : null} lang={lang} title={title} description={summary || [title, fmtWhen(lang, p), fmtPlace(p, L.allSpain)].filter(Boolean).join(' · ')} route={{ type: 'plan', slug: p.slug }} avail={availLangs(p, LANGS)} noindex={!!tl} jsonld={jsonld.length ? jsonld : null} image={extra && p.image ? p.image : null}>
   <article class="plan">
     <h1 lang={tl}>{title}</h1>
     {summary && <p class="lead" lang={tl}>{summary}</p>}
@@ -140,7 +142,7 @@ const jsonld = [baseJsonld, faqLd].filter(Boolean);
           <section class="plan-related" aria-labelledby="soon-title">
             <h2 id="soon-title">{L.soonTitle}</h2>
             <ul>
-              {soon.map((r) => <li><a href={url.plan(lang, r.slug)}>{ptitle(r, lang)}<span class="muted"> · {fmtWhen(lang, r)}</span></a></li>)}
+              {soon.map((r) => <li data-until={until(r)}><a href={url.plan(lang, r.slug)}>{ptitle(r, lang)}<span class="muted"> · {fmtWhen(lang, r)}</span></a></li>)}
             </ul>
           </section>
         )}

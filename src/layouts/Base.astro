@@ -8,12 +8,13 @@ import { isHalloween, isNavidad, TEMAS } from '../lib/ocasiones.js';
 import { halloween } from '../i18n/halloween.js';
 
 // route: objeto neutro al idioma (ver routeUrl). avail: idiomas con contenido propio para esta página.
-const { lang = 'es', title, description, route = null, avail = LANGS, noindex = false, jsonld = null, image = null } = Astro.props;
+const { lang = 'es', title, description, route = null, avail = LANGS, noindex = false, jsonld = null, image = null, canonical = null } = Astro.props;
 const L = t[lang];
 const tema = isHalloween ? TEMAS[0] : isNavidad ? TEMAS[1] : null;
 const site = Astro.site.origin;
 const self = new URL(Astro.url.pathname, site).href;
-const alternates = route ? avail.filter((l) => LANGS.includes(l)).map((l) => ({ l, href: new URL(routeUrl(l, route), site).href })) : [];
+// canonical: ruta de la página buena cuando esta es un duplicado; entonces no se anuncian sus versiones en otros idiomas.
+const alternates = route && !canonical ? avail.filter((l) => LANGS.includes(l)).map((l) => ({ l, href: new URL(routeUrl(l, route), site).href })) : [];
 const xDefault = alternates.find((a) => a.l === 'es') || alternates.find((a) => a.l === 'en');
 const pageTitle = title ? `${title} | sinplanes` : `sinplanes · ${L.tagline}`;
 // El selector de idioma lleva a la misma página si existe en ese idioma y, si no, a su portada.
@@ -26,7 +27,7 @@ const switcher = LANGS.map((l) => ({ l, href: route && avail.includes(l) ? route
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{pageTitle}</title>
   <meta name="description" content={description || L.tagline} />
-  <link rel="canonical" href={self} />
+  <link rel="canonical" href={canonical ? new URL(canonical, site).href : self} />
   {noindex && <meta name="robots" content="noindex, follow" />}
   {!noindex && alternates.length > 1 && <>
     {alternates.map((a) => <link rel="alternate" hreflang={HREFLANG[a.l]} href={a.href} />)}
@@ -102,6 +103,19 @@ const switcher = LANGS.map((l) => ({ l, href: route && avail.includes(l) ? route
   <main id="main" class="wrap">
     <slot />
   </main>
+  <script is:inline>
+    // Retira de los listados lo que ha caducado desde el último despliegue (con la hora real en Madrid y una hora de margen, como «Hoy en»).
+    (function () {
+      try {
+        var now = new Date(Date.now() - 36e5).toLocaleString('sv-SE', { timeZone: 'Europe/Madrid' });
+        var today = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Madrid' });
+        document.querySelectorAll('li[data-until]').forEach(function (li) {
+          var u = li.dataset.until;
+          if (u.length > 10 ? u < now.slice(0, u.length) : u < today) li.remove();
+        });
+      } catch (e) {}
+    })();
+  </script>
   <footer class="site-foot">
     <div class="wrap">
       <a class="brand brand-foot" href={url.home(lang)}>sinplanes<span class="dot" aria-hidden="true"></span></a>

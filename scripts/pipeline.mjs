@@ -159,7 +159,7 @@ async function main() {
   // Una fuente caída no debe vaciar sus planes: se conservan los últimos que publicó (hasta que caduquen por fecha).
   const failed = new Set(report.filter((r) => r.status === 'error').map((r) => r.nombre));
   if (failed.size && existsSync(path.join(ROOT, 'data/events.json'))) {
-    const kept = JSON.parse(readFileSync(path.join(ROOT, 'data/events.json'), 'utf8')).filter((p) => failed.has(p.source?.name));
+    const kept = JSON.parse(readFileSync(path.join(ROOT, 'data/events.json'), 'utf8')).filter((p) => failed.has(p.source?.name) && !external.some((x) => x.slug === p.slug)); // la prensa ya sale de su caché
     if (kept.length) { external.push(...kept); log(`Fuentes caídas (${[...failed].join(', ')}): se conservan ${kept.length} planes anteriores.`); }
   }
 
@@ -172,9 +172,10 @@ async function main() {
   // Se rescatan de la última publicación; así data/events.json acumula el archivo.
   if (existsSync(path.join(ROOT, 'data/events.json'))) {
     const have = new Set(events.map((p) => p.slug));
-    const archived = JSON.parse(readFileSync(path.join(ROOT, 'data/events.json'), 'utf8')).filter((p) => !have.has(p.slug));
+    const archived = JSON.parse(readFileSync(path.join(ROOT, 'data/events.json'), 'utf8')).filter((p) => !have.has(p.slug) && have.add(p.slug));
     if (archived.length) {
-      events.push(...archived);
+      // `archived`: la fuente ya no lo lista. Si es la versión anterior de otro plan, site-data se queda con la nueva.
+      events.push(...archived.map((p) => ({ ...p, archived: true })));
       events.sort((a, b) => (a.start || '9999').localeCompare(b.start || '9999'));
       log(`Archivo: se conservan ${archived.length} planes que las fuentes ya no listan.`);
     }

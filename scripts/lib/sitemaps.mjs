@@ -35,7 +35,8 @@ export function sitemaps({ site }) {
           const rel = relative(out, file).split(sep);
           if (rel[0] === '404.html') continue;
           const { canonical, alternates, noindex } = parse(readFileSync(file, 'utf8'));
-          if (!canonical || noindex) continue;
+          const own = `${site}/${rel.slice(0, -1).map((s) => `${s}/`).join('')}`;
+          if (!canonical || noindex || canonical !== own) continue; // los duplicados apuntan a otra página
           pages.push({ loc: canonical, lang: LANGS.includes(rel[0]) ? rel[0] : 'es', alternates });
         }
         const ok = new Set(pages.map((p) => p.loc));

@@ -3,6 +3,10 @@
 # Cada ficha: relacionados (ids de otros planes), imagen / imagen_tam [ancho, alto] (opcionales) y contenido.es con
 # imagen_alt (si hay imagen), texto (párrafos) y faq (p = pregunta, r = respuesta). Hoy solo en castellano.
 # Opcional: galeria (lista de { src, tam: [ancho, alto], alt }) con imágenes extra bajo la principal.
+# Lo que caduca (una exposición, un horario navideño) lleva fecha y se retira solo del sitio al pasar:
+#   en texto:  - { t: "párrafo", hasta: "2027-01-05" }        en faq:  p, r y además hasta: "2027-01-05"
+#   `hasta` es el último día que se ve; `desde`, el primero (para la respuesta que releva a otra). Vale igual en las
+#   traducciones y en config/seasonal.yml. Sin fecha, escribe solo lo que siga siendo cierto dentro de un año.
 # Horarios, precios y condiciones de entrada NO se publican aquí: cambian y se remite siempre a la web oficial.
 
 museo-nacional-prado:
@@ -121,6 +125,10 @@ plaza-mayor-madrid:
           r: "La estatua de Felipe III, la Casa de la Panadería con sus frescos, los soportales y el ambiente de las terrazas."
         - p: "¿Hay mercado de Navidad?"
           r: "Sí, en invierno se instala el mercado navideño, con puestos de belenes y adornos. En 2026 abre del 30 de noviembre al 31 de diciembre, con 104 puestos, y figura en el puesto 16 del ranking europeo de mercados navideños de European Best Destinations para 2027."
+          hasta: "2026-12-31"
+        - p: "¿Hay mercado navideño?"
+          r: "Sí, en invierno se instala el mercado navideño, con puestos de belenes y adornos. Consulta las fechas de cada año."
+          desde: "2027-01-01"
         - p: "¿Es mejor comer en la plaza?"
           r: "Las terrazas de la plaza son más caras. Las callejuelas de los alrededores tienen tabernas y bocadillos de calamares más económicos."
         - p: "¿Cuándo es mejor ir?"
@@ -1224,8 +1232,8 @@ universidad-salamanca:
       texto:
         - "La Universidad de Salamanca es la más antigua de España que sigue en funcionamiento. Nació en 1218 y fue durante siglos uno de los grandes centros del saber europeo, con figuras como Fray Luis de León o Miguel de Unamuno ligadas a sus aulas."
         - "El conjunto histórico gira en torno al Patio de Escuelas. La fachada plateresca de las Escuelas Mayores es una de las imágenes más reconocibles de la ciudad, y en ella se esconde una pequeña rana sobre una calavera que los visitantes buscan por tradición. Dentro se recorren las aulas históricas y la Biblioteca Antigua, con fondos de gran valor."
-        - "Novedad de noviembre de 2026: la Universidad renueva su visita turística. A partir del lunes 9 de noviembre, la entrada al edificio histórico incluye también el Patio de Escuelas Menores, donde se ve «El Cielo de Salamanca», la pintura de Fernando Gallego, y la nueva sala «Visibilizarte. Las huellas del pasado», con piezas de más de cinco siglos recuperadas de distintas dependencias (obras de Luis de Morales o del Maestro de Terradillos, y 22 piezas restauradas para la ocasión). Está prevista además una Sala de Retratos Reales, aún pendiente de inaugurar. Hasta entonces, el acceso a El Cielo sigue siendo gratuito esa semana; después a las Escuelas Menores solo se entra con entrada, y el nuevo sistema permite controlar el aforo."
-        - "Otoño es buen momento para visitarla: la Biblioteca Antigua forma parte de «Las llaves de la ciudad», el programa de visitas guiadas que Salamanca celebra cada año (en 2026, del 24 de octubre al 20 de diciembre). Quien completa el pasaporte del programa puede optar a un sorteo para ver el sanctasanctórum de la biblioteca. Consulta siempre la web oficial para horarios, entradas y condiciones de acceso, que cambian."
+        - "La entrada al edificio histórico incluye también el Patio de Escuelas Menores, donde se ve «El Cielo de Salamanca», la pintura de Fernando Gallego, y la sala «Visibilizarte. Las huellas del pasado», con piezas de más de cinco siglos recuperadas de distintas dependencias de la Universidad (entre ellas, obras de Luis de Morales y del Maestro de Terradillos). A las Escuelas Menores solo se accede con entrada, un sistema que permite controlar el aforo."
+        - "Otoño es buen momento para visitarla: la Biblioteca Antigua forma parte de «Las llaves de la ciudad», el programa de visitas guiadas que Salamanca celebra cada año en otoño. Quien completa el pasaporte del programa puede optar a un sorteo para ver el sanctasanctórum de la biblioteca. Consulta siempre la web oficial para horarios, entradas y condiciones de acceso, que cambian."
       faq:
         - p: "¿Qué es lo más conocido de la Universidad de Salamanca?"
           r: "La fachada plateresca de las Escuelas Mayores, con la rana escondida, y la Biblioteca Antigua."
@@ -1236,7 +1244,7 @@ universidad-salamanca:
         - p: "¿Qué es Las llaves de la ciudad?"
           r: "Un programa anual de visitas guiadas a espacios patrimoniales de Salamanca. La prensa local lo presenta como gratuito, pero hay que reservar en la web de Turismo de Salamanca."
         - p: "¿Dónde está El Cielo de Salamanca y se puede ver?"
-          r: "Está en el Patio de Escuelas Menores, de la Universidad. Es una pintura de Fernando Gallego. Desde el 9 de noviembre de 2026 se visita con la entrada al edificio histórico, que ya incluye las Escuelas Menores; consulta la web oficial de la Universidad para condiciones."
+          r: "Está en el Patio de Escuelas Menores, de la Universidad. Es una pintura de Fernando Gallego. Se visita con la entrada al edificio histórico, que incluye las Escuelas Menores; consulta la web oficial de la Universidad para condiciones."
         - p: "¿Qué es «Visibilizarte»?"
           r: "Una nueva sala de exposiciones en las Escuelas Menores que reúne patrimonio artístico y científico de la Universidad, en tres apartados: la relación con la ciudad, el arte religioso y las colecciones científicas y técnicas."
         - p: "¿Cuánto tiempo se necesita?"
@@ -1250,9 +1258,9 @@ plaza-mayor-salamanca:
       texto:
         - "La Plaza Mayor de Salamanca es una de las más bellas de España y el centro de la vida de la ciudad. Es una plaza barroca de piedra dorada, construida en el siglo XVIII con diseño de Alberto de Churriguera, con soportales continuos y un conjunto muy armónico."
         - "En los arcos y en las fachadas hay medallones con relieves de personajes de la historia de España, y en uno de sus lados se levanta el Ayuntamiento, la Casa Consistorial. De día es un buen punto para tomar un café bajo los soportales, y de noche, con la iluminación, gana mucho."
-        - "Este otoño la Casa Consistorial participa en «Las llaves de la ciudad», el programa de visitas del Ayuntamiento (en 2026, del 24 de octubre al 20 de diciembre), que abre algunas de sus dependencias. Consulta siempre la web oficial para horarios y condiciones de visita, que cambian."
-        - "Novedad de Navidad 2026: la plaza vuelve a ser el escenario del videomapping navideño. Se llamará «La rana que detuvo la Navidad», durará unos 10 minutos y se proyectará sobre la fachada del Ayuntamiento y la del Pabellón Real, con las fachadas de toda la plaza iluminadas desde los balcones del Ayuntamiento, efectos de sonido y un cuento locutado. Según la prensa local, que cita el documento de formalización del contrato, es una propuesta parecida a la de 2025, que tuvo un astronauta. Además, un «cielo de estrellas» de luces micro LED cubrirá las cuatro galerías del perímetro, pensado para resaltar la piedra dorada sin saturar el espacio; se repetirá en la calle San Vicente Ferrer, junto a la cabecera de la Catedral. Las luces de Navidad de Salamanca se encienden el 26 de noviembre y se apagan el 5 de enero de 2027. Consulta la web oficial del Ayuntamiento o de Turismo de Salamanca para los pases del videomapping, que no constan en la noticia."
-        - "La plaza preside un programa navideño que ha quedado sexto en el ranking «Best Christmas Markets in Europe 2027» de European Best Destinations, el mejor puesto de una ciudad española (Madrid es decimosexta). Además del videomapping, la plaza luce un árbol de Navidad de 23 metros, y el mercado navideño se instala en la plaza de Anaya, junto a las catedrales, a unos cinco minutos a pie."
+        - "La Casa Consistorial participa en «Las llaves de la ciudad», el programa de visitas que el Ayuntamiento organiza cada otoño y que abre algunas de sus dependencias. Consulta siempre la web oficial para horarios y condiciones de visita, que cambian."
+        - { t: "Navidad 2026: la plaza vuelve a ser el escenario del videomapping navideño. Se llama «La rana que detuvo la Navidad», dura unos 10 minutos y se proyecta sobre la fachada del Ayuntamiento y la del Pabellón Real, con las fachadas de toda la plaza iluminadas desde los balcones del Ayuntamiento, efectos de sonido y un cuento locutado. Según la prensa local, que cita el documento de formalización del contrato, es una propuesta parecida a la de 2025, que tuvo un astronauta. Además, un «cielo de estrellas» de luces micro LED cubre las cuatro galerías del perímetro, pensado para resaltar la piedra dorada sin saturar el espacio; se repite en la calle San Vicente Ferrer, junto a la cabecera de la Catedral. Las luces de Navidad de Salamanca se encendieron el 26 de noviembre y se apagan el 5 de enero de 2027. Consulta la web oficial del Ayuntamiento o de Turismo de Salamanca para los pases del videomapping, que no constan en la noticia.", hasta: "2027-01-05" }
+        - { t: "La plaza preside un programa navideño que ha quedado sexto en el ranking «Best Christmas Markets in Europe 2027» de European Best Destinations, el mejor puesto de una ciudad española (Madrid es decimosexta). Además del videomapping, la plaza luce un árbol de Navidad de 23 metros, y el mercado navideño se instala en la plaza de Anaya, junto a las catedrales, a unos cinco minutos a pie.", hasta: "2027-01-05" }
       faq:
         - p: "¿Quién diseñó la Plaza Mayor?"
           r: "Alberto de Churriguera, en el siglo XVIII, dentro del barroco salmantino."
@@ -1263,9 +1271,11 @@ plaza-mayor-salamanca:
         - p: "¿Cuándo es mejor ir?"
           r: "De día para pasear y tomar un café, y al anochecer, cuando la iluminación resalta la piedra dorada."
         - p: "¿Qué hay en la Plaza Mayor en Navidad 2026?"
-          r: "Un videomapping de unos 10 minutos, «La rana que detuvo la Navidad», sobre el Ayuntamiento y el Pabellón Real, y un «cielo de estrellas» de luces LED bajo los soportales. Las luces de la ciudad se encienden el 26 de noviembre."
+          r: "Un videomapping de unos 10 minutos, «La rana que detuvo la Navidad», sobre el Ayuntamiento y el Pabellón Real, y un «cielo de estrellas» de luces LED bajo los soportales. Las luces de la ciudad siguen encendidas hasta el 5 de enero de 2027."
+          hasta: "2027-01-05"
         - p: "¿Hasta cuándo está la iluminación navideña?"
           r: "Hasta el 5 de enero de 2027, según el programa publicado por la prensa local."
+          hasta: "2027-01-05"
         - p: "¿Dónde está el mercado navideño de Salamanca?"
           r: "En la plaza de Anaya, junto a las catedrales, a unos cinco minutos a pie de la Plaza Mayor. La Navidad de Salamanca es sexta en el ranking europeo de European Best Destinations para 2027."
         - p: "¿Qué más ver cerca?"
@@ -1299,7 +1309,7 @@ casa-las-conchas:
         - "La Casa de las Conchas es uno de los edificios más fotografiados de Salamanca. Es una casa señorial gótica de principios del siglo XVI, con la fachada cubierta de conchas de vieira, un símbolo asociado al Camino de Santiago."
         - "Hoy es una biblioteca pública, así que se puede entrar a su patio interior, con una galería de arcos de aire mudéjar, un buen sitio para parar un momento. Las ventanas con rejas de estilo plateresco completan una fachada que mezcla influencias muy distintas."
         - "Está muy cerca de la Clerecía y de la Universidad, así que es fácil incluirla en un paseo por el centro. Conviene mirar la fachada con luz de tarde, cuando la piedra dorada se ve mejor. Consulta siempre la web oficial para horarios y condiciones de acceso, que cambian."
-        - "Novedad de Navidad 2026: la fachada tendrá una decoración propia, diseñada para la primera infancia. Según el documento del contrato que recoge la prensa local, un baño de luz teñirá la piedra de Villamayor de un azul marino sutil, como un cielo nocturno en tres dimensiones, y se proyectarán haces de luz sobre las conchas, que se encenderán y apagarán despacio al ritmo de villancicos tradicionales. Es el plan perfecto para ver con niños pequeños al anochecer, cuando las luces de Navidad de Salamanca estén encendidas, del 26 de noviembre al 5 de enero de 2027."
+        - { t: "Navidad 2026: la fachada tiene una decoración propia, diseñada para la primera infancia. Según el documento del contrato que recoge la prensa local, un baño de luz tiñe la piedra de Villamayor de un azul marino sutil, como un cielo nocturno en tres dimensiones, y se proyectan haces de luz sobre las conchas, que se encienden y apagan despacio al ritmo de villancicos tradicionales. Es el plan perfecto para ver con niños pequeños al anochecer, cuando las luces de Navidad de Salamanca están encendidas, hasta el 5 de enero de 2027.", hasta: "2027-01-05" }
       faq:
         - p: "¿Por qué tiene conchas?"
           r: "Las conchas de vieira son el símbolo del Camino de Santiago y decoran la fachada del edificio."
@@ -1307,8 +1317,9 @@ casa-las-conchas:
           r: "Sí, funciona como biblioteca pública y se puede acceder a su patio. Consulta los horarios en la web oficial."
         - p: "¿Cuánto tiempo se necesita?"
           r: "Unos 15 o 30 minutos."
-        - p: "¿Cómo será la Casa de las Conchas en Navidad?"
-          r: "Con un baño de luz azul marino sobre la fachada y haces de luz sobre las conchas que se encienden y apagan con villancicos. Está pensado para los más pequeños y estará hasta el 5 de enero de 2027."
+        - p: "¿Cómo es la Casa de las Conchas en Navidad?"
+          r: "Con un baño de luz azul marino sobre la fachada y haces de luz sobre las conchas que se encienden y apagan con villancicos. Está pensado para los más pequeños y está hasta el 5 de enero de 2027."
+          hasta: "2027-01-05"
         - p: "¿Qué más ver cerca?"
           r: "La Clerecía, la Universidad, las Catedrales y la Plaza Mayor."
 clerecia:
@@ -1318,14 +1329,14 @@ clerecia:
       texto:
         - "La Clerecía es el antiguo Real Colegio del Espíritu Santo, levantado por los jesuitas en el siglo XVII. Es un gran edificio barroco que preside una de las calles más fotografiadas de Salamanca, con una iglesia monumental, un patio claustral y dos torres."
         - "Su gran atractivo son las torres, conocidas como Scala Coeli, la escalera del cielo. Se sube por el interior hasta lo alto, con vistas muy buenas sobre los tejados y las cúpulas de la ciudad."
-        - "La nueva museografía de Scala Coeli y de las torres es una de las novedades de «Las llaves de la ciudad», el programa de visitas guiadas que Salamanca celebra en otoño (en 2026, del 24 de octubre al 20 de diciembre). Consulta siempre la web oficial para horarios, entradas y condiciones de acceso, que cambian."
+        - "Scala Coeli y las torres estrenaron museografía en 2026 y suelen formar parte de «Las llaves de la ciudad», el programa de visitas guiadas que Salamanca celebra en otoño. Consulta siempre la web oficial para horarios, entradas y condiciones de acceso, que cambian."
       faq:
         - p: "¿Qué es la Clerecía?"
           r: "El antiguo colegio jesuita de Salamanca, un gran conjunto barroco del siglo XVII."
         - p: "¿Qué es Scala Coeli?"
           r: "La visita a las torres de la Clerecía, con un recorrido interior y vistas de la ciudad."
-        - p: "¿Qué novedad tiene en 2026?"
-          r: "Se ha renovado la museografía de Scala Coeli y de las torres, dentro de «Las llaves de la ciudad»."
+        - p: "¿Qué ha cambiado en la visita?"
+          r: "En 2026 se renovó la museografía de Scala Coeli y de las torres, dentro de «Las llaves de la ciudad»."
         - p: "¿Hay que reservar?"
           r: "Se recomienda reservar, sobre todo en temporada alta, en la web oficial de Turismo de Salamanca."
         - p: "¿Qué más ver cerca?"
@@ -1337,7 +1348,7 @@ convento-duenas:
       texto:
         - "El Convento de las Dueñas es un convento dominico del siglo XVI con uno de los claustros más especiales de Salamanca. Su claustro plateresco es de dos pisos, con arcos y capiteles tallados con figuras fantásticas, calaveras, animales y rostros extraños que han dado pie a numerosas leyendas."
         - "Conviene mirar los capiteles con calma, porque son muy distintos entre sí. El convento está muy cerca de San Esteban, en un barrio de calles tranquilas junto a la zona de las Catedrales."
-        - "El convento forma parte de «Las llaves de la ciudad», el programa de visitas de Salamanca (en 2026, del 24 de octubre al 20 de diciembre), con una visita teatralizada que se recupera este año. Consulta siempre la web oficial para horarios, entradas y condiciones de acceso, que cambian."
+        - "El convento forma parte de «Las llaves de la ciudad», el programa de visitas que Salamanca celebra cada otoño, que en 2026 recuperó su visita teatralizada. Consulta siempre la web oficial para horarios, entradas y condiciones de acceso, que cambian."
       faq:
         - p: "¿Qué tiene de especial el claustro?"
           r: "Es plateresco, con dos pisos y capiteles tallados con figuras fantásticas, animales, calaveras y rostros."
@@ -1354,7 +1365,7 @@ colegio-mayor-arzobispo-fonseca:
       texto:
         - "El Colegio Mayor Arzobispo Fonseca, conocido como el de los Irlandeses, es un edificio renacentista del siglo XVI. Destaca por su patio de columnas de estilo plateresco, de proporciones muy elegantes."
         - "Es uno de los espacios más tranquilos del centro histórico, un buen lugar para detenerse en el camino entre la Universidad y las Catedrales. El patio se disfruta con calma y suele sorprender a quienes lo descubren por primera vez."
-        - "El colegio participa en «Las llaves de la ciudad», el programa de visitas de Salamanca (en 2026, del 24 de octubre al 20 de diciembre), con una visita teatralizada. Consulta siempre la web oficial para horarios, entradas y condiciones de acceso, que cambian."
+        - "El colegio participa en «Las llaves de la ciudad», el programa de visitas que Salamanca celebra cada otoño, con una visita teatralizada en 2026. Consulta siempre la web oficial para horarios, entradas y condiciones de acceso, que cambian."
       faq:
         - p: "¿Por qué se le llama de los Irlandeses?"
           r: "Es el nombre popular del colegio mayor, por su vinculación histórica con estudiantes irlandeses."
@@ -1388,15 +1399,21 @@ domus-artium-2002:
       texto:
         - "El Domus Artium 2002, conocido como DA2, es el centro de arte contemporáneo de Salamanca. Reúne exposiciones temporales de artistas actuales y es una visita muy distinta de la oferta monumental de la ciudad."
         - "Las exposiciones cambian a lo largo del año, así que conviene consultar qué hay en cartel antes de ir. Sirve de contrapunto moderno a un centro histórico dominado por la piedra y el barroco."
-        - "En noviembre de 2026 hay tres exposiciones en cartel. «Llámese Baldía» (Sala 5, hasta el 10 de enero de 2027) es un proyecto seleccionado en la III Convocatoria de apoyo a la creación artística contemporánea que mezcla fotografía y trabajo con archivo con vídeo, instalación y cerámica. «Un viaje inventado» (Salas 2, 3 y sala central, hasta el 14 de febrero de 2027) reúne unas 50 obras de la Colección Campocerrado, con pintura y también arte sonoro, y pone en diálogo lo rural y lo urbano. Y «La lógica del tiempo» (Salas 6 y 7, hasta el 7 de marzo de 2027) es la primera gran exposición en un museo español de Ismael Lagares, un artista de materia exuberante y gran volumen que trabaja el óleo y la cerámica."
-        - "Este otoño el DA2 abre sus almacenes dentro de «Las llaves de la ciudad», el programa de visitas de Salamanca (en 2026, del 24 de octubre al 20 de diciembre). Consulta siempre la web oficial para horarios, entradas y condiciones de acceso, que cambian."
+        - { t: "En cartel: «Llámese Baldía» (Sala 5, hasta el 10 de enero de 2027), un proyecto seleccionado en la III Convocatoria de apoyo a la creación artística contemporánea que mezcla fotografía y trabajo con archivo con vídeo, instalación y cerámica.", hasta: "2027-01-10" }
+        - { t: "En cartel: «Un viaje inventado» (Salas 2, 3 y sala central, hasta el 14 de febrero de 2027), con unas 50 obras de la Colección Campocerrado, con pintura y también arte sonoro, que ponen en diálogo lo rural y lo urbano.", hasta: "2027-02-14" }
+        - { t: "En cartel: «La lógica del tiempo» (Salas 6 y 7, hasta el 7 de marzo de 2027), la primera gran exposición en un museo español de Ismael Lagares, un artista de materia exuberante y gran volumen que trabaja el óleo y la cerámica.", hasta: "2027-03-07" }
+        - "En otoño de 2026 el DA2 abrió sus almacenes dentro de «Las llaves de la ciudad», el programa de visitas que Salamanca celebra cada año. Consulta siempre la web oficial para horarios, entradas y condiciones de acceso, que cambian."
       faq:
         - p: "¿Qué es el DA2?"
           r: "El centro de arte contemporáneo de Salamanca, con exposiciones temporales."
         - p: "¿Se pueden ver los almacenes?"
           r: "Sí, durante «Las llaves de la ciudad» hay una visita a los almacenes del DA2. Consulta la web oficial de Turismo de Salamanca para reservar."
         - p: "¿Qué exposiciones hay ahora?"
-          r: "En noviembre de 2026: «Llámese Baldía» (hasta el 10 de enero de 2027), «Un viaje inventado» (hasta el 14 de febrero) y «La lógica del tiempo», de Ismael Lagares (hasta el 7 de marzo). Cambian durante el año, así que consulta la programación en la web oficial."
+          r: "«Llámese Baldía» (hasta el 10 de enero de 2027), «Un viaje inventado» (hasta el 14 de febrero) y «La lógica del tiempo», de Ismael Lagares (hasta el 7 de marzo). Cambian durante el año, así que consulta la programación en la web oficial."
+          hasta: "2027-01-10"
+        - p: "¿Qué exposiciones hay ahora?"
+          r: "El DA2 renueva sus exposiciones temporales a lo largo del año. Consulta la programación en la web oficial."
+          desde: "2027-01-11"
         - p: "¿Qué más ver cerca?"
           r: "Las Catedrales y el paseo junto al Tormes."
 basilica-nuestra-senora-pilar:

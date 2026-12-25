@@ -1,5 +1,8 @@
 import { getJSON, pick, toDay, toTime, stripHtml } from '../lib/util.mjs';
 
+// La API da la provincia como código INE, sin nombre (Kulturklik incluye también Navarra).
+const PROVINCES = { 1: 'Álava', 20: 'Gipuzkoa', 31: 'Navarra', 48: 'Bizkaia' };
+
 // API de agenda cultural de Open Data Euskadi (Kulturklik). Paginada con _page/_elements.
 export default async function euskadi(src) {
   const out = [];
@@ -16,7 +19,7 @@ export default async function euskadi(src) {
         url: pick(e, ['urlEventEs', 'sourceUrlEs', 'urlEventEu', 'url']),
         venue: pick(e, ['establishmentEs', 'establishment']),
         municipio: pick(e, ['municipalityEs', 'municipality']),
-        provincia: pick(e, ['provinceEs', 'province', 'territoryEs']),
+        provincia: pick(e, ['provinceEs', 'province', 'territoryEs']) || PROVINCES[Number(e.provinceNoraCode)] || null,
         lat: Number(pick(e, ['municipalityLatitude', 'latitude'])) || null,
         lon: Number(pick(e, ['municipalityLongitude', 'longitude'])) || null,
         free: /gratu|doan/i.test(String(pick(e, ['priceEs', 'price']) || '')),

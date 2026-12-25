@@ -85,10 +85,23 @@ export function readContentTranslations(folder = 'config/traducciones') {
   return out;
 }
 
+const isoDay = (v) => (v instanceof Date ? v.toISOString() : String(v)).slice(0, 10);
+const inForce = (x, today) => (!x.desde || isoDay(x.desde) <= today) && (!x.hasta || isoDay(x.hasta) >= today);
+
+/** Quita de una ficha los párrafos y preguntas fuera de su ventana `desde` / `hasta` (ver config/fichas-lugares.yml). */
+export function currentContent(ficha, today) {
+  return {
+    ...ficha,
+    ...(ficha.texto ? { texto: ficha.texto.filter((x) => inForce(x, today)).map((x) => (typeof x === 'string' ? x : x.t)) } : {}),
+    ...(ficha.faq ? { faq: ficha.faq.filter((x) => inForce(x, today)).map(({ p, r }) => ({ p, r })) } : {}),
+  };
+}
+
 /** Une `contenido` (castellano) con las fichas traducidas del plan; nada si no hay ninguna. */
-function contentOf(item, i18n) {
+function contentOf(item, i18n, today) {
   const content = { ...(item.contenido || {}) };
   for (const [lang, byId] of Object.entries(i18n)) if (byId[item.id]) content[lang] = byId[item.id];
+  for (const lang of Object.keys(content)) content[lang] = currentContent(content[lang], today);
   return Object.keys(content).length ? { content } : {};
 }
 
@@ -118,7 +131,7 @@ export function buildSeasonalPlans(today) {
       months: t.meses, topics: t.temas,
       place: placeOf(t.lugar), source: { name: 'sinplanes', url: null },
       // Ficha ampliada (opcional): texto, imagen y preguntas frecuentes por idioma (es en este archivo; el resto en config/traducciones/).
-      ...contentOf(t, i18n),
+      ...contentOf(t, i18n, today),
       ...(t.imagen ? { image: t.imagen, imageSize: t.imagen_tam || null } : {}),
       ...(t.relacionados ? { related: t.relacionados } : {}),
     });
@@ -134,7 +147,7 @@ export function buildSeasonalPlans(today) {
       summary: { es: c.es.resumen, en: c.en.resumen },
       start, end, topics: c.temas,
       place: placeOf(c.lugar), source: { name: 'sinplanes', url: c.fuente || null },
-      ...contentOf(c, i18n),
+      ...contentOf(c, i18n, today),
       ...(historico[c.id] ? { history: historico[c.id] } : {}),
       ...(c.imagen ? { image: c.imagen, imageSize: c.imagen_tam || null } : {}),
       ...(c.relacionados ? { related: c.relacionados } : {}),
@@ -152,7 +165,7 @@ export function buildSeasonalPlans(today) {
       summary: { es: l.es[1], en: l.en[1] },
       months: [], topics: [...l.temas, ...(GROUP_TOPIC[l.grupo] ? [GROUP_TOPIC[l.grupo]] : [])], ...(l.grupo === 'naturaleza' ? { parkType: parkType(l.es[0]) } : {}),
       place: placeOf(l.lugar ? { provincia: l.lugar[0], municipio: l.lugar[1] } : null), source: { name: 'sinplanes', url: l.fuente },
-      ...contentOf({ id: l.id, contenido: f?.contenido }, i18nLugares),
+      ...contentOf({ id: l.id, contenido: f?.contenido }, i18nLugares, today),
       ...(f?.imagen ? { image: f.imagen, imageSize: f.imagen_tam || null } : {}),
       ...(f?.galeria ? { gallery: f.galeria } : {}),
       ...(f?.relacionados ? { related: f.relacionados } : {}),

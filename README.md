@@ -67,7 +67,7 @@ SINPLANES_OFFLINE=1 npm run pipeline     # opcional: eventos de ejemplo, sin red
 - `SINPLANES_MAX_PRESS` (60 titulares nuevos por ejecución) y `SINPLANES_CONF_MIN` (0,7) controlan coste y exigencia.
 - `npm run check-sources` avisa de feeds caídos, vacíos u obsoletos (sin nada nuevo en 30 días).
 
-**Google Trends.** Cada día se lee `trends.google.com/trending/rss?geo=ES` y se guarda un historial de 14 días en `data/trends.json`. Un plan "conecta" si el término aparece en su título o municipio (no en el resumen); los términos que conectan con más de 8 planes se ignoran por genéricos. La señal solo reordena (`boost`) y alimenta el widget "Lo que está sonando" (máximo 2 planes por municipio); nunca crea páginas.
+**Google Trends.** Cada día se lee `trends.google.com/trending/rss?geo=ES` y se guarda un historial de 14 días en `data/trends.json`. Un plan "conecta" si el término aparece en su título y además habla de lo mismo: es un nombre propio completo ("Dani Martín") o un titular de esa búsqueda comparte otra palabra con el título (así "game", que era la NBA, no lleva a un "Escape Game"). Solo cuentan planes de los próximos 120 días; los términos que conectan con más de 8 planes se ignoran por genéricos. La señal solo reordena (`boost`) y alimenta el widget "Lo que está sonando" (máximo 2 planes por municipio); nunca crea páginas.
 
 **Idiomas.** Español (raíz) más `/en/`, `/fr/`, `/de/`, `/it/` y `/pt/`, con segmentos de URL traducidos (`/fr/lieux/`, `/de/orte/`, `/it/luoghi/`…) y meses y temas con slug propio. Un único router (`src/pages/[...route].astro`) genera todas las páginas; los textos de interfaz están en `src/i18n/ui.js`.
 - La traducción a fr/de/it/pt es por IA, con caché en `data/cache/translations.json`. Se traduce el calendario propio, los planes de prensa y los eventos de datos abiertos de las próximas 3 semanas (`SINPLANES_MAX_TRANSLATE`, 100 planes nuevos por ejecución).
@@ -76,6 +76,9 @@ SINPLANES_OFFLINE=1 npm run pipeline     # opcional: eventos de ejemplo, sin red
 ## Decisiones de contenido
 
 - Nunca se publica el texto original completo de una fuente: solo un resumen y el enlace.
+- **Duplicados** (`scripts/lib/duplicados.mjs`): si la agenda cambia el título de un evento o varios medios anuncian el mismo estreno, se queda uno en los listados. La página de los demás sigue existiendo, con `canonical` al bueno y fuera del sitemap.
+- **Reparto en la portada**: "Este fin de semana", "Gratis" y "Con niños" muestran como mucho un plan por provincia mientras haya de otras (`spread` en `src/lib/data.js`) y no repiten plan entre ellos.
+- **Caducidad de las fichas**: un párrafo o pregunta con `hasta: "AAAA-MM-DD"` desaparece solo al pasar esa fecha (instrucciones en `config/fichas-lugares.yml`).
 - Los eventos pasados mantienen su página **sin `noindex`** (y entran en el sitemap) para darle tiempo a Google de rastrearlos e indexarlos. Pendiente de decidir (nov-2026): `noindex` a los ~3 meses de caducar si el plan no tiene ficha ampliada, y/o redirección 301 a un plan similar.
 - Las páginas de listado con menos de 3 planes llevan `noindex` para no generar contenido pobre.
 - Prensa: la IA nunca copia texto; cada plan enlaza a la noticia. Revisa las condiciones de reutilización de cada feed antes de activarlo.

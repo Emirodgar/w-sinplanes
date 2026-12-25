@@ -77,7 +77,7 @@ temporada:
             - { nombre: "Asturias", lat: 43.3, lon: -5.8, desc: "Aquí se llama amagüestu y se acompaña con sidra nueva." }
             - { nombre: "El Bierzo (León)", lat: 42.55, lon: -6.6, desc: "Magostos en muchos pueblos de la comarca, en pleno castañar." }
             - { nombre: "Valle del Jerte (Cáceres)", lat: 40.2, lon: -5.8, desc: "Su versión es la calbotá, en torno a los Santos." }
-            - { nombre: "San Esteban de la Sierra (Salamanca)", lat: 40.47, lon: -5.93, desc: "En la Sierra de Francia se llama calbochada; el 31 de octubre de 2026 se celebra en la Plaza Mayor, con castañas, chocolate y disfraces." }
+            - { nombre: "San Esteban de la Sierra (Salamanca)", lat: 40.47, lon: -5.93, desc: "En la Sierra de Francia se llama calbochada; en 2026 se celebró el 31 de octubre en la Plaza Mayor, con castañas, chocolate y disfraces." }
         faq:
           - p: "¿Qué es un magosto?"
             r: "Es una fiesta tradicional de otoño en la que se asan castañas en una hoguera y se comen con vino nuevo, sidra o mosto. Es típica de Galicia, Asturias y El Bierzo, aunque hay celebraciones parecidas en otras zonas."
@@ -1535,27 +1535,27 @@ citas:
     temas: [cultura]
     lugar: { provincia: "Salamanca", municipio: "Salamanca" }
     fuente: "https://salamanca.es/programas-singulares/las-llaves-de-la-ciudad-2026"
-    es: { titulo: "Las llaves de la ciudad de Salamanca", resumen: "Cada otoño, visitas guiadas y teatralizadas a una treintena de espacios patrimoniales de Salamanca, algunos poco habituales. La edición de 2026 incluye 29 espacios y 33 actividades." }
-    en: { titulo: "Las llaves de la ciudad in Salamanca", resumen: "Every autumn, guided and dramatised visits to some thirty heritage sites in Salamanca, several rarely open. The 2026 edition has 29 sites and 33 activities." }
+    es: { titulo: "Las llaves de la ciudad de Salamanca", resumen: "Cada otoño, visitas guiadas y teatralizadas a una treintena de espacios patrimoniales de Salamanca, algunos poco habituales." }
+    en: { titulo: "Las llaves de la ciudad in Salamanca", resumen: "Every autumn, guided and dramatised visits to some thirty heritage sites in Salamanca, several rarely open." }
     relacionados: [universidad-salamanca, convento-duenas, colegio-mayor-arzobispo-fonseca, domus-artium-2002, clerecia, plaza-mayor-salamanca, salamanca-un-dia]
     contenido:
       es:
         texto:
-          - "Las llaves de la ciudad es el programa con el que Salamanca abre cada otoño espacios patrimoniales que muchas veces están cerrados o pasan desapercibidos. La edición de 2026 es la más amplia hasta la fecha, con 29 espacios y 33 actividades entre el 24 de octubre y el 20 de diciembre. Su lema es «Lecciones para el nuevo mundo» y se suma al V centenario de la Escuela de Salamanca y al Año Jubilar de San Juan de la Cruz."
-          - "Entre las novedades de este año están la nueva museografía de Scala Coeli, en las torres de la Clerecía, la reapertura del yacimiento del Cerro de San Vicente con cubierta y accesos nuevos, y la visita a dependencias de la Casa Consistorial, en la Plaza Mayor. Vuelven las visitas al Convento de San Esteban y al de las Dueñas, y el Pozo de Nieve ofrece gafas de realidad virtual para ver cómo era antes."
-          - "Hay visitas guiadas, visitas teatralizadas (Colegio de Fonseca, Anaya, Casa de Santa Teresa, Carmen de Abajo y Santa María de la Vega, entre otras), juegos de pistas y una partida simultánea de ajedrez. Quien sella el pasaporte del programa en al menos 14 espacios y lo entrega en Monumenta Salmanticae antes del 29 de diciembre entra en el sorteo de una visita al sanctasanctórum de la Biblioteca Antigua de la Universidad."
+          - "Las llaves de la ciudad es el programa con el que Salamanca abre cada otoño espacios patrimoniales que muchas veces están cerrados o pasan desapercibidos. La edición de 2026, la más amplia hasta entonces, reunió 29 espacios y 33 actividades entre el 24 de octubre y el 20 de diciembre. Su lema fue «Lecciones para el nuevo mundo» y se sumó al V centenario de la Escuela de Salamanca y al Año Jubilar de San Juan de la Cruz."
+          - "Entre las novedades de 2026 estuvieron la nueva museografía de Scala Coeli, en las torres de la Clerecía, la reapertura del yacimiento del Cerro de San Vicente con cubierta y accesos nuevos, y la visita a dependencias de la Casa Consistorial, en la Plaza Mayor. Volvieron las visitas al Convento de San Esteban y al de las Dueñas, y el Pozo de Nieve ofreció gafas de realidad virtual para ver cómo era antes."
+          - "Hay visitas guiadas, visitas teatralizadas (Colegio de Fonseca, Anaya, Casa de Santa Teresa, Carmen de Abajo y Santa María de la Vega, entre otras), juegos de pistas y una partida simultánea de ajedrez. Quien sella el pasaporte del programa en un mínimo de espacios (14 en 2026) y lo entrega a tiempo entra en el sorteo de una visita al sanctasanctórum de la Biblioteca Antigua de la Universidad."
           - "La prensa local presenta las visitas como gratuitas, pero la reserva de plazas se hace en la web de Turismo de Salamanca (apartados «Visitas» y «Eventos»), y algunas actividades requieren reserva previa. Cada espacio fija sus días y horarios, así que conviene consultar la web oficial antes de planificar la ruta."
         faq:
           - p: "¿Cuándo es Las llaves de la ciudad?"
-            r: "La edición de 2026 va del 24 de octubre al 20 de diciembre. El programa se repite cada otoño, pero las fechas cambian de un año a otro."
+            r: "Cada otoño. La edición de 2026 fue del 24 de octubre al 20 de diciembre. El programa se repite cada otoño, pero las fechas cambian de un año a otro."
           - p: "¿Es gratis?"
             r: "La prensa local lo presenta como un programa de visitas gratuitas, pero la web de Turismo de Salamanca gestiona la reserva de entradas. Confirma el coste de cada actividad al reservar."
           - p: "¿Hay que reservar?"
             r: "Para muchas visitas sí. La reserva se hace en los apartados «Visitas» y «Eventos» de la web de Turismo de Salamanca."
           - p: "¿Cuántos espacios participan?"
-            r: "En 2026 son 29 espacios y 33 actividades, la cifra más alta hasta ahora."
+            r: "En 2026 fueron 29 espacios y 33 actividades, la cifra más alta hasta entonces."
           - p: "¿Qué es el pasaporte del programa?"
-            r: "Un documento donde se sellan las visitas. Con al menos 14 sellos y entregado en Monumenta Salmanticae antes del 29 de diciembre, se participa en el sorteo de una visita al sanctasanctórum de la Biblioteca Antigua de la Universidad."
+            r: "Un documento donde se sellan las visitas. Con un mínimo de sellos (14 en 2026, entregando el pasaporte en Monumenta Salmanticae antes del 29 de diciembre) se participa en el sorteo de una visita al sanctasanctórum de la Biblioteca Antigua de la Universidad."
           - p: "¿Es buen plan con niños?"
             r: "Sí, hay juegos de pistas y actividades participativas pensadas para familias. Consulta en la web oficial cuáles se adaptan a cada edad."
   - id: marcha-contra-cancer-salamanca
@@ -1564,24 +1564,24 @@ citas:
     temas: [actividades]
     lugar: { provincia: "Salamanca", municipio: "Salamanca" }
     fuente: "https://www.tribunasalamanca.com/noticias/464371/mas-de-150-voluntarios-pondran-rostro-a-la-solidaridad-en-la-marcha-contra-el-cancer-de-salamanca"
-    es: { titulo: "Marcha contra el Cáncer de Salamanca", resumen: "Marcha solidaria de la AECC por Salamanca con llegada a la Plaza Mayor. La edición de 2026 es el domingo 22 de noviembre; inscripción de 8 euros." }
-    en: { titulo: "Salamanca March Against Cancer", resumen: "A charity walk by the AECC through Salamanca, finishing at the Plaza Mayor. The 2026 edition is on Sunday 22 November; registration costs 8 euros." }
+    es: { titulo: "Marcha contra el Cáncer de Salamanca", resumen: "Marcha solidaria de la AECC por Salamanca con llegada a la Plaza Mayor. Se celebra en noviembre." }
+    en: { titulo: "Salamanca March Against Cancer", resumen: "A charity walk by the AECC through Salamanca, finishing at the Plaza Mayor. It takes place in November." }
     relacionados: [plaza-mayor-salamanca, salamanca-un-dia, llaves-de-la-ciudad-salamanca]
     contenido:
       es:
         texto:
-          - "La Marcha contra el Cáncer de Salamanca es una jornada solidaria que organiza la Asociación Española Contra el Cáncer (AECC) para reunir a salmantinos de todas las edades en apoyo a las personas que conviven con la enfermedad y a sus familias. La edición de 2026 se celebra el domingo 22 de noviembre."
-          - "El recorrido es el mismo que el de la edición anterior y termina en la Plaza Mayor. La organización lo ha previsto accesible para que pueda participar el mayor número de personas. Habrá puntos de animación con DJ y actuaciones musicales a lo largo del camino, y el acto final contará con interpretación en lengua de signos."
-          - "Más de 150 voluntarios de distintas edades colaboran en la organización. La inscripción cuesta ocho euros, la misma cifra que el año pasado, y se abre del 9 al 21 de noviembre, de forma presencial y por internet. Los puntos y horarios de inscripción, así como la hora de salida, se anuncian en los canales oficiales de la AECC, así que conviene consultarlos antes de ir."
+          - "La Marcha contra el Cáncer de Salamanca es una jornada solidaria que organiza la Asociación Española Contra el Cáncer (AECC) para reunir a salmantinos de todas las edades en apoyo a las personas que conviven con la enfermedad y a sus familias. La edición de 2026 fue el domingo 22 de noviembre."
+          - "El recorrido termina en la Plaza Mayor. En 2026 la organización lo previó accesible, para que pudiera participar el mayor número de personas, con puntos de animación con DJ y actuaciones musicales a lo largo del camino y un acto final con interpretación en lengua de signos."
+          - "Más de 150 voluntarios de distintas edades colaboran en la organización. En 2026 la inscripción costó ocho euros, la misma cifra que el año anterior, y se abrió del 9 al 21 de noviembre, de forma presencial y por internet. Los puntos y horarios de inscripción, así como la hora de salida, se anuncian en los canales oficiales de la AECC, así que conviene consultarlos antes de ir."
         faq:
           - p: "¿Cuándo es la Marcha contra el Cáncer de Salamanca?"
-            r: "El domingo 22 de noviembre de 2026. La fecha cambia de un año a otro, así que consulta la web de la AECC si buscas otra edición."
+            r: "En noviembre. En 2026 fue el domingo 22. La fecha cambia de un año a otro, así que consulta la web de la AECC."
           - p: "¿Cuánto cuesta y cómo me apunto?"
-            r: "La inscripción cuesta ocho euros y se puede hacer del 9 al 21 de noviembre, de forma presencial y por internet. Los puntos y horarios los publica la AECC en sus canales oficiales."
+            r: "En 2026 costó ocho euros y se pudo hacer del 9 al 21 de noviembre, de forma presencial y por internet. Los puntos y horarios los publica la AECC en sus canales oficiales."
           - p: "¿Dónde termina la marcha?"
-            r: "En la Plaza Mayor de Salamanca. El recorrido es el mismo que el de la edición anterior."
+            r: "En la Plaza Mayor de Salamanca."
           - p: "¿Es accesible?"
-            r: "Sí, la organización ha previsto un recorrido accesible y el acto final tendrá interpretación en lengua de signos."
+            r: "En 2026 la organización previó un recorrido accesible y un acto final con interpretación en lengua de signos."
           - p: "¿Es buen plan con niños?"
             r: "Sí, es una jornada pensada para familias y grupos de amigos, con música y animación a lo largo del recorrido."
   - id: salamanca-encantada-navidad
@@ -1590,20 +1590,20 @@ citas:
     temas: [navidad]
     lugar: { provincia: "Salamanca", municipio: "Salamanca" }
     fuente: "https://www.tribunasalamanca.com/noticias/466148/nenufares-gigantes-flamencos-y-ranas-para-decorar-el-entorno-de-la-catedral-de-salamanca-en-navidad"
-    es: { titulo: "Salamanca encantada: la Navidad junto a la Catedral", resumen: "Estanque tropical con nenúfares gigantes y flamencos en la Plaza de los Leones y 350 metros de recorrido de luces hasta los Jardines de Santo Domingo. Se estrena el 26 de noviembre de 2026." }
-    en: { titulo: "Salamanca encantada: Christmas by the Cathedral", resumen: "A tropical pond with giant water lilies and flamingos in the Plaza de los Leones and a 350-metre light trail to the Santo Domingo Gardens. It opens on 26 November 2026." }
+    es: { titulo: "Salamanca encantada: la Navidad junto a la Catedral", resumen: "Estanque tropical con nenúfares gigantes y flamencos en la Plaza de los Leones y 350 metros de recorrido de luces hasta los Jardines de Santo Domingo. Se estrenó en la Navidad de 2026." }
+    en: { titulo: "Salamanca encantada: Christmas by the Cathedral", resumen: "A tropical pond with giant water lilies and flamingos in the Plaza de los Leones and a 350-metre light trail to the Santo Domingo Gardens. It was first shown at Christmas 2026." }
     relacionados: [luces-navidad, encendido-luces, catedrales-salamanca, salamanca-un-dia, mercadillos-navidad]
     contenido:
       es:
         texto:
-          - "«Salamanca encantada» es el nombre de la experiencia de iluminación y ambientación navideña al aire libre que lucirá la ciudad durante las próximas semanas. Según la Fundación Salamanca Ciudad de Cultura, es una decoración «totalmente diferente al repertorio tradicional» y se estrena el 26 de noviembre de 2026. Une la Plaza de los Leones, junto a la Catedral, y los Jardines de Santo Domingo, como dos actos de un mismo relato, con un recorrido peatonal de unos 350 metros."
+          - "«Salamanca encantada» es el nombre de la experiencia de iluminación y ambientación navideña al aire libre que luce la ciudad. Según la Fundación Salamanca Ciudad de Cultura, es una decoración «totalmente diferente al repertorio tradicional» y se estrenó el 26 de noviembre de 2026. Une la Plaza de los Leones, junto a la Catedral, y los Jardines de Santo Domingo, como dos actos de un mismo relato, con un recorrido peatonal de unos 350 metros."
           - "El conjunto principal de la Plaza de los Leones es un estanque tropical: nenúfares de hasta 1,60 metros, flores de loto, flamencos y ranas que emergen de una pradera al pie de una catedral gótica. En los Jardines de Santo Domingo, desde donde se tiene una de las mejores vistas de la ciudad, un sistema de sonido reproducirá villancicos y música navideña."
           - "En total se colocan 62 piezas decorativas: 52 estructuras de alambre vestidas en raso, acabadas a mano e iluminadas con LED, y diez piezas de acero con manguera de luz. La luz de colores se reserva para la vegetación y las piezas, mientras que la piedra de Villamayor se ilumina en blanco cálido de baja intensidad, para que la decoración se apoye en el monumento y no compita con él. Según la prensa local, la intervención cuesta 283.000 euros más impuestos."
           - "La Navidad salmantina ha quedado sexta en el ranking «Best Christmas Markets in Europe 2027» de European Best Destinations, por delante de Madrid (puesto 16), en una votación pública con casi 1,9 millones de votos. El programa completo va del 26 de noviembre al 5 de enero e incluye, además de esta decoración, el árbol de 23 metros y el videomapping de la Plaza Mayor, el mercado navideño de la plaza de Anaya, bajo las torres de la Catedral, belenes, el Jardín de las Estrellas y los Deseos y conciertos y espectáculos familiares."
           - "Al ser decoración en la calle, lo más cómodo es ir a pie, de noche y, si puedes, entre semana para evitar aglomeraciones. La fecha de fin y los detalles del encendido los anuncian la Fundación y el Ayuntamiento, así que conviene consultar sus canales oficiales antes de ir. Por cercanía, se combina bien con las Catedrales y con un paseo por el casco histórico."
         faq:
           - p: "¿Cuándo empieza «Salamanca encantada»?"
-            r: "El 26 de noviembre de 2026. La fecha de fin no se ha concretado: la prensa habla de «las próximas semanas», así que consulta los canales oficiales."
+            r: "El 26 de noviembre de 2026. La fecha de fin no se ha concretado, así que consulta los canales oficiales."
           - p: "¿Dónde está la decoración?"
             r: "En la Plaza de los Leones, junto a la Catedral, y en los Jardines de Santo Domingo, unidos por un recorrido peatonal de unos 350 metros."
           - p: "¿Qué se verá en la Plaza de los Leones?"
@@ -1622,18 +1622,18 @@ citas:
     temas: [cultura]
     lugar: { provincia: "Salamanca", municipio: "Salamanca" }
     fuente: "https://salamancaymas.es/con-voz-de-mujer/"
-    es: { titulo: "Salamanca con voz de mujer: visitas guiadas gratuitas", resumen: "Recorridos guiados gratuitos por el centro histórico de Salamanca desde la Plaza Mayor. Fechas: 26 y 27 de noviembre, 1, 2, 17, 18 y 21 de diciembre, a las 16:30." }
-    en: { titulo: "Salamanca con voz de mujer: free guided tours", resumen: "Free guided walks through Salamanca's historic centre from the Plaza Mayor, on 26 and 27 November and 1, 2, 17, 18 and 21 December at 16:30." }
+    es: { titulo: "Salamanca con voz de mujer: visitas guiadas gratuitas", resumen: "Recorridos guiados gratuitos por el centro histórico de Salamanca desde la Plaza Mayor. Suelen salir en noviembre y diciembre, por la tarde." }
+    en: { titulo: "Salamanca con voz de mujer: free guided tours", resumen: "Free guided walks through Salamanca's historic centre from the Plaza Mayor, usually on afternoons in November and December." }
     relacionados: [plaza-mayor-salamanca, llaves-de-la-ciudad-salamanca, salamanca-un-dia]
     contenido:
       es:
         texto:
-          - "«Salamanca con voz de mujer» es una serie de visitas guiadas gratuitas por el exterior y el centro histórico de la ciudad. Las próximas salidas son el 26 y el 27 de noviembre, y el 1, 2, 17, 18 y 21 de diciembre."
+          - "«Salamanca con voz de mujer» es una serie de visitas guiadas gratuitas por el exterior y el centro histórico de la ciudad. En 2026 las salidas se programaron para el 26 y el 27 de noviembre, y el 1, 2, 17, 18 y 21 de diciembre."
           - "Todas empiezan a las 16:30 y el punto de encuentro es la Plaza Mayor, bajo el reloj. Cada recorrido dura entre una hora y media y dos horas, y el aforo es de 30 personas."
           - "Las invitaciones se obtienen a través de la web del programa (salamancaymas.es/con-voz-de-mujer). Como las plazas son limitadas, conviene pedirlas con antelación y confirmar en la web oficial las condiciones de cada fecha."
         faq:
           - p: "¿Cuándo son las visitas de «Salamanca con voz de mujer»?"
-            r: "El 26 y 27 de noviembre, y el 1, 2, 17, 18 y 21 de diciembre de 2026, a las 16:30."
+            r: "En 2026 se programaron para el 26 y 27 de noviembre, y el 1, 2, 17, 18 y 21 de diciembre, a las 16:30. Consulta en la web del programa las próximas fechas."
           - p: "¿Dónde es el punto de encuentro?"
             r: "En la Plaza Mayor de Salamanca, bajo el reloj."
           - p: "¿Es gratis?"
