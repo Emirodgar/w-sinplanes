@@ -531,20 +531,32 @@ temporada:
   - id: mercadillos-navidad
     meses: [12]
     temas: [navidad]
-    es: { titulo: "Visitar un mercadillo navideño", resumen: "La Plaza Mayor de Madrid, la Fira de Santa Llúcia en Barcelona o el mercado de Santo Tomás en Bilbao, entre muchos otros." }
-    en: { titulo: "Visit a Christmas market", resumen: "Madrid's Plaza Mayor, Barcelona's Fira de Santa Llúcia or Bilbao's Santo Tomás market, among many others." }
-    relacionados: [luces-navidad, belenes, nieve]
+    es: { titulo: "Visitar un mercadillo navideño", resumen: "Salamanca, sexta en el ranking europeo de 2027, la Plaza Mayor de Madrid, la Fira de Santa Llúcia en Barcelona o el mercado de Santo Tomás en Bilbao, entre muchos otros." }
+    en: { titulo: "Visit a Christmas market", resumen: "Salamanca, sixth in Europe's 2027 ranking, Madrid's Plaza Mayor, Barcelona's Fira de Santa Llúcia or Bilbao's Santo Tomás market, among many others." }
+    relacionados: [luces-navidad, belenes, salamanca-encantada-navidad, plaza-mayor-salamanca, plaza-mayor-madrid, nieve]
     contenido:
       es:
         texto:
           - "Los mercadillos navideños llenan de casetas, luces y olor a dulces las plazas de muchas ciudades. Son un plan perfecto para pasear, comprar artesanía y adornos y empezar a entrar en ambiente de Navidad."
           - "Algunos son clásicos: el mercado de la Plaza Mayor de Madrid, la Fira de Santa Llúcia de Barcelona, junto a la catedral, o el mercado de Santo Tomás de Bilbao, que se celebra el 21 de diciembre. Muchas ciudades más montan el suyo, con casetas de artesanía, dulces, belenes y espectáculos para niños."
+          - "Dos ciudades españolas entran en el ranking «Best Christmas Markets in Europe 2027» de European Best Destinations, una votación pública que esta edición reunió 1.897.783 votos desde 176 países. Salamanca es sexta: su Navidad va del 26 de noviembre al 5 de enero, con un árbol de 23 metros y videomapping en la Plaza Mayor y el mercado de la plaza de Anaya, a los pies de las catedrales. Madrid es decimosexta con el mercado de la Plaza Mayor, del 30 de noviembre al 31 de diciembre, que tiene raíces en el comercio navideño del siglo XVII y 104 puestos de figuras de belén, adornos, juguetes y artículos de broma."
           - "Suelen abrir desde finales de noviembre y mantenerse hasta Nochebuena o Reyes. Lo más agradable es ir entre semana o a primera hora de la tarde, cuando hay menos gente, y llevar efectivo, porque no todas las casetas aceptan tarjeta. Abrígate: se pasa mucho tiempo al aire libre."
+        mapa:
+          titulo: "Mercados navideños destacados en España"
+          centro: [41.2, -3.2]
+          zoom: 6
+          puntos:
+            - { nombre: "Plaza de Anaya (Salamanca)", lat: 40.9617, lon: -5.6657, desc: "Junto a las catedrales. Salamanca es sexta en el ranking europeo de 2027." }
+            - { nombre: "Plaza Mayor (Madrid)", lat: 40.4155, lon: -3.7074, desc: "104 puestos de belenes, adornos y artículos de broma. Puesto 16 del ranking europeo de 2027." }
+            - { nombre: "Fira de Santa Llúcia (Barcelona)", lat: 41.3839, lon: 2.1763, desc: "Frente a la catedral, uno de los mercados navideños más antiguos de España." }
+            - { nombre: "Feria de Santo Tomás (Bilbao)", lat: 43.2593, lon: -2.9236, desc: "Un solo día, el 21 de diciembre, con productos del campo vasco, txistorra y talo." }
         faq:
           - p: "¿Cuándo abren los mercadillos de Navidad?"
             r: "La mayoría abre desde finales de noviembre o principios de diciembre y cierra en Nochebuena, aunque algunos se mantienen hasta Reyes. Consulta las fechas de cada ciudad."
           - p: "¿Cuáles son los más conocidos?"
             r: "El de la Plaza Mayor de Madrid, la Fira de Santa Llúcia de Barcelona y el mercado de Santo Tomás de Bilbao son de los más tradicionales, aunque casi cada ciudad tiene el suyo."
+          - p: "¿Qué mercados navideños españoles están entre los mejores de Europa?"
+            r: "En el ranking de European Best Destinations para 2027, Salamanca es sexta y Madrid, decimosexta. El primer puesto es para Craiova (Rumanía). Es una votación abierta por internet, así que mide sobre todo la popularidad de cada ciudad."
           - p: "¿Hay que pagar entrada?"
             r: "No. La entrada es libre, y solo pagas lo que compres o las atracciones concretas, como pistas de hielo o espectáculos."
           - p: "¿Qué se puede comprar?"
@@ -1587,6 +1599,7 @@ citas:
           - "«Salamanca encantada» es el nombre de la experiencia de iluminación y ambientación navideña al aire libre que lucirá la ciudad durante las próximas semanas. Según la Fundación Salamanca Ciudad de Cultura, es una decoración «totalmente diferente al repertorio tradicional» y se estrena el 26 de noviembre de 2026. Une la Plaza de los Leones, junto a la Catedral, y los Jardines de Santo Domingo, como dos actos de un mismo relato, con un recorrido peatonal de unos 350 metros."
           - "El conjunto principal de la Plaza de los Leones es un estanque tropical: nenúfares de hasta 1,60 metros, flores de loto, flamencos y ranas que emergen de una pradera al pie de una catedral gótica. En los Jardines de Santo Domingo, desde donde se tiene una de las mejores vistas de la ciudad, un sistema de sonido reproducirá villancicos y música navideña."
           - "En total se colocan 62 piezas decorativas: 52 estructuras de alambre vestidas en raso, acabadas a mano e iluminadas con LED, y diez piezas de acero con manguera de luz. La luz de colores se reserva para la vegetación y las piezas, mientras que la piedra de Villamayor se ilumina en blanco cálido de baja intensidad, para que la decoración se apoye en el monumento y no compita con él. Según la prensa local, la intervención cuesta 283.000 euros más impuestos."
+          - "La Navidad salmantina ha quedado sexta en el ranking «Best Christmas Markets in Europe 2027» de European Best Destinations, por delante de Madrid (puesto 16), en una votación pública con casi 1,9 millones de votos. El programa completo va del 26 de noviembre al 5 de enero e incluye, además de esta decoración, el árbol de 23 metros y el videomapping de la Plaza Mayor, el mercado navideño de la plaza de Anaya, bajo las torres de la Catedral, belenes, el Jardín de las Estrellas y los Deseos y conciertos y espectáculos familiares."
           - "Al ser decoración en la calle, lo más cómodo es ir a pie, de noche y, si puedes, entre semana para evitar aglomeraciones. La fecha de fin y los detalles del encendido los anuncian la Fundación y el Ayuntamiento, así que conviene consultar sus canales oficiales antes de ir. Por cercanía, se combina bien con las Catedrales y con un paseo por el casco histórico."
         faq:
           - p: "¿Cuándo empieza «Salamanca encantada»?"
@@ -1595,6 +1608,8 @@ citas:
             r: "En la Plaza de los Leones, junto a la Catedral, y en los Jardines de Santo Domingo, unidos por un recorrido peatonal de unos 350 metros."
           - p: "¿Qué se verá en la Plaza de los Leones?"
             r: "Un estanque tropical con nenúfares de hasta 1,60 metros, flores de loto, flamencos y ranas, frente a la Catedral."
+          - p: "¿Hay mercado navideño cerca?"
+            r: "Sí, en la plaza de Anaya, junto a la Catedral, a pocos pasos de la Plaza de los Leones. Salamanca es sexta en el ranking europeo de mercados navideños de 2027."
           - p: "¿Cuántas piezas decorativas hay?"
             r: "62: 52 estructuras de alambre vestidas en raso e iluminadas con LED y diez piezas de acero con manguera de luz."
           - p: "¿Cuánto cuesta la decoración?"
