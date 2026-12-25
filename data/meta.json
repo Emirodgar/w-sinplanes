@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-25T11:32:15.638Z",
+  "generated": "2026-12-25T12:41:28.104Z",
   "today": "2026-12-25",
-  "events": 15314,
+  "events": 15341,
   "review": 17,
   "ai": {
-    "calls": 0,
-    "seconds": 35,
+    "calls": 13,
+    "seconds": 164,
     "tripped": false
   },
   "sources": [

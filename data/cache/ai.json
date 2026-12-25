@@ -92373,5 +92373,1202 @@
    "cultura"
   ],
   "a_cubierto": true
+ },
+ "dbc46a1f06": {
+  "id": "b33fb50f0e",
+  "es": {
+   "titulo": "Cuentacuentos 'Me lo contó un pajarito' en la Muestra del Libro Infantil",
+   "resumen": "Disfruta de un cuentacuentos mágico en la Biblioteca Ángel González. Alejandra Venturini te llevará a un mundo de fantasía con historias inspiradas en libros infantiles. Una actividad perfecta para despertar la imaginación de los más pequeños."
+  },
+  "en": {
+   "titulo": "Storytelling 'A Little Bird Told Me' at the Children's Book Fair",
+   "resumen": "Enjoy a magical storytelling session at the Ángel González Library. Alejandra Venturini will transport you to a world of fantasy with tales inspired by children's books. A perfect activity to spark young imaginations."
+  },
+  "temas": [
+   "libros",
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "ed222350e8": {
+  "id": "ac372e2864",
+  "es": {
+   "titulo": "90 años del Parque del Retiro como Bien de Interés Cultural",
+   "resumen": "Celebra el 90 aniversario de la declaración del Parque del Retiro como Bien de Interés Cultural. Descubre la historia y el valor de este emblemático espacio verde de Madrid."
+  },
+  "en": {
+   "titulo": "90 Years of El Retiro Park as a Site of Cultural Interest",
+   "resumen": "Celebrate the 90th anniversary of El Retiro Park's declaration as a Site of Cultural Interest. Discover the history and value of this iconic green space in Madrid."
+  },
+  "temas": [
+   "naturaleza",
+   "cultura",
+   "parques"
+  ],
+  "a_cubierto": null
+ },
+ "4abe6804f5": {
+  "id": "43a67da2fc",
+  "es": {
+   "titulo": "Ruta de árboles singulares en El Retiro",
+   "resumen": "Descubre las 170 especies de árboles del Parque del Retiro en un itinerario guiado. Aprende técnicas botánicas y conoce las curiosidades de árboles emblemáticos como el Ahuehuete."
+  },
+  "en": {
+   "titulo": "Tour of Singular Trees in El Retiro Park",
+   "resumen": "Discover the 170 tree species in El Retiro Park on a guided tour. Learn botanical techniques and uncover fascinating facts about iconic trees like the Ahuehuete."
+  },
+  "temas": [
+   "naturaleza",
+   "rutas",
+   "parques"
+  ],
+  "a_cubierto": null
+ },
+ "e0bcb41d9d": {
+  "id": "23eb2be6c4",
+  "es": {
+   "titulo": "Árboles: pasado, presente y futuro de Madrid",
+   "resumen": "Explora la importancia de los árboles en Madrid, desde su historia hasta su futuro. Una actividad para comprender el papel vital de la vegetación en la ciudad."
+  },
+  "en": {
+   "titulo": "Trees: Past, Present, and Future of Madrid",
+   "resumen": "Explore the importance of trees in Madrid, from their history to their future. An activity to understand the vital role of vegetation in the city."
+  },
+  "temas": [
+   "naturaleza",
+   "cultura",
+   "parques"
+  ],
+  "a_cubierto": null
+ },
+ "8823614bcc": {
+  "id": "ce1b306cbc",
+  "es": {
+   "titulo": "Comedia 'Caos': precariedad laboral y crisis vital",
+   "resumen": "Dos obras cortas, 'Ánimo' y 'El ritual', abordan con humor la precariedad laboral y las crisis personales. Una noche de teatro que te hará reflexionar y reír."
+  },
+  "en": {
+   "titulo": "Comedy 'Caos': Job Insecurity and Life Crises",
+   "resumen": "Two short plays, 'Ánimo' and 'El ritual', humorously tackle job insecurity and personal crises. A night of theater that will make you reflect and laugh."
+  },
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "4fe96e5a4c": {
+  "id": "5b84a544f1",
+  "es": {
+   "titulo": "Chirigotas de la Gran Vía: humor y actualidad gaditana",
+   "resumen": "Disfruta de las letras satíricas y humorísticas de la chirigota 'V de Vallekas'. Una agrupación que trae el espíritu del carnaval gaditano a Madrid con temas de actualidad."
+  },
+  "en": {
+   "titulo": "Chirigotas from Gran Vía: Humor and Current Affairs",
+   "resumen": "Enjoy the satirical and humorous lyrics of the 'V de Vallekas' chirigota. A group bringing the spirit of Cádiz carnival to Madrid with current topics."
+  },
+  "temas": [
+   "cultura",
+   "fiestas",
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "b618d2e14a": {
+  "id": "52a480a99e",
+  "es": {
+   "titulo": "Charla 'La cuestión judía: un espejo de nuestro tiempo'",
+   "resumen": "Participa en el ciclo 'Prometeo en el jardín' con una charla sobre 'La cuestión judía', reflexionando sobre su relevancia en la actualidad. Un debate en la Biblioteca Eugenio Trías."
+  },
+  "en": {
+   "titulo": "Talk 'The Jewish Question: A Mirror of Our Time'",
+   "resumen": "Join the 'Prometeo en el jardín' cycle with a talk on 'The Jewish Question', reflecting on its contemporary relevance. A discussion at the Eugenio Trías Library."
+  },
+  "temas": [
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": true
+ },
+ "b0e8a2e062": {
+  "id": "7e7234d31f",
+  "es": {
+   "titulo": "Cine-fórum: El caso de Thomas Crown",
+   "resumen": "Proyección y coloquio de 'El caso de Thomas Crown' (1968) dentro del ciclo de Norman Jewison. Un millonario organiza un atraco perfecto y una investigadora intenta desenmascararlo."
+  },
+  "en": {
+   "titulo": "Film Forum: The Thomas Crown Affair",
+   "resumen": "Screening and discussion of 'The Thomas Crown Affair' (1968) as part of the Norman Jewison cycle. A millionaire orchestrates a perfect heist, and a sharp investigator aims to unmask him."
+  },
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "9a811d7e4e": {
+  "id": "aaff394541",
+  "es": {
+   "titulo": "Concierto de Año Nuevo con exalumnos del Conservatorio",
+   "resumen": "Disfruta de un concierto de Año Nuevo interpretado por exalumnos del Conservatorio Arturo Soria. Música clásica a piano, violín y violonchelo para empezar el año."
+  },
+  "en": {
+   "titulo": "New Year's Concert with Conservatory Alumni",
+   "resumen": "Enjoy a New Year's concert performed by alumni of the Arturo Soria Conservatory. Classical music on piano, violin, and cello to start the year."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "314efba60a": {
+  "id": "c0fc742b1c",
+  "es": {
+   "titulo": "Concierto de Año Nuevo: Valses vieneses",
+   "resumen": "Comienza el año al ritmo de los valses más famosos de Strauss. Un concierto de Año Nuevo con violines, viola y piano que te transportará a Viena."
+  },
+  "en": {
+   "titulo": "New Year's Concert: Viennese Waltzes",
+   "resumen": "Start the year with the rhythm of Strauss's most famous waltzes. A New Year's concert featuring violins, viola, and piano that will transport you to Vienna."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "2edf508a11": {
+  "id": "a78f658b14",
+  "es": {
+   "titulo": "Concierto navideño 'Ángeles cantando están'",
+   "resumen": "El coro Singerhood ofrece un concierto navideño con villancicos populares españoles y universales, además de coros del 'Messiah' de Händel. Una hora de música festiva."
+  },
+  "en": {
+   "titulo": "Christmas Concert 'Angels Are Singing'",
+   "resumen": "The Singerhood choir presents a Christmas concert featuring popular Spanish and universal carols, as well as choruses from Handel's 'Messiah'. An hour of festive music."
+  },
+  "temas": [
+   "musica",
+   "navidad",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "bfc33e9f63": {
+  "id": "96cf8f9d1a",
+  "es": {
+   "titulo": "Concierto 'Pasión y arte': Historia de la canción española",
+   "resumen": "María Nevado te guía en un recorrido por la historia de la canción española en un concierto lleno de 'Pasión y arte'. Una experiencia musical única."
+  },
+  "en": {
+   "titulo": "Concert 'Passion and Art': History of Spanish Song",
+   "resumen": "María Nevado guides you through the history of Spanish song in a concert full of 'Passion and Art'. A unique musical experience."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "ac753fe5f4": {
+  "id": "3470faa01f",
+  "es": {
+   "titulo": "Concierto de góspel y música moderna: Coro Songspel",
+   "resumen": "El coro Songspel presenta su repertorio de góspel y música moderna, aprendido de forma oral para emular las comunidades de origen. Una experiencia musical auténtica."
+  },
+  "en": {
+   "titulo": "Gospel and Modern Music Concert: Songspel Choir",
+   "resumen": "The Songspel choir presents its repertoire of gospel and modern music, learned orally to emulate the communities of origin. An authentic musical experience."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "73b592ced2": {
+  "id": "26b9c17f50",
+  "es": {
+   "titulo": "Cortometraje 'Calorcito vital': decrecimiento y obsesión",
+   "resumen": "Proyección del cortometraje 'Calorcito vital', una fábula sobre el decrecimiento y la obsesión. Tras la proyección, habrá un coloquio para debatir la obra."
+  },
+  "en": {
+   "titulo": "Short Film 'Vital Warmth': Degrowth and Obsession",
+   "resumen": "Screening of the short film 'Calorcito vital', a fable about degrowth and obsession. A discussion will follow the screening."
+  },
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "34501510d1": {
+  "id": "92ebe2c90f",
+  "es": {
+   "titulo": "Curso de Internet para mayores de 50 años",
+   "resumen": "Aprende a navegar por Internet y a usar las herramientas digitales en este curso diseñado para mayores de 50 años. Mejora tus habilidades tecnológicas en la Biblioteca Iván de Vargas."
+  },
+  "en": {
+   "titulo": "Internet Course for Over 50s",
+   "resumen": "Learn to navigate the internet and use digital tools in this course designed for people over 50. Improve your tech skills at the Iván de Vargas Library."
+  },
+  "temas": [
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "1fc1734f3c": {
+  "id": "2fa9a0455a",
+  "es": {
+   "titulo": "Danzas del mundo y naturaleza en la Dehesa de la Villa",
+   "resumen": "Celebra 10 años uniendo danza y naturaleza en la Dehesa de la Villa. Disfruta de danzas del mundo en un entorno natural privilegiado. Una actividad al aire libre."
+  },
+  "en": {
+   "titulo": "World Dances and Nature in Dehesa de la Villa",
+   "resumen": "Celebrate 10 years of uniting dance and nature in Dehesa de la Villa. Enjoy world dances in a privileged natural setting. An outdoor activity."
+  },
+  "temas": [
+   "naturaleza",
+   "cultura",
+   "parques"
+  ],
+  "a_cubierto": null
+ },
+ "880870a532": {
+  "id": "f28d237676",
+  "es": {
+   "titulo": "Maternidades en voz propia: 'Detrás de las pantallas'",
+   "resumen": "Explora las experiencias de maternidad a través de testimonios personales en 'Detrás de las pantallas'. Un espacio de reflexión y escucha en la Biblioteca José Hierro."
+  },
+  "en": {
+   "titulo": "Motherhoods in Their Own Voice: 'Behind the Screens'",
+   "resumen": "Explore experiences of motherhood through personal testimonies in 'Detrás de las pantallas'. A space for reflection and listening at the José Hierro Library."
+  },
+  "temas": [
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": true
+ },
+ "83406bad68": {
+  "id": "bdb4d292d1",
+  "es": {
+   "titulo": "Proyección de 'Ebullición' en Cineteca Madrid",
+   "resumen": "Descubre 'Ebullición' en Cineteca Madrid. Una proyección cinematográfica que te invita a reflexionar sobre temas contemporáneos."
+  },
+  "en": {
+   "titulo": "Screening of 'Ebullición' at Cineteca Madrid",
+   "resumen": "Discover 'Ebullición' at Cineteca Madrid. A film screening that invites you to reflect on contemporary issues."
+  },
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "4253e5eb43": {
+  "id": "f4c4236999",
+  "es": {
+   "titulo": "Presentación del libro 'El Metro de Madrid durante la Guerra Civil'",
+   "resumen": "Conoce la historia del Metro de Madrid durante la Guerra Civil en la presentación del libro de Luis María González. Un viaje al pasado de la capital."
+  },
+  "en": {
+   "titulo": "Book Presentation: 'Madrid Metro During the Civil War'",
+   "resumen": "Learn about the history of the Madrid Metro during the Civil War at the presentation of Luis María González's book. A journey into the capital's past."
+  },
+  "temas": [
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": true
+ },
+ "4f03e7bf5b": {
+  "id": "4ad1e830e4",
+  "es": {
+   "titulo": "'El sueño de un poeta. Miguel Hernández' en Fernán Gómez",
+   "resumen": "Explora la vida y obra del poeta Miguel Hernández en 'El sueño de un poeta'. Una actividad cultural en el Fernán Gómez Centro Cultural de la Villa."
+  },
+  "en": {
+   "titulo": "'A Poet's Dream. Miguel Hernández' at Fernán Gómez",
+   "resumen": "Explore the life and work of poet Miguel Hernández in 'El sueño de un poeta'. A cultural event at the Fernán Gómez Centro Cultural de la Villa."
+  },
+  "temas": [
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": true
+ },
+ "5bf8373a4d": {
+  "id": "faaaeb1f00",
+  "es": {
+   "titulo": "Exposición de fotografía 'Instantes' de Fernando Mardones",
+   "resumen": "Admira la exposición fotográfica 'Instantes' de Fernando Mardones Morales. Capturas únicas que reflejan momentos fugaces y la belleza cotidiana."
+  },
+  "en": {
+   "titulo": "Photography Exhibition 'Instantes' by Fernando Mardones",
+   "resumen": "Admire the photography exhibition 'Instantes' by Fernando Mardones Morales. Unique captures reflecting fleeting moments and everyday beauty."
+  },
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "55aa08c855": {
+  "id": "614f4cb7a3",
+  "es": {
+   "titulo": "Exposición de pintura 'Mixtura' de Juan del Campo",
+   "resumen": "Descubre la exposición de pintura 'Mixtura' de Juan del Campo. Una colección de obras en técnica mixta sobre madera que exploran diversas texturas y colores."
+  },
+  "en": {
+   "titulo": "Painting Exhibition 'Mixtura' by Juan del Campo",
+   "resumen": "Discover the painting exhibition 'Mixtura' by Juan del Campo. A collection of mixed media works on wood exploring diverse textures and colors."
+  },
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "99ec1d1c2a": {
+  "id": "85e4ced59c",
+  "es": {
+   "titulo": "Representación teatral: 'Historia de una escalera'",
+   "resumen": "Asiste a la representación de la icónica obra 'Historia de una escalera' en el Teatro Español. Un clásico del teatro español que no te puedes perder."
+  },
+  "en": {
+   "titulo": "Theatrical Performance: 'History of a Staircase'",
+   "resumen": "Attend the performance of the iconic play 'Historia de una escalera' at the Teatro Español. A classic of Spanish theater not to be missed."
+  },
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "aa53c5159b": {
+  "id": "0603c8c18f",
+  "es": {
+   "titulo": "Concierto 'Iberáfrica': fusión de músicas",
+   "resumen": "El concierto de Nilo Azul fusiona música sudanesa, ibérica, jazz y mediterránea. Un diálogo musical que celebra los encuentros culturales a través del ud, violín y voz."
+  },
+  "en": {
+   "titulo": "Concert 'Iberáfrica': Fusion of Music",
+   "resumen": "Nilo Azul's concert fuses Sudanese, Iberian, jazz, and Mediterranean music. A musical dialogue celebrating cultural encounters through the oud, violin, and voice."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "b103ea9120": {
+  "id": "d66f1c4198",
+  "es": {
+   "titulo": "Exposición 'Juan Ollero. Belvedere' en CondeDuque",
+   "resumen": "Visita la exposición 'Juan Ollero. Belvedere' en el Centro de Cultura Contemporánea CondeDuque. Una muestra que explora la visión artística de Ollero."
+  },
+  "en": {
+   "titulo": "Exhibition 'Juan Ollero. Belvedere' at CondeDuque",
+   "resumen": "Visit the exhibition 'Juan Ollero. Belvedere' at the CondeDuque Contemporary Culture Center. A show exploring Ollero's artistic vision."
+  },
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "a6b922100a": {
+  "id": "f28de89f9a",
+  "es": {
+   "titulo": "Taller 'La mirada de Goya: del muro al color' para adultos",
+   "resumen": "Descubre los frescos de Goya en la Ermita de San Antonio de la Florida y aprende sobre la pintura mural. Finaliza con un taller práctico para experimentar con técnicas de color en escayola. Actividad para mayores de 18 años."
+  },
+  "en": {
+   "titulo": "Workshop 'Goya's Gaze: From Wall to Color' for Adults",
+   "resumen": "Discover Goya's frescoes at the Ermita de San Antonio de la Florida and learn about mural painting. Concludes with a practical workshop to experiment with coloring techniques on plaster. Activity for adults over 18."
+  },
+  "temas": [
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": null
+ },
+ "b803b760fa": {
+  "id": "f6a2a89319",
+  "es": {
+   "titulo": "'Carnaval de Cajamarca' de Sandra Cerna Merino",
+   "resumen": "Presentación del libro 'Carnaval de Cajamarca' de Sandra Cerna Merino en la Biblioteca Pública Municipal Iván de Vargas."
+  },
+  "en": {
+   "titulo": "'Carnaval de Cajamarca' by Sandra Cerna Merino",
+   "resumen": "Presentation of the book 'Carnaval de Cajamarca' by Sandra Cerna Merino at the Iván de Vargas Municipal Public Library."
+  },
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": null
+ },
+ "7140e1a8eb": {
+  "id": "6a46cb6fa1",
+  "es": {
+   "titulo": "Presentación del libro 'Las fugas' de Sami Halawa",
+   "resumen": "El autor Sami Halawa presenta su libro de poemas 'Las fugas', que reúne sus escritos desde la adolescencia hasta los treinta años. Entrada libre."
+  },
+  "en": {
+   "titulo": "Book presentation: 'Las fugas' by Sami Halawa",
+   "resumen": "Author Sami Halawa presents his poetry book 'Las fugas', featuring his writings from adolescence to age thirty. Free entry."
+  },
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": null
+ },
+ "376ac32af4": {
+  "id": "f84a5744b0",
+  "es": {
+   "titulo": "'¡Puedo! Construye tu pensamiento positivo' de Carmen Valero",
+   "resumen": "Actividad en la Biblioteca Pública Municipal Pablo Neruda relacionada con el libro '¡Puedo! Construye tu pensamiento positivo' de Carmen Valero."
+  },
+  "en": {
+   "titulo": "'I Can! Build Your Positive Thinking' by Carmen Valero",
+   "resumen": "Activity at the Pablo Neruda Municipal Public Library related to the book 'I Can! Build Your Positive Thinking' by Carmen Valero."
+  },
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": null
+ },
+ "530967138e": {
+  "id": "fd23d64b88",
+  "es": {
+   "titulo": "Presentación del libro '¡Y ahí estaba yo!: una historia de lucha y superación'",
+   "resumen": "Evento en la Biblioteca Pública Municipal Vallecas para presentar el libro '¡Y ahí estaba yo!: una historia de lucha y superación'."
+  },
+  "en": {
+   "titulo": "Book presentation: 'And There I Was!: A Story of Struggle and Overcoming'",
+   "resumen": "Event at the Vallecas Municipal Public Library to present the book 'And There I Was!: A Story of Struggle and Overcoming'."
+  },
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": null
+ },
+ "1e359918c6": {
+  "id": "63efd43180",
+  "es": {
+   "titulo": "Conferencia: 'Pintoras y escultoras en los monasterios femeninos'",
+   "resumen": "Conferencia sobre el arte creado por mujeres en los monasterios femeninos a lo largo de la historia, explorando su papel en la creación artística y cultural. Se aborda el bordado, encaje, pintura y escultura."
+  },
+  "en": {
+   "titulo": "Conference: 'Female Painters and Sculptors in Women's Monasteries'",
+   "resumen": "Lecture on art created by women in female monasteries throughout history, exploring their role in artistic and cultural creation. Covers embroidery, lace, painting, and sculpture."
+  },
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": null
+ },
+ "c160621065": {
+  "id": "09e2e89fa0",
+  "es": {
+   "titulo": "'La Faraona' con Estíbaliz Núñez",
+   "resumen": "Comedia flamenca que repasa la historia del flamenco a través de la historia de 'La Faraona'. Un espectáculo de teatro musical con cante, baile y humor."
+  },
+  "en": {
+   "titulo": "'La Faraona' with Estíbaliz Núñez",
+   "resumen": "Flamenco comedy reviewing the history of flamenco through the story of 'La Faraona'. A musical theatre show with singing, dancing, and humor."
+  },
+  "temas": [
+   "cultura",
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "2ee386e9a5": {
+  "id": "7f40f3115f",
+  "es": {
+   "titulo": "'Origen' (BORJA SAND ART): espectáculo de arte con arena",
+   "resumen": "Viaje poético desde el Big Bang hasta la actualidad a través del arte con arena, títeres y música. Un espectáculo familiar que reflexiona sobre nuestra relación con la naturaleza."
+  },
+  "en": {
+   "titulo": "'Origen' (BORJA SAND ART): sand art performance",
+   "resumen": "A poetic journey from the Big Bang to the present through sand art, puppets, and music. A family show reflecting on our relationship with nature."
+  },
+  "temas": [
+   "cultura",
+   "ninos",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "a26f6b7ea4": {
+  "id": "3cfc06f2e3",
+  "es": {
+   "titulo": "Telmo Trenor & Kantabrik Boogie Band + Saguxar en Dabadaba",
+   "resumen": "Concierto en Dabadaba con la actuación de Telmo Trenor & Kantabrik Boogie Band junto a Saguxar."
+  },
+  "en": {
+   "titulo": "Telmo Trenor & Kantabrik Boogie Band + Saguxar at Dabadaba",
+   "resumen": "Concert at Dabadaba featuring Telmo Trenor & Kantabrik Boogie Band along with Saguxar."
+  },
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "4cae4ba749": {
+  "id": "0fd7ddf745",
+  "es": {
+   "titulo": "Concierto de El Capitán Elefante + Silicone Head en Azkena",
+   "resumen": "El Capitán Elefante y Silicone Head actuarán en la sala Azkena de Bilbao el 26 de diciembre."
+  },
+  "en": {
+   "titulo": "Concert: El Capitán Elefante + Silicone Head at Azkena",
+   "resumen": "El Capitán Elefante and Silicone Head will perform at the Azkena venue in Bilbao on December 26th."
+  },
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "a52d8b7798": {
+  "id": "71cdb62e5a",
+  "es": {
+   "titulo": "Gran concierto de Navidad de Santurtzi",
+   "resumen": "Concierto de Navidad dentro del programa de fiestas de Santurtzi, con la participación de la Banda de Música de Santurtzi, Sdad. Coral Lagun Zaharrak y AMATZA-UKEM ABESBATZAK."
+  },
+  "en": {
+   "titulo": "Grand Christmas Concert in Santurtzi",
+   "resumen": "Christmas concert as part of Santurtzi's holiday program, featuring the Santurtzi Music Band, Sdad. Coral Lagun Zaharrak, and AMATZA-UKEM ABESBATZAK."
+  },
+  "temas": [
+   "musica",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "37da7c7a49": {
+  "id": "e4b3513a4b",
+  "es": {
+   "titulo": "Concierto de Navidad con coros en Erandio",
+   "resumen": "Concierto de Navidad en Erandio con la participación de los coros Xuxurlariak (Amorebieta), Altzaga (Erandio) y Mendibaiarte (Erandio)."
+  },
+  "en": {
+   "titulo": "Christmas Concert with Choirs in Erandio",
+   "resumen": "Christmas concert in Erandio featuring the choirs Xuxurlariak (Amorebieta), Altzaga (Erandio), and Mendibaiarte (Erandio)."
+  },
+  "temas": [
+   "musica",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "edb20a001d": {
+  "id": "0ffb30e01e",
+  "es": {
+   "titulo": "'Kontukantari 3. Zimurren artean kontukantari'",
+   "resumen": "Espectáculo musical familiar que rinde homenaje a las generaciones mayores a través de diez nuevas canciones. Ideal para cantar y bailar en familia."
+  },
+  "en": {
+   "titulo": "'Kontukantari 3. Zimurren artean kontukantari'",
+   "resumen": "Family musical show paying tribute to older generations through ten new songs. Perfect for singing and dancing together as a family."
+  },
+  "temas": [
+   "musica",
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "d2e8089ae3": {
+  "id": "c344dbb846",
+  "es": {
+   "titulo": "Concierto de Navidad 'GABON KONTZERTUA' de Izaro Abesbatza",
+   "resumen": "Concierto de Navidad ofrecido por el coro Izaro Abesbatza en Bermeo."
+  },
+  "en": {
+   "titulo": "Christmas Concert 'GABON KONTZERTUA' by Izaro Abesbatza",
+   "resumen": "Christmas concert presented by the choir Izaro Abesbatza in Bermeo."
+  },
+  "temas": [
+   "musica",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "438b6f836b": {
+  "id": "d92a1a73d4",
+  "es": {
+   "titulo": "Concierto 'Botxo Boogies': Homenaje a Arriaga",
+   "resumen": "Concierto que fusiona música clásica y jazz en homenaje a Juan Crisóstomo Arriaga, interpretado por un cuarteto de jazz. Incluye fragmentos de su obra y anécdotas de su vida."
+  },
+  "en": {
+   "titulo": "Concert 'Botxo Boogies': Homage to Arriaga",
+   "resumen": "Concert blending classical music and jazz in homage to Juan Crisóstomo Arriaga, performed by a jazz quartet. Features excerpts from his work and life anecdotes."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "34f75c750c": {
+  "id": "74fc5ad397",
+  "es": {
+   "titulo": "Espectáculo de magia '3 elementu' de Hodei Magoa",
+   "resumen": "Experiencia mágica inmersiva donde el Mago Hodei revela los 3 Elementos que marcan nuestro camino. Un viaje multisensorial que combina magia, historias y emociones."
+  },
+  "en": {
+   "titulo": "Magic Show '3 elementu' by Hodei Magoa",
+   "resumen": "Immersive magical experience where Mago Hodei reveals the 3 Elements that shape our path. A multisensory journey combining magic, stories, and emotions."
+  },
+  "temas": [
+   "cultura",
+   "ninos",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "e40cb8e45a": {
+  "id": "44c6b42542",
+  "es": {
+   "titulo": "Teatro musical y títeres: 'ÁFRICA, UN CANTO A LA INTERCULTURALIDAD'",
+   "resumen": "Espectáculo de teatro musical y títeres titulado 'ÁFRICA, UN CANTO A LA INTERCULTURALIDAD' dentro de la programación de Navidad en Barakaldo."
+  },
+  "en": {
+   "titulo": "Musical Theatre and Puppets: 'AFRICA, A SONG TO INTERCULTURALITY'",
+   "resumen": "Musical theatre and puppet show titled 'AFRICA, A SONG TO INTERCULTURALITY' as part of the Christmas program in Barakaldo."
+  },
+  "temas": [
+   "cultura",
+   "ninos",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "38831691c5": {
+  "id": "18c52d7bbf",
+  "es": {
+   "titulo": "Xabi Aburruzaga en Amurrio Antzokia",
+   "resumen": "Actuación de Xabi Aburruzaga con su banda, que fusiona raíces de la música vasca con una potente puesta en escena, incluyendo bailarines."
+  },
+  "en": {
+   "titulo": "Xabi Aburruzaga at Amurrio Antzokia",
+   "resumen": "Performance by Xabi Aburruzaga with his band, blending Basque music roots with a powerful stage presence, including dancers."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "e39205545b": {
+  "id": "5b0320656b",
+  "es": {
+   "titulo": "Sara Zozaya en Bastero Kulturgunea",
+   "resumen": "Concierto de Sara Zozaya, joven cantante y multiinstrumentista donostiarra conocida por su música íntima y nostálgica con influencias vanguardistas."
+  },
+  "en": {
+   "titulo": "Sara Zozaya at Bastero Kulturgunea",
+   "resumen": "Concert by Sara Zozaya, a young singer-songwriter and multi-instrumentalist from Donostia, known for her intimate and nostalgic music with avant-garde influences."
+  },
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "8360dab8ef": {
+  "id": "17385db3af",
+  "es": {
+   "titulo": "Abendurock: Hil + Sindy Berbenas en Mutriku",
+   "resumen": "Concierto de rock en Mutriku con las actuaciones de Hil y Sindy Berbenas como parte de la programación 'Abendurock'."
+  },
+  "en": {
+   "titulo": "Abendurock: Hil + Sindy Berbenas in Mutriku",
+   "resumen": "Rock concert in Mutriku featuring performances by Hil and Sindy Berbenas as part of the 'Abendurock' program."
+  },
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "d729c1ee8e": {
+  "id": "880e93bbc2",
+  "es": {
+   "titulo": "Concierto de Navidad de la Banda de Música de Mutriku",
+   "resumen": "Concierto de Navidad ofrecido por la Banda de Música de Mutriku en la Casa de Cultura Zabiel."
+  },
+  "en": {
+   "titulo": "Christmas Concert by the Mutriku Music Band",
+   "resumen": "Christmas concert presented by the Mutriku Music Band at the Zabiel Cultural Center."
+  },
+  "temas": [
+   "musica",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "63bcc6b121": {
+  "id": "f97bb4f414",
+  "es": {
+   "titulo": "'Rebovina divas live' de 'De Vacas'",
+   "resumen": "Espectáculo musical de 'De Vacas' que rinde homenaje a divas del pop como Whitney Houston o Beyoncé, con cuidadas armonías vocales y letras comprometidas."
+  },
+  "en": {
+   "titulo": "'Rebovina divas live' by 'De Vacas'",
+   "resumen": "Musical show by 'De Vacas' paying tribute to pop divas like Whitney Houston or Beyoncé, featuring refined vocal harmonies and committed lyrics."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "efc164bffa": {
+  "id": "2ced51ddde",
+  "es": {
+   "titulo": "Jam Session de Fin de Año: BILBI SWING BAND en Bilbao",
+   "resumen": "Clásica Jam Session de Fin de Año con BILBI SWING BAND, que dará paso a una sesión abierta a músicos invitados, ofreciendo una muestra de la escena jazz vasca."
+  },
+  "en": {
+   "titulo": "New Year's Eve Jam Session: BILBI SWING BAND in Bilbao",
+   "resumen": "Classic New Year's Eve Jam Session with BILBI SWING BAND, which will open up to guest musicians, showcasing the Basque jazz scene."
+  },
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "8d27c349fc": {
+  "id": "08702a5e94",
+  "es": {
+   "titulo": "Ciclo Gospel: Ispirit presenta 'Aretha Gospel'",
+   "resumen": "Homenaje a Aretha Franklin a través de canciones de soul y góspel, explorando su legado espiritual y musical. Un concierto lleno de fuerza y sensibilidad."
+  },
+  "en": {
+   "titulo": "Gospel Cycle: Ispirit presents 'Aretha Gospel'",
+   "resumen": "Tribute to Aretha Franklin through soul and gospel songs, exploring her spiritual and musical legacy. A concert full of power and sensitivity."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "74b3653189": {
+  "id": "c3727a7173",
+  "es": {
+   "titulo": "Ray Colom & Diego Amador en Arkabia",
+   "resumen": "Concierto de jazz flamenco con el trompetista Raynald Colom y el pianista y cantaor Diego Amador, conocido como 'El Ray Charles Gitano'."
+  },
+  "en": {
+   "titulo": "Ray Colom & Diego Amador at Arkabia",
+   "resumen": "Flamenco jazz concert featuring trumpeter Raynald Colom and pianist/singer Diego Amador, known as 'The Gypsy Ray Charles'."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "dba8894bdc": {
+  "id": "310710be67",
+  "es": {
+   "titulo": "Gabonak Metal Fest: Itinerum, In Verse y Fan Ray en Vitoria-Gasteiz",
+   "resumen": "La sala Urban Rock Concept acoge la segunda edición del Gabonak Metal Fest el 26 de diciembre. Disfruta de las actuaciones de las bandas Itinerum, In Verse y Fan Ray en esta cita ineludible para los amantes del metal."
+  },
+  "en": {
+   "titulo": "Gabonak Metal Fest: Itinerum, In Verse & Fan Ray in Vitoria-Gasteiz",
+   "resumen": "The Urban Rock Concept venue hosts the second edition of the Gabonak Metal Fest on December 26th. Enjoy performances by the bands Itinerum, In Verse, and Fan Ray at this unmissable event for metal fans."
+  },
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "87597357e6": {
+  "id": "9b7bbea75f",
+  "es": {
+   "titulo": "Visitas guiadas a \"Las violentas costumbres\" en Vitoria-Gasteiz",
+   "resumen": "Explora la exposición 'Las violentas costumbres' con visitas guiadas gratuitas todos los jueves y sábados a las 12:00 y 14:00h. La muestra, que traduce el concepto de violencia moral de Rita Segato en una experiencia artística, está a cargo de Danitza Luna."
+  },
+  "en": {
+   "titulo": "Guided tours of \"Las violentas costumbres\" in Vitoria-Gasteiz",
+   "resumen": "Explore the exhibition 'Las violentas costumbres' with free guided tours every Thursday and Saturday at 12:00 PM and 2:00 PM. The exhibition, which translates Rita Segato's concept of moral violence into an artistic experience, is led by Danitza Luna."
+  },
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true
+ },
+ "046771b97a": {
+  "id": "4383d0ffc8",
+  "es": {
+   "titulo": "Bertso saioa con finalistas en Ordizia",
+   "resumen": "Disfruta de una sesión de bertsolaris con los finalistas Amets Arzallus, Sustrai Colina, Beñat Gaztelumendi, Nerea Ibarzabal, Joanes Illarregi, Maialen Lujanbio, Alaia Martin y Aitor Mendiluze en Ordizia. Aizpea Garmendia será la presentadora."
+  },
+  "en": {
+   "titulo": "Bertso session with finalists in Ordizia",
+   "resumen": "Enjoy a bertso session featuring finalists Amets Arzallus, Sustrai Colina, Beñat Gaztelumendi, Nerea Ibarzabal, Joanes Illarregi, Maialen Lujanbio, Alaia Martin, and Aitor Mendiluze in Ordizia. Aizpea Garmendia will host."
+  },
+  "temas": [
+   "cultura",
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "57efa8a773": {
+  "id": "09abc676e9",
+  "es": {
+   "titulo": "Oihana Iguaran y Iratxe Retolaza en \"Zubiak solastuz\" en Zaldibia",
+   "resumen": "Participa en 'Zubiak solastuz', un encuentro de literatura y bertsolarismo en Zaldibia con la bertsolari Oihana Iguaran y la participación de Iratxe Retolaza. Organizado por el Ayuntamiento de Zaldibia."
+  },
+  "en": {
+   "titulo": "Oihana Iguaran and Iratxe Retolaza in \"Zubiak solastuz\" in Zaldibia",
+   "resumen": "Take part in 'Zubiak solastuz', a literature and bertsolarismo event in Zaldibia featuring bertsolari Oihana Iguaran and Iratxe Retolaza. Organized by the Zaldibia City Council."
+  },
+  "temas": [
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": true
+ },
+ "9f9ebbfba7": {
+  "id": "fd8c3135d6",
+  "es": {
+   "titulo": "Sesión de electrónica \"Blanc und Black\" en Vitoria-Gasteiz",
+   "resumen": "Sumérgete en la música electrónica con la sesión \"Blanc und Black\" en Abisinia, Vitoria-Gasteiz. Una noche para disfrutar de ritmos vibrantes y la mejor atmósfera."
+  },
+  "en": {
+   "titulo": "\"Blanc und Black\" electronic music session in Vitoria-Gasteiz",
+   "resumen": "Immerse yourself in electronic music with the \"Blanc und Black\" session at Abisinia, Vitoria-Gasteiz. A night to enjoy vibrant rhythms and the best atmosphere."
+  },
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "ea2b57ef7b": {
+  "id": "5f81dee4a3",
+  "es": {
+   "titulo": "Visita guiada a la historia industrial de Bizkaia",
+   "resumen": "Descubre cinco siglos de historia industrial de Bizkaia con una visita guiada conjunta a la Ferrería de El Pobal y el Horno Alto nº 1 de Sestao. Una jornada gratuita el 26 de diciembre para conocer el legado del hierro."
+  },
+  "en": {
+   "titulo": "Guided tour of Bizkaia's industrial history",
+   "resumen": "Discover five centuries of Bizkaia's industrial history with a joint guided tour of the El Pobal Ironworks and Sestao's High Furnace No. 1. A free event on December 26th to learn about the iron legacy."
+  },
+  "temas": [
+   "cultura",
+   "museos",
+   "rutas"
+  ],
+  "a_cubierto": true
+ },
+ "0e0f1b84ca": {
+  "id": "ee2283ec3b",
+  "es": {
+   "titulo": "Película \"Dino Familia\" en Arrasate-Mondragón",
+   "resumen": "Phil, un adolescente, viaja accidentalmente a la era mesozoica y debe aprender a sobrevivir entre dinosaurios. Una aventura familiar que explora la relación padre-hijo y la lucha contra una serpiente prehistórica."
+  },
+  "en": {
+   "titulo": "Movie \"Dino Familia\" in Arrasate-Mondragón",
+   "resumen": "Phil, a teenager, accidentally travels to the Mesozoic era and must learn to survive among dinosaurs. A family adventure exploring the father-son relationship and the fight against a prehistoric snake."
+  },
+  "temas": [
+   "pantalla",
+   "ninos"
+  ],
+  "a_cubierto": true
+ },
+ "7caee51eaf": {
+  "id": "29b7854084",
+  "es": {
+   "titulo": "Teatro \"Amama: irrifarreen ondarea\" en Zigoitia",
+   "resumen": "La compañía Eidabe presenta \"Amama: irrifarreen ondarea\", una obra que homenajea la sabiduría y el amor de las abuelas. Sigue a Lea en su búsqueda de una abuela especial."
+  },
+  "en": {
+   "titulo": "Theater \"Amama: irrifarreen ondarea\" in Zigoitia",
+   "resumen": "The Eidabe company presents \"Amama: irrifarreen ondarea\", a play that pays tribute to the wisdom and love of grandmothers. Follow Lea in her search for a special grandmother."
+  },
+  "temas": [
+   "cultura",
+   "ninos"
+  ],
+  "a_cubierto": true
+ },
+ "d73bd80b7a": {
+  "id": "64115a2fda",
+  "es": {
+   "titulo": "Monólogo \"Ser normal no está de moda\" de Sara Escudero en Urkabustaiz",
+   "resumen": "Sara Escudero reflexiona con humor sobre la normalidad en su monólogo \"Ser normal no está de moda\". Una mirada cómica a nuestros comportamientos cotidianos y lo que consideramos habitual."
+  },
+  "en": {
+   "titulo": "Monologue \"Ser normal no está de moda\" by Sara Escudero in Urkabustaiz",
+   "resumen": "Sara Escudero humorously reflects on normality in her monologue \"Ser normal no está de moda\". A comedic look at our daily behaviors and what we consider usual."
+  },
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "ce0148cd05": {
+  "id": "ce6a7fa2d2",
+  "es": {
+   "titulo": "Espectáculo de circo \"Run-Run Magoa!\" en Artea",
+   "resumen": "Disfruta del espectáculo de circo \"Run-Run Magoa!\" en Artea. Una propuesta llena de magia y diversión para toda la familia."
+  },
+  "en": {
+   "titulo": "Circus show \"Run-Run Magoa!\" in Artea",
+   "resumen": "Enjoy the circus show \"Run-Run Magoa!\" in Artea. A show full of magic and fun for the whole family."
+  },
+  "temas": [
+   "cultura",
+   "ninos"
+  ],
+  "a_cubierto": true
+ },
+ "739c2d5c5d": {
+  "id": "a4acdb728d",
+  "es": {
+   "titulo": "GAILU presenta su disco \"Aixkiriak Elkartu\" en Donostia / San Sebastián",
+   "resumen": "La banda GAILU, formada por músicos con experiencia en proyectos como BAP!! y Negu Gorriak, presenta su nuevo disco \"Aixkiriak Elkartu\" en Le Bukowski Musika Kluba. Fusionan punk, hardcore, hip hop y electrónica."
+  },
+  "en": {
+   "titulo": "GAILU presents their album \"Aixkiriak Elkartu\" in Donostia / San Sebastián",
+   "resumen": "The band GAILU, formed by musicians with experience in projects like BAP!! and Negu Gorriak, presents their new album \"Aixkiriak Elkartu\" at Le Bukowski Musika Kluba. They fuse punk, hardcore, hip hop, and electronic music."
+  },
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "0defd956ac": {
+  "id": "49093b2e79",
+  "es": {
+   "titulo": "Bertso saioa con Xabat Illarregi y Unai Mendiburu en Erandio",
+   "resumen": "Disfruta de una sesión de bertso musikatua con los bertsolaris Xabat Illarregi y Unai Mendiburu en Erandio, organizada por la Algortako Bertsolari Eskola."
+  },
+  "en": {
+   "titulo": "Bertso session with Xabat Illarregi and Unai Mendiburu in Erandio",
+   "resumen": "Enjoy a musical bertso session with bertsolaris Xabat Illarregi and Unai Mendiburu in Erandio, organized by the Algortako Bertsolari Eskola."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "cd766528b9": {
+  "id": "d58f6fb939",
+  "es": {
+   "titulo": "Concierto de Atrikipunk en Vitoria-Gasteiz",
+   "resumen": "Atrikipunk transforma canciones conocidas en piezas con identidad vasca, ofreciendo un directo dinámico y festivo. Disfruta de su fusión de rock y música tradicional vasca en Vitoria-Gasteiz."
+  },
+  "en": {
+   "titulo": "Atrikipunk concert in Vitoria-Gasteiz",
+   "resumen": "Atrikipunk transforms well-known songs into pieces with Basque identity, offering a dynamic and festive live performance. Enjoy their fusion of rock and traditional Basque music in Vitoria-Gasteiz."
+  },
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "a6fc41f31f": {
+  "id": "c7d318e2d1",
+  "es": {
+   "titulo": "Zinetxiki 2026: Sesión Oficial de Cortometrajes en Bilbao",
+   "resumen": "El Museo de Bellas Artes de Bilbao acoge la Sesión Oficial de Cortometrajes de Zinetxiki 2026 el 26 de diciembre. Disfruta de una selección de animación para público infantil y juvenil."
+  },
+  "en": {
+   "titulo": "Zinetxiki 2026: Official Short Film Session in Bilbao",
+   "resumen": "The Bilbao Fine Arts Museum hosts the Official Short Film Session of Zinetxiki 2026 on December 26th. Enjoy a selection of animated shorts for children and young audiences."
+  },
+  "temas": [
+   "pantalla",
+   "ninos"
+  ],
+  "a_cubierto": true
+ },
+ "06043a393c": {
+  "id": "e995ca43dd",
+  "es": {
+   "titulo": "Zinetxiki 2026: Sesión Especial de Cortometrajes en Bilbao",
+   "resumen": "El Museo de Bellas Artes de Bilbao presenta una Sesión Especial de Zinetxiki 2026 el 26 de diciembre, con cortometrajes de animación premiados por la European Children's Film Association."
+  },
+  "en": {
+   "titulo": "Zinetxiki 2026: Special Short Film Session in Bilbao",
+   "resumen": "The Bilbao Fine Arts Museum presents a Special Session of Zinetxiki 2026 on December 26th, featuring animated short films awarded by the European Children's Film Association."
+  },
+  "temas": [
+   "pantalla",
+   "ninos"
+  ],
+  "a_cubierto": true
+ },
+ "be7b2da290": {
+  "id": "725f5197f2",
+  "es": {
+   "titulo": "Concierto de The Soulanders en Ataun",
+   "resumen": "La Asociación Haitzarri organiza un concierto del grupo goierritarra The Soulanders en el barrio de Aia, Ataun. Disfruta de su música en un entorno natural."
+  },
+  "en": {
+   "titulo": "The Soulanders concert in Ataun",
+   "resumen": "The Haitzarri Association organizes a concert by the Goierri-based band The Soulanders in the Aia neighborhood, Ataun. Enjoy their music in a natural setting."
+  },
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "cbc69a66b5": {
+  "id": "ce53c48ad5",
+  "es": {
+   "titulo": "Concierto de Xabier Badiola y Gartxot en Orio",
+   "resumen": "Dentro del programa navideño, Xabier Badiola y Gartxot ofrecerán un concierto en la Casa de Cultura de Orio el 26 de diciembre. Presentarán sus trabajos en solitario."
+  },
+  "en": {
+   "titulo": "Xabier Badiola and Gartxot concert in Orio",
+   "resumen": "As part of the Christmas program, Xabier Badiola and Gartxot will perform a concert at the Orio Cultural Center on December 26th. They will present their solo works."
+  },
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "e179fa2c2e": {
+  "id": "8bb27e7421",
+  "es": {
+   "titulo": "Conciertos de Mursego y Lumi en Zaldibar",
+   "resumen": "Los encuentros culturales KO.KO. KOpetan koskorra presentan conciertos de Mursego (Maite Arroitajauregi) y Lumi (Nahia Zubeldia y Manu Matthys) el sábado en el Gaztetxe de Zaldibar. Entrada gratuita."
+  },
+  "en": {
+   "titulo": "Mursego and Lumi concerts in Zaldibar",
+   "resumen": "The KO.KO. KOpetan koskorra cultural gatherings feature concerts by Mursego (Maite Arroitajauregi) and Lumi (Nahia Zubeldia and Manu Matthys) on Saturday at the Zaldibar Gaztetxe. Free admission."
+  },
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "51e28d67de": {
+  "id": "8643f1e035",
+  "es": {
+   "titulo": "Ballet \"El Cascanueces\" en el cine en Eibar",
+   "resumen": "Disfruta de la icónica producción de \"El Cascanueces\" de Peter Wright para The Royal Ballet en el Teatro Coliseo de Eibar. Una mágica historia navideña con la música de Tchaikovsky."
+  },
+  "en": {
+   "titulo": "Ballet \"The Nutcracker\" on cinema in Eibar",
+   "resumen": "Enjoy Peter Wright's iconic production of \"The Nutcracker\" for The Royal Ballet at the Coliseo Theater in Eibar. A magical Christmas story with Tchaikovsky's music."
+  },
+  "temas": [
+   "cultura",
+   "musica",
+   "navidad"
+  ],
+  "a_cubierto": true
+ },
+ "d231bbd3fc": {
+  "id": "59ec6b4dea",
+  "es": {
+   "titulo": "Aske Jaialdia 2026 en Villava/Atarrabia",
+   "resumen": "El festival Aske Jaialdia 2026 reunirá a una gran variedad de artistas como Maruxak, Latzen, Ketekalles, Añube, Sukena, Tremenda Jauria, Bull Brigade, La Txama, Belako, Arkada Social y Des-kontrol en Villava/Atarrabia."
+  },
+  "en": {
+   "titulo": "Aske Jaialdia 2026 in Villava/Atarrabia",
+   "resumen": "The Aske Jaialdia 2026 festival will bring together a diverse lineup of artists including Maruxak, Latzen, Ketekalles, Añube, Sukena, Tremenda Jauria, Bull Brigade, La Txama, Belako, Arkada Social, and Des-kontrol in Villava/Atarrabia."
+  },
+  "temas": [
+   "musica",
+   "fiestas"
+  ],
+  "a_cubierto": true
+ },
+ "0b4a1ef424": {
+  "id": "27b1937146",
+  "es": {
+   "titulo": "Nøgen y Mugan celebran una década en el Teatro Gayarre",
+   "resumen": "Nøgen celebra su décimo aniversario con un concierto especial en el Teatro Gayarre junto a Mugan. Un recorrido por su evolución musical, desde el folk-pop hasta su consolidación en la escena vasca."
+  },
+  "en": {
+   "titulo": "Nøgen and Mugan celebrate a decade at Teatro Gayarre",
+   "resumen": "Nøgen celebrates its tenth anniversary with a special concert at the Teatro Gayarre alongside Mugan. A journey through their musical evolution, from folk-pop to their establishment in the Basque scene."
+  },
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "d30171e43f": {
+  "id": "0667028801",
+  "es": {
+   "titulo": "Concierto de Cabron Dandy, Deriba y Errekada en Llodio",
+   "resumen": "Disfruta de una noche de música en directo con Cabron Dandy, Deriba y Errekada en Orbeko Etxea, Llodio. Una propuesta variada para los amantes de la buena música."
+  },
+  "en": {
+   "titulo": "Cabron Dandy, Deriba & Errekada concert in Llodio",
+   "resumen": "Enjoy a night of live music with Cabron Dandy, Deriba, and Errekada at Orbeko Etxea, Llodio. A diverse offering for lovers of good music."
+  },
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "f2976b107c": {
+  "id": "a5ee52d202",
+  "es": {
+   "titulo": "Espectáculo de circo \"Kapikua Cirkus\" en Olazti/Olazagutía",
+   "resumen": "\"Kapikua Cirkus\" presenta un divertido espectáculo de circo con clowns que parecen haber olvidado sus habilidades. Disfruta de números de equilibrio, destreza y malabares en la Casa de Cultura de Olazagutía."
+  },
+  "en": {
+   "titulo": "Circus show \"Kapikua Cirkus\" in Olazti/Olazagutía",
+   "resumen": "\"Kapikua Cirkus\" presents a fun circus show with clowns who seem to have forgotten their skills. Enjoy acts of balance, dexterity, and juggling at the Olazagutía Cultural Center."
+  },
+  "temas": [
+   "cultura",
+   "ninos"
+  ],
+  "a_cubierto": true
+ },
+ "8adbe4b8dc": {
+  "id": "f43c1d3568",
+  "es": {
+   "titulo": "OLD GLASSES con invitados especiales en Balmaseda",
+   "resumen": "OLD GLASSES regresa al RHYTHM & BLUES de Balmaseda con invitados muy especiales. Prepárate para disfrutar del mejor rock de los últimos tiempos en una noche inolvidable."
+  },
+  "en": {
+   "titulo": "OLD GLASSES with special guests in Balmaseda",
+   "resumen": "OLD GLASSES returns to the RHYTHM & BLUES in Balmaseda with very special guests. Get ready to enjoy the best rock of recent times on an unforgettable night."
+  },
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "88241a2ac4": {
+  "id": "b305627d33",
+  "es": {
+   "titulo": "Teatro infantil \"Krim otso txikia\" en Atxondo",
+   "resumen": "Descubre la historia de Krim, un lobo que crece creyendo ser una cabritilla, en la obra \"Krim otso txikia\". Una reflexión sobre la identidad y la amistad para el público infantil."
+  },
+  "en": {
+   "titulo": "Children's theater \"Krim otso txikia\" in Atxondo",
+   "resumen": "Discover the story of Krim, a wolf who grows up believing he is a little goat, in the play \"Krim otso txikia\". A reflection on identity and friendship for children."
+  },
+  "temas": [
+   "cultura",
+   "ninos"
+  ],
+  "a_cubierto": true
  }
 }
