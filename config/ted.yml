@@ -1,0 +1,638 @@
+# Charla TED del día (portada)
+# ----------------------------
+# Sale una charla al día, por orden de lista, y no se repite hasta recorrerla entera.
+# Añade charlas siempre AL FINAL: durante la primera vuelta así no cambia el orden ya previsto.
+# Con la lista vacía, el bloque no se muestra.
+#
+# Licencia de TED (CC BY-NC-ND 4.0): citar y enlazar a TED, sin editar las charlas y sin uso comercial.
+# Si algún día la web lleva publicidad, hay que revisar estas condiciones:
+# https://www.ted.com/about/our-organization/our-policies-terms/ted-talks-usage-policy
+#
+# Campos de cada charla:
+#   id          identificador (sin espacios)
+#   charla      lo que va detrás de ted.com/talks/ en su URL
+#   ponente     quien la da
+#   minutos     duración redondeada
+#   imagen      `thumbnail_url` de https://www.ted.com/services/v1/oembed.json?url=<URL de la charla>
+#   subtitulos  idiomas del sitio con subtítulos en TED (todas las charlas son en inglés, no hace falta ponerlo)
+#               pt-br si TED solo los tiene en portugués de Brasil
+#   titulo      { es, en, … } título OFICIAL de TED en cada idioma (el mismo oembed con &language=es). No traducirlo
+#               nosotros: si TED no lo tiene en un idioma, se deja sin poner y sale en inglés.
+#   resumen     { es, en, fr, de, it, pt } resumen propio, no el texto de TED
+
+# inicio: día en que sale la primera charla de la lista.
+inicio: "2026-12-25"
+
+charlas:
+
+  - id: jacob-collier
+    charla: jacob_collier_and_vso_school_of_music_orchestra_you_know_this_song_but_the_orchestra_doesn_t
+    ponente: "Jacob Collier"
+    minutos: 14
+    imagen: "https://pi.tedcdn.com/r/talkstar-assets.s3.amazonaws.com/production/talks/talk_183545/739c9a97-5796-4ea2-94d7-01dc78ac5f6d/JacobCollier_VSO_2026-embed.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, pt-br]
+    titulo:
+      es: "Tú conoces esta canción (pero la orquesta, no)"
+      en: "You know this song (but the orchestra doesn't)"
+      fr: "Vous connaissez cette chanson (l'orchestre, non)"
+      pt: "Você conhece esta música. Mas a orquestra não"
+    resumen:
+      es: "La orquesta no sabe qué va a tocar y Jacob Collier va armando en directo una canción que todos reconocen."
+      en: "The orchestra has no idea what it is about to play, and Jacob Collier builds a song everyone knows, live on stage."
+      fr: "L’orchestre ignore ce qu’il va jouer, et Jacob Collier construit en direct une chanson que tout le monde connaît."
+      de: "Das Orchester weiß nicht, was es gleich spielt, und Jacob Collier baut live ein Lied auf, das alle kennen."
+      it: "L’orchestra non sa che cosa sta per suonare e Jacob Collier costruisce dal vivo una canzone che tutti conoscono."
+      pt: "A orquestra não sabe o que vai tocar e Jacob Collier constrói ao vivo uma canção que todos conhecem."
+
+  - id: james-veitch
+    charla: james_veitch_this_is_what_happens_when_you_reply_to_spam_email
+    ponente: "James Veitch"
+    minutos: 10
+    imagen: "https://pi.tedcdn.com/r/talkstar-photos.s3.amazonaws.com/uploads/75e7ab70-d6ae-4da2-b4f3-c087d4d0fe95/JamesVeitch_2015G-embed.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "Esto es lo que pasa cuando uno responde un correo basura"
+      en: "This is what happens when you reply to spam email"
+      fr: "Voici ce qui arrive quand on répond aux spams"
+      de: "Das passiert, wenn man auf Spam-Mails antwortet"
+      it: "Ecco cosa succede quando rispondi a un messaggio spam"
+      pt: "Isto é o que acontece quando se responde a um \"e-mail\" de \"spam\""
+    resumen:
+      es: "El cómico James Veitch decidió contestar a un correo de estafa. Lo que vino después es una conversación cada vez más absurda."
+      en: "Comedian James Veitch decided to answer a scam email. What followed was an increasingly absurd exchange."
+      fr: "L’humoriste James Veitch a décidé de répondre à un e-mail d’arnaque. L’échange devient de plus en plus absurde."
+      de: "Der Komiker James Veitch antwortete auf eine Betrugsmail. Daraus wurde ein immer absurderer Austausch."
+      it: "Il comico James Veitch ha deciso di rispondere a un’e-mail truffa. Ne è nato uno scambio sempre più assurdo."
+      pt: "O humorista James Veitch decidiu responder a um e-mail de burla. A conversa torna-se cada vez mais absurda."
+
+  - id: mark-rober
+    charla: mark_rober_my_60_million_science_experiment
+    ponente: "Mark Rober"
+    minutos: 14
+    imagen: "https://pi.tedcdn.com/r/talkstar-assets.s3.amazonaws.com/production/talks/talk_178767/6d9ba708-0003-48d0-8054-355d2eda7749/MarkRober_2026-embed.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, pt-br]
+    titulo:
+      es: "El experimento científico de Mark Rober de 60 millones de dólares"
+      en: "My $60 million science experiment"
+      fr: "Mon expérience scientifique à 60 millions de dollars"
+      de: "Mein 60-Millionen-Dollar-Wissenschaftsexperiment"
+      pt: "O experimento científico de US$ 60 milhões de Mark Rober"
+    resumen:
+      es: "El exingeniero de la NASA y youtuber Mark Rober cuenta su plan para que la ciencia enganche en clase, con láseres y explosiones de espuma."
+      en: "Former NASA engineer and YouTuber Mark Rober explains his plan to make school science exciting, with lasers and foam explosions."
+      fr: "Mark Rober, ancien ingénieur de la NASA et youtubeur, veut rendre les sciences passionnantes à l’école, à coups de lasers et d’explosions de mousse."
+      de: "Der frühere NASA-Ingenieur und YouTuber Mark Rober will Naturwissenschaften in der Schule spannend machen, mit Lasern und Schaumexplosionen."
+      it: "Mark Rober, ex ingegnere della NASA e youtuber, racconta come vuole rendere appassionante la scienza a scuola, tra laser ed esplosioni di schiuma."
+      pt: "Mark Rober, antigo engenheiro da NASA e youtuber, conta como quer tornar a ciência cativante na escola, com lasers e explosões de espuma."
+
+  - id: tim-urban
+    charla: tim_urban_inside_the_mind_of_a_master_procrastinator
+    ponente: "Tim Urban"
+    minutos: 14
+    imagen: "https://pi.tedcdn.com/r/talkstar-photos.s3.amazonaws.com/uploads/d5d00454-d7aa-434c-8fae-ff2bc97c5f02/TimUrban_2016-embed.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "En la mente de un maestro procrastinador"
+      en: "Inside the mind of a master procrastinator"
+      fr: "Dans la tête d'un expert en procrastination"
+      de: "Im Kopf eines Profi-Aufschiebers"
+      it: "Nella mente di un maestro della procrastinazione"
+      pt: "Dentro da mente de um procrastinador"
+    resumen:
+      es: "Un viaje muy divertido por la cabeza de quien lo deja todo para el último momento, con un mono que solo quiere pasarlo bien."
+      en: "A very funny trip through the head of someone who leaves everything to the last minute, monkey included."
+      fr: "Un voyage très drôle dans la tête de quelqu’un qui remet tout à la dernière minute, singe compris."
+      de: "Eine sehr komische Reise durch den Kopf eines Menschen, der alles auf den letzten Drücker macht, Affe inklusive."
+      it: "Un viaggio molto divertente nella testa di chi rimanda tutto all’ultimo minuto, scimmia compresa."
+      pt: "Uma viagem muito divertida pela cabeça de quem deixa tudo para a última hora, macaco incluído."
+
+  - id: tom-sullam
+    charla: tom_sullam_the_award_for_best_comedy_wildlife_photo_goes_to
+    ponente: "Tom Sullam"
+    minutos: 7
+    imagen: "https://pi.tedcdn.com/r/talkstar-assets.s3.amazonaws.com/production/talks/talk_165876/fa9f8a51-3657-4346-a5d2-b0d313c2e262/TomSullam_2025N-embed.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, pt-br]
+    titulo:
+      es: "El premio a la mejor fotografía de vida salvaje cómica es para..."
+      en: "The award for best comedy wildlife photo goes to..."
+      fr: "Et le prix de la meilleure photo humoristique animalière est décerné à..."
+      pt: "E o prêmio de melhor foto de comédia da vida selvagem vai para..."
+    resumen:
+      es: "El cofundador de unos premios de fotografía cómica de animales enseña sus imágenes favoritas y explica por qué reírse ayuda a cuidar la naturaleza."
+      en: "The co-founder of the Comedy Wildlife awards shares hilarious animal photos and explains why laughing helps us care about nature."
+      fr: "Le cofondateur des Comedy Wildlife Awards montre des photos d’animaux hilarantes et explique pourquoi le rire aide à protéger la nature."
+      de: "Der Mitgründer der Comedy Wildlife Awards zeigt urkomische Tierfotos und erklärt, warum Lachen dem Naturschutz hilft."
+      it: "Il cofondatore dei Comedy Wildlife Awards mostra foto di animali esilaranti e spiega perché ridere aiuta a proteggere la natura."
+      pt: "O cofundador dos Comedy Wildlife Awards mostra fotografias hilariantes de animais e explica por que rir ajuda a cuidar da natureza."
+
+  - id: robert-waldinger
+    charla: robert_waldinger_what_makes_a_good_life_lessons_from_the_longest_study_on_happiness
+    ponente: "Robert Waldinger"
+    minutos: 13
+    imagen: "https://pi.tedcdn.com/r/talkstar-photos.s3.amazonaws.com/uploads/1dc3550a-4ff0-44cf-9be6-2aa6ef9c43dd/RobertWaldinger_2015X-embed.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "¿Qué resulta ser una buena vida? Lecciones del estudio más largo sobre la felicidad"
+      en: "What makes a good life? Lessons from the longest study on happiness"
+      fr: "Qu'est-ce qui fait une vie réussie ? Leçons de la plus longue étude sur le bonheur"
+      de: "Was ist ein gutes Leben? Lehren aus der längsten Studie über Glück"
+      it: "Come vivere una vita serena? Lezioni dal più lungo studio sulla felicità"
+      pt: "O que torna uma vida boa? Lições do estudo mais longo sobre a felicidade"
+    resumen:
+      es: "¿Qué nos mantiene sanos y contentos? El director de un estudio de 75 años responde: más que la fama o el dinero, las buenas relaciones."
+      en: "What keeps us healthy and happy? The director of a 75-year study has an answer: good relationships, more than fame or money."
+      fr: "Qu’est-ce qui nous garde heureux et en bonne santé ? Selon une étude menée sur 75 ans, les bonnes relations, plus que la gloire ou l’argent."
+      de: "Was hält uns gesund und glücklich? Eine 75 Jahre laufende Studie sagt: gute Beziehungen, mehr als Ruhm oder Geld."
+      it: "Che cosa ci mantiene sani e felici? Secondo uno studio lungo 75 anni, le buone relazioni, più della fama o del denaro."
+      pt: "O que nos mantém saudáveis e felizes? Segundo um estudo de 75 anos, as boas relações, mais do que a fama ou o dinheiro."
+
+  - id: alex-rosenthal
+    charla: alex_rosenthal_can_you_picture_things_in_your_mind_i_can_t
+    ponente: "Alex Rosenthal"
+    minutos: 8
+    imagen: "https://pi.tedcdn.com/r/talkstar-assets.s3.amazonaws.com/production/talks/talk_169145/fc116815-fdfa-4f3a-a4af-3178cdd50b5b/AlexRosenthal_2025N-embed.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, pt]
+    titulo:
+      es: "¿Puedes imaginar cosas en tu mente? Yo no"
+      en: "Can you picture things in your mind? I can't"
+      fr: "Pouvez-vous visualiser des choses dans votre esprit ? Moi non"
+      de: "Sehen Sie Dinge vor Ihrem inneren Auge? Ich nicht"
+      pt: "Conseguem imaginar coisas na vossa mente? Eu não consigo"
+    resumen:
+      es: "Hay gente que cierra los ojos y no ve nada. Alex Rosenthal explica cómo es vivir sin imágenes mentales."
+      en: "Some people close their eyes and see nothing at all. Alex Rosenthal explains what it is like to live without mental images."
+      fr: "Certaines personnes ferment les yeux et ne voient rien. Alex Rosenthal raconte la vie sans images mentales."
+      de: "Manche Menschen schließen die Augen und sehen nichts. Alex Rosenthal erzählt vom Leben ohne innere Bilder."
+      it: "C’è chi chiude gli occhi e non vede nulla. Alex Rosenthal racconta come si vive senza immagini mentali."
+      pt: "Há quem feche os olhos e não veja nada. Alex Rosenthal explica como é viver sem imagens mentais."
+
+  - id: david-gallo
+    charla: david_gallo_underwater_astonishments
+    ponente: "David Gallo"
+    minutos: 5
+    imagen: "https://pi.tedcdn.com/r/pe.tedcdn.com/images/ted/49306f30dbac9aa73e1e57aca532330b9532cd7f_1600x1200.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "David Gallo muestra sorpresas submarinas"
+      en: "Underwater astonishments"
+      fr: "David Gallo nous fait découvrir des merveilles sous-marines"
+      de: "David Gallo zeigt uns unglaubliche Unterwasserbilder"
+      it: "Meraviglie sottomarine"
+      pt: "Maravilhas submarinas"
+    resumen:
+      es: "Cinco minutos bajo el mar con una sepia que cambia de color, un pulpo que desaparece a la vista y peces que brillan en la oscuridad."
+      en: "Five minutes under the sea with a colour-shifting cuttlefish, an octopus that vanishes and fish that glow in the dark."
+      fr: "Cinq minutes sous la mer avec une seiche qui change de couleur, un poulpe qui disparaît et des poissons lumineux."
+      de: "Fünf Minuten unter Wasser mit einer farbwechselnden Sepia, einem Kraken, der verschwindet, und leuchtenden Fischen."
+      it: "Cinque minuti sott’acqua con una seppia che cambia colore, un polpo che scompare e pesci che brillano nel buio."
+      pt: "Cinco minutos debaixo de água com um choco que muda de cor, um polvo que desaparece e peixes que brilham no escuro."
+
+  - id: christian-busch
+    charla: christian_busch_is_luck_random_or_can_you_cultivate_it
+    ponente: "Christian Busch"
+    minutos: 13
+    imagen: "https://pi.tedcdn.com/r/talkstar-assets.s3.amazonaws.com/production/talks/talk_174670/40dfcf7f-12d3-45df-a24b-1d2524512b1e/ChristianBusch_2025S-embed.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, pt-br]
+    titulo:
+      es: "¿La suerte es aleatoria o se puede cultivar?"
+      en: "Is luck random — or can you cultivate it?"
+      fr: "La chance est-elle le fruit du hasard, ou peut-on la cultiver ?"
+      pt: "Sorte é acaso ou é algo que dá para cultivar?"
+    resumen:
+      es: "Christian Busch lleva más de una década investigando la suerte y cuenta qué se puede hacer para encontrarse con más casualidades buenas."
+      en: "Christian Busch has spent over a decade researching luck and shares ways to run into more happy accidents."
+      fr: "Christian Busch étudie la chance depuis plus de dix ans et explique comment provoquer davantage d’heureux hasards."
+      de: "Christian Busch erforscht seit über zehn Jahren das Glück und erklärt, wie man glücklichen Zufällen nachhilft."
+      it: "Christian Busch studia la fortuna da oltre dieci anni e spiega come favorire le coincidenze felici."
+      pt: "Christian Busch estuda a sorte há mais de dez anos e explica como favorecer os acasos felizes."
+
+  - id: sir-ken-robinson
+    charla: sir_ken_robinson_do_schools_kill_creativity
+    ponente: "Ken Robinson"
+    minutos: 19
+    imagen: "https://pi.tedcdn.com/r/pe.tedcdn.com/images/ted/6b6eb940bceab359ca676a9b486aae475c1df883_2880x1620.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "¿Las escuelas matan la creatividad?"
+      en: "Do schools kill creativity?"
+      fr: "L'école tue la créativité"
+      de: "Ersticken Schulen die Kreativität?"
+      it: "Ken Robinson dice che la scuola uccide la creatività"
+      pt: "Como as escolas matam a criatividade"
+    resumen:
+      es: "La charla más famosa de TED sobre educación: con mucho humor, Ken Robinson defiende una escuela que cuide la creatividad."
+      en: "TED’s most famous talk on education: with plenty of humour, Ken Robinson argues for schools that nurture creativity."
+      fr: "La conférence TED la plus célèbre sur l’éducation : avec humour, Ken Robinson défend une école qui nourrit la créativité."
+      de: "Der berühmteste TED-Talk über Bildung: Mit viel Humor wirbt Ken Robinson für Schulen, die Kreativität fördern."
+      it: "Il TED Talk più famoso sull’istruzione: con molto umorismo, Ken Robinson difende una scuola che coltivi la creatività."
+      pt: "A palestra TED mais famosa sobre educação: com muito humor, Ken Robinson defende uma escola que cuide da criatividade."
+
+  - id: maya-higa
+    charla: maya_higa_the_wildlife_sanctuary_you_can_visit_from_anywhere
+    ponente: "Maya Higa"
+    minutos: 9
+    imagen: "https://pi.tedcdn.com/r/talkstar-assets.s3.amazonaws.com/production/talks/talk_178768/e6e14f51-52bf-407b-8457-7ca44d3b69ae/MayaHiga_2026-embed.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, de, it]
+    titulo:
+      es: "El santuario de vida silvestre que puedes visitar desde cualquier lugar"
+      en: "The wildlife sanctuary you can visit from anywhere"
+      de: "Die Auffangstation, die man von überall aus besuchen kann"
+      it: "Il santuario globale della fauna selvatica"
+    resumen:
+      es: "Maya Higa emite en directo la vida de decenas de animales rescatados para acercar la conservación a quien está al otro lado de la pantalla."
+      en: "Maya Higa livestreams the lives of dozens of rescued animals to bring conservation to people on the other side of the screen."
+      fr: "Maya Higa diffuse en direct la vie de dizaines d’animaux recueillis pour faire aimer la protection de la nature."
+      de: "Maya Higa überträgt live das Leben Dutzender geretteter Tiere, um Menschen für den Artenschutz zu gewinnen."
+      it: "Maya Higa trasmette in diretta la vita di decine di animali salvati per avvicinare il pubblico alla tutela della natura."
+      pt: "Maya Higa transmite em direto a vida de dezenas de animais resgatados para aproximar o público da conservação."
+
+  - id: benjamin-zander
+    charla: benjamin_zander_the_transformative_power_of_classical_music
+    ponente: "Benjamin Zander"
+    minutos: 20
+    imagen: "https://pi.tedcdn.com/r/talkstar-photos.s3.amazonaws.com/uploads/0d86f52c-553f-4131-8e48-e8c9761d2727/BenjaminZander_2008-embed.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "Benjamin Zander sobre música y pasión"
+      en: "The transformative power of classical music"
+      fr: "Musique et passion"
+      de: "Benjamin Zander über Musik und Leidenschaft"
+      it: "Benjamin Zander sulla musica e la passione"
+      pt: "O poder transformador da música clássica"
+    resumen:
+      es: "El director de orquesta Benjamin Zander se sienta al piano para convencer a cualquiera de que la música clásica también es para él."
+      en: "Conductor Benjamin Zander sits at the piano to convince anyone that classical music is for them too."
+      fr: "Le chef d’orchestre Benjamin Zander se met au piano pour convaincre chacun que la musique classique est aussi pour lui."
+      de: "Der Dirigent Benjamin Zander setzt sich ans Klavier und überzeugt alle, dass klassische Musik auch für sie ist."
+      it: "Il direttore d’orchestra Benjamin Zander si siede al pianoforte per convincere chiunque che la musica classica è anche per lui."
+      pt: "O maestro Benjamin Zander senta-se ao piano para convencer qualquer pessoa de que a música clássica também é para ela."
+
+  - id: sandra-matz
+    charla: sandra_matz_is_ai_turning_us_all_into_the_same_person
+    ponente: "Sandra Matz"
+    minutos: 14
+    imagen: "https://pi.tedcdn.com/r/talkstar-assets.s3.amazonaws.com/production/talks/talk_187101/77fd4602-d5b3-441e-9773-b9f425a32ff7/SandraMatz_2025X-embed.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, it, pt-br]
+    titulo:
+      es: "¿La inteligencia artificial nos está volviendo a todos iguales?"
+      en: "Is AI turning us all into the same person?"
+      it: "L’intelligenza artificiale ci sta rendendo tutti uguali?"
+      pt: "A IA está nos tornando todos iguais?"
+    resumen:
+      es: "Si pedimos consejo a la IA para todo, ¿acabaremos eligiendo lo mismo? Sandra Matz explica cómo estrecha lo que vemos y probamos."
+      en: "If we ask AI for advice on everything, will we all choose the same? Sandra Matz explains how it narrows what we see and try."
+      fr: "Si nous demandons conseil à l’IA pour tout, ferons-nous tous les mêmes choix ? Sandra Matz montre comment elle réduit nos horizons."
+      de: "Wenn wir für alles die KI fragen, wählen wir dann alle das Gleiche? Sandra Matz zeigt, wie sie unseren Blick verengt."
+      it: "Se chiediamo consiglio all’IA per tutto, finiremo per scegliere le stesse cose? Sandra Matz spiega come restringe i nostri orizzonti."
+      pt: "Se pedirmos conselhos à IA para tudo, acabaremos por escolher o mesmo? Sandra Matz explica como ela estreita os nossos horizontes."
+
+  - id: julian-treasure
+    charla: julian_treasure_how_to_speak_so_that_people_want_to_listen
+    ponente: "Julian Treasure"
+    minutos: 10
+    imagen: "https://pi.tedcdn.com/r/talkstar-photos.s3.amazonaws.com/uploads/46964e3c-1231-42b7-9288-671ff9fdde2e/JulianTreasure_2013U-embed.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "Cómo hablar de forma que la gente te quiera oír"
+      en: "How to speak so that people want to listen"
+      fr: "Comment parler pour que les gens veuillent écouter"
+      de: "So reden, dass andere einem zuhören wollen"
+      it: "Come parlare in modo tale che gli altri siano invogliati ad ascoltarvi"
+      pt: "Como falar de forma a que as outras pessoas queiram ouvir?"
+    resumen:
+      es: "Ejercicios de voz y consejos prácticos de un experto en sonido para que te escuchen cuando hablas."
+      en: "Vocal exercises and practical tips from a sound expert to help people listen when you speak."
+      fr: "Exercices de voix et conseils pratiques d’un expert du son pour que l’on vous écoute quand vous parlez."
+      de: "Stimmübungen und praktische Tipps eines Klangexperten, damit man dir beim Reden zuhört."
+      it: "Esercizi per la voce e consigli pratici di un esperto del suono per farsi ascoltare quando si parla."
+      pt: "Exercícios de voz e conselhos práticos de um especialista em som para que o ouçam quando fala."
+
+  - id: hans-rosling
+    charla: hans_rosling_the_best_stats_you_ve_ever_seen
+    ponente: "Hans Rosling"
+    minutos: 20
+    imagen: "https://pi.tedcdn.com/r/talkstar-photos.s3.amazonaws.com/uploads/91206e56-87be-4387-830b-c38f37d02d78/HansRosling_2006-embed.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "Hans Rosling nos muestra las mejores estadísticas que hayamos visto"
+      en: "The best stats you've ever seen"
+      fr: "Les meilleures statistiques jamais vues"
+      de: "Hans Rosling präsentiert die besten Statistiken, die Sie jemals gesehen haben"
+      it: "Hans Rosling mostra le migliori statistiche mai viste"
+      pt: "As melhores estatísticas jamais vistas"
+    resumen:
+      es: "Hans Rosling narra las estadísticas del mundo como si fueran un partido y desmonta unos cuantos mitos por el camino."
+      en: "Hans Rosling narrates world statistics like a sports match and debunks a few myths along the way."
+      fr: "Hans Rosling commente les statistiques mondiales comme un match et démonte quelques idées reçues au passage."
+      de: "Hans Rosling kommentiert die Statistiken der Welt wie ein Sportereignis und räumt dabei mit Mythen auf."
+      it: "Hans Rosling commenta le statistiche del mondo come una partita e nel frattempo smonta alcuni miti."
+      pt: "Hans Rosling narra as estatísticas do mundo como se fossem um jogo e desfaz alguns mitos pelo caminho."
+
+  - id: keke-palmer
+    charla: keke_palmer_how_i_set_myself_free
+    ponente: "Keke Palmer"
+    minutos: 13
+    imagen: "https://pi.tedcdn.com/r/talkstar-assets.s3.amazonaws.com/production/talks/talk_179128/10894248-9c4d-4ede-b83f-3eb25e7832c7/KekePalmer_2026-embed.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, it, pt-br]
+    titulo:
+      es: "Cómo me liberé"
+      en: "How I set myself free"
+      it: "Come mi sono liberata"
+      pt: "Como finalmente me permiti viver"
+    resumen:
+      es: "La actriz Keke Palmer reflexiona sobre el precio de estar siempre actuando, también fuera del escenario."
+      en: "Actor Keke Palmer reflects on the cost of always performing, offstage as well."
+      fr: "L’actrice Keke Palmer réfléchit au prix à payer quand on joue toujours un rôle, même hors scène."
+      de: "Die Schauspielerin Keke Palmer spricht darüber, was es kostet, immer eine Rolle zu spielen, auch abseits der Bühne."
+      it: "L’attrice Keke Palmer riflette sul prezzo di recitare sempre, anche fuori dal palco."
+      pt: "A atriz Keke Palmer reflete sobre o preço de estar sempre a representar, também fora do palco."
+
+  - id: matt-cutts
+    charla: matt_cutts_try_something_new_for_30_days
+    ponente: "Matt Cutts"
+    minutos: 3
+    imagen: "https://pi.tedcdn.com/r/talkstar-photos.s3.amazonaws.com/uploads/424e6719-7627-40bc-ae35-1ed70a66ed2a/MattCutts_2011U-embed.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "Prueba algo nuevo durante 30 días"
+      en: "Try something new for 30 days"
+      fr: "Essayez quelque chose de nouveau pendant 30 jours"
+      de: "Versuchen Sie 30 Tage lang etwas Neues"
+      it: "Provate qualcosa di nuovo per 30 giorni"
+      pt: "Experimentem uma coisa nova durante 30 dias"
+    resumen:
+      es: "En tres minutos, una idea sencilla para empezar eso que llevas tiempo aplazando: probarlo durante 30 días."
+      en: "In three minutes, a simple idea for starting that thing you keep putting off: try it for 30 days."
+      fr: "En trois minutes, une idée simple pour commencer ce que vous repoussez sans cesse : essayer pendant 30 jours."
+      de: "In drei Minuten eine einfache Idee für alles, was du ständig aufschiebst: 30 Tage lang ausprobieren."
+      it: "In tre minuti, un’idea semplice per iniziare ciò che rimandi da tempo: provarlo per 30 giorni."
+      pt: "Em três minutos, uma ideia simples para começar aquilo que anda a adiar: experimentar durante 30 dias."
+
+  - id: bill-mckibben
+    charla: bill_mckibben_our_last_best_chance_to_cool_the_earth
+    ponente: "Bill McKibben"
+    minutos: 11
+    imagen: "https://pi.tedcdn.com/r/talkstar-assets.s3.amazonaws.com/production/talks/talk_185546/98c8e886-17e8-4f7d-b988-bedce21640df/BillMcKibben_2026-embed.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, de]
+    titulo:
+      es: "Nuestra última y mejor oportunidad para enfriar la Tierra"
+      en: "Our last, best chance to cool the Earth"
+      de: "Unsere letzte und beste Chance, die Erde abzukühlen"
+    resumen:
+      es: "El ecologista Bill McKibben explica por qué el abaratamiento de la energía limpia es una buena noticia para el clima."
+      en: "Environmentalist Bill McKibben explains why the falling price of clean energy is good news for the climate."
+      fr: "L’écologiste Bill McKibben explique pourquoi la baisse du prix des énergies propres est une bonne nouvelle pour le climat."
+      de: "Der Umweltschützer Bill McKibben erklärt, warum billiger werdende saubere Energie eine gute Nachricht fürs Klima ist."
+      it: "L’ambientalista Bill McKibben spiega perché il calo dei prezzi dell’energia pulita è una buona notizia per il clima."
+      pt: "O ambientalista Bill McKibben explica por que a descida do preço da energia limpa é uma boa notícia para o clima."
+
+  - id: celeste-headlee
+    charla: celeste_headlee_10_ways_to_have_a_better_conversation
+    ponente: "Celeste Headlee"
+    minutos: 11
+    imagen: "https://pi.tedcdn.com/r/talkstar-photos.s3.amazonaws.com/uploads/42293f27-ad85-4999-a72b-96b6d5d2c398/CelesteHeadlee_2015X_embed.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "10 reglas para conversar mejor"
+      en: "10 ways to have a better conversation"
+      fr: "10 façons d'avoir une meilleure conversation"
+      de: "10 Regeln, um bessere Gespräche zu führen"
+      it: "10 regole per migliorare una conversazione"
+      pt: "Dez formas de ter uma conversa melhor"
+    resumen:
+      es: "Una veterana de la radio resume en diez reglas cómo tener conversaciones que merezcan la pena. La clave está en escuchar."
+      en: "A veteran radio host sums up in ten rules how to have conversations worth having. The key is listening."
+      fr: "Une animatrice de radio chevronnée résume en dix règles l’art de la conversation. La clé : écouter."
+      de: "Eine erfahrene Radiomoderatorin erklärt in zehn Regeln, wie gute Gespräche gelingen. Der Schlüssel: zuhören."
+      it: "Una veterana della radio riassume in dieci regole come avere conversazioni che valgano la pena. La chiave è ascoltare."
+      pt: "Uma veterana da rádio resume em dez regras como ter conversas que valham a pena. A chave está em ouvir."
+
+  - id: chimamanda-ngozi
+    charla: chimamanda_ngozi_adichie_the_danger_of_a_single_story
+    ponente: "Chimamanda Ngozi Adichie"
+    minutos: 19
+    imagen: "https://pi.tedcdn.com/r/talkstar-photos.s3.amazonaws.com/uploads/8953d163-926f-4331-8f1f-86db90b94f0b/ChimamandaAdichie_2009G-embed.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "El peligro de la historia única"
+      en: "The danger of a single story"
+      fr: "Le danger d'une histoire unique"
+      de: "Die Gefahr der einen einzigen Geschichte"
+      it: "I pericoli di una storia unica"
+      pt: "O perigo da história única"
+    resumen:
+      es: "La novelista Chimamanda Ngozi Adichie advierte de lo que perdemos cuando solo conocemos una versión de una persona o de un país."
+      en: "Novelist Chimamanda Ngozi Adichie warns of what we lose when we hear only one version of a person or a country."
+      fr: "La romancière Chimamanda Ngozi Adichie rappelle ce que l’on perd à ne connaître qu’une version d’une personne ou d’un pays."
+      de: "Die Schriftstellerin Chimamanda Ngozi Adichie warnt davor, von einem Menschen oder Land nur eine Geschichte zu kennen."
+      it: "La scrittrice Chimamanda Ngozi Adichie avverte di ciò che perdiamo conoscendo una sola versione di una persona o di un Paese."
+      pt: "A romancista Chimamanda Ngozi Adichie alerta para o que perdemos quando só conhecemos uma versão de uma pessoa ou de um país."
+
+  - id: joshua-foer
+    charla: joshua_foer_feats_of_memory_anyone_can_do
+    ponente: "Joshua Foer"
+    minutos: 20
+    imagen: "https://pi.tedcdn.com/r/pe.tedcdn.com/images/ted/d9e6950aac8dfa043f563170c9d3267d550de933_800x600.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "Hazañas de la memoria que todos pueden alcanzar"
+      en: "Feats of memory anyone can do"
+      fr: "Exploits de mémoire que tout le monde peut faire"
+      de: "Gedächtnisleistungen für jedermann"
+      it: "Prodezze della memoria che possono fare tutti"
+      pt: "Proezas de memória que qualquer um pode fazer"
+    resumen:
+      es: "El periodista Joshua Foer explica el palacio de la memoria, la técnica para recordar barajas enteras y listas larguísimas."
+      en: "Journalist Joshua Foer explains the memory palace, the technique for remembering whole decks of cards and very long lists."
+      fr: "Le journaliste Joshua Foer explique le palais de la mémoire, la technique pour retenir des jeux de cartes entiers et de très longues listes."
+      de: "Der Journalist Joshua Foer erklärt den Gedächtnispalast, mit dem man sich ganze Kartenspiele und lange Listen merkt."
+      it: "Il giornalista Joshua Foer spiega il palazzo della memoria, la tecnica per ricordare interi mazzi di carte e lunghissime liste."
+      pt: "O jornalista Joshua Foer explica o palácio da memória, a técnica para decorar baralhos inteiros e listas enormes."
+
+  - id: brene-brown
+    charla: brene_brown_the_power_of_vulnerability
+    ponente: "Brené Brown"
+    minutos: 20
+    imagen: "https://pi.tedcdn.com/r/talkstar-photos.s3.amazonaws.com/uploads/9595cdc1-fd8e-4aa1-863a-2c6641ae3cbb/BreneBrown_2010X-embed.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "El poder de la vulnerabilidad"
+      en: "The power of vulnerability"
+      fr: "Le pouvoir de la vulnérabilité"
+      de: "Die Macht der Verletzlichkeit"
+      it: "Il potere della vulnerabilità"
+      pt: "O poder da vulnerabilidade"
+    resumen:
+      es: "Brené Brown cuenta, con humor y en primera persona, qué descubrió al investigar cómo conectamos unos con otros."
+      en: "Brené Brown shares, with humour and from her own experience, what she found when studying how people connect."
+      fr: "Brené Brown raconte, avec humour et à la première personne, ce que ses recherches lui ont appris sur les liens humains."
+      de: "Brené Brown erzählt humorvoll und sehr persönlich, was sie über menschliche Verbundenheit herausgefunden hat."
+      it: "Brené Brown racconta, con umorismo e in prima persona, che cosa ha scoperto studiando i legami tra le persone."
+      pt: "Brené Brown conta, com humor e na primeira pessoa, o que descobriu ao investigar as ligações humanas."
+
+  - id: pico-iyer
+    charla: pico_iyer_the_art_of_stillness
+    ponente: "Pico Iyer"
+    minutos: 15
+    imagen: "https://pi.tedcdn.com/r/pe.tedcdn.com/images/ted/bd619eb8f9002797413fb4e886808df331e00608_2880x1620.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "El arte de la quietud"
+      en: "The art of stillness"
+      fr: "L'art de l'immobilité"
+      de: "Die Kunst der Stille"
+      it: "L'arte dell'immobilità"
+      pt: "A Arte da Quietude"
+    resumen:
+      es: "Tras una vida viajando, el escritor Pico Iyer recomienda un destino poco habitual: no ir a ninguna parte."
+      en: "After a lifetime of travel, writer Pico Iyer recommends an unusual destination: nowhere."
+      fr: "Après une vie de voyages, l’écrivain Pico Iyer recommande une destination inhabituelle : nulle part."
+      de: "Nach einem Leben auf Reisen empfiehlt der Autor Pico Iyer ein ungewöhnliches Ziel: nirgendwohin."
+      it: "Dopo una vita in viaggio, lo scrittore Pico Iyer consiglia una meta insolita: nessun luogo."
+      pt: "Depois de uma vida a viajar, o escritor Pico Iyer recomenda um destino invulgar: lado nenhum."
+
+  - id: wendy-suzuki
+    charla: wendy_suzuki_the_brain_changing_benefits_of_exercise
+    ponente: "Wendy Suzuki"
+    minutos: 13
+    imagen: "https://pi.tedcdn.com/r/talkstar-photos.s3.amazonaws.com/uploads/5063f9ae-75ed-4c66-a1aa-38956ba57591/WendySuzuki_2017W-embed.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "Cambios en el cerebro debido a los beneficios del ejercicio"
+      en: "The brain-changing benefits of exercise"
+      fr: "Les effets transformateurs de l'exercice sur le cerveau"
+      de: "Die positiven Effekte von Bewegung auf das Gehirn"
+      pt: "Os benefícios do exercício no cérebro"
+    resumen:
+      es: "La neurocientífica Wendy Suzuki explica qué le pasa al cerebro cuando hacemos ejercicio, desde el ánimo hasta la memoria."
+      en: "Neuroscientist Wendy Suzuki explains what exercise does to the brain, from mood to memory."
+      fr: "La neuroscientifique Wendy Suzuki explique ce que l’exercice fait au cerveau, de l’humeur à la mémoire."
+      de: "Die Neurowissenschaftlerin Wendy Suzuki erklärt, was Bewegung im Gehirn bewirkt, von der Stimmung bis zum Gedächtnis."
+      it: "La neuroscienziata Wendy Suzuki spiega che cosa fa l’esercizio al cervello, dall’umore alla memoria."
+      pt: "A neurocientista Wendy Suzuki explica o que o exercício faz ao cérebro, do humor à memória."
+
+  - id: elizabeth-gilbert
+    charla: elizabeth_gilbert_your_elusive_creative_genius
+    ponente: "Elizabeth Gilbert"
+    minutos: 19
+    imagen: "https://pi.tedcdn.com/r/pe.tedcdn.com/images/ted/f2f6d094758c36a61b3ee7992a9b197eb4c07979_2880x1620.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "Elizabeth Gilbert sobre darle alas a la creatividad"
+      en: "Your elusive creative genius"
+      fr: "Elizabeth Gilbert parle du génie"
+      de: "Ihr scheues kreatives Genie"
+      it: "Elizabeth Gilbert sul genio"
+      pt: "O nosso esquivo génio criativo"
+    resumen:
+      es: "La autora de «Come, reza, ama» propone quitarle peso a la palabra genio para poder crear con menos miedo."
+      en: "The author of “Eat, Pray, Love” suggests taking the weight off the word genius so we can create with less fear."
+      fr: "L’autrice de « Mange, prie, aime » propose d’alléger le mot génie pour créer avec moins de peur."
+      de: "Die Autorin von „Eat Pray Love“ will dem Wort Genie die Last nehmen, damit wir mit weniger Angst kreativ sind."
+      it: "L’autrice di «Mangia, prega, ama» propone di togliere peso alla parola genio per creare con meno paura."
+      pt: "A autora de «Comer, Orar, Amar» propõe tirar peso à palavra génio para criar com menos medo."
+
+  - id: matt-walker
+    charla: matt_walker_sleep_is_your_superpower
+    ponente: "Matt Walker"
+    minutos: 19
+    imagen: "https://pi.tedcdn.com/r/talkstar-photos.s3.amazonaws.com/uploads/0a95ffba-8cfe-4d9c-8913-736275f78bf9/MatthewWalker_2019-embed.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "Dormir es tu superpoder"
+      en: "Sleep is your superpower"
+      fr: "Le sommeil est votre super-pouvoir"
+      de: "Schlaf ist Ihre Superkraft"
+      it: "Il sonno è il vostro superpotere"
+      pt: "Dormir é o vosso superpoder"
+    resumen:
+      es: "El científico Matt Walker repasa lo que ganamos cuando dormimos bien y lo que nos jugamos cuando no lo hacemos."
+      en: "Scientist Matt Walker looks at what we gain from a good night’s sleep and what is at stake without it."
+      fr: "Le scientifique Matt Walker explique ce que l’on gagne à bien dormir et ce que l’on risque sinon."
+      de: "Der Wissenschaftler Matt Walker zeigt, was wir durch guten Schlaf gewinnen und was ohne ihn auf dem Spiel steht."
+      it: "Lo scienziato Matt Walker racconta che cosa guadagniamo dormendo bene e che cosa rischiamo se non lo facciamo."
+      pt: "O cientista Matt Walker explica o que ganhamos quando dormimos bem e o que arriscamos quando não o fazemos."
+
+  - id: susan-cain
+    charla: susan_cain_the_power_of_introverts
+    ponente: "Susan Cain"
+    minutos: 19
+    imagen: "https://pi.tedcdn.com/r/pe.tedcdn.com/images/ted/b542b1ddd2e40cfcf9db3430598bc37cebfec8c1_1600x1200.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "El poder de los introvertidos"
+      en: "The power of introverts"
+      fr: "Le pouvoir des introvertis"
+      de: "Die Macht der Introvertierten"
+      it: "Il potere degli introversi"
+      pt: "O poder dos introvertidos"
+    resumen:
+      es: "En un mundo que premia a los más sociables, Susan Cain defiende lo mucho que aportan las personas introvertidas."
+      en: "In a world that rewards the outgoing, Susan Cain makes the case for how much introverts bring."
+      fr: "Dans un monde qui récompense les plus sociables, Susan Cain défend tout ce qu’apportent les introvertis."
+      de: "In einer Welt, die Geselligkeit belohnt, zeigt Susan Cain, wie viel introvertierte Menschen beitragen."
+      it: "In un mondo che premia i più socievoli, Susan Cain difende tutto ciò che portano gli introversi."
+      pt: "Num mundo que premeia os mais sociáveis, Susan Cain defende o muito que trazem as pessoas introvertidas."
+
+  - id: jill-bolte
+    charla: jill_bolte_taylor_my_stroke_of_insight
+    ponente: "Jill Bolte Taylor"
+    minutos: 18
+    imagen: "https://pi.tedcdn.com/r/pe.tedcdn.com/images/ted/eefe30d20338d800bdc70a09dc0f6007e7355a74_2880x1620.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "Mi fuerte derrame cerebral de lucidez"
+      en: "My stroke of insight"
+      fr: "La puissante introspection de Jill Bolte Taylor"
+      de: "Jill Bolte Taylors kraftvoller Schlag der Erkenntnis"
+      it: "Il mio ictus ideale"
+      pt: "O meu ataque de introspecção"
+    resumen:
+      es: "La neuroanatomista Jill Bolte Taylor narra su propio ictus: cómo fue notando que su cerebro se apagaba por partes."
+      en: "Brain scientist Jill Bolte Taylor recounts her own stroke, as she noticed her brain shutting down piece by piece."
+      fr: "La neuroanatomiste Jill Bolte Taylor raconte son propre AVC et comment elle a senti son cerveau s’éteindre peu à peu."
+      de: "Die Hirnforscherin Jill Bolte Taylor schildert ihren eigenen Schlaganfall und wie ihr Gehirn nach und nach abschaltete."
+      it: "La neuroanatomista Jill Bolte Taylor racconta il proprio ictus e come ha sentito il cervello spegnersi a poco a poco."
+      pt: "A neuroanatomista Jill Bolte Taylor conta o seu próprio AVC e como sentiu o cérebro a desligar-se aos poucos."
+
+  - id: simon-sinek
+    charla: simon_sinek_how_great_leaders_inspire_action
+    ponente: "Simon Sinek"
+    minutos: 18
+    imagen: "https://pi.tedcdn.com/r/pe.tedcdn.com/images/ted/04916ee6e81065c8333e6546184af512eee37bbe_2880x1620.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "Cómo los grandes líderes inspiran la acción"
+      en: "How great leaders inspire action"
+      fr: "Comment les grands leaders inspirent l'action"
+      de: "Wie große Führungspersönlichkeiten zum Handeln inspirieren"
+      it: "Come i grandi leader ispirano azione"
+      pt: "Como os grandes líderes inspiram à ação"
+    resumen:
+      es: "Simon Sinek explica, con ejemplos como Apple o los hermanos Wright, por qué conviene empezar por el porqué."
+      en: "Simon Sinek explains, with examples such as Apple and the Wright brothers, why it pays to start with why."
+      fr: "Simon Sinek explique, avec Apple ou les frères Wright, pourquoi il vaut mieux commencer par le pourquoi."
+      de: "Simon Sinek erklärt an Beispielen wie Apple und den Brüdern Wright, warum man mit dem Warum beginnen sollte."
+      it: "Simon Sinek spiega, con esempi come Apple e i fratelli Wright, perché conviene partire dal perché."
+      pt: "Simon Sinek explica, com exemplos como a Apple ou os irmãos Wright, por que convém começar pelo porquê."
+
+  - id: adam-grant
+    charla: adam_grant_the_surprising_habits_of_original_thinkers
+    ponente: "Adam Grant"
+    minutos: 15
+    imagen: "https://pi.tedcdn.com/r/talkstar-photos.s3.amazonaws.com/uploads/93b0a599-6bd5-44fb-b61f-61556ed9d413/AdamGrant_2016-embed.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "Los sorprendentes hábitos de los pensadores originales"
+      en: "The surprising habits of original thinkers"
+      fr: "Les habitudes surprenantes des penseurs originaux"
+      de: "Vordenker haben überraschende Gewohnheiten"
+      it: "Le sorprendenti abitudini dei pensatori originali"
+      pt: "Os hábitos surpreendentes dos pensadores originais"
+    resumen:
+      es: "El psicólogo Adam Grant estudia a la gente con ideas originales y encuentra tres hábitos inesperados. Uno es fracasar bastante."
+      en: "Psychologist Adam Grant studies people with original ideas and finds three unexpected habits. One is failing quite a lot."
+      fr: "Le psychologue Adam Grant étudie les esprits originaux et leur trouve trois habitudes inattendues, dont celle d’échouer souvent."
+      de: "Der Psychologe Adam Grant untersucht originelle Köpfe und findet drei überraschende Gewohnheiten. Eine davon: oft scheitern."
+      it: "Lo psicologo Adam Grant studia le persone con idee originali e scopre tre abitudini inattese. Una è fallire spesso."
+      pt: "O psicólogo Adam Grant estuda pessoas com ideias originais e encontra três hábitos inesperados. Um deles é falhar bastante."

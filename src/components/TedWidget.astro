@@ -1,0 +1,38 @@
+---
+// Charla TED del día: la elige el build (scripts/lib/ted.mjs), igual para todos los visitantes. Sin charlas, no sale.
+// Solo imagen, resumen propio y enlace a TED (con subtítulos en el idioma de la página si los hay): no se carga su reproductor.
+import ted from '../../data/ted.json';
+import { t } from '../i18n/ui.js';
+import { pickText } from '../lib/data.js';
+
+const { lang } = Astro.props;
+const L = t[lang];
+const c = ted.hoy;
+const title = c && pickText(c.titulo, lang);
+const text = c && pickText(c.resumen, lang);
+const subs = c?.subtitulos?.find((l) => l.split('-')[0] === lang);
+const href = c && `https://www.ted.com/talks/${c.charla}${subs ? `?language=${subs}` : ''}`;
+const audio = subs ? L.ted.subs : L.ted.audio;
+---
+{c && (
+  <section class="widget daily daily--ted" aria-labelledby="w-ted" data-search-hide>
+    <span class="daily-tab" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 4h16v11H4zM12 15v3M8 21l4-3 4 3M10.5 7.5v4l3.5-2z" />
+      </svg>
+    </span>
+    <h2 id="w-ted">{L.ted.heading}</h2>
+    <div class="daily-card">
+      <a class="daily-cover ted-cover" href={href} rel="noopener" tabindex="-1" aria-hidden="true">
+        <img src={c.imagen} alt="" width="560" height="315" loading="lazy" decoding="async" />
+      </a>
+      <div class="daily-body">
+        <p class="book-eyebrow">{L.w.daily}</p>
+        <p class="book-title"><a href={href} rel="noopener" lang={title.lang !== lang ? title.lang : undefined}>{title.text}</a></p>
+        <p class="book-author">{c.ponente} · {c.minutos} min{audio && ` · ${audio}`}</p>
+        <p class="book-synopsis daily-text" lang={text.lang !== lang ? text.lang : undefined}>{text.text}</p>
+      </div>
+    </div>
+    <a class="more" href={href} rel="noopener">{L.ted.more}</a>
+  </section>
+)}

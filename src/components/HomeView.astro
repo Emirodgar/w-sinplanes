@@ -1,9 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
 import PlanList from './PlanList.astro';
-import NearMe from './NearMe.astro';
 import SearchBox from './SearchBox.astro';
 import CineWidget from './CineWidget.astro';
+import TedWidget from './TedWidget.astro';
 import DailyPick from './DailyPick.astro';
 import CuriosityWidget from './CuriosityWidget.astro';
 import MatchToday from './MatchToday.astro';
@@ -92,8 +92,6 @@ const jsonld = {
       <PlanList lang={lang} plans={weekend} />
     </section>
 
-    <NearMe lang={lang} />
-
     <section class="widget" aria-labelledby="w-watch">
       <h2 id="w-watch">{L.w.watch}</h2>
       <PlanList lang={lang} plans={watch} />
@@ -104,6 +102,8 @@ const jsonld = {
       <h2 id="w-free">{L.w.free}</h2>
       <PlanList lang={lang} plans={free} />
     </section>
+
+    <TedWidget lang={lang} />
 
     <DailyPick lang={lang} kinds={['book', 'podcast']} />
 
