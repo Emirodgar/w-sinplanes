@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "terms": [
   {
    "term": "cayetana álvarez de toledo",
@@ -62,6 +62,16 @@
    ]
   },
   {
+   "term": "supermercado abierto hoy",
+   "traffic": 10000,
+   "lastSeen": "2026-12-25",
+   "news": [
+    "Supermercados y tiendas abiertas en Nochebuena y Navidad en la Región de Murcia: horarios de Mercadona, Consum, Lidl, Aldi y Carrefour",
+    "¿Qué centros comerciales estarán abiertos hoy, 25 de diciembre, en Barcelona y Catalunya? Horarios de La Maquinista, Diagonal Mar...",
+    "Horario especial de Mercadona hoy, jueves 24 de diciembre, por Nochebuena"
+   ]
+  },
+  {
    "term": "posiciones de elche c. f. contra sevilla fc",
    "traffic": 5000,
    "lastSeen": "2026-12-11",
@@ -119,16 +129,6 @@
     "Jennifer Grey admits she got ‘so sick’ of being asked about this famous costar",
     "Jennifer Grey reveals which of her A-list co-stars she’s ‘so sick’ of being asked about",
     "'Dirty Dancing' Star Jennifer Grey Says She Got 'So Sick' of Answering Questions About Patrick Swayze"
-   ]
-  },
-  {
-   "term": "karlos arguiñano",
-   "traffic": 2000,
-   "lastSeen": "2026-12-10",
-   "news": [
-    "Karlos Arguiñano cuenta su menú de boda hace 52 años: “A mi suegra le dio mucha vergüenza”",
-    "Karlos Arguiñano, 78 años, sobre su infancia: «Empecé a cocinar con ocho años porque mi madre estaba impedida por la polio. Era un chaval movido y no aprobaba nada en el colegio»",
-    "Karlos Arguiñano, cocinero de 78 años: «Yo solo sé que a mí no me hacía caso nadie, empecé en la tele y ahora me escucha todo el mundo»"
    ]
   },
   {
@@ -329,6 +329,16 @@
     "Alberto Núñez Feijóo, Susanna Griso y Joaquín Torres asisten en Madrid al funeral en recuerdo de Fátima Báñez: \"Era una persona muy querida\"",
     "Susanna Griso recuerda con cariño a Fátima Báñez en su misa funeral: \"Una amiga que se dejaba la piel\"",
     "De Alberto Núñez Feijóo a Margarita Robles: multitudinaria despedida a Fátima Báñez en Madrid"
+   ]
+  },
+  {
+   "term": "josé sacristán",
+   "traffic": 2000,
+   "lastSeen": "2026-12-25",
+   "news": [
+    "José Sacristán (89 años), actor, sobre su infancia: “Lo primero era comer y pasar el menor frío posible en invierno. Vivíamos en la habitación con derecho a cocina, dormíamos en la misma habitación mi padre, mi madre, mi hermana y yo”",
+    "José Sacristán, actor: “El año 64 fue el año del hambre, ahí estuve a punto de tirar la toalla”",
+    "José Sacristán, actor español: “Lo primero era comer y ver de pasar el menor frío posible en invierno”"
    ]
   },
   {
@@ -618,23 +628,33 @@
    ]
   },
   {
-   "term": "milan - sunderland afc",
-   "traffic": 500,
-   "lastSeen": "2026-12-10",
+   "term": "diciembre",
+   "traffic": 1000,
+   "lastSeen": "2026-12-25",
    "news": [
-    "AC Milan vs Sunderland: UEFA Europa League stats & head-to-head",
-    "Mackems in Milan: Sunderland’s European adventure puts old taunts to bed",
-    "Gallery: ‘Amorim lashes out’, ‘Camarda with Cisse’ – Today’s front pages in Italy"
+    "Comprobar Bonoloto de hoy jueves 24 de diciembre de 2026",
+    "Bonoloto: comprobar sorteo del jueves 24 de diciembre",
+    "Lluvia de premios en el sorteo de la Bonoloto este jueves, día de Nochebuena, con 81 acertantes"
    ]
   },
   {
-   "term": "tomas gomez",
-   "traffic": 500,
-   "lastSeen": "2026-12-10",
+   "term": "mijas",
+   "traffic": 1000,
+   "lastSeen": "2026-12-25",
    "news": [
-    "Tomás Gómez sorprende con su predicción sobre el futuro de Sánchez: “Seis meses son muchos…”",
-    "Tomás Gómez, exsecretario del PSOE de Madrid: «Pedro Sánchez se ha quitado del medio ante una imputación del partido. Ahora hará comparecencias públicas solo si le interesa»",
-    "Sánchez se hace el muerto, pero está tramando algo siniestro"
+    "Encuentran a un niño de 4 años con pijama y sin zapatos solo en Navidad en Mijas (Málaga)",
+    "Encuentran a un niño de 4 años en pijama y descalzo deambulando solo por Mijas el día de Navidad",
+    "Localizan a un niño de cuatro años que deambulaba solo por una calle de Mijas la noche de Navidad"
+   ]
+  },
+  {
+   "term": "kyle eastwood",
+   "traffic": 1000,
+   "lastSeen": "2026-12-25",
+   "news": [
+    "Clint Eastwood's son breaks silence following legendary actor's death",
+    "Clint Eastwood’s cause of death released after actor dies at 96",
+    "Opinion | Eastwood’s Life and Legacy Beyond the Movie Myths"
    ]
   },
   {
@@ -1128,13 +1148,13 @@
    ]
   },
   {
-   "term": "paloma gonzalez",
-   "traffic": 200,
-   "lastSeen": "2026-12-10",
+   "term": "estados unidos",
+   "traffic": 500,
+   "lastSeen": "2026-12-25",
    "news": [
-    "Paloma González da la cara este jueves en 'GH VIP' tras su abandono: las verdaderas razones de su salida, la reacción de sus compañeros y su despedida",
-    "Paloma González explicará los motivos de su abandono y Corbacho, Náyades y Robert se disputarán la segunda expulsión, en ‘GH VIP’",
-    "'GH VIP 9' pierde a otra protagonista en Telecinco: Paloma González abandona tras su última discusión"
+    "Trump asegura que decidirá en las próximas semanas si es necesaria una acción militar de Estados Unidos en Cuba",
+    "Trump dice que Rubio está hablando con el \"estado debilitado\" de Cuba y alerta de que no tolerará ni una \"pequeña amenaza\" contra EEUU",
+    "EEUU contempla varios planes para Cuba, entre ellos \"matar\" o \"capturar\" a sus líderes"
    ]
   },
   {
@@ -1155,136 +1175,6 @@
     "Mientras España apuesta todo a la TDT, Portugal quiere apagarla para siempre y cambiarla por esta alternativa para ver la televisión, y tiene todo el sentido",
     "Mientras España estrena el 4K en la TDT, las cadenas portuguesas quieren un apagón a lo bestia: solo televisión gratis por Internet",
     "Portugal planea apagar la TDT en 2031 y sustituirla por televisión gratuita a través de internet"
-   ]
-  },
-  {
-   "term": "stvv - ajax",
-   "traffic": 200,
-   "lastSeen": "2026-12-10",
-   "news": [
-    "LIVE Conference League | Ajax hoopt plaatsing voor volgende ronde veilig te stellen op bezoek bij STVV",
-    "LIVE Conference League | Ajax met Gaaei, Torrents, Ouazane en Tsygankov in de basis op bezoek bij STVV",
-    "Ajax-coach Míchel improviseert op Sint-Truidens kunstgras: 'Moeten ons aanpassen'"
-   ]
-  },
-  {
-   "term": "sofía de grecia",
-   "traffic": 200,
-   "lastSeen": "2026-12-10",
-   "news": [
-    "La felicitación navideña de los reyes eméritos",
-    "El detalle en el crisma de la familia real que no ha pasado desapercibido: \"Menuda obsesión con que la infanta no sobresalga\"",
-    "Un experto en comunicación verbal sobre la felicitación de Navidad de los reyes Juan Carlos y Sofía: “Los burros y el nacimiento cristiano contribuyen a resaltar la cultura española”"
-   ]
-  },
-  {
-   "term": "baskonia",
-   "traffic": 200,
-   "lastSeen": "2026-12-10",
-   "news": [
-    "Zalgiris-Baskonia, en directo: Euroliga, hoy en vivo",
-    "Perasovic descarta a Baugh en Kaunas",
-    "Saski Baskonia pone a prueba su mejoría en la pista de Zalgiris Kaunas"
-   ]
-  },
-  {
-   "term": "bournemouth - viktoria plzeň",
-   "traffic": 200,
-   "lastSeen": "2026-12-10",
-   "news": [
-    "Bournemouth vs Viktoria Plzen: UEFA Europa League stats & head-to-head",
-    "11 Wins in 13: Can Bournemouth go all the way in Europe?",
-    "Czechia fans set for march to stadium before game"
-   ]
-  },
-  {
-   "term": "torreense",
-   "traffic": 200,
-   "lastSeen": "2026-12-10",
-   "news": [
-    "Real Sociedad - Torreense, hoy en directo: última hora de Europa League en vivo",
-    "Sí o sí",
-    "Un punto de inflexión"
-   ]
-  },
-  {
-   "term": "brighton - mónaco",
-   "traffic": 200,
-   "lastSeen": "2026-12-10",
-   "news": [
-    "Brighton - Monaco en directo",
-    "Brighton & Hove Albion vs Monaco en directo hoy: dónde ver el partido por televisión y en streaming",
-    "Brighton & Hove Albion vs AS Monaco | Pronóstico y cuotas 10.12.2026"
-   ]
-  },
-  {
-   "term": "benfica - ofi",
-   "traffic": 200,
-   "lastSeen": "2026-12-10",
-   "news": [
-    "Marco Silva: \"É importante encontrar o equilíbrio entre as características dos jogadores\"",
-    "Marco Silva exige resposta europeia: «Temos de dar sempre provas daquilo que é a nossa qualidade»",
-    "Ex-jogador de Marco Silva e do OFI Creta fala à SPORT TV"
-   ]
-  },
-  {
-   "term": "murcia - unicaja",
-   "traffic": 200,
-   "lastSeen": "2026-12-10",
-   "news": [
-    "UCAM Murcia - Unicaja: horario, dónde ver, bajas, estadísticas y pronósticos",
-    "El UCAM busca recuperar el pulso ante un Unicaja mermado",
-    "El Unicaja, necesitado de un triunfo en Murcia para seguir aspirando a la Copa"
-   ]
-  },
-  {
-   "term": "grupo prisa",
-   "traffic": 200,
-   "lastSeen": "2026-12-10",
-   "news": [
-    "La consejera independiente de Prisa María José 'Pepita' Marín dimite por motivos profesionales y para evitar conflictos de interés",
-    "María José Marín sale del consejo de Prisa para incorporarse al de La Séptima",
-    "Cambio en PRISA: María José Marín Rey-Stolle renuncia al Consejo de Administración"
-   ]
-  },
-  {
-   "term": "jorge aguirre",
-   "traffic": 200,
-   "lastSeen": "2026-12-10",
-   "news": [
-    "El Torreense llega a Donostia con un ‘infiltrado’",
-    "Jorge Aguirre cumple con la ley del ex",
-    "El canterano de la Real Jorge Aguirre provoca una pitada en Anoeta con un golazo para el Torreense"
-   ]
-  },
-  {
-   "term": "ac milan",
-   "traffic": 200,
-   "lastSeen": "2026-12-10",
-   "news": [
-    "Milan, Camarda makes history with first goal for the club in Europe",
-    "Amorim claims Cardinale has ‘completely fallen in love’ with Milan: “There is something special”",
-    "Milan Starts Camarda Against Sunderland as January Loan Looms"
-   ]
-  },
-  {
-   "term": "leverkusen",
-   "traffic": 200,
-   "lastSeen": "2026-12-10",
-   "news": [
-    "Trio um Vlahovic fehlt bei Pokus Rückkehr: Die letzten Fragen vor Bayer gegen Besiktas",
-    "Läuft Europa League heute im Free-TV? Die Übertragung am 10.12.",
-    "Europa League heute live: Wer zeigt Leverkusen und Hoffenheim im TV & Stream?"
-   ]
-  },
-  {
-   "term": "georgina rodríguez",
-   "traffic": 200,
-   "lastSeen": "2026-12-10",
-   "news": [
-    "Georgina Rodríguez se saca el carnet de conducir en Cuenca: le espera un Range Rover dorado",
-    "De Ana de Armas a Quevedo: todos los famosos que se han sacado el carnet de conducir en la 'autoescuela de los famosos' de Cuenca",
-    "Así reacciona Alfonso Arús al saber que Georgina Rodríguez está apuntada en la autoescuela de los famosos de Cuenca"
    ]
   },
   {
@@ -2266,33 +2156,33 @@
    ]
   },
   {
-   "term": "consumo",
-   "traffic": 100,
-   "lastSeen": "2026-12-10",
+   "term": "oriol junqueras",
+   "traffic": 200,
+   "lastSeen": "2026-12-25",
    "news": [
-    "El consumo de tranquilizantes y analgésicos opioides bate su récord en España",
-    "La medicalización del malestar",
-    "Dos de cada diez personas se han emborrachado en Canarias en el último año"
+    "Junqueras acusa a Álvarez de Toledo de estar \"obsesionada\" con el catalán: \"Quizá le viene de familia\"",
+    "Puigdemont arremete contra Cayetana Álvarez de Toledo: «Hay que plantar cara a los nuevos duques de Alba»",
+    "El homenaje a Francesc Macià se convierte en un clamor contra Cayetana Álvarez de Toledo"
    ]
   },
   {
-   "term": "lech poznań - ferencváros",
-   "traffic": 100,
-   "lastSeen": "2026-12-10",
+   "term": "urbi et orbi",
+   "traffic": 200,
+   "lastSeen": "2026-12-25",
    "news": [
-    "Lech Poznań - Ferencvaros. Relacja na żywo. Spotkanie ostatniej szansy",
-    "Demontaż systemu Orbana. Rywal Lecha w centrum politycznej burzy",
-    "Z Ferencvarosem na remis"
+    "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+    "WATCH LIVE: Pope Leo XIV delivers Christmas Day Urbi et Orbi blessing from the Vatican",
+    "Pope: Wars and injustices stem from ‘failure to recognize’ the face God chose"
    ]
   },
   {
-   "term": "maserati levante",
-   "traffic": 100,
-   "lastSeen": "2026-12-10",
+   "term": "sorteo extraordinario del niño",
+   "traffic": 200,
+   "lastSeen": "2026-12-25",
    "news": [
-    "Klaus Busse racconta la concept car Tridente e l'era della Emotional Modernity di Maserati",
-    "Un nome si può prestare a Pechino, l’istruzione no: il caso Maserati",
-    "Stellantis nomina Enrico Galliera CEO di Maserati; Santo Ficili continuerà a ricoprire la carica di CEO di Alfa Romeo"
+    "Así eran los primeros décimos de la Lotería del Niño y cuánto costaban: mucho más barato, pero con menos premio",
+    "Lotería del Niño 2027: Cuáles son los números más afortunados según la estadística",
+    "¿Cuándo se celebra el sorteo de la Lotería del Niño 2027? Horario, lugar y dónde verlo"
    ]
   },
   {
@@ -2629,6 +2519,16 @@
     "Denzel Washington and Robert Pattinson team up in the Netflix thriller ‘The Take’",
     "The Magnificent Seven’s New 2027 Remake Subtly Changes Backstory For Denzel Washington's Replacement",
     "Say Goodbye to Chris Pratt and Denzel Washington’s Taylor Sheridan-Like Western"
+   ]
+  },
+  {
+   "term": "meteored",
+   "traffic": 100,
+   "lastSeen": "2026-12-25",
+   "news": [
+    "El chorro polar descenderá de latitud y cambiará el tiempo de España en los últimos días de diciembre",
+    "¿Cambio de tiempo para Nochevieja? Las últimas previsiones apuntan a más frío, lluvias y una posible DANA",
+    "Así va a cruzar el Jet Stream la Península (en altura) a más de 270 km/h este fin de semana."
    ]
   }
  ]
