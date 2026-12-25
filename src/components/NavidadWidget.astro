@@ -1,0 +1,31 @@
+---
+import PlanList from './PlanList.astro';
+import { url } from '../i18n/ui.js';
+import { topicById } from '../lib/data.js';
+import { navidad } from '../i18n/navidad.js';
+import { isNavidad, navidadPlans, navidadCounts } from '../lib/ocasiones.js';
+
+const { lang } = Astro.props;
+const N = navidad[lang];
+const list = isNavidad ? navidadPlans(lang) : [];
+const counts = navidadCounts(N); // { 'AAAA-MM-DD': texto } de hoy y los días siguientes
+---
+{list.length > 0 && <>
+  <section class="widget widget--wide widget-navidad" aria-labelledby="w-navidad">
+    <p class="hw-count nv-count" data-counts={JSON.stringify(counts)}>{Object.values(counts)[0]}</p>
+    <h2 id="w-navidad">{N.title}</h2>
+    <p class="muted">{N.intro}</p>
+    <PlanList lang={lang} plans={list} />
+    <a class="more" href={url.topic(lang, topicById('navidad'))}>{N.more}</a>
+  </section>
+  <script is:inline>
+    // Cuenta atrás con la fecha real en Madrid (el HTML puede ser de ayer si el despliegue diario se retrasa).
+    (function () {
+      var p = document.querySelector('.nv-count');
+      try {
+        var text = JSON.parse(p.dataset.counts)[new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Madrid' })];
+        if (text) p.textContent = text;
+      } catch (e) {}
+    })();
+  </script>
+</>}

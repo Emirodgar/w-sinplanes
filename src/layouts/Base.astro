@@ -4,12 +4,13 @@ import { t, url, routeUrl, LANGS, HREFLANG, OG_LOCALE, LANG_NAME } from '../i18n
 import { meta, fmtDay } from '../lib/data.js';
 import podcasts from '../../data/podcasts.json';
 import curiosidades from '../../data/curiosidades.json';
-import { isHalloween, HALLOWEEN } from '../lib/ocasiones.js';
+import { isHalloween, isNavidad, TEMAS } from '../lib/ocasiones.js';
 import { halloween } from '../i18n/halloween.js';
 
 // route: objeto neutro al idioma (ver routeUrl). avail: idiomas con contenido propio para esta página.
 const { lang = 'es', title, description, route = null, avail = LANGS, noindex = false, jsonld = null, image = null } = Astro.props;
 const L = t[lang];
+const tema = isHalloween ? TEMAS[0] : isNavidad ? TEMAS[1] : null;
 const site = Astro.site.origin;
 const self = new URL(Astro.url.pathname, site).href;
 const alternates = route ? avail.filter((l) => LANGS.includes(l)).map((l) => ({ l, href: new URL(routeUrl(l, route), site).href })) : [];
@@ -19,7 +20,7 @@ const pageTitle = title ? `${title} | sinplanes` : `sinplanes · ${L.tagline}`;
 const switcher = LANGS.map((l) => ({ l, href: route && avail.includes(l) ? routeUrl(l, route) : url.home(l) }));
 ---
 <!doctype html>
-<html lang={lang} class={isHalloween ? 'halloween' : undefined}>
+<html lang={lang} class={tema?.cls}>
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -39,16 +40,20 @@ const switcher = LANGS.map((l) => ({ l, href: route && avail.includes(l) ? route
   <meta property="og:locale" content={OG_LOCALE[lang]} />
   {alternates.filter((a) => a.l !== lang).map((a) => <meta property="og:locale:alternate" content={OG_LOCALE[a.l]} />)}
   <meta name="theme-color" content="#f5f5f7" />
-  <link id="favicon" rel="icon" href={isHalloween ? '/favicon-halloween.svg' : '/favicon.svg'} type="image/svg+xml" />
-  <script is:inline define:vars={{ from: HALLOWEEN.from.slice(5), to: HALLOWEEN.to.slice(5) }}>
-    // El tema de Halloween (24 oct – 1 nov) se decide con la fecha real en Madrid, no con la del último despliegue.
+  <link id="favicon" rel="icon" href={tema?.icon || '/favicon.svg'} type="image/svg+xml" />
+  <script is:inline define:vars={{ temas: TEMAS }}>
+    // El tema de ocasión (Halloween, 24 oct – 1 nov; Navidad, 1 dic – 6 ene) se decide con la fecha real en Madrid, no con la del último despliegue.
     (function () {
       try {
         var d = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Madrid' }).slice(5);
-        var on = d >= from && d <= to;
-        document.documentElement.classList.toggle('halloween', on);
-        if (on && localStorage.getItem('sp-noche') === '1') document.documentElement.classList.add('noche');
-        document.getElementById('favicon').setAttribute('href', on ? '/favicon-halloween.svg' : '/favicon.svg');
+        var root = document.documentElement, icon = '/favicon.svg';
+        temas.forEach(function (x) {
+          var on = x.from <= x.to ? d >= x.from && d <= x.to : d >= x.from || d <= x.to;
+          root.classList.toggle(x.cls, on);
+          if (on) icon = x.icon;
+        });
+        document.getElementById('favicon').setAttribute('href', icon);
+        if (root.classList.contains('halloween') && localStorage.getItem('sp-noche') === '1') root.classList.add('noche');
       } catch (e) {}
     })();
   </script>

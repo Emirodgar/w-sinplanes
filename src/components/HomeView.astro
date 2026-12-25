@@ -9,6 +9,7 @@ import CuriosityWidget from './CuriosityWidget.astro';
 import MatchToday from './MatchToday.astro';
 import TodayIn from './TodayIn.astro';
 import HalloweenWidget from './HalloweenWidget.astro';
+import NavidadWidget from './NavidadWidget.astro';
 import DiaDestacado from './DiaDestacado.astro';
 import TrendsWidget from './TrendsWidget.astro';
 import { t, url, monthName, HREFLANG, INTL_LOCALE } from '../i18n/ui.js';
@@ -83,6 +84,7 @@ const jsonld = {
 
   <div class="widgets" data-search-hide>
     <HalloweenWidget lang={lang} />
+    <NavidadWidget lang={lang} />
     <MatchToday lang={lang} />
 
     <section class="widget" aria-labelledby="w-weekend">
