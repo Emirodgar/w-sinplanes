@@ -430,6 +430,13 @@ p { margin: 0 0 1em; max-width: var(--measure); }
 .daily--curiosity .daily-body { min-width: 0; width: 100%; }
 .daily--curiosity .book-title a { color: inherit; text-decoration: none; }
 .daily--curiosity .book-title a:hover { text-decoration: underline; }
+/* Curiosidad y charla TED: contenido centrado en el alto de la tarjeta (la vecina suele ser más alta) y texto más suelto */
+.daily--curiosity .daily-card, .daily--ted .daily-card { margin-block: auto; align-items: center; gap: clamp(1rem, 3vw, 1.5rem); }
+.daily--curiosity .daily-cover, .daily--ted .daily-cover { width: clamp(7rem, 40%, 12rem); }
+.daily--curiosity .book-title, .daily--ted .book-title { letter-spacing: -0.015em; line-height: 1.25; }
+.daily--curiosity .book-title { margin-bottom: 0.6rem; }
+.daily--curiosity .daily-text, .daily--ted .daily-text { font-size: 0.9375rem; line-height: 1.6; letter-spacing: 0; }
+.daily--ted .book-author { margin-top: 0.4rem; font-size: 0.9375rem; line-height: 1.45; letter-spacing: 0; }
 .curiosity-cover img, .curiosity-thumb img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--r-md); background: var(--fill); }
 .curiosity-card--img { display: flex; }
 .curiosity-thumb { flex: none; width: clamp(6rem, 22vw, 9rem); text-decoration: none; }

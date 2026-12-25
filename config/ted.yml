@@ -675,3 +675,443 @@ charlas:
       de: "Der Psychologe Adam Grant untersucht originelle Köpfe und findet drei überraschende Gewohnheiten. Eine davon: oft scheitern."
       it: "Lo psicologo Adam Grant studia le persone con idee originali e scopre tre abitudini inattese. Una è fallire spesso."
       pt: "O psicólogo Adam Grant estuda pessoas com ideias originais e encontra três hábitos inesperados. Um deles é falhar bastante."
+
+  - id: apollo-robbins
+    tema: mente
+    charla: apollo_robbins_the_art_of_misdirection
+    ponente: "Apollo Robbins"
+    minutos: 9
+    imagen: "https://pi.tedcdn.com/r/talkstar-photos.s3.amazonaws.com/uploads/9dd73626-fe0d-4a3b-b913-c39d65250da8/ApolloRobbins_2013G-embed.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "El arte de desorientar"
+      en: "The art of misdirection"
+      fr: "L'art de la diversion"
+      de: "Die Kunst der Täuschung"
+      it: "L'arte della distrazione"
+      pt: "A arte da desorientação"
+    resumen:
+      es: "Apollo Robbins roba relojes y carteras delante de todos para demostrar lo fácil que es engañar a nuestra atención."
+      en: "Apollo Robbins steals watches and wallets in plain sight to show how easily our attention can be fooled."
+      fr: "Apollo Robbins vole montres et portefeuilles sous les yeux du public pour montrer combien il est facile de tromper notre attention."
+      de: "Apollo Robbins stiehlt vor aller Augen Uhren und Brieftaschen und zeigt, wie leicht sich unsere Aufmerksamkeit täuschen lässt."
+      it: "Apollo Robbins ruba orologi e portafogli davanti a tutti per dimostrare quanto sia facile ingannare la nostra attenzione."
+      pt: "Apollo Robbins rouba relógios e carteiras à vista de todos para mostrar como é fácil enganar a nossa atenção."
+
+  - id: chris-hadfield
+    tema: vida
+    charla: chris_hadfield_what_i_learned_from_going_blind_in_space
+    ponente: "Chris Hadfield"
+    minutos: 18
+    imagen: "https://pi.tedcdn.com/r/pe.tedcdn.com/images/ted/e77007daaafb652bacbc73a3819f4165d39c06dd_1600x1200.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "Lo que aprendí de la ceguera en el espacio"
+      en: "What I learned from going blind in space"
+      fr: "Ce que j'ai appris en devenant aveugle dans l'espace"
+      de: "Plötzlich blind im Weltall"
+      it: "Cosa ho imparato quando sono diventato cieco nello spazio"
+      pt: "O que aprendi por ter cegado no espaço"
+    resumen:
+      es: "El astronauta Chris Hadfield se quedó ciego durante un paseo espacial. Aquí cuenta cómo prepararse para no dejarse llevar por el miedo."
+      en: "Astronaut Chris Hadfield went blind during a spacewalk. Here he explains how to prepare so that fear does not take over."
+      fr: "L’astronaute Chris Hadfield a perdu la vue lors d’une sortie dans l’espace. Il explique comment se préparer pour ne pas céder à la peur."
+      de: "Der Astronaut Chris Hadfield wurde bei einem Weltraumspaziergang blind. Er erzählt, wie man sich vorbereitet, damit die Angst nicht siegt."
+      it: "L’astronauta Chris Hadfield è rimasto cieco durante una passeggiata spaziale. Qui racconta come prepararsi per non cedere alla paura."
+      pt: "O astronauta Chris Hadfield ficou cego durante um passeio espacial. Aqui conta como se preparar para não ceder ao medo."
+
+  - id: derek-sivers
+    tema: sociedad
+    charla: derek_sivers_how_to_start_a_movement
+    ponente: "Derek Sivers"
+    minutos: 3
+    imagen: "https://pi.tedcdn.com/r/pe.tedcdn.com/images/ted/6a9cdd2f78fe58b1214125365612fae20bf8b3c5_2880x1620.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "Cómo empezar un movimiento"
+      en: "How to start a movement"
+      fr: "Comment démarrer un mouvement?"
+      de: "Wie man eine Bewegung startet"
+      it: "Come dare inizio a un movimento"
+      pt: "Como começar um movimento"
+    resumen:
+      es: "En menos de tres minutos, un vídeo de gente bailando sirve para entender cómo nace un movimiento y por qué importa tanto el primer seguidor."
+      en: "In under three minutes, a clip of people dancing shows how a movement is born and why the first follower matters so much."
+      fr: "En moins de trois minutes, une vidéo de gens qui dansent montre comment naît un mouvement et pourquoi le premier à suivre compte tant."
+      de: "In unter drei Minuten zeigt ein Video von Tanzenden, wie eine Bewegung entsteht und warum der erste Mitmacher so wichtig ist."
+      it: "In meno di tre minuti, un video di gente che balla spiega come nasce un movimento e perché conta tanto il primo che si unisce."
+      pt: "Em menos de três minutos, um vídeo de pessoas a dançar mostra como nasce um movimento e por que importa tanto o primeiro seguidor."
+
+  - id: suzanne-simard
+    tema: naturaleza
+    charla: suzanne_simard_how_trees_talk_to_each_other
+    ponente: "Suzanne Simard"
+    minutos: 18
+    imagen: "https://pi.tedcdn.com/r/talkstar-photos.s3.amazonaws.com/uploads/8815e381-94e2-4223-9a6e-275dfc2a451c/SuzanneSimard_2016T-embed.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "Cómo los árboles se comunican entre sí"
+      en: "How trees talk to each other"
+      fr: "Comment les arbres se parlent"
+      de: "Wie Bäume miteinander sprechen"
+      it: "Come gli alberi parlano tra di loro"
+      pt: "As árvores falam umas com as outras"
+    resumen:
+      es: "La ecóloga Suzanne Simard lleva 30 años estudiando los bosques de Canadá y explica cómo se comunican los árboles bajo tierra."
+      en: "Ecologist Suzanne Simard has spent 30 years studying Canada’s forests and explains how trees communicate underground."
+      fr: "L’écologue Suzanne Simard étudie les forêts canadiennes depuis 30 ans et explique comment les arbres communiquent sous terre."
+      de: "Die Ökologin Suzanne Simard erforscht seit 30 Jahren Kanadas Wälder und erklärt, wie Bäume unter der Erde kommunizieren."
+      it: "L’ecologa Suzanne Simard studia da 30 anni le foreste canadesi e spiega come gli alberi comunicano sottoterra."
+      pt: "A ecóloga Suzanne Simard estuda há 30 anos as florestas do Canadá e explica como as árvores comunicam debaixo da terra."
+
+  - id: arthur-benjamin
+    tema: mente
+    charla: arthur_benjamin_a_performance_of_mathemagic
+    ponente: "Arthur Benjamin"
+    minutos: 15
+    imagen: "https://pi.tedcdn.com/r/talkstar-photos.s3.amazonaws.com/uploads/473e91e4-abab-4fa4-9ac3-02effcdbcfb5/ArthurBenjamin_2005-embed.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "Arthur Benjamin hace \"Matemagia\""
+      en: "A performance of \"Mathemagic\""
+      fr: "Arthur Benjamin fait \"Mathémagie\""
+      de: "Arthur Benjamin macht \"Mathemagie\""
+      it: "Arthur Benjamin fa delle \"Matemagie\""
+      pt: "Uma exibição de \"Matemágica\""
+    resumen:
+      es: "Arthur Benjamin compite con varias calculadoras haciendo cuentas de cabeza, y después explica cómo lo consigue."
+      en: "Arthur Benjamin races several calculators using only his head, then explains how he does it."
+      fr: "Arthur Benjamin affronte plusieurs calculatrices de tête, puis explique comment il s’y prend."
+      de: "Arthur Benjamin rechnet im Kopf gegen mehrere Taschenrechner an und erklärt danach, wie er das schafft."
+      it: "Arthur Benjamin sfida diverse calcolatrici facendo i conti a mente e poi spiega come ci riesce."
+      pt: "Arthur Benjamin compete com várias calculadoras fazendo contas de cabeça e depois explica como consegue."
+
+  - id: andy-puddicombe
+    tema: vida
+    charla: andy_puddicombe_all_it_takes_is_10_mindful_minutes
+    ponente: "Andy Puddicombe"
+    minutos: 9
+    imagen: "https://pi.tedcdn.com/r/talkstar-photos.s3.amazonaws.com/uploads/fc646047-513d-40cd-b610-b70f9e582a02/AndyPuddicombe_2012S-embed.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "Basta con 10 minutos de conciencia"
+      en: "All it takes is 10 mindful minutes"
+      fr: "Ça ne prend que 10 minutes de conscience"
+      de: "Zehn bewusste Minuten genügen schon"
+      it: "Ci vogliono solo 10 minuti di consapevolezza"
+      pt: "Bastam 10 minutos de consciência"
+    resumen:
+      es: "¿Cuándo fue la última vez que pasaste diez minutos sin hacer nada? Andy Puddicombe explica por qué merece la pena probarlo."
+      en: "When did you last spend ten minutes doing nothing at all? Andy Puddicombe explains why it is worth trying."
+      fr: "À quand remontent vos dix dernières minutes à ne rien faire ? Andy Puddicombe explique pourquoi cela vaut la peine d’essayer."
+      de: "Wann hast du zuletzt zehn Minuten lang gar nichts getan? Andy Puddicombe erklärt, warum sich der Versuch lohnt."
+      it: "Quand’è stata l’ultima volta che hai passato dieci minuti senza fare nulla? Andy Puddicombe spiega perché vale la pena provarci."
+      pt: "Quando foi a última vez que passou dez minutos sem fazer nada? Andy Puddicombe explica por que vale a pena experimentar."
+
+  - id: lera-boroditsky
+    tema: mente
+    charla: lera_boroditsky_how_language_shapes_the_way_we_think
+    ponente: "Lera Boroditsky"
+    minutos: 14
+    imagen: "https://pi.tedcdn.com/r/talkstar-photos.s3.amazonaws.com/uploads/7adc2250-de27-4116-b4ea-6fb4637ca98a/LeraBoroditsky_2017W-embed.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "Cómo la lengua moldea nuestra forma de pensar"
+      en: "How language shapes the way we think"
+      fr: "Comment la langue façonne notre manière de penser"
+      de: "Wie Sprache unser Denken formt"
+      it: "La nostra lingua influenza il modo in cui pensiamo"
+      pt: "Como a linguagem modela a nossa maneira de pensar"
+    resumen:
+      es: "¿Pensamos distinto según el idioma que hablamos? Lera Boroditsky responde con ejemplos de Australia, de Rusia y de otras lenguas."
+      en: "Do we think differently depending on the language we speak? Lera Boroditsky answers with examples from Australia, Russia and beyond."
+      fr: "Pensons-nous différemment selon la langue que nous parlons ? Lera Boroditsky répond avec des exemples d’Australie, de Russie et d’ailleurs."
+      de: "Denken wir je nach Sprache anders? Lera Boroditsky antwortet mit Beispielen aus Australien, Russland und anderen Sprachräumen."
+      it: "Pensiamo in modo diverso a seconda della lingua che parliamo? Lera Boroditsky risponde con esempi dall’Australia, dalla Russia e non solo."
+      pt: "Pensamos de forma diferente consoante a língua que falamos? Lera Boroditsky responde com exemplos da Austrália, da Rússia e de outras línguas."
+
+  - id: isabel-allende
+    tema: creatividad
+    charla: isabel_allende_tales_of_passion
+    ponente: "Isabel Allende"
+    minutos: 18
+    imagen: "https://pi.tedcdn.com/r/talkstar-photos.s3.amazonaws.com/uploads/b1850a2f-47f3-47ec-bbb4-f279b2874880/IsabelAllende_2007-embed.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "Isabel Allende cuenta historias de pasión"
+      en: "Tales of passion"
+      fr: "Isabel Allende nous raconte les contes de la passion"
+      de: "Isabel Allende und die Leidenschaft"
+      it: "Isabel Allende racconta favole di passione"
+      pt: "Histórias de paixão"
+    resumen:
+      es: "La escritora Isabel Allende habla de mujeres, de creatividad y de feminismo con historias llenas de humor y de carácter."
+      en: "Writer Isabel Allende talks about women, creativity and feminism through stories full of humour and character."
+      fr: "L’écrivaine Isabel Allende parle des femmes, de la créativité et du féminisme à travers des histoires pleines d’humour et de caractère."
+      de: "Die Schriftstellerin Isabel Allende spricht über Frauen, Kreativität und Feminismus, mit Geschichten voller Humor und Charakter."
+      it: "La scrittrice Isabel Allende parla di donne, creatività e femminismo con storie piene di umorismo e carattere."
+      pt: "A escritora Isabel Allende fala de mulheres, criatividade e feminismo com histórias cheias de humor e carácter."
+
+  - id: handspring-puppet
+    tema: creatividad
+    charla: handspring_puppet_co_the_genius_puppetry_behind_war_horse
+    ponente: "Handspring Puppet Co."
+    minutos: 18
+    imagen: "https://pi.tedcdn.com/r/pe.tedcdn.com/images/ted/d668e6a644727df5d286001007b40dfd3a12936d_800x600.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "El genio detrás de las marionetas de War Horse"
+      en: "The genius puppetry behind War Horse"
+      fr: "Les marionnettistes de génie derrière War Horse"
+      de: "Das geniale Puppenspiel hinter dem \"Kriegspferd\""
+      it: "Marionette geniali dietro lo spettacolo \"War Horse\""
+      pt: "A genial arte de marionetas por detrás do Cavalo de Guerra"
+    resumen:
+      es: "Los titiriteros de «War Horse» enseñan cómo dan vida a sus marionetas y sacan al escenario un caballo que parece de verdad."
+      en: "The puppeteers behind “War Horse” show how they bring their creations to life, and lead a remarkably lifelike horse on stage."
+      fr: "Les marionnettistes de « War Horse » montrent comment ils donnent vie à leurs créations et font entrer en scène un cheval plus vrai que nature."
+      de: "Die Puppenspieler von „War Horse“ zeigen, wie sie ihre Figuren zum Leben erwecken, und bringen ein verblüffend echtes Pferd auf die Bühne."
+      it: "I burattinai di «War Horse» mostrano come danno vita alle loro marionette e portano in scena un cavallo che sembra vero."
+      pt: "Os marionetistas de «War Horse» mostram como dão vida às suas marionetas e levam ao palco um cavalo que parece verdadeiro."
+
+  - id: terry-moore
+    tema: vida
+    charla: terry_moore_how_to_tie_your_shoes
+    ponente: "Terry Moore"
+    minutos: 3
+    imagen: "https://pi.tedcdn.com/r/pe.tedcdn.com/images/ted/01ea6a971845b61a7ec10580cf93de8c6352a41b_800x600.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "Cómo atarse los zapatos"
+      en: "How to tie your shoes"
+      fr: "Comment lacer vos chaussures"
+      de: "Wie Sie Ihre Schuhe binden"
+      it: "Come allacciarsi le scarpe"
+      pt: "Como apertar os atacadores"
+    resumen:
+      es: "Terry Moore descubrió de mayor que se ataba mal los zapatos. En menos de tres minutos enseña un nudo mejor."
+      en: "Terry Moore found out as an adult that he had been tying his shoes wrong. In under three minutes he shows a better knot."
+      fr: "Terry Moore a découvert à l’âge adulte qu’il laçait mal ses chaussures. En moins de trois minutes, il montre un meilleur nœud."
+      de: "Terry Moore merkte erst als Erwachsener, dass er seine Schuhe falsch band. In unter drei Minuten zeigt er einen besseren Knoten."
+      it: "Terry Moore ha scoperto da adulto che si allacciava male le scarpe. In meno di tre minuti mostra un nodo migliore."
+      pt: "Terry Moore descobriu em adulto que apertava mal os atacadores. Em menos de três minutos mostra um nó melhor."
+
+  - id: tom-wujec
+    tema: sociedad
+    charla: tom_wujec_build_a_tower_build_a_team
+    ponente: "Tom Wujec"
+    minutos: 7
+    imagen: "https://pi.tedcdn.com/r/talkstar-photos.s3.amazonaws.com/uploads/2d39c28c-132c-48a4-bce5-eb29c6be862a/TomWujec_2010U-embed.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "Construye una torre, construye un equipo"
+      en: "Build a tower, build a team"
+      fr: "Bâtissez une tour, bâtissez une équipe"
+      de: "Baue einen Turm, forme ein Team"
+      it: "Costruisci una torre, costruisci un team"
+      pt: "Construir uma torre, construir uma equipa"
+    resumen:
+      es: "Espaguetis, cinta y una nube de azúcar: con este juego de construir torres, Tom Wujec explica qué equipos colaboran mejor."
+      en: "Spaghetti, tape and a marshmallow: Tom Wujec uses a tower-building game to explain which teams work best together."
+      fr: "Des spaghettis, du ruban adhésif et un marshmallow : avec ce jeu de construction, Tom Wujec explique quelles équipes collaborent le mieux."
+      de: "Spaghetti, Klebeband und ein Marshmallow: Mit diesem Turmbauspiel erklärt Tom Wujec, welche Teams am besten zusammenarbeiten."
+      it: "Spaghetti, nastro adesivo e un marshmallow: con questo gioco di torri Tom Wujec spiega quali squadre collaborano meglio."
+      pt: "Esparguete, fita-cola e um marshmallow: com este jogo de construir torres, Tom Wujec explica que equipas colaboram melhor."
+
+  - id: markus-fischer
+    tema: naturaleza
+    charla: markus_fischer_a_robot_that_flies_like_a_bird
+    ponente: "Markus Fischer"
+    minutos: 6
+    imagen: "https://pi.tedcdn.com/r/talkstar-photos.s3.amazonaws.com/uploads/09361291-61b5-403e-9c4a-cb58d896cad1/MarkusFischer_2011G-embed.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "Un robot que vuela como un pájaro"
+      en: "A robot that flies like a bird"
+      fr: "Un robot qui vole comme un oiseau"
+      de: "Ein Roboter, der wie ein Vogel fliegt"
+      it: "Un robot che vola come un uccello"
+      pt: "Um robô que voa como um pássaro"
+    resumen:
+      es: "Un robot inspirado en una gaviota despega y vuela batiendo las alas por encima del público. Dura seis minutos."
+      en: "A robot modelled on a seagull takes off and flies over the audience by flapping its wings. It lasts six minutes."
+      fr: "Un robot inspiré d’une mouette décolle et survole le public en battant des ailes. Le tout en six minutes."
+      de: "Ein Roboter nach dem Vorbild einer Möwe hebt ab und fliegt mit Flügelschlägen über das Publikum. Dauer: sechs Minuten."
+      it: "Un robot ispirato a un gabbiano decolla e vola sul pubblico battendo le ali. Dura sei minuti."
+      pt: "Um robô inspirado numa gaivota descola e voa sobre o público a bater as asas. Dura seis minutos."
+
+  - id: jane-goodall
+    tema: naturaleza
+    charla: jane_goodall_what_separates_us_from_chimpanzees
+    ponente: "Jane Goodall"
+    minutos: 27
+    imagen: "https://pi.tedcdn.com/r/pe.tedcdn.com/images/ted/6a8a27b4553f4e39d96139e5199f5bf8a354b410_2880x1620.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "Jane Goodall en: Lo que nos separa de los simios"
+      en: "What separates us from chimpanzees?"
+      fr: "Jane Goodall parle de nos différences avec les singes"
+      de: "Was uns vom Affen unterscheidet"
+      it: "Jane Goodall su cosa ci separa dalle scimmie"
+      pt: "O que é que nos separa dos chimpanzés?"
+    resumen:
+      es: "La primatóloga Jane Goodall repasa lo mucho que nos parecemos a los chimpancés y la responsabilidad que eso nos deja."
+      en: "Primatologist Jane Goodall looks at how much we resemble chimpanzees and the responsibility that leaves us with."
+      fr: "La primatologue Jane Goodall montre à quel point nous ressemblons aux chimpanzés et la responsabilité que cela nous donne."
+      de: "Die Primatenforscherin Jane Goodall zeigt, wie ähnlich wir Schimpansen sind und welche Verantwortung daraus folgt."
+      it: "La primatologa Jane Goodall mostra quanto somigliamo agli scimpanzé e quale responsabilità ne deriva."
+      pt: "A primatóloga Jane Goodall mostra como somos parecidos com os chimpanzés e a responsabilidade que isso nos traz."
+
+  - id: carl-honore
+    tema: vida
+    charla: carl_honore_in_praise_of_slowness
+    ponente: "Carl Honoré"
+    minutos: 19
+    imagen: "https://pi.tedcdn.com/r/talkstar-photos.s3.amazonaws.com/uploads/4e1c980f-806a-4144-b62b-a5fcaa3eb7a0/CarlHonore_2005G-embed.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "Carl Honore elogia la lentitud"
+      en: "In praise of slowness"
+      fr: "Carl Honore fait l'éloge de la lenteur"
+      de: "Carl Honore lobt die Langsamkeit"
+      it: "Carl Honore elogia la lentezza"
+      pt: "Elogio à lentidão"
+    resumen:
+      es: "El periodista Carl Honoré cuestiona nuestra manía de hacerlo todo deprisa y habla de quienes han decidido echar el freno."
+      en: "Journalist Carl Honoré questions our habit of rushing everything and talks about people who have chosen to slow down."
+      fr: "Le journaliste Carl Honoré interroge notre manie de tout faire vite et parle de ceux qui ont choisi de ralentir."
+      de: "Der Journalist Carl Honoré hinterfragt unsere ständige Eile und erzählt von Menschen, die bewusst bremsen."
+      it: "Il giornalista Carl Honoré mette in discussione la nostra mania della fretta e parla di chi ha scelto di rallentare."
+      pt: "O jornalista Carl Honoré questiona a nossa mania de fazer tudo à pressa e fala de quem decidiu abrandar."
+
+  - id: temple-grandin
+    tema: mente
+    charla: temple_grandin_the_world_needs_all_kinds_of_minds
+    ponente: "Temple Grandin"
+    minutos: 19
+    imagen: "https://pi.tedcdn.com/r/pe.tedcdn.com/images/ted/94293ba2eda6be637e9cbdded1f4572dfb5c804b_1600x1200.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "El mundo necesita todo tipo de mentes"
+      en: "The world needs all kinds of minds"
+      fr: "Le monde a besoin de toutes sortes d'esprits"
+      de: "Die Welt braucht alle Arten des Denkens"
+      it: "Il mondo ha bisogno di tutti i tipi di mente"
+      pt: "O mundo precisa de todos os tipos de mentes"
+    resumen:
+      es: "Temple Grandin, diagnosticada de autismo de niña, cuenta cómo es pensar en imágenes y por qué hacen falta mentes distintas."
+      en: "Temple Grandin, diagnosed with autism as a child, describes thinking in pictures and why we need different kinds of minds."
+      fr: "Temple Grandin, diagnostiquée autiste dans l’enfance, raconte ce que c’est de penser en images et pourquoi il faut des esprits différents."
+      de: "Temple Grandin, bei der als Kind Autismus diagnostiziert wurde, erzählt vom Denken in Bildern und warum es verschiedene Köpfe braucht."
+      it: "Temple Grandin, a cui è stato diagnosticato l’autismo da bambina, racconta come si pensa per immagini e perché servono menti diverse."
+      pt: "Temple Grandin, diagnosticada com autismo em criança, conta como é pensar por imagens e por que são precisas mentes diferentes."
+
+  - id: louie-schwartzberg
+    tema: naturaleza
+    charla: louie_schwartzberg_nature_beauty_gratitude
+    ponente: "Louie Schwartzberg"
+    minutos: 10
+    imagen: "https://pi.tedcdn.com/r/talkstar-photos.s3.amazonaws.com/uploads/50cbf740-78e4-4532-85de-2933f611eab7/LouieSchwartzberg_2011X-embed.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "Naturaleza. Belleza. Gratitud. En TEDxSF"
+      en: "Nature. Beauty. Gratitude."
+      fr: "Nature. Beauté. Gratitude."
+      de: "Natur. Schönheit. Dankbarkeit."
+      it: "Natura. Bellezza. Gratitudine."
+      pt: "Natureza. Beleza. Gratidão"
+    resumen:
+      es: "Flores que se abren y cielos en movimiento, filmados a cámara rápida, para mirar el día con algo más de gratitud."
+      en: "Opening flowers and moving skies, filmed in time-lapse, to help you see the day with a little more gratitude."
+      fr: "Des fleurs qui s’ouvrent et des ciels en mouvement, filmés en accéléré, pour regarder la journée avec un peu plus de gratitude."
+      de: "Aufblühende Blumen und ziehende Wolken im Zeitraffer, um den Tag mit etwas mehr Dankbarkeit zu betrachten."
+      it: "Fiori che si aprono e cieli in movimento, ripresi in time-lapse, per guardare la giornata con un po’ più di gratitudine."
+      pt: "Flores a abrir e céus em movimento, filmados em time-lapse, para olhar o dia com um pouco mais de gratidão."
+
+  - id: hannah-fry
+    tema: sociedad
+    charla: hannah_fry_the_mathematics_of_love
+    ponente: "Hannah Fry"
+    minutos: 17
+    imagen: "https://pi.tedcdn.com/r/pe.tedcdn.com/images/ted/eddcaad25cf331e34d366d9ae3edaaaf3989a275_2880x1620.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "Las matemáticas del amor"
+      en: "The mathematics of love"
+      fr: "Les mathématiques de l'amour"
+      de: "Die Mathematik der Liebe"
+      it: "La matematica dell'amore"
+      pt: "A matemática do amor"
+    resumen:
+      es: "La matemática Hannah Fry busca patrones en cómo ligamos y da tres consejos, con números, para encontrar pareja."
+      en: "Mathematician Hannah Fry looks for patterns in how we date and offers three tips, backed by numbers, for finding a partner."
+      fr: "La mathématicienne Hannah Fry cherche des schémas dans nos rencontres amoureuses et donne trois conseils chiffrés pour trouver l’amour."
+      de: "Die Mathematikerin Hannah Fry sucht Muster in der Partnersuche und gibt drei Tipps, die sie mit Zahlen belegt."
+      it: "La matematica Hannah Fry cerca schemi nel modo in cui ci innamoriamo e dà tre consigli, numeri alla mano, per trovare un partner."
+      pt: "A matemática Hannah Fry procura padrões na forma como namoramos e dá três conselhos, com números, para encontrar par."
+
+  - id: dan-gilbert
+    tema: mente
+    charla: dan_gilbert_the_surprising_science_of_happiness
+    ponente: "Dan Gilbert"
+    minutos: 21
+    imagen: "https://pi.tedcdn.com/r/pe.tedcdn.com/images/ted/016a827cc0757092a0439ab2a63feca8655b6c29_1600x1200.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "La sorprendente ciencia de la felicidad"
+      en: "The surprising science of happiness"
+      fr: "« Pourquoi sommes-nous heureux ? » demande Dan Gilbert"
+      de: "Dan Gilbert fragt: Warum sind wir glücklich?"
+      it: "Dan Gilbert domanda, Perché siamo felici?"
+      pt: "A surpreendente ciência da felicidade"
+    resumen:
+      es: "El psicólogo Dan Gilbert explica por qué podemos ser felices incluso cuando las cosas no salen como queríamos."
+      en: "Psychologist Dan Gilbert explains why we can be happy even when things do not go the way we wanted."
+      fr: "Le psychologue Dan Gilbert explique pourquoi nous pouvons être heureux même quand les choses ne se passent pas comme prévu."
+      de: "Der Psychologe Dan Gilbert erklärt, warum wir auch dann glücklich sein können, wenn es anders kommt als gewünscht."
+      it: "Lo psicologo Dan Gilbert spiega perché possiamo essere felici anche quando le cose non vanno come volevamo."
+      pt: "O psicólogo Dan Gilbert explica por que podemos ser felizes mesmo quando as coisas não correm como queríamos."
+
+  - id: ron-finley
+    tema: sociedad
+    charla: ron_finley_a_guerrilla_gardener_in_south_central_la
+    ponente: "Ron Finley"
+    minutos: 10
+    imagen: "https://pi.tedcdn.com/r/talkstar-photos.s3.amazonaws.com/uploads/b76d38c6-feaf-4846-98f2-626795162cfa/RonFinley_2013-embed.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "Un jardinero guerrillero de LA Centro Sur"
+      en: "A guerrilla gardener in South Central LA"
+      fr: "Un guérillero jardinier à South Central LA"
+      de: "Ein Guerilla-Gärtner in South Central LA"
+      it: "Un giardiniere guerrigliero a South Central Los Angeles"
+      pt: "Um jardineiro guerrilheiro em South Central L.A."
+    resumen:
+      es: "Ron Finley planta huertos en solares y aceras de Los Ángeles para que su barrio tenga algo más que comida rápida."
+      en: "Ron Finley plants vegetable gardens on empty lots and kerbs in Los Angeles so his neighbourhood has more than fast food."
+      fr: "Ron Finley plante des potagers sur les terrains vagues et les trottoirs de Los Angeles pour offrir à son quartier autre chose que du fast-food."
+      de: "Ron Finley legt auf Brachen und Gehwegen in Los Angeles Gemüsebeete an, damit sein Viertel mehr als Fast Food hat."
+      it: "Ron Finley pianta orti nei lotti abbandonati e lungo i marciapiedi di Los Angeles perché il suo quartiere abbia altro oltre al fast food."
+      pt: "Ron Finley planta hortas em terrenos vazios e passeios de Los Angeles para que o seu bairro tenha mais do que fast food."
+
+  - id: ziauddin-yousafzai
+    tema: sociedad
+    charla: ziauddin_yousafzai_my_daughter_malala
+    ponente: "Ziauddin Yousafzai"
+    minutos: 16
+    imagen: "https://pi.tedcdn.com/r/pe.tedcdn.com/images/ted/6931272f04ef769dc03f8b9058f0f4930152f4fe_1600x1200.jpg?op=%5E&c=560%2C315&gravity=t&u%5Br%5D=2&u%5Bs%5D=0.5&u%5Ba%5D=0.8&u%5Bt%5D=0.03&quality=80&w=560&h=315"
+    subtitulos: [es, fr, de, it, pt]
+    titulo:
+      es: "Mi hija, Malala"
+      en: "My daughter, Malala"
+      fr: "Ma fille, Malala"
+      de: "Meine Tochter Malala"
+      it: "Mia figlia, Malala"
+      pt: "A minha filha, Malala"
+    resumen:
+      es: "El padre de Malala, maestro en Pakistán, habla de su hija y defiende que las niñas tengan la misma educación y libertad."
+      en: "Malala’s father, a teacher in Pakistan, talks about his daughter and argues for girls to have equal education and freedom."
+      fr: "Le père de Malala, enseignant au Pakistan, parle de sa fille et défend l’égalité des filles face à l’éducation et à la liberté."
+      de: "Malalas Vater, Lehrer in Pakistan, erzählt von seiner Tochter und fordert gleiche Bildung und Freiheit für Mädchen."
+      it: "Il padre di Malala, insegnante in Pakistan, parla di sua figlia e difende il diritto delle bambine alla stessa istruzione e libertà."
+      pt: "O pai de Malala, professor no Paquistão, fala da filha e defende que as raparigas tenham a mesma educação e liberdade."
