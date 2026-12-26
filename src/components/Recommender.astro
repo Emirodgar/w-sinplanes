@@ -233,9 +233,10 @@ const data = { items, provs, base: url.plan(lang, '~'), loc: INTL_LOCALE[lang], 
 </script>
 
 <style is:global>
-  .reco form { display: grid; gap: 1.1rem; margin-top: 1.25rem; }
+  .reco form { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.1rem; margin-top: 1.25rem; }
   .reco form[hidden], .reco [hidden] { display: none; }
-  .reco-q { display: grid; gap: 0.5rem; }
+  .reco-q { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.5rem; }
+  #reco-city { max-width: 100%; text-overflow: ellipsis; }
   .reco-label { font-weight: 600; letter-spacing: -0.02em; }
   .reco-opts { display: flex; flex-wrap: wrap; gap: 0.625rem; align-items: center; }
   @media (min-width: 46rem) { .reco-q { grid-template-columns: 13rem minmax(0, 1fr); align-items: center; } }
