@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-25T12:41:28.104Z",
-  "today": "2026-12-25",
-  "events": 15341,
+  "generated": "2026-12-26T10:59:19.820Z",
+  "today": "2026-12-26",
+  "events": 15232,
   "review": 17,
   "ai": {
-    "calls": 13,
-    "seconds": 164,
+    "calls": 0,
+    "seconds": 34,
     "tripped": false
   },
   "sources": [
     {
       "id": "madrid-agenda",
       "status": "ok",
-      "count": 1086
+      "count": 1080
     },
     {
       "id": "jcyl-agenda",
@@ -37,7 +37,7 @@
     {
       "id": "futbol-laliga-champions",
       "status": "ok",
-      "count": 5
+      "count": 7
     },
     {
       "id": "prensa-europapress-cultura",
@@ -48,19 +48,19 @@
     {
       "id": "prensa-20minutos-cultura",
       "status": "ok",
-      "count": 15,
+      "count": 11,
       "candidatos": true
     },
     {
       "id": "prensa-elpais-cultura",
       "status": "ok",
-      "count": 14,
+      "count": 11,
       "candidatos": true
     },
     {
       "id": "prensa-lavanguardia-cultura",
       "status": "ok",
-      "count": 27,
+      "count": 28,
       "candidatos": true
     },
     {
@@ -72,13 +72,13 @@
     {
       "id": "prensa-heraldo-ocio",
       "status": "ok",
-      "count": 15,
+      "count": 20,
       "candidatos": true
     },
     {
       "id": "prensa-nortecastilla-culturas",
       "status": "ok",
-      "count": 6,
+      "count": 5,
       "candidatos": true
     },
     {
@@ -90,37 +90,37 @@
     {
       "id": "prensa-diariosur-culturas",
       "status": "ok",
-      "count": 10,
+      "count": 9,
       "candidatos": true
     },
     {
       "id": "prensa-ideal-culturas",
       "status": "ok",
-      "count": 25,
+      "count": 17,
       "candidatos": true
     },
     {
       "id": "prensa-hoy-culturas",
       "status": "ok",
-      "count": 5,
+      "count": 4,
       "candidatos": true
     },
     {
       "id": "prensa-elcorreo-culturas",
       "status": "ok",
-      "count": 14,
+      "count": 12,
       "candidatos": true
     },
     {
       "id": "prensa-diariovasco-culturas",
       "status": "ok",
-      "count": 13,
+      "count": 8,
       "candidatos": true
     },
     {
       "id": "prensa-lasprovincias-culturas",
       "status": "ok",
-      "count": 24,
+      "count": 17,
       "candidatos": true
     },
     {
@@ -132,19 +132,19 @@
     {
       "id": "prensa-diariomontanes-culturas",
       "status": "ok",
-      "count": 9,
+      "count": 8,
       "candidatos": true
     },
     {
       "id": "prensa-elcomercio-culturas",
       "status": "ok",
-      "count": 8,
+      "count": 10,
       "candidatos": true
     },
     {
       "id": "prensa-larioja-culturas",
       "status": "ok",
-      "count": 11,
+      "count": 9,
       "candidatos": true
     },
     {
