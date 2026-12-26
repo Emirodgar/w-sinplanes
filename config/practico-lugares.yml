@@ -13,21 +13,21 @@
 # La duración y el momento tienen que cuadrar con lo que digan las preguntas de config/fichas-lugares.yml.
 
 # ---- Madrid ----
-museo-nacional-prado: { acceso: pago, dura: "120-180", ideal: [arte, parejas], momento: [primera, tarde], temporada: [todo], entorno: interior }
-museo-reina-sofia: { acceso: pago, dura: "120-180", ideal: [arte, historia], momento: [primera], temporada: [todo], entorno: interior }
-museo-thyssen-bornemisza: { acceso: pago, dura: "120-180", ideal: [arte, familias], momento: [cualquiera], temporada: [todo], entorno: interior }
+museo-nacional-prado: { acceso: horas, dura: "120-180", ideal: [arte, parejas], momento: [primera, tarde], temporada: [todo], entorno: interior }
+museo-reina-sofia: { acceso: horas, dura: "120-180", ideal: [arte, historia], momento: [primera], temporada: [todo], entorno: interior }
+museo-thyssen-bornemisza: { acceso: horas, dura: "120-180", ideal: [arte, familias], momento: [cualquiera], temporada: [todo], entorno: interior }
 palacio-real-madrid: { acceso: pago, dura: "60-120", ideal: [historia, arquitectura], momento: [primera], temporada: [todo], entorno: interior }
 galeria-de-las-colecciones-reales: { acceso: pago, dura: "60-120", ideal: [arte, historia], momento: [cualquiera], temporada: [todo], entorno: interior }
 plaza-mayor-madrid: { acceso: libre, dura: "20-40", ideal: [todos, fotografia], momento: [primera, atardecer], temporada: [todo], entorno: soportales }
 puerta-sol-madrid: { acceso: libre, dura: "15-20", ideal: [todos], momento: [cualquiera], temporada: [todo], entorno: exterior }
 puerta-alcala-madrid: { acceso: libre, dura: "10-15", ideal: [fotografia, arquitectura], momento: [primera, atardecer], temporada: [todo], entorno: exterior }
 parque-buen-retiro: { acceso: libre, dura: "60-180", ideal: [familias, parejas], momento: [manana, atardecer], temporada: [primavera, otono], entorno: exterior }
-teatro-real-madrid: { acceso: pago, dura: "60-90", ideal: [musica, arquitectura], momento: [cualquiera], temporada: [todo], entorno: interior }
+teatro-real-madrid: { acceso: pago, dura: "50-75", ideal: [musica, arquitectura], momento: [manana], temporada: [todo], entorno: interior }
 matadero-madrid: { acceso: programa, dura: "60-120", ideal: [arte, familias], momento: [tarde], temporada: [todo], entorno: mixto }
 mercado-san-miguel: { acceso: libre, dura: "30-60", ideal: [gastronomia, parejas], momento: [primera, tarde], temporada: [todo], entorno: interior }
 barrio-la-latina: { acceso: libre, dura: "120-180", ideal: [gastronomia, parejas], momento: [comer, tarde], temporada: [todo], entorno: exterior }
 casa-villa-casa-cisneros: { acceso: libre, dura: "15-30", ideal: [historia, arquitectura], momento: [cualquiera], temporada: [todo], entorno: exterior }
-real-monasterio-encarnacion: { acceso: pago, dura: "45-60", ideal: [arte, historia], momento: [manana], temporada: [todo], entorno: interior }
+real-monasterio-encarnacion: { acceso: horas, dura: "45-60", ideal: [arte, historia], momento: [manana], temporada: [todo], entorno: interior }
 
 # ---- Cataluña ----
 sagrada-familia: { acceso: pago, dura: "90-120", ideal: [arquitectura, todos], momento: [primera, tarde], temporada: [todo], entorno: interior }
