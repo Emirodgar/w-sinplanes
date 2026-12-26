@@ -38,6 +38,20 @@ export function agesOf(p) {
   return /\bbeb[ée]s?\b/i.test(s) ? [0, 3] : null;
 }
 
+// Muchas agendas no etiquetan lo infantil. Se deduce del texto, con dos grados: 1 = es para niños; 2 = es un espectáculo que suele
+// gustarles (magia, circo, payasos), y así se dice. Lo dudoso se queda fuera: mejor un plan menos que mandar a una familia donde no es.
+const NOT_FOR_KIDS = /p[úu]blico adulto|(para|solo) adultos|no recomendad[oa]s? (para|a) menores|(mayores|a partir) de (1[2-8]|los 1[2-8])|\+ ?1[68]\b|mon[óo]logo|cabaret|burlesque|er[óo]tic|presentaci[óo]n (de la novela|del? libro)|exposici[óo]n|charla|conferencia|filosof[íi]a|mediaci[óo]n|\bbases\b|bases para|helduentza|(personas?|para) adult[oa]s?|\+ ?60|\bpremios\b|nominad|taller de (lectura|interpretaci|expresi)|clown y expresi|tributo|\bblues\b|agenda cultural|cartelera|contempor[áa]ne|reflexiona/i;
+const FOR_KIDS = /(teatro|cine|taller(es)?|actividad(es)?|programaci[óo]n|funci[óo]n|obra|sesi[óo]n|fiesta|animaci[óo]n) infantil(es)?\b|cuentacuentos|t[íi]teres|marionetas|gui[ñn]ol|beb[ée]teatro|para (toda la familia|familias|ni[ñn][oa]s|los (m[áa]s )?peque)|(p[úu]blico|plan|espect[áa]culo|teatro|cine|concierto|musical) (infantil|familiar)|(disfrutar|plan|ideal|vivir)[^.]{0,20} en familia\b|cabalgata|pajes? real|(visita|llegada|recepci[óo]n) de los reyes magos|haur (antzerki|ikuskizun|zinema|eta gazte)|haurkultur|haurrentzat|butaka txiki|zine(ma)? ?txiki|patrulla canina|canta ?juego/i;
+const SHOW = /\b(gala|festival|espect[áa]culo|show|n[úu]mero)s?\b[^.]{0,40}\b(de|del) (ma[gx]ia|circo|clown|payasos|ilusionismo)\b|festival internacional (de|vive la) magia|\bcirco\b[^.]{0,20}\bnavidad|compa[ñn][íi]a de circo|\bmag[oa]a?\b (de la navidad|[A-ZÁÉÍÓÚ])|[A-Z]\w+ mago[ak]*\b|\bmago hodei|^magia\b|d[úu]o\b[^.]{0,12}de payasos|^payasos/i;
+const TALES = /blancanieves|cenicienta|la bella durmiente|pinocho|peter pan|caperucita|la sirenita|el libro de la selva|rudolph/i; // hay versiones para adultos: solo cuentan si son musical, ballet o cine
+export function kidsOf(p) {
+  if (p.topics?.includes('ninos')) return 1;
+  const s = text(p), title = p.title?.es || '';
+  if (NOT_FOR_KIDS.test(s)) return 0;
+  if (FOR_KIDS.test(s)) return 1;
+  return (SHOW.test(title) || SHOW.test(p.summary?.es || '') || (TALES.test(title) && /musical|ballet|pel[íi]cula|proyecci[óo]n/i.test(s))) && !(p.time >= '21:30') ? 2 : 0;
+}
+
 /** A cubierto o no, según la agenda. Si dice «al aire libre» de algo que es claramente de interior, no nos fiamos. */
 export function eventIndoor(p) {
   if (p.indoor === false && /exposici[óo]n|museo|biblioteca|cine\b|centro cultural|casa de cultura|aretoa/i.test(`${p.title?.es || ''} ${p.place?.venue || ''}`)) return null;
@@ -78,6 +92,8 @@ const LIKES = {
   amigos: ['fiestas', 'gastronomia', 'deporte', 'musica'],
 };
 const hash = (s) => { let h = 7; for (const c of s) h = (h * 31 + c.charCodeAt(0)) >>> 0; return (h % 1000) / 1000; };
+/** Mismo título aunque cambien comillas, tildes o puntos: suele ser otra sesión de lo mismo. */
+const same = (s) => (s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^\p{L}\d]+/gu, ' ').trim();
 const cycle = (title) => (title.includes(':') ? title.split(':')[0] : ''); // «Ciclo 2026: grupo A» y «Ciclo 2026: grupo B»
 const daysBetween = (a, b) => Math.round((Date.parse(b + 'T12:00:00Z') - Date.parse(a + 'T12:00:00Z')) / 864e5);
 
@@ -116,8 +132,12 @@ export const LATE = '21:00'; // a partir de aquí, el día ya casi no tiene nada
  */
 export function recommend(items, { city, from, to, today, now = '', who = null, ages = [], budget = null, wx = {}, done = new Set(), skip = new Set(), n = 4 }) {
   const scored = [];
-  for (const x of items) {
-    if (x.pr !== city || done.has(x.id) || skip.has(x.id)) continue;
+  // Otra sesión de lo que ya se ha hecho (mismo título y sala) o de lo que se acaba de enseñar (mismo título) tampoco se propone.
+  const here = items.filter((x) => x.pr === city);
+  const doneKeys = new Set(here.filter((x) => done.has(x.id)).map((x) => same(x.t) + '|' + same(x.v)));
+  const seenKeys = new Set(here.filter((x) => skip.has(x.id)).map((x) => same(x.t)));
+  for (const x of here) {
+    if (done.has(x.id) || skip.has(x.id) || doneKeys.has(same(x.t) + '|' + same(x.v)) || seenKeys.has(same(x.t))) continue;
     if (!x.p && (x.s > to || x.e < from)) continue;
     const isToday = from === today && to === today;
     if (isToday && x.d === 0 && x.h && now && x.h < now) continue; // ya ha empezado
@@ -141,12 +161,12 @@ export function recommend(items, { city, from, to, today, now = '', who = null, 
       const spot = x.n && bands.every(([lo, hi]) => x.n[0] <= hi && x.n[1] >= lo);
       if (!x.k && !spot && !teen) continue;
       if (spot) { score += 3; why.push(['spot', { m: x.n[2], a: x.n[0] }, 6]); }
-      if (x.k) score += 3; else if (x.g === 'naturaleza') score += 1.5;
+      if (x.k) score += x.k === 2 ? 2.5 : 3; else if (x.g === 'naturaleza') score += 1.5;
       if (x.a) why.push([x.a[1] >= 18 ? 'ageFrom' : 'age', { a: x.a[0], b: x.a[1] }, 6]);
-      else if (x.k) why.push(['kids', {}, 2]);
+      else if (x.k) why.push([x.k === 2 ? 'family' : 'kids', {}, 2]);
     } else if (who) {
       if (x.a && x.a[1] < 18) continue;
-      if (x.k) score -= 3;
+      if (x.k === 1) score -= 3;
       if (LIKES[who]?.includes(x.g)) { score += 1.5; why.push([who, {}, 1]); }
     }
 
@@ -200,7 +220,7 @@ export function recommend(items, { city, from, to, today, now = '', who = null, 
       if (s > bs) { bs = s; bi = i; }
     });
     const [{ x, day, why }] = scored.splice(bi, 1);
-    if (out.some((o) => o.x.t === x.t)) continue; // la misma función en otro día u otro centro
+    if (out.some((o) => same(o.x.t) === same(x.t))) continue; // la misma función en otro día u otro centro
     out.push({ x, day, why });
   }
   return out;

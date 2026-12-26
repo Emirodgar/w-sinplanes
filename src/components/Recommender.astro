@@ -8,7 +8,7 @@ import { t, url, INTL_LOCALE } from '../i18n/ui.js';
 import { RECO } from '../i18n/recomendador.js';
 import { SOL } from '../lib/sol.js';
 import { plans, TODAY, geo, slugify, isDated, isPlace, isCourse, overlaps, span, ptitle, inLang } from '../lib/data.js';
-import { isProposal, priceOf, agesOf, placeIndoor, eventIndoor, nearestProvince, groupOf, isOpen, AGES } from '../lib/recomendar.js';
+import { isProposal, kidsOf, priceOf, agesOf, placeIndoor, eventIndoor, nearestProvince, groupOf, isOpen, AGES } from '../lib/recomendar.js';
 import capitals from '../../config/provincias-geo.json';
 
 const { lang } = Astro.props;
@@ -50,7 +50,8 @@ for (const p of inLang(plans, lang)) {
   const price = priceOf(p), ages = agesOf(p);
   if (price != null) it.c = price;
   if (ages) it.a = ages;
-  if (p.topics?.includes('ninos')) it.k = 1;
+  const kids = fixed ? +!!p.topics?.includes('ninos') : kidsOf(p); // 1 = para niños; 2 = suele gustarles (magia, circo…)
+  if (kids) it.k = kids;
   if (p.trend) it.tr = 1;
   if (p.place.venue) it.v = p.place.venue;
   if (p.place.municipio && p.place.municipio.toLowerCase() !== pr.toLowerCase()) it.mu = p.place.municipio;

@@ -13,7 +13,7 @@ export const RECO = {
     empty: 'No tenemos nada que encaje en {city}. Prueba otro día o cambia el presupuesto.', end: 'No hay más propuestas así. Volvemos a la primera tanda.',
     why: {
       rain: 'Es a cubierto y hay un {p} % de probabilidad de lluvia.', heat: 'Es a cubierto y se esperan {t}°.', cold: 'Es a cubierto y no se pasará de {t}°.', dry: 'Es al aire libre y no se espera lluvia.',
-      once: 'Es solo ese día.', last: 'Es el último día.', ends: 'Termina el {d}.', age: 'De {a} a {b} años.', ageFrom: 'A partir de {a} años.', kids: 'Pensado para ir con niños.',
+      once: 'Es solo ese día.', last: 'Es el último día.', ends: 'Termina el {d}.', age: 'De {a} a {b} años.', ageFrom: 'A partir de {a} años.', kids: 'Pensado para ir con niños.', family: 'Es un espectáculo que suele gustar también a los niños.',
       free: 'No cuesta nada.', cheap: 'Desde {c} €.', place: 'En los sitios sin fecha, mira el horario y la temporada antes de ir.',
       solo: 'Se disfruta igual sin compañía.', pareja: 'Va bien para dos.', amigos: 'Da juego en grupo.',
     },
@@ -59,7 +59,7 @@ export const RECO = {
     empty: 'We have nothing that fits in {city}. Try another day or change the budget.', end: 'No more suggestions like these. Back to the first ones.',
     why: {
       rain: 'It’s indoors and there’s a {p}% chance of rain.', heat: 'It’s indoors and it’ll reach {t}°.', cold: 'It’s indoors and it won’t get above {t}°.', dry: 'It’s outdoors and no rain is expected.',
-      once: 'That day only.', last: 'It’s the last day.', ends: 'Ends on {d}.', age: 'Ages {a} to {b}.', ageFrom: 'Ages {a} and up.', kids: 'Made for going with kids.',
+      once: 'That day only.', last: 'It’s the last day.', ends: 'Ends on {d}.', age: 'Ages {a} to {b}.', ageFrom: 'Ages {a} and up.', kids: 'Made for going with kids.', family: 'It’s a show that kids usually enjoy too.',
       free: 'It’s free.', cheap: 'From €{c}.', place: 'For places with no date, check the hours and season before you go.',
       solo: 'Just as good on your own.', pareja: 'Works well for two.', amigos: 'Good fun in a group.',
     },
@@ -105,7 +105,7 @@ export const RECO = {
     empty: 'Nous n’avons rien qui convienne à {city}. Essayez un autre jour ou changez le budget.', end: 'Plus d’autres propositions de ce type. Retour aux premières.',
     why: {
       rain: 'C’est à l’abri et il y a {p} % de risque de pluie.', heat: 'C’est à l’abri et on attend {t}°.', cold: 'C’est à l’abri et il ne fera pas plus de {t}°.', dry: 'C’est en plein air et aucune pluie n’est prévue.',
-      once: 'Ce jour-là uniquement.', last: 'C’est le dernier jour.', ends: 'Se termine le {d}.', age: 'De {a} à {b} ans.', ageFrom: 'À partir de {a} ans.', kids: 'Pensé pour y aller avec des enfants.',
+      once: 'Ce jour-là uniquement.', last: 'C’est le dernier jour.', ends: 'Se termine le {d}.', age: 'De {a} à {b} ans.', ageFrom: 'À partir de {a} ans.', kids: 'Pensé pour y aller avec des enfants.', family: 'C’est un spectacle qui plaît souvent aussi aux enfants.',
       free: 'C’est gratuit.', cheap: 'À partir de {c} €.', place: 'Pour les lieux sans date, vérifiez les horaires et la saison avant d’y aller.',
       solo: 'Tout aussi bien en solo.', pareja: 'Bien pour deux.', amigos: 'Sympa en groupe.',
     },
@@ -151,7 +151,7 @@ export const RECO = {
     empty: 'Für {city} haben wir nichts Passendes. Probiere einen anderen Tag oder ein anderes Budget.', end: 'Mehr solche Vorschläge gibt es nicht. Zurück zu den ersten.',
     why: {
       rain: 'Es ist drinnen und die Regenwahrscheinlichkeit liegt bei {p} %.', heat: 'Es ist drinnen und es werden {t}° erwartet.', cold: 'Es ist drinnen und es wird nicht wärmer als {t}°.', dry: 'Es ist draußen und Regen ist nicht zu erwarten.',
-      once: 'Nur an diesem Tag.', last: 'Es ist der letzte Tag.', ends: 'Endet am {d}.', age: 'Von {a} bis {b} Jahren.', ageFrom: 'Ab {a} Jahren.', kids: 'Für den Besuch mit Kindern gedacht.',
+      once: 'Nur an diesem Tag.', last: 'Es ist der letzte Tag.', ends: 'Endet am {d}.', age: 'Von {a} bis {b} Jahren.', ageFrom: 'Ab {a} Jahren.', kids: 'Für den Besuch mit Kindern gedacht.', family: 'Eine Show, die meist auch Kindern gefällt.',
       free: 'Es kostet nichts.', cheap: 'Ab {c} €.', place: 'Prüfe bei Orten ohne Datum vorher Öffnungszeiten und Saison.',
       solo: 'Macht auch allein Spaß.', pareja: 'Passt gut zu zweit.', amigos: 'Macht in der Gruppe Spaß.',
     },
@@ -197,7 +197,7 @@ export const RECO = {
     empty: 'Non abbiamo niente di adatto a {city}. Prova un altro giorno o cambia il budget.', end: 'Non ci sono altre proposte così. Torniamo alle prime.',
     why: {
       rain: 'È al coperto e c’è il {p}% di probabilità di pioggia.', heat: 'È al coperto e sono previsti {t}°.', cold: 'È al coperto e non si supereranno i {t}°.', dry: 'È all’aperto e non è prevista pioggia.',
-      once: 'Solo quel giorno.', last: 'È l’ultimo giorno.', ends: 'Finisce il {d}.', age: 'Da {a} a {b} anni.', ageFrom: 'Dai {a} anni in su.', kids: 'Pensato per andarci con i bambini.',
+      once: 'Solo quel giorno.', last: 'È l’ultimo giorno.', ends: 'Finisce il {d}.', age: 'Da {a} a {b} anni.', ageFrom: 'Dai {a} anni in su.', kids: 'Pensato per andarci con i bambini.', family: 'È uno spettacolo che di solito piace anche ai bambini.',
       free: 'Non costa nulla.', cheap: 'Da {c} €.', place: 'Per i luoghi senza data, controlla orari e stagione prima di andare.',
       solo: 'Bello anche da soli.', pareja: 'Va bene per due.', amigos: 'Divertente in gruppo.',
     },
@@ -243,7 +243,7 @@ export const RECO = {
     empty: 'Não temos nada que encaixe em {city}. Tenta outro dia ou muda o orçamento.', end: 'Não há mais propostas assim. Voltamos às primeiras.',
     why: {
       rain: 'É ao abrigo e há {p} % de probabilidade de chuva.', heat: 'É ao abrigo e esperam-se {t}°.', cold: 'É ao abrigo e não passará dos {t}°.', dry: 'É ao ar livre e não se espera chuva.',
-      once: 'É só nesse dia.', last: 'É o último dia.', ends: 'Termina a {d}.', age: 'Dos {a} aos {b} anos.', ageFrom: 'A partir dos {a} anos.', kids: 'Pensado para ir com crianças.',
+      once: 'É só nesse dia.', last: 'É o último dia.', ends: 'Termina a {d}.', age: 'Dos {a} aos {b} anos.', ageFrom: 'A partir dos {a} anos.', kids: 'Pensado para ir com crianças.', family: 'É um espetáculo que costuma agradar também às crianças.',
       free: 'Não custa nada.', cheap: 'Desde {c} €.', place: 'Nos sítios sem data, vê o horário e a época antes de ir.',
       solo: 'Aproveita-se bem sem companhia.', pareja: 'Vai bem a dois.', amigos: 'Bom para ir em grupo.',
     },

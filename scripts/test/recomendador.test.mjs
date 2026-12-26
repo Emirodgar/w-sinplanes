@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { isProposal, priceOf, agesOf, placeIndoor, eventIndoor, nearestProvince, rangeOf, isOpen, recommend } from '../../src/lib/recomendar.js';
+import { isProposal, kidsOf, priceOf, agesOf, placeIndoor, eventIndoor, nearestProvince, rangeOf, isOpen, recommend } from '../../src/lib/recomendar.js';
 import { RECO } from '../../src/i18n/recomendador.js';
 import { load as yamlLoad } from 'js-yaml';
 import { readJSON } from '../lib/util.mjs';
@@ -97,6 +97,29 @@ test('lugares-visita.yml: ids que existen, edades con sentido y motivos en los s
   }
   for (const [id, s] of Object.entries(abierto)) assert.ok(s.length === 2 && s.every((d) => /^\d\d-\d\d$/.test(d)), id);
   for (const r of Object.values(RECO)) assert.deepEqual(Object.keys(r.spots), Object.keys(RECO.es.spots));
+});
+test('lo infantil sin etiqueta: 1 si el texto lo dice, 2 si suele gustarles, 0 si es de adultos o no va de eso', () => {
+  assert.equal(kidsOf(p('Concierto', { topics: ['ninos'] })), 1);
+  assert.equal(kidsOf(p('Danza y títeres en el Teatro Alhambra')), 1);
+  assert.equal(kidsOf(p('Butaka Txikia 2026-2027: "Nallar"')), 1);
+  assert.equal(kidsOf(p('XXIII Festival Internacional Vive La Magia León')), 2);
+  assert.equal(kidsOf(p('Festival ZKZ Topaketa 2026: Gala de circo en Ermua')), 2);
+  assert.equal(kidsOf(p('Gala de circo', { time: '22:30' })), 0);
+  for (const s of ['Gala de magia y humor para público adulto', 'Víctor Manuel finaliza su gira en el Teatro Circo de Albacete', 'Artemisia: La Magia de la Luna en el Planetario',
+    '+60: Antxon Magoa. Espectáculo de magia', "'Blancanieves' (LA CHANA TEATRO)", 'Concierto de Navidad con Coro Infantil', 'Cabalgata 2027 - Bases para la participación',
+    'Narración oral para adultas/os: cuentacuentos']) assert.equal(kidsOf(p(s)), 0, s);
+});
+test('un espectáculo de magia se propone con niños diciendo que suele gustarles, y sigue valiendo en pareja', () => {
+  const list = [item('magia', { k: 2 }), item('taller', { k: 1 })];
+  const r = run(list, { who: 'ninos' });
+  assert.ok(why(r, 'magia').includes('family') && !why(r, 'magia').includes('kids'));
+  assert.equal(ids(run(list, { who: 'pareja' }))[0], 'magia');
+});
+test('otra sesión de lo hecho o de lo ya enseñado tampoco vuelve, aunque cambien las comillas', () => {
+  const list = [item('a', { t: "Títeres: 'Pinocho'", v: 'Retiro' }), item('b', { t: 'Títeres: Pinocho', v: 'Retiro' }), item('c', { t: 'Títeres: Pinocho', v: 'Usera' })];
+  assert.equal(run(list).length, 1);
+  assert.deepEqual(ids(run(list, { done: new Set(['a']) })), ['c']);
+  assert.deepEqual(ids(run(list, { skip: new Set(['a']) })), []);
 });
 test('sin niños no se propone lo que es solo para ellos', () => {
   assert.deepEqual(ids(run([item('taller', { k: 1, a: [6, 12] }), item('concierto')], { who: 'pareja' })), ['concierto']);
