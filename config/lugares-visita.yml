@@ -7,6 +7,8 @@
 #   motivo: por qué les puede gustar. Clave de `spots` en src/i18n/recomendador.js (seis idiomas).
 # abierto: fechas [desde, hasta] en MM-DD, incluidas, de los que cierran o no tienen sentido fuera de temporada. Puede cruzar el año.
 #   Las fechas exactas cambian cada año: aquí van aproximadas, y la web pide siempre mirar horario y temporada. Revisado: 2026-12-26.
+# cierra: días que no abre: 1 = lunes … 7 = domingo, o fechas MM-DD. Si solo cierra algunos lunes del año, se ponen todos: mejor no
+#   proponerlo que mandar a alguien a una puerta cerrada. Si un lugar no está aquí, no sabemos qué día cierra.
 
 ninos:
   # A Coruña, Lugo y Pontevedra
@@ -100,6 +102,25 @@ ninos:
   parque-natural-lagunas-ruidera: { desde: 4, motivo: paseo }
   parque-natural-canon-rio-lobos: { desde: 4, motivo: paseo }
   balcones-madrid-parada-sil: { desde: 5, motivo: mirador }
+  # Segundo sitio donde solo había uno
+  domus-coruna: { desde: 4, motivo: tocar }
+  castro-viladonga: { desde: 5, motivo: poblado }
+  museo-mar-galicia-vigo: { desde: 4, motivo: acuario }
+  museo-gallego-juguete-allariz: { desde: 4, motivo: juguetes }
+  aquarium-san-sebastian: { desde: 0, motivo: acuario }
+  castillo-loarre: { desde: 5, motivo: castillo }
+  dinosfera-coll-nargo: { desde: 4, motivo: dinosaurios }
+  anfiteatro-romano-tarragona: { desde: 6, motivo: romanos }
+  cuevas-san-jose: { desde: 3, motivo: barca }
+  jardin-botanico-castilla-la-mancha: { desde: 0, motivo: jardin }
+  alcazaba-almeria: { desde: 4, motivo: castillo }
+  carmen-martires: { desde: 0, motivo: jardin }
+  fortaleza-mota-alcala-real: { desde: 5, motivo: castillo }
+  poema-del-mar: { desde: 0, motivo: acuario }
+  castillo-templarios-ponferrada: { desde: 4, motivo: castillo }
+  yacimiento-numancia: { desde: 6, motivo: poblado }
+  alcazaba-badajoz: { desde: 4, motivo: muralla }
+  parque-natural-sierra-cebollera: { desde: 5, motivo: paseo }
 
 abierto:
   cueva-valporquero: ["03-01", "12-13"]                  # temporada 2026
@@ -109,3 +130,25 @@ abierto:
   parque-nacional-cabrera: ["04-01", "10-31"]            # sin barcos regulares confirmados en invierno
   parque-nacional-maritimo-terrestre-islas-atlanticas-galicia: ["04-01", "10-31"] # en invierno, solo algunos fines de semana
   aula-paleontologica-villar-del-rio: ["04-11", "10-31"] # en invierno cierra; el resto, de viernes a domingo (turismocastillayleon.com)
+  museo-gallego-juguete-allariz: ["02-01", "12-31"]      # enero cerrado (museos.xunta.gal)
+
+cierra:
+  parque-ciencias-granada: [1, "05-01", "12-25", "01-01", "01-06"]
+  seu-vella-lleida: [1, "12-25", "12-26", "01-01", "01-06"]
+  casa-ciencias-logrono: [1, "12-25", "01-01", "01-06"]
+  cuevas-drach: ["12-25", "01-01"]
+  aula-paleontologica-villar-del-rio: [1, 2, 3, 4]
+  domus-coruna: ["12-25", "01-01", "01-06"]
+  castro-viladonga: ["12-24", "12-25", "12-31", "01-01", "01-06"]
+  museo-mar-galicia-vigo: [1, "12-25", "01-01", "01-06"]
+  museo-gallego-juguete-allariz: [1, 2, 3, 4, 5]
+  aquarium-san-sebastian: [1]
+  castillo-loarre: [1, "12-25", "01-01"]
+  dinosfera-coll-nargo: [1, 2, 3, 4, 5, "12-25", "12-26", "01-01", "01-06"]
+  anfiteatro-romano-tarragona: [1, "12-25", "01-01", "01-06"]
+  cuevas-san-jose: ["12-25", "01-01"]
+  jardin-botanico-castilla-la-mancha: [1, "12-25", "01-01", "01-06"]
+  alcazaba-almeria: [1, "12-25", "01-01", "01-06"]
+  fortaleza-mota-alcala-real: ["12-25", "01-01", "01-06"]
+  castillo-templarios-ponferrada: [1, "12-23", "12-24", "12-25", "12-30", "12-31", "01-01", "01-06"]
+  yacimiento-numancia: [1, "12-24", "12-25", "12-31", "01-01", "01-06"]

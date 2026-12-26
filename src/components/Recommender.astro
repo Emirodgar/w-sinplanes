@@ -43,6 +43,7 @@ for (const p of inLang(plans, lang)) {
     it.p = 1;
     if (kid) it.n = [kid.desde, kid.hasta ?? 99, kid.motivo];
     if (season) it.o = season;
+    if (visit.cierra[p.slug]) it.w = visit.cierra[p.slug];
   } else { it.s = p.start; it.e = p.end || p.start; it.d = span(p); }
   if (p.time) it.h = p.time;
   const indoor = fixed ? placeIndoor(p) : eventIndoor(p);

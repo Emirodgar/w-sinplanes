@@ -109,7 +109,8 @@ export function weatherKind(w) {
 }
 
 /** ¿Está abierto ese día un sitio de temporada? `season`: [desde, hasta] en MM-DD, incluidos; puede cruzar el año. Sin temporada, siempre. */
-export function isOpen(season, day) {
+export function isOpen(season, day, shut) {
+  if (shut && (shut.includes(new Date(day + 'T12:00:00Z').getUTCDay() || 7) || shut.includes(day.slice(5)))) return false;
   if (!season) return true;
   const md = day.slice(5), [a, b] = season;
   return a <= b ? md >= a && md <= b : md >= a || md <= b;
@@ -180,12 +181,12 @@ export function recommend(items, { city, from, to, today, now = '', who = null, 
       if (!k) return 0;
       return x.i === 1 ? 3 : x.i === 0 ? -4 : 0;
     };
-    let day = isOpen(x.o, first) ? first : null;
+    let day = isOpen(x.o, first, x.w) ? first : null;
     for (let i = 1; i <= daysBetween(first, last); i++) {
       const c = new Date(Date.parse(first + 'T12:00:00Z') + i * 864e5).toISOString().slice(0, 10);
-      if (isOpen(x.o, c) && (!day || fit(c) > fit(day))) day = c;
+      if (isOpen(x.o, c, x.w) && (!day || fit(c) > fit(day))) day = c;
     }
-    if (!day) continue; // cerrado por temporada
+    if (!day) continue; // cerrado esos días o por temporada
     const f = fit(day), kind = weatherKind(wx[day]);
     score += f;
     if (f > 0) why.push([kind === 'good' ? 'dry' : kind, { p: wx[day].p, t: wx[day].t }, 5]);

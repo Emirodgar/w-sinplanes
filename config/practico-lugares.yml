@@ -247,3 +247,21 @@ aula-paleontologica-villar-del-rio: { acceso: libre, dura: "30-60", ideal: [fami
 parque-natural-lagunas-ruidera: { acceso: libre, dura: medio-dia, ideal: [naturaleza, senderismo, familias], momento: [manana], temporada: [primavera, otono], entorno: exterior }
 parque-natural-canon-rio-lobos: { acceso: libre, dura: medio, ideal: [naturaleza, senderismo, familias], momento: [manana], temporada: [primavera, otono], entorno: exterior }
 balcones-madrid-parada-sil: { dura: "30", ideal: [naturaleza, fotografia], momento: [manana, atardecer], temporada: [todo], entorno: exterior }
+domus-coruna: { acceso: pago, dura: "60-120", ideal: [familias, ciencia], momento: [cualquiera], temporada: [todo], entorno: interior }
+castro-viladonga: { acceso: libre, dura: "60-120", ideal: [historia, familias], momento: [manana, tarde], temporada: [todo], entorno: mixto }
+museo-mar-galicia-vigo: { dura: "60-120", ideal: [familias, historia], momento: [manana, tarde], temporada: [todo], entorno: mixto }
+museo-gallego-juguete-allariz: { acceso: pago, dura: "30-60", ideal: [familias, historia], momento: [manana, tarde], temporada: [primavera, verano, otono], entorno: interior }
+aquarium-san-sebastian: { acceso: pago, dura: "60-120", ideal: [familias, naturaleza], momento: [cualquiera], temporada: [todo], entorno: interior }
+castillo-loarre: { acceso: pago, dura: "60-120", ideal: [historia, familias], momento: [manana], temporada: [todo], entorno: mixto }
+dinosfera-coll-nargo: { acceso: pago, dura: "60", ideal: [familias, ciencia], momento: [manana], temporada: [todo], entorno: interior }
+anfiteatro-romano-tarragona: { acceso: pago, dura: "30-60", ideal: [historia, familias], momento: [manana, tarde], temporada: [todo], entorno: exterior }
+cuevas-san-jose: { acceso: pago, dura: "60", ideal: [familias, naturaleza], momento: [cualquiera], temporada: [todo], entorno: interior }
+jardin-botanico-castilla-la-mancha: { acceso: libre, dura: "60-120", ideal: [naturaleza, familias], momento: [manana], temporada: [primavera, otono], entorno: exterior }
+alcazaba-almeria: { dura: "60-120", ideal: [historia, familias], momento: [manana, atardecer], temporada: [todo], entorno: exterior }
+carmen-martires: { acceso: libre, dura: "30-60", ideal: [parejas, familias], momento: [manana, tarde], temporada: [todo], entorno: exterior }
+fortaleza-mota-alcala-real: { acceso: pago, dura: "60-120", ideal: [historia, familias], momento: [manana, tarde], temporada: [todo], entorno: mixto }
+poema-del-mar: { acceso: pago, dura: "120-180", ideal: [familias, naturaleza], momento: [cualquiera], temporada: [todo], entorno: interior }
+castillo-templarios-ponferrada: { acceso: pago, dura: "90", ideal: [historia, familias], momento: [manana, tarde], temporada: [todo], entorno: mixto }
+yacimiento-numancia: { acceso: pago, dura: "60", ideal: [historia, familias], momento: [manana], temporada: [primavera, verano, otono], entorno: exterior }
+alcazaba-badajoz: { acceso: libre, dura: "60", ideal: [historia, familias], momento: [manana, atardecer], temporada: [todo], entorno: exterior }
+parque-natural-sierra-cebollera: { acceso: libre, dura: medio-dia, ideal: [naturaleza, senderismo], momento: [manana], temporada: [primavera, verano, otono], entorno: exterior }
