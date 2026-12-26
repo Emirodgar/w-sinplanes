@@ -32,6 +32,14 @@ test('dos funciones de un festival con la web de la sala como enlace no se junta
   const source = { url: 'http://www.zentralpamplona.com' };
   assert.deepEqual(dups(plan('a', 'Festival SantasPascuas 2026: BRAHAM BOBA', { source }), plan('b', 'Festival SantasPascuas 2026: "Bizi sintetikoak"', { source })), []);
 });
+test('dos fichas de la misma agenda sobre lo mismo: se queda la edición más alta', () => {
+  const leon = (slug, title, o) => plan(slug, title, { start: '2026-12-25', end: '2027-01-01', place: { scope: 'local', municipio: 'León', provincia: 'León', venue: 'León' }, ...o });
+  assert.deepEqual(dups(leon('xxii', 'XXII Festival Internacional Vive La Magia León'), leon('xxiii', 'XXIII Festival Internacional Vive La Magia León')), ['xxii>xxiii']);
+  assert.deepEqual(dups(leon('a', "Títeres: 'El Rey Melchor'"), leon('b', 'Títeres: El Rey Melchor')).length, 1);
+  assert.deepEqual(dups(leon('a', 'Taller (mañana)'), leon('b', 'Taller (tarde)')), []);
+  assert.deepEqual(dups(leon('a', 'Taller', { time: '12:00' }), leon('b', 'Taller', { time: '18:00' })), []);
+  assert.deepEqual(dups(plan('a', 'Programación infantil'), plan('b', 'Programación infantil')), []); // sin sala no se sabe
+});
 
 test('tendencias: el término genérico no conecta; el nombre propio, sí', () => {
   assert.equal(connects(plan('a', 'Escape Game: Emergencia navideña'), { term: 'game', news: ['NBA Christmas Day: a big game'] }), false);
