@@ -110,9 +110,11 @@ export function weatherKind(w) {
 
 /** ¿Está abierto ese día un sitio de temporada? `season`: [desde, hasta] en MM-DD, incluidos; puede cruzar el año. Sin temporada, siempre. */
 export function isOpen(season, day, shut) {
-  if (shut && (shut.includes(new Date(day + 'T12:00:00Z').getUTCDay() || 7) || shut.includes(day.slice(5)))) return false;
+  const md = day.slice(5), wd = new Date(day + 'T12:00:00Z').getUTCDay() || 7;
+  // `shut`: días de la semana (1-7), fechas MM-DD o periodos MM-DD/MM-DD
+  if (shut?.some((s) => { if (s === wd) return true; const [f, t = f] = String(s).split('/'); return md >= f && md <= t && f.includes('-'); })) return false;
   if (!season) return true;
-  const md = day.slice(5), [a, b] = season;
+  const [a, b] = season;
   return a <= b ? md >= a && md <= b : md >= a || md <= b;
 }
 

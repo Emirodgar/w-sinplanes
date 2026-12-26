@@ -265,3 +265,34 @@ castillo-templarios-ponferrada: { acceso: pago, dura: "90", ideal: [historia, fa
 yacimiento-numancia: { acceso: pago, dura: "60", ideal: [historia, familias], momento: [manana], temporada: [primavera, verano, otono], entorno: exterior }
 alcazaba-badajoz: { acceso: libre, dura: "60", ideal: [historia, familias], momento: [manana, atardecer], temporada: [todo], entorno: exterior }
 parque-natural-sierra-cebollera: { acceso: libre, dura: medio-dia, ideal: [naturaleza, senderismo], momento: [manana], temporada: [primavera, verano, otono], entorno: exterior }
+humedales-salburua-ataria: { dura: "60-120", ideal: [naturaleza, familias], momento: [manana, tarde], temporada: [todo], entorno: mixto }
+valle-salado-anana: { acceso: pago, dura: "60", ideal: [familias, historia], momento: [manana], temporada: [todo], entorno: exterior }
+muralla-avila: { acceso: pago, dura: "60-120", ideal: [historia, familias], momento: [manana, atardecer], temporada: [todo], entorno: exterior }
+cuevas-aguila: { acceso: pago, dura: "60", ideal: [naturaleza, familias], momento: [cualquiera], temporada: [todo], entorno: interior }
+museo-evolucion-humana: { acceso: pago, dura: "60-120", ideal: [ciencia, familias], momento: [cualquiera], temporada: [todo], entorno: interior }
+carex-atapuerca: { acceso: pago, dura: "60-120", ideal: [familias, historia], momento: [manana], temporada: [primavera, verano, otono], entorno: mixto }
+catedral-burgos: { acceso: pago, dura: "60-120", ideal: [arte, historia], momento: [cualquiera], temporada: [todo], entorno: interior }
+murallas-reales-ceuta: { dura: "60", ideal: [historia, familias], momento: [manana, tarde], temporada: [todo], entorno: exterior }
+monte-hacho-ceuta: { acceso: libre, dura: "60-120", ideal: [naturaleza, familias], momento: [manana, atardecer], temporada: [todo], entorno: exterior }
+mezquita-catedral-cordoba: { acceso: pago, dura: "60-120", ideal: [arte, historia], momento: [manana], temporada: [todo], entorno: interior }
+castillo-almodovar-rio: { acceso: pago, dura: "60-120", ideal: [historia, familias], momento: [manana, tarde], temporada: [todo], entorno: mixto }
+ciudad-encantada: { acceso: pago, dura: "90", ideal: [naturaleza, familias], momento: [manana], temporada: [todo], entorno: exterior }
+museo-paleontologico-castilla-la-mancha: { acceso: pago, dura: "60-120", ideal: [familias, ciencia], momento: [manana, tarde], temporada: [todo], entorno: interior }
+recopolis: { dura: "60-120", ideal: [historia, familias], momento: [manana], temporada: [primavera, otono], entorno: mixto }
+parque-natural-barranco-rio-dulce: { acceso: libre, dura: medio-dia, ideal: [naturaleza, senderismo], momento: [manana], temporada: [todo], entorno: exterior }
+ciudadela-melilla: { acceso: libre, dura: "60-120", ideal: [historia, familias], momento: [manana, atardecer], temporada: [todo], entorno: exterior }
+cuevas-conventico: { dura: "30-60", ideal: [historia, familias], momento: [manana, tarde], temporada: [todo], entorno: interior }
+villa-romana-olmeda: { acceso: pago, dura: "60", ideal: [historia, familias], momento: [cualquiera], temporada: [todo], entorno: interior }
+cristo-otero: { dura: "30-60", ideal: [familias, arte], momento: [manana, atardecer], temporada: [todo], entorno: exterior }
+parque-natural-fuentes-carrionas-fuente-cobre-montana-palentina: { acceso: libre, dura: dia, ideal: [naturaleza, senderismo], momento: [manana], temporada: [primavera, verano, otono], entorno: exterior }
+alcazar-segovia: { acceso: pago, dura: "60-120", ideal: [historia, familias], momento: [manana, tarde], temporada: [todo], entorno: mixto }
+acueducto-segovia: { acceso: libre, dura: "30-60", ideal: [historia, familias], momento: [cualquiera], temporada: [todo], entorno: exterior }
+dinopolis: { acceso: pago, dura: dia, ideal: [familias, ciencia], momento: [manana], temporada: [primavera, verano, otono], entorno: mixto }
+mausoleo-amantes-teruel: { acceso: pago, dura: "60", ideal: [parejas, historia], momento: [manana, tarde], temporada: [todo], entorno: interior }
+pinares-rodeno-albarracin: { acceso: libre, dura: medio-dia, ideal: [naturaleza, senderismo], momento: [manana], temporada: [primavera, verano, otono], entorno: exterior }
+puy-du-fou-espana: { acceso: pago, dura: dia, ideal: [familias, historia], momento: [manana], temporada: [primavera, verano, otono], entorno: mixto }
+museo-ejercito-toledo: { acceso: pago, dura: "60-120", ideal: [historia, familias], momento: [manana, tarde], temporada: [todo], entorno: interior }
+catedral-toledo: { acceso: pago, dura: "60-120", ideal: [arte, historia], momento: [manana, tarde], temporada: [todo], entorno: interior }
+castillo-zamora: { acceso: libre, dura: "30-60", ideal: [historia, familias], momento: [manana, tarde], temporada: [todo], entorno: mixto }
+centro-lobo-iberico: { acceso: pago, dura: "90", ideal: [familias, naturaleza], momento: [manana, tarde], temporada: [todo], entorno: mixto }
+parque-natural-lago-sanabria-alrededores: { acceso: libre, dura: dia, ideal: [naturaleza, familias], momento: [manana], temporada: [primavera, verano, otono], entorno: exterior }

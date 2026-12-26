@@ -87,6 +87,7 @@ test('un sitio de temporada no se propone cuando cierra', () => {
   assert.equal(isOpen(null, '2026-12-28', [1, '01-01']), false); // lunes
   assert.equal(isOpen(null, '2027-01-01', [1, '01-01']), false);
   assert.equal(isOpen(null, '2026-12-27', [1, 6]), true); // domingo
+  assert.deepEqual(['2026-12-14', '2026-12-15', '2026-12-31', '2027-01-15'].map((d) => isOpen(null, d, ['12-15/12-31', '01-01/01-14'])), [true, false, false, true]);
   assert.equal(isOpen(['02-12', '01-06'], '2027-01-06'), true);
   assert.equal(isOpen(['02-12', '01-06'], '2027-01-20'), false);
   assert.deepEqual(ids(run([place('cueva', { o: ['04-01', '10-31'] }), place('museo')])), ['museo']);
@@ -100,7 +101,7 @@ test('lugares-visita.yml: ids que existen, edades con sentido y motivos en los s
     assert.ok(n.desde >= 0 && n.desde <= 12 && (n.hasta ?? 99) > n.desde, id);
     for (const [lang, r] of Object.entries(RECO)) assert.ok(r.spots[n.motivo], `${id} ${lang} ${n.motivo}`);
   }
-  for (const [id, s] of Object.entries(cierra)) assert.ok(s.every((d) => (d >= 1 && d <= 7) || /^\d\d-\d\d$/.test(d)), id);
+  for (const [id, s] of Object.entries(cierra)) assert.ok(s.every((d) => (d >= 1 && d <= 7) || (/^\d\d-\d\d(\/\d\d-\d\d)?$/.test(d) && (d.split('/')[1] ?? '99') > d.split('/')[0])), id);
   for (const [id, s] of Object.entries(abierto)) assert.ok(s.length === 2 && s.every((d) => /^\d\d-\d\d$/.test(d)), id);
   for (const r of Object.values(RECO)) assert.deepEqual(Object.keys(r.spots), Object.keys(RECO.es.spots));
 });
