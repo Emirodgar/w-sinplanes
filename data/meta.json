@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-26T10:59:19.820Z",
+  "generated": "2026-12-26T11:59:40.338Z",
   "today": "2026-12-26",
-  "events": 15232,
+  "events": 15247,
   "review": 17,
   "ai": {
-    "calls": 0,
-    "seconds": 34,
+    "calls": 12,
+    "seconds": 167,
     "tripped": false
   },
   "sources": [
@@ -96,7 +96,7 @@
     {
       "id": "prensa-ideal-culturas",
       "status": "ok",
-      "count": 17,
+      "count": 18,
       "candidatos": true
     },
     {
@@ -114,7 +114,7 @@
     {
       "id": "prensa-diariovasco-culturas",
       "status": "ok",
-      "count": 8,
+      "count": 9,
       "candidatos": true
     },
     {
