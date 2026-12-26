@@ -191,16 +191,15 @@ cierra:
   castillo-loarre: [1, "12-25", "01-01", "2027-11-02", "2027-12-07"] # en invierno, si el lunes es festivo cierra el martes
   dinosfera-coll-nargo: [1, 2, 3, 4, 5, "12-25", "12-26", "01-01", "01-06"]
   anfiteatro-romano-tarragona: [1, "12-24/12-26", "12-31", "01-01", "01-06"]
-  cuevas-san-jose: ["12-25", "01-01"]
+  cuevas-san-jose: ["12-25", "01-01", "01-06"]
   jardin-botanico-castilla-la-mancha: [1, "12-25", "01-01", "01-06"]
-  alcazaba-almeria: [1, "12-25", "01-01", "01-06"]
+  alcazaba-almeria: [1, "05-01", "12-24", "12-25", "12-31", "01-01", "01-06"]
   fortaleza-mota-alcala-real: ["12-25", "01-01", "01-06"]
   castillo-templarios-ponferrada: [1, "12-23", "12-24", "12-25", "12-30", "12-31", "01-01", "01-06"]
   yacimiento-numancia: [1, "12-24", "12-25", "12-31", "01-01", "01-06"]
   humedales-salburua-ataria: [1, "12-24", "12-25", "12-31", "01-01", "01-06", "04-28", "08-04/08-05"]
   valle-salado-anana: ["12-25", "01-01"]
   muralla-avila: [1, "12-25", "01-01"]
-  cuevas-aguila: ["12-25", "01-01"]
   museo-evolucion-humana: [1, "12-25", "01-01", "01-06"]
   carex-atapuerca: [1, "12-24", "12-25", "12-31", "01-01", "01-06"]
   catedral-burgos: ["12-25", "01-01"]
@@ -210,13 +209,90 @@ cierra:
   cuevas-conventico: [1, "12-24", "12-25", "12-31", "01-01", "01-06"]
   villa-romana-olmeda: [1, "12-24", "12-25", "12-31", "01-01", "01-06"]
   alcazar-segovia: ["12-25", "01-01", "01-06", "01-21"]
-  dinopolis: [1, 2, 3, 4, "12-24/12-25"]
+  dinopolis: [1, 2, 3, 4, 5, "12-24/12-25"]   # fines de semana y puentes; el calendario de 2027 aún no está
   mausoleo-amantes-teruel: ["12-25", "01-01"]
   puy-du-fou-espana: [1, 2, "11-02/11-26", "12-01/12-04", "12-09/12-11", "12-14/12-18", "12-24/12-25", "12-31", "01-01", "2027-07-28/2027-07-29"]   # su calendario de 2026-2027
   museo-ejercito-toledo: [1, "05-01", "12-24", "12-25", "12-31", "01-01", "01-06"]
   catedral-toledo: ["12-25", "01-01"]
   castillo-zamora: [1, "09-08", "12-24", "12-25", "12-31", "01-01", "01-06"]
   centro-lobo-iberico: [1, 2, 3, 4, "12-24", "12-25", "12-31", "01-01", "01-06"]          # en vacaciones abre más días
+  # Contrastados el 2026-12-26, con la web de la que sale cada uno
+  museo-nacional-prado: ["01-01", "05-01", "12-25"]   # museodelprado.es (sin confirmar del todo)
+  museo-thyssen-bornemisza: ["01-01", "05-01", "12-25"]   # museothyssen.org
+  museo-reina-sofia: [2, "01-01", "01-06", "05-01", "05-15", "11-09", "12-24", "12-25", "12-31"]   # museoreinasofia.es
+  palacio-real-madrid: ["01-01", "01-06", "05-01", "12-25"]   # tickets.patrimonionacional.es
+  galeria-de-las-colecciones-reales: ["01-01", "01-06", "05-01", "12-25"]   # patrimonionacional.es
+  matadero-madrid: ["12-25", "01-01"]   # mataderomadrid.org
+  real-monasterio-encarnacion: [1, "01-01", "01-06", "2027-03-24/2027-03-27", "05-01", "12-24", "12-25", "12-31"]   # patrimonionacional.es
+  casa-mila-pedrera: ["2027-01-11/2027-01-17"]   # lapedrera.com (sin confirmar del todo)
+  mnac-museo-nacional-arte-cataluna: [1, "01-01", "05-01", "12-25"]   # museunacional.cat
+  museo-arte-contemporaneo-macba: [2, "01-01", "12-25"]   # macba.cat
+  museo-picasso-barcelona: [1, "01-01", "05-01", "06-24", "12-25"]   # museupicassobcn.cat
+  boqueria: [7, "01-01", "12-25", "12-26"]   # guia.barcelona.cat (sin confirmar del todo)
+  teatro-museo-dali: [1, "01-01", "12-25"]   # salvador-dali.org
+  casa-salvador-dali-portlligat: [1, "01-01", "06-08", "10-05", "12-25"]   # salvador-dali.org (sin confirmar del todo)
+  monasterio-santa-maria-ripoll: ["12-25", "12-26", "01-01", "01-06"]   # monestirderipoll.cat
+  monasterio-san-juan-abadesas: [4]   # monestirsantjoanabadesses.cat (sin confirmar del todo)
+  museo-las-ciencias: ["12-25"]   # cac.es (sin confirmar del todo)
+  lonja-seda: ["01-01", "01-06", "05-01", "12-25"]   # valencia.es
+  palacio-generalitat: [6, 7, "01-01", "01-06", "03-19", "2027-03-26", "10-09", "10-12", "11-01", "12-06", "12-08", "12-25"]   # participacio.gva.es
+  instituto-valenciano-arte-moderno-ivam: [1, "01-01", "01-06", "05-01", "12-24", "12-25"]   # ivam.es
+  castillo-santa-barbara: ["01-01", "01-06", "06-24", "12-24", "12-25", "12-31"]   # alicante.es
+  castillo-peniscola: ["01-01", "01-06", "09-09", "10-09", "12-25"]   # castillodepeniscola.dipcas.es
+  catedral-segorbe: [1, 7, "01-01/01-06", "12-25/12-31"]   # turismo.segorbe.es (sin confirmar del todo)
+  giralda: ["01-01", "01-06", "12-25"]   # tic.visitasevilla.es (sin confirmar del todo)
+  torre-oro: ["01-01", "01-06", "2027-03-26", "05-01", "12-25"]   # patrimoniocultural.defensa.gob.es (sin confirmar del todo)
+  real-alcazar-sevilla: ["01-01", "01-06", "2027-03-26", "12-25"]   # alcazarsevilla.org
+  archivo-general-indias: [1, "01-01", "01-06", "2027-03-25", "2027-03-26", "12-24", "12-25", "12-31"]   # cultura.gob.es
+  ayuntamiento-sevilla: [5, 7]   # sevilla.org
+  alcazaba-malaga: ["12-25", "01-01"]   # malaga.eu (sin confirmar del todo)
+  museo-picasso-malaga: ["01-01", "01-06", "12-25"]   # museopicassomalaga.org
+  museo-carmen-thyssen: [1, "01-01", "01-06", "12-25"]   # carmenthyssenmalaga.org
+  coleccion-museo-ruso-malaga: [1, "01-01", "12-25"]   # coleccionmuseoruso.es
+  centre-pompidou: [2, "01-01", "12-25"]   # centrepompidou-malaga.eu
+  catedral-malaga: ["01-01", "12-25"]   # malagacatedral.com
+  palacio-aljaferia: ["01-01", "04-23", "12-25"]   # zaragozala.com (sin confirmar del todo)
+  museo-foro-caesaraugusta: [1, "12-25", "01-01"]   # zaragoza.es (sin confirmar del todo)
+  lonja-zaragoza: [1, "12-25", "01-01"]   # zaragoza.es
+  instituto-aragones-arte-cultura-contemporaneos-pablo-serrano: [1, "01-01", "05-01", "12-24", "12-25", "12-31"]   # zaragoza.es
+  museo-guggenheim: [1, "12-25", "01-01"]   # guggenheim-bilbao.eus
+  museo-bellas-artes: ["12-25", "01-01", "01-06"]   # turismo.euskadi.eus (sin confirmar del todo)
+  ayuntamiento-bilbao: [6, 7]   # bilbao.eus (sin confirmar del todo)
+  palacio-diputacion-bizkaia: [7]   # bizkaia.eus (sin confirmar del todo)
+  fundacion-museo-paz-gernika: [1, "01-01", "12-24", "12-25", "12-30", "12-31", "2027-01-01/2027-01-25"]   # museodelapaz.eus (sin confirmar del todo)
+  casa-juntas-gernika: ["12-24", "12-25", "12-31", "01-01", "01-06"]   # gernikainfo.eus (sin confirmar del todo)
+  cidade-cultura-santiago: ["12-25", "01-01"]   # cidadedacultura.gal
+  museo-catedral-santiago-compostela: ["01-01", "01-06", "07-25", "12-25"]   # visitas.catedraldesantiago.es
+  monasterio-san-martin-pinario: [1, 7, "01-01", "01-06", "2027-03-19", "2027-03-25", "2027-03-26", "05-01", "05-17", "10-12", "11-01", "12-06", "12-08", "12-25"]   # museodiocesano.gal
+  centro-gallego-arte-contemporaneo-cgac: [1, "01-01", "01-06", "12-24", "12-25", "12-31"]   # cgac.xunta.gal
+  museo-pueblo-gallego: [1]   # santiagoturismo.com (sin confirmar del todo)
+  universidad-salamanca: ["12-25", "01-01", "01-06"]   # escuelasmayores.usal.es
+  catedrales-salamanca: ["12-25", "01-01"]   # turismocastillayleon.com (sin confirmar del todo)
+  clerecia: ["12-25", "01-01"]   # torresdelaclerecia.com
+  convento-duenas: [7, "01-01", "01-06", "2027-03-26", "08-15", "11-01", "12-08", "12-25"]   # turismocastillayleon.com (sin confirmar del todo)
+  colegio-mayor-arzobispo-fonseca: ["2026-12-26/2026-12-31", "2027-01-01/2027-01-10"]   # turismocastillayleon.com (sin confirmar del todo)
+  museo-art-nouveau-art-deco: ["12-25", "01-01", "01-06"]   # museocasalis.org
+  domus-artium-2002: [1, "12-24", "12-25", "12-31", "01-01"]   # turismocastillayleon.com (sin confirmar del todo)
+  filmoteca-castilla-leon-salamanca: [1, "12-24", "12-25", "12-31", "01-01", "01-06"]   # turismocastillayleon.com (sin confirmar del todo)
+  torre-bujaco: [1, 2]   # turismo.caceres.es (sin confirmar del todo)
+  museo-caceres: [1, "12-24", "12-25", "12-31", "01-01", "01-06", "04-23", "05-30", "09-08"]   # juntaex.es (sin confirmar del todo)
+  palacio-golfines-abajo: [1, "12-24", "12-25", "12-31", "01-01", "01-06", "04-23", "05-30"]   # palaciogolfinesdeabajo.com
+  iglesia-concatedral-santa-maria-caceres: ["12-25", "01-01"]   # concatedralcaceres.com (sin confirmar del todo)
+  santuario-nuestra-senora-guadalupe: ["12-25", "01-01"]   # monasterioguadalupe.es
+  conjunto-arqueologico-merida: ["12-25", "01-01", "01-06"]   # consorciomerida.org
+  museo-ciencia-valladolid: [1, "12-24", "12-25", "12-31", "01-01", "01-06"]   # museocienciavalladolid.es
+  castillo-encantado-trigueros-del-valle: [1, 2, 3, 4]   # turismocastillayleon.com (sin confirmar del todo)
+  museo-maritimo-cantabrico: [1, "12-24", "12-25", "12-31", "01-01", "01-06"]   # museosdecantabria.es
+  cueva-soplao: [1, "12-25", "12-31", "01-01", "01-06", "01-14/01-28"]   # elsoplao.es
+  centro-botin: [1, "12-25", "01-01"]   # centrobotin.org
+  museo-prehistoria-arqueologia-cantabria: [1, "12-24", "12-25", "12-31", "01-01", "01-06"]   # museosdecantabria.es
+  museo-jurasico-asturias-muja: [1, 2, "12-24", "12-25", "12-31", "01-01/01-31"]   # museojurasicoasturias.com
+  museo-etnografico-oriente-asturias: [1, "2026-12-28/2026-12-31", "2027-01-01", "2027-01-04/2027-01-16", "2027-01-17/2027-01-22", "2027-01-24/2027-01-29", "2027-01-31/2027-02-05", "2027-02-07/2027-02-12", "2027-02-14/2027-02-19", "2027-02-21/2027-02-26", "2027-02-28/2027-03-05", "2027-03-07/2027-03-12", "2027-03-14/2027-03-17", "2027-08-08", "2027-12-16/2027-12-31"]   # museoriente.com
+  bulnes-funicular-cueva-queso-cabrales-oviedo: ["12-25", "01-01", "01-06"]   # turismoasturias.es (sin confirmar del todo)
+  castillo-lorca-fortaleza-sol: ["12-25", "01-01", "01-06"]   # lorca.es (sin confirmar del todo)
+  museo-teatro-romano-cartagena: [1, "01-01", "01-06", "12-25"]   # puertodeculturas.cartagena.es
+  gruta-las-maravillas: ["12-24", "12-25", "12-31", "01-01", "01-06"]   # aracena.es (sin confirmar del todo)
+  carmen-martires: ["12-25", "01-01", "01-06"]   # turismo.granada.org (sin confirmar del todo)
 
 abre:
   dinosfera-coll-nargo: ["2026-12-28/2026-12-31", "2027-01-04/2027-01-05", "2027-01-07"]
@@ -226,7 +302,26 @@ abre:
   # Lunes en que abren los que solo cierran los lunes de invierno
   castillo-loarre: ["03-01/10-31", "2027-11-01", "2027-12-06"]
   muralla-avila: ["03-24/10-24"]
-  aquarium-san-sebastian: ["04-01/09-30"]
+  aquarium-san-sebastian: ["04-01/09-30", "2027-03-22", "2027-11-01", "2027-12-06"]
   # Cierran los lunes, salvo festivos y vísperas
-  parque-ciencias-granada: ["2027-11-01", "2027-12-06"]
+  parque-ciencias-granada: ["2027-03-01", "2027-11-01", "2027-12-06"]
   seu-vella-lleida: ["2027-10-11", "2027-11-01", "2027-12-06"]
+  # Lunes, martes o temporadas en que abren pese a su cierre semanal (2027: revisar cuando publiquen calendario)
+  mnac-museo-nacional-arte-cataluna: ["2027-03-29", "2027-11-01", "2027-12-06"]
+  museo-arte-contemporaneo-macba: ["2027-10-12"]
+  teatro-museo-dali: ["2026-12-28", "2027-07-01/2027-08-31"]
+  casa-salvador-dali-portlligat: ["2026-12-28", "2027-04-01/2027-06-07", "2027-06-09/2027-10-04", "2027-10-06/2027-10-31"]
+  monasterio-san-juan-abadesas: ["2027-07-01/2027-08-31"]
+  coleccion-museo-ruso-malaga: ["2027-11-01", "2027-12-06"]
+  centre-pompidou: ["2027-01-05", "2027-10-12", "2027-12-07"]
+  museo-guggenheim: ["2026-12-28"]
+  fundacion-museo-paz-gernika: ["2027-03-16/2027-10-18"]
+  filmoteca-castilla-leon-salamanca: ["2027-01-04"]
+  palacio-golfines-abajo: ["2027-11-01", "2027-12-06"]
+  castillo-encantado-trigueros-del-valle: ["2027-07-01", "2027-07-07", "2027-07-08", "2027-07-14", "2027-07-15", "2027-07-21", "2027-07-22", "2027-07-28", "2027-07-29", "2027-08-04", "2027-08-05", "2027-08-11", "2027-08-12", "2027-08-18", "2027-08-19", "2027-08-25", "2027-08-26"]
+  cueva-soplao: ["2027-07-01/2027-09-30"]
+  centro-botin: ["2026-12-28", "2027-07-01/2027-08-31"]
+  museo-jurasico-asturias-muja: ["2027-07-01/2027-08-31"]
+  museo-teatro-romano-cartagena: ["2027-03-22"]
+  alcazaba-almeria: ["2027-10-11"]
+  dinopolis: ["2026-12-28/2026-12-30"]
