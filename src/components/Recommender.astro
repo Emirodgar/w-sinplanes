@@ -38,12 +38,13 @@ for (const p of inLang(plans, lang)) {
   if (!pr) continue;
   const it = { id: p.slug, t: ptitle(p, lang), pr, g: groupOf(p.topics) };
   if (fixed) {
-    const kid = visit.ninos[p.slug], season = visit.abierto[p.slug];
-    if (season && !days.some((d) => isOpen(season, d))) continue;
+    const kid = visit.ninos[p.slug], season = visit.abierto[p.slug], extra = visit.abre[p.slug];
+    if (season && !days.some((d) => isOpen(season, d, null, extra))) continue;
     it.p = 1;
     if (kid) it.n = [kid.desde, kid.hasta ?? 99, kid.motivo];
     if (season) it.o = season;
     if (visit.cierra[p.slug]) it.w = visit.cierra[p.slug];
+    if (extra) it.x = extra;
   } else { it.s = p.start; it.e = p.end || p.start; it.d = span(p); }
   if (p.time) it.h = p.time;
   const indoor = fixed ? placeIndoor(p) : eventIndoor(p);

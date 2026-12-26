@@ -108,13 +108,20 @@ export function weatherKind(w) {
   return w.p <= 25 && w.t >= 12 ? 'good' : null;
 }
 
+/** ¿Cae el día en la lista? Admite días de la semana (1-7), fechas MM-DD (todos los años) o AAAA-MM-DD, y periodos «desde/hasta». */
+function onDays(list, day) {
+  return !!list?.some((s) => {
+    if (typeof s === 'number') return s === (new Date(day + 'T12:00:00Z').getUTCDay() || 7);
+    const [from, to = from] = s.split('/'), d = from.length === 10 ? day : day.slice(5);
+    return d >= from && d <= to;
+  });
+}
 /** ¿Está abierto ese día un sitio de temporada? `season`: [desde, hasta] en MM-DD, incluidos; puede cruzar el año. Sin temporada, siempre. */
-export function isOpen(season, day, shut) {
-  const md = day.slice(5), wd = new Date(day + 'T12:00:00Z').getUTCDay() || 7;
-  // `shut`: días de la semana (1-7), fechas MM-DD o periodos MM-DD/MM-DD
-  if (shut?.some((s) => { if (s === wd) return true; const [f, t = f] = String(s).split('/'); return md >= f && md <= t && f.includes('-'); })) return false;
+export function isOpen(season, day, shut, extra) {
+  if (onDays(extra, day)) return true; // apertura especial: manda sobre los cierres y la temporada
+  if (onDays(shut, day)) return false;
   if (!season) return true;
-  const [a, b] = season;
+  const md = day.slice(5), [a, b] = season;
   return a <= b ? md >= a && md <= b : md >= a || md <= b;
 }
 
@@ -183,10 +190,10 @@ export function recommend(items, { city, from, to, today, now = '', who = null, 
       if (!k) return 0;
       return x.i === 1 ? 3 : x.i === 0 ? -4 : 0;
     };
-    let day = isOpen(x.o, first, x.w) ? first : null;
+    let day = isOpen(x.o, first, x.w, x.x) ? first : null;
     for (let i = 1; i <= daysBetween(first, last); i++) {
       const c = new Date(Date.parse(first + 'T12:00:00Z') + i * 864e5).toISOString().slice(0, 10);
-      if (isOpen(x.o, c, x.w) && (!day || fit(c) > fit(day))) day = c;
+      if (isOpen(x.o, c, x.w, x.x) && (!day || fit(c) > fit(day))) day = c;
     }
     if (!day) continue; // cerrado esos días o por temporada
     const f = fit(day), kind = weatherKind(wx[day]);

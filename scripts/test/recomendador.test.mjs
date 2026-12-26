@@ -94,14 +94,16 @@ test('un sitio de temporada no se propone cuando cierra', () => {
   assert.equal(run([place('cueva', { o: ['03-07', '10-31'] })], { to: D2 })[0].day, D2);
 });
 test('lugares-visita.yml: ids que existen, edades con sentido y motivos en los seis idiomas', () => {
-  const { ninos, abierto, cierra } = yamlLoad(readFileSync(new URL('../../config/lugares-visita.yml', import.meta.url), 'utf8'));
+  const { ninos, abierto, cierra, abre } = yamlLoad(readFileSync(new URL('../../config/lugares-visita.yml', import.meta.url), 'utf8'));
   const known = new Set(lugares().map((l) => l.id));
-  assert.deepEqual([...Object.keys(ninos), ...Object.keys(abierto), ...Object.keys(cierra)].filter((id) => !known.has(id)), []);
+  assert.deepEqual([...Object.keys(ninos), ...Object.keys(abierto), ...Object.keys(cierra), ...Object.keys(abre)].filter((id) => !known.has(id)), []);
   for (const [id, n] of Object.entries(ninos)) {
     assert.ok(n.desde >= 0 && n.desde <= 12 && (n.hasta ?? 99) > n.desde, id);
     for (const [lang, r] of Object.entries(RECO)) assert.ok(r.spots[n.motivo], `${id} ${lang} ${n.motivo}`);
   }
-  for (const [id, s] of Object.entries(cierra)) assert.ok(s.every((d) => (d >= 1 && d <= 7) || (/^\d\d-\d\d(\/\d\d-\d\d)?$/.test(d) && (d.split('/')[1] ?? '99') > d.split('/')[0])), id);
+  const fecha = (d) => /^(\d\d-\d\d(\/\d\d-\d\d)?|20\d\d-\d\d-\d\d(\/20\d\d-\d\d-\d\d)?)$/.test(d) && (d.split('/')[1] ?? '99') > d.split('/')[0];
+  for (const [id, s] of Object.entries(cierra)) assert.ok(s.every((d) => (typeof d === 'number' && d >= 1 && d <= 7) || fecha(d)), id);
+  for (const [id, s] of Object.entries(abre)) assert.ok(s.every(fecha) && (cierra[id] || abierto[id]), id);
   for (const [id, s] of Object.entries(abierto)) assert.ok(s.length === 2 && s.every((d) => /^\d\d-\d\d$/.test(d)), id);
   for (const r of Object.values(RECO)) assert.deepEqual(Object.keys(r.spots), Object.keys(RECO.es.spots));
 });
@@ -132,6 +134,14 @@ test('un sitio que cierra ese día no se propone; en un fin de semana, se propon
   const list = [item('museo', { p: 1, s: undefined, e: undefined, w: [6] })];
   assert.deepEqual(ids(run(list, { from: '2026-12-26', to: '2026-12-26' })), []);
   assert.equal(run(list, { from: '2026-12-26', to: '2026-12-27' })[0].day, '2026-12-27');
+});
+test('una apertura especial manda sobre el cierre semanal y la temporada, y no se repite otro año', () => {
+  assert.deepEqual(['2026-12-28', '2026-12-29', '2027-12-27'].map((d) => isOpen(null, d, [1, 2], ['2026-12-28'])), [true, false, false]);
+  assert.equal(isOpen(['04-01', '10-31'], '2026-12-28', null, ['2026-12-27/2026-12-30']), true);
+  assert.deepEqual(['2027-05-03', '2028-05-01', '2027-11-08'].map((d) => isOpen(null, d, [1], ['03-01/10-31'])), [true, true, false]);
+  const list = [place('museo', { w: [1], x: ['2026-12-28'] })];
+  assert.deepEqual(ids(run(list, { from: '2026-12-28', to: '2026-12-28' })), ['museo']);
+  assert.deepEqual(ids(run(list, { from: '2027-01-04', to: '2027-01-04' })), []);
 });
 test('sin niños no se propone lo que es solo para ellos', () => {
   assert.deepEqual(ids(run([item('taller', { k: 1, a: [6, 12] }), item('concierto')], { who: 'pareja' })), ['concierto']);
