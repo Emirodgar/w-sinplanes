@@ -1,59 +1,92 @@
-// Integración de Astro: tras el build lee el HTML generado y escribe un sitemap por idioma con solo las páginas indexables (sin noindex).
+// Integración de Astro: tras el build escribe el sitemap. Solo se envía a Google el español y lo que tiene contenido propio (ver `inSitemap`);
+// el resto de páginas e idiomas siguen publicados y enlazados, pero no se envían.
+import { execFileSync } from 'node:child_process';
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const LANGS = ['es', 'en', 'fr', 'de', 'it', 'pt'];
+const OTHER_LANGS = ['en', 'fr', 'de', 'it', 'pt'];
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+/** Slugs de los planes con ficha ampliada en español (texto propio, no solo el resumen de la agenda). */
+export const slugsWithContent = (plans) => new Set(plans.filter((p) => p.content?.es?.texto?.length).map((p) => p.slug));
+
+/**
+ * ¿Se envía esta ruta (sin barras en los extremos; '' = portada) en el sitemap? Portada y listados en español, y las fichas de plan con
+ * texto propio. Fuera: otros idiomas, eventos de agenda y lugares con solo un resumen, y las curiosidades sueltas (una frase y un enlace).
+ */
+export function inSitemap(route, withContent) {
+  const [first, second] = route.split('/');
+  if (OTHER_LANGS.includes(first)) return false;
+  if (first === 'plan') return withContent.has(second);
+  return !(first === 'curiosidades' && second);
+}
+
+/** Fecha (AAAA-MM-DD) del último cambio de cada ficha, por slug, a partir de `git blame --line-porcelain` de su YAML. */
+export function contentDates(blame) {
+  const dates = new Map();
+  let day, slug;
+  for (const l of blame.split(/\r?\n/)) {
+    if (l.startsWith('committer-time ')) day = new Date(Number(l.slice(15)) * 1000).toISOString().slice(0, 10);
+    if (l[0] !== '\t') continue;
+    const line = l.slice(1);
+    if (!line.trim() || line.trim().startsWith('#')) continue; // los rótulos de sección no son de ninguna ficha
+    if (/^\S/.test(line)) slug = line.match(/^([\w-]+):/)?.[1]; // fichas-lugares.yml: el id es la clave
+    else slug = line.match(/^ {2}- id: *["']?([\w-]+)/)?.[1] ?? slug; // seasonal.yml: lista de planes
+    if (slug && !(dates.get(slug) >= day)) dates.set(slug, day);
+  }
+  return dates;
+}
+
+/** Fechas de todas las fichas; vacío sin historial completo de git (con un clon superficial saldrían todas con la fecha del último commit). */
+function readContentDates(logger) {
+  const git = (...args) => execFileSync('git', args, { cwd: fileURLToPath(new URL('../../', import.meta.url)), encoding: 'utf8', maxBuffer: 2 ** 28 });
+  try {
+    if (git('rev-parse', '--is-shallow-repository').trim() !== 'false') throw new Error('clon superficial (hace falta fetch-depth: 0)');
+    return new Map(['config/seasonal.yml', 'config/fichas-lugares.yml'].flatMap((f) => [...contentDates(git('blame', '-w', '--line-porcelain', '--', f))]));
+  } catch (e) {
+    logger.warn(`sitemap sin lastmod: ${e.message}`);
+    return new Map();
+  }
+}
 
 function* htmlFiles(dir) {
   for (const e of readdirSync(dir, { withFileTypes: true })) {
     const p = join(dir, e.name);
     if (e.isDirectory()) yield* htmlFiles(p);
-    else if (e.name.endsWith('.html')) yield p;
+    else if (e.name === 'index.html') yield p;
   }
 }
 
 const attr = (tag, name) => tag.match(new RegExp(`${name}="([^"]*)"`))?.[1];
 
 function parse(html) {
-  const links = [...html.matchAll(/<link\b[^>]*>/g)].map((m) => m[0]);
-  const canonical = links.map((t) => (attr(t, 'rel') === 'canonical' ? attr(t, 'href') : null)).find(Boolean);
-  const alternates = links.filter((t) => attr(t, 'rel') === 'alternate' && attr(t, 'hreflang')).map((t) => ({ hreflang: attr(t, 'hreflang'), href: attr(t, 'href') }));
+  const canonical = [...html.matchAll(/<link\b[^>]*>/g)].map((m) => (attr(m[0], 'rel') === 'canonical' ? attr(m[0], 'href') : null)).find(Boolean);
   const noindex = [...html.matchAll(/<meta\b[^>]*>/g)].some((m) => attr(m[0], 'name') === 'robots' && /noindex/i.test(attr(m[0], 'content') || ''));
-  return { canonical, alternates, noindex };
+  return { canonical, noindex };
 }
 
 export function sitemaps({ site }) {
   return {
-    name: 'sitemaps-por-idioma',
+    name: 'sitemap-es',
     hooks: {
       'astro:build:done': ({ dir, logger }) => {
         const out = fileURLToPath(dir);
-        const pages = [];
+        const withContent = slugsWithContent(JSON.parse(readFileSync(new URL('../../data/plans.json', import.meta.url), 'utf8')));
+        const dates = readContentDates(logger);
+        const urls = [];
         for (const file of htmlFiles(out)) {
-          const rel = relative(out, file).split(sep);
-          if (rel[0] === '404.html') continue;
-          const { canonical, alternates, noindex } = parse(readFileSync(file, 'utf8'));
-          const own = `${site}/${rel.slice(0, -1).map((s) => `${s}/`).join('')}`;
-          if (!canonical || noindex || canonical !== own) continue; // los duplicados apuntan a otra página
-          pages.push({ loc: canonical, lang: LANGS.includes(rel[0]) ? rel[0] : 'es', alternates });
+          const route = relative(out, file).split(sep).slice(0, -1).join('/');
+          if (!inSitemap(route, withContent)) continue;
+          const { canonical, noindex } = parse(readFileSync(file, 'utf8'));
+          if (noindex || canonical !== `${site}/${route && `${route}/`}`) continue; // los duplicados apuntan a otra página
+          urls.push({ loc: canonical, lastmod: route.startsWith('plan/') ? dates.get(route.slice(5)) : null });
         }
-        const ok = new Set(pages.map((p) => p.loc));
+        const body = urls.sort((a, b) => a.loc.localeCompare(b.loc)).map((u) => `<url><loc>${esc(u.loc)}</loc>${u.lastmod ? `<lastmod>${u.lastmod}</lastmod>` : ''}</url>`).join('\n');
+        writeFileSync(join(out, 'sitemap-es.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${body}\n</urlset>\n`);
         const lastmod = new Date().toISOString().slice(0, 10);
-        const written = [];
-        for (const lang of LANGS) {
-          const urls = pages.filter((p) => p.lang === lang).sort((a, b) => a.loc.localeCompare(b.loc));
-          const body = urls.map((p) => {
-            const alts = p.alternates.filter((a) => ok.has(a.href)).map((a) => `<xhtml:link rel="alternate" hreflang="${esc(a.hreflang)}" href="${esc(a.href)}"/>`).join('');
-            return `<url><loc>${esc(p.loc)}</loc>${alts}</url>`;
-          }).join('\n');
-          writeFileSync(join(out, `sitemap-${lang}.xml`), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${body}\n</urlset>\n`);
-          written.push(lang);
-          logger.info(`sitemap-${lang}.xml: ${urls.length} URLs`);
-        }
-        const index = written.map((l) => `<sitemap><loc>${site}/sitemap-${l}.xml</loc><lastmod>${lastmod}</lastmod></sitemap>`).join('\n');
-        writeFileSync(join(out, 'sitemap-index.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${index}\n</sitemapindex>\n`);
+        writeFileSync(join(out, 'sitemap-index.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n<sitemap><loc>${site}/sitemap-es.xml</loc><lastmod>${lastmod}</lastmod></sitemap>\n</sitemapindex>\n`);
+        logger.info(`sitemap-es.xml: ${urls.length} URLs, ${urls.filter((u) => u.lastmod).length} con lastmod`);
       },
     },
   };

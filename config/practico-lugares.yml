@@ -1,0 +1,237 @@
+# Datos prácticos de los lugares fijos (la rejilla de la ficha), por id de config/lugares.yml. Una línea por lugar.
+# ------------------------------------------------------------
+# Son valores cerrados: el texto de cada uno, en los seis idiomas, está en src/i18n/practico.js. `npm test` avisa si un
+# lugar no está aquí o si un valor no existe. Si de algo no estás seguro, NO pongas el campo: la ficha no lo enseña.
+#
+#   acceso     libre | parcial (gratis, con zonas de pago) | exterior (gratis por fuera, interior de pago) | pago | horas (de pago, con horas gratis fijas para todo el público) | programa (según la sesión)
+#              Solo el tipo de acceso. Importes y horarios NO se publican: cambian, y para eso está la web oficial.
+#   dura       minutos "30-60" o "90"; o medio | dia | medio-dia (medio día o día entero) | días "2d", "2-4d"
+#   ideal      lista, de más a menos: todos | familias | parejas | arte | historia | arquitectura | naturaleza | senderismo | fotografia | gastronomia | musica | ciencia | aventura
+#   momento    lista: primera (primera hora) | manana | comer | tarde | atardecer | noche | cualquiera
+#   temporada  lista: todo | primavera | verano | otono | invierno
+#   entorno    exterior | soportales (exterior con soportales) | interior | mixto
+# La duración y el momento tienen que cuadrar con lo que digan las preguntas de config/fichas-lugares.yml.
+
+# ---- Madrid ----
+museo-nacional-prado: { acceso: pago, dura: "120-180", ideal: [arte, parejas], momento: [primera, tarde], temporada: [todo], entorno: interior }
+museo-reina-sofia: { acceso: pago, dura: "120-180", ideal: [arte, historia], momento: [primera], temporada: [todo], entorno: interior }
+museo-thyssen-bornemisza: { acceso: pago, dura: "120-180", ideal: [arte, familias], momento: [cualquiera], temporada: [todo], entorno: interior }
+palacio-real-madrid: { acceso: pago, dura: "60-120", ideal: [historia, arquitectura], momento: [primera], temporada: [todo], entorno: interior }
+galeria-de-las-colecciones-reales: { acceso: pago, dura: "60-120", ideal: [arte, historia], momento: [cualquiera], temporada: [todo], entorno: interior }
+plaza-mayor-madrid: { acceso: libre, dura: "20-40", ideal: [todos, fotografia], momento: [primera, atardecer], temporada: [todo], entorno: soportales }
+puerta-sol-madrid: { acceso: libre, dura: "15-20", ideal: [todos], momento: [cualquiera], temporada: [todo], entorno: exterior }
+puerta-alcala-madrid: { acceso: libre, dura: "10-15", ideal: [fotografia, arquitectura], momento: [primera, atardecer], temporada: [todo], entorno: exterior }
+parque-buen-retiro: { acceso: libre, dura: "60-180", ideal: [familias, parejas], momento: [manana, atardecer], temporada: [primavera, otono], entorno: exterior }
+teatro-real-madrid: { acceso: pago, dura: "60-90", ideal: [musica, arquitectura], momento: [cualquiera], temporada: [todo], entorno: interior }
+matadero-madrid: { acceso: programa, dura: "60-120", ideal: [arte, familias], momento: [tarde], temporada: [todo], entorno: mixto }
+mercado-san-miguel: { acceso: libre, dura: "30-60", ideal: [gastronomia, parejas], momento: [primera, tarde], temporada: [todo], entorno: interior }
+barrio-la-latina: { acceso: libre, dura: "120-180", ideal: [gastronomia, parejas], momento: [comer, tarde], temporada: [todo], entorno: exterior }
+casa-villa-casa-cisneros: { acceso: libre, dura: "15-30", ideal: [historia, arquitectura], momento: [cualquiera], temporada: [todo], entorno: exterior }
+real-monasterio-encarnacion: { acceso: pago, dura: "45-60", ideal: [arte, historia], momento: [manana], temporada: [todo], entorno: interior }
+
+# ---- Cataluña ----
+sagrada-familia: { acceso: pago, dura: "90-120", ideal: [arquitectura, todos], momento: [primera, tarde], temporada: [todo], entorno: interior }
+park-guell: { acceso: parcial, dura: "90-120", ideal: [arquitectura, familias], momento: [primera, tarde], temporada: [primavera, otono], entorno: exterior }
+casa-batllo: { acceso: pago, dura: "60-90", ideal: [arquitectura, familias], momento: [primera, noche], temporada: [todo], entorno: interior }
+casa-mila-pedrera: { acceso: pago, dura: "60-90", ideal: [arquitectura, fotografia], momento: [primera, noche], temporada: [todo], entorno: mixto }
+palau-musica-catalana: { acceso: pago, dura: "50-60", ideal: [musica, arquitectura], momento: [manana], temporada: [todo], entorno: interior }
+gran-teatre-liceu: { acceso: pago, dura: "45-60", ideal: [musica, historia], momento: [cualquiera], temporada: [todo], entorno: interior }
+catedral-barcelona: { acceso: pago, dura: "45-60", ideal: [historia, arquitectura], momento: [primera], temporada: [todo], entorno: interior }
+mnac-museo-nacional-arte-cataluna: { acceso: pago, dura: "120-180", ideal: [arte, historia], momento: [tarde], temporada: [todo], entorno: interior }
+museo-arte-contemporaneo-macba: { acceso: pago, dura: "120", ideal: [arte], momento: [cualquiera], temporada: [todo], entorno: interior }
+museo-picasso-barcelona: { acceso: pago, dura: "60-120", ideal: [arte], momento: [primera], temporada: [todo], entorno: interior }
+boqueria: { acceso: libre, dura: "30-60", ideal: [gastronomia], momento: [primera], temporada: [todo], entorno: interior }
+teatro-museo-dali: { acceso: pago, dura: "120-180", ideal: [arte, familias], momento: [primera], temporada: [todo], entorno: interior }
+casa-salvador-dali-portlligat: { acceso: pago, dura: "45-60", ideal: [arte, parejas], momento: [manana], temporada: [primavera, verano, otono], entorno: mixto }
+monasterio-santa-maria-ripoll: { acceso: pago, dura: "60", ideal: [arte, historia], momento: [manana], temporada: [todo], entorno: interior }
+monasterio-san-juan-abadesas: { acceso: pago, dura: "60", ideal: [arte, historia], momento: [manana], temporada: [todo], entorno: interior }
+
+# ---- Comunitat Valenciana ----
+ciudad-artes-ciencias: { acceso: exterior, dura: medio-dia, ideal: [familias, arquitectura], momento: [manana, atardecer], temporada: [todo], entorno: mixto }
+museo-las-ciencias: { acceso: pago, dura: "120-180", ideal: [familias, ciencia], momento: [manana], temporada: [todo], entorno: interior }
+lonja-seda: { acceso: pago, dura: "60", ideal: [arquitectura, historia], momento: [manana], temporada: [todo], entorno: mixto }
+catedral-valencia: { acceso: pago, dura: "60", ideal: [historia, arte], momento: [manana], temporada: [todo], entorno: interior }
+miguelete: { acceso: pago, dura: "30-45", ideal: [fotografia, parejas], momento: [primera, atardecer], temporada: [todo], entorno: mixto }
+palacio-generalitat: { acceso: libre, dura: "30-60", ideal: [historia, arquitectura], momento: [manana], temporada: [todo], entorno: interior }
+palau-musica-valencia: { acceso: programa, dura: "90-120", ideal: [musica], momento: [noche], temporada: [todo], entorno: interior }
+instituto-valenciano-arte-moderno-ivam: { acceso: pago, dura: "90-120", ideal: [arte], momento: [cualquiera], temporada: [todo], entorno: interior }
+estacion-norte: { acceso: libre, dura: "15-20", ideal: [arquitectura, fotografia], momento: [cualquiera], temporada: [todo], entorno: interior }
+castillo-santa-barbara: { acceso: parcial, dura: "60-120", ideal: [familias, fotografia], momento: [atardecer], temporada: [todo], entorno: exterior }
+palmeral: { acceso: parcial, dura: "60-120", ideal: [naturaleza, familias], momento: [primera, atardecer], temporada: [primavera, otono, invierno], entorno: exterior }
+castillo-peniscola: { acceso: pago, dura: "90", ideal: [historia, familias], momento: [primera, atardecer], temporada: [primavera, otono], entorno: mixto }
+catedral-segorbe: { acceso: pago, dura: "60", ideal: [historia, arte], momento: [manana], temporada: [todo], entorno: interior }
+
+# ---- Andalucía ----
+real-alcazar-sevilla: { acceso: pago, dura: "120-180", ideal: [historia, parejas], momento: [primera], temporada: [primavera, otono], entorno: mixto }
+giralda: { acceso: pago, dura: "90", ideal: [historia, fotografia], momento: [primera], temporada: [todo], entorno: interior }
+torre-oro: { acceso: pago, dura: "20-30", ideal: [historia, fotografia], momento: [atardecer], temporada: [todo], entorno: interior }
+archivo-general-indias: { acceso: libre, dura: "30-60", ideal: [historia], momento: [manana], temporada: [todo], entorno: interior }
+casa-pilatos: { acceso: pago, dura: "60", ideal: [arquitectura, parejas], momento: [manana], temporada: [todo], entorno: mixto }
+plaza-espana-sevilla: { acceso: libre, dura: "45-60", ideal: [todos, fotografia], momento: [primera, atardecer], temporada: [primavera, otono, invierno], entorno: soportales }
+parque-maria-luisa: { acceso: libre, dura: "60-120", ideal: [familias, parejas], momento: [manana, tarde], temporada: [primavera, otono], entorno: exterior }
+barrio-santa-cruz: { acceso: libre, dura: "60-120", ideal: [parejas, fotografia], momento: [primera, atardecer], temporada: [primavera, otono], entorno: exterior }
+metropol-parasol: { acceso: exterior, dura: "60", ideal: [fotografia, parejas], momento: [atardecer], temporada: [todo], entorno: mixto }
+ayuntamiento-sevilla: { dura: "15-45", ideal: [arquitectura, historia], momento: [cualquiera], temporada: [todo], entorno: mixto }
+museo-picasso-malaga: { acceso: pago, dura: "90-120", ideal: [arte], momento: [cualquiera], temporada: [todo], entorno: interior }
+museo-carmen-thyssen: { acceso: pago, dura: "60-120", ideal: [arte], momento: [cualquiera], temporada: [todo], entorno: interior }
+coleccion-museo-ruso-malaga: { acceso: pago, dura: "60-120", ideal: [arte], momento: [cualquiera], temporada: [todo], entorno: interior }
+centre-pompidou: { acceso: pago, dura: "60-120", ideal: [arte, familias], momento: [cualquiera], temporada: [todo], entorno: interior }
+catedral-malaga: { acceso: pago, dura: "60-90", ideal: [historia, arquitectura], momento: [manana], temporada: [todo], entorno: interior }
+alcazaba-malaga: { acceso: pago, dura: "90-120", ideal: [historia, fotografia], momento: [primera, atardecer], temporada: [primavera, otono, invierno], entorno: exterior }
+teatro-romano-malaga: { acceso: libre, dura: "20-30", ideal: [historia], momento: [cualquiera], temporada: [todo], entorno: exterior }
+soho-malaga-barrio-las-artes: { acceso: libre, dura: "60-120", ideal: [arte, fotografia], momento: [tarde], temporada: [todo], entorno: exterior }
+gruta-las-maravillas: { acceso: pago, dura: "45-60", ideal: [familias, naturaleza], momento: [manana], temporada: [todo], entorno: interior }
+
+# ---- Aragón ----
+palacio-aljaferia: { acceso: pago, dura: "90", ideal: [historia, arquitectura], momento: [manana], temporada: [todo], entorno: mixto }
+basilica-nuestra-senora-pilar: { acceso: parcial, dura: "45-60", ideal: [todos, historia], momento: [cualquiera], temporada: [todo], entorno: interior }
+la-seo-catedral-san-salvador: { acceso: pago, dura: "90", ideal: [arte, historia], momento: [manana], temporada: [todo], entorno: interior }
+lonja-zaragoza: { acceso: libre, dura: "20-30", ideal: [arte, arquitectura], momento: [cualquiera], temporada: [todo], entorno: interior }
+museo-foro-caesaraugusta: { acceso: pago, dura: "45", ideal: [historia, familias], momento: [cualquiera], temporada: [todo], entorno: interior }
+instituto-aragones-arte-cultura-contemporaneos-pablo-serrano: { acceso: libre, dura: "60", ideal: [arte], momento: [cualquiera], temporada: [todo], entorno: interior }
+puente-tercer-milenio: { acceso: libre, dura: "20-30", ideal: [arquitectura, fotografia], momento: [atardecer], temporada: [todo], entorno: exterior }
+parque-metropolitano-agua-luis-bunuel: { acceso: parcial, dura: "120-180", ideal: [familias, naturaleza], momento: [manana, tarde], temporada: [primavera, otono], entorno: exterior }
+iglesia-santa-engracia: { acceso: libre, dura: "30-60", ideal: [historia, arte], momento: [manana], temporada: [todo], entorno: interior }
+iglesia-san-pablo-zaragoza: { dura: "30-45", ideal: [historia, arte], momento: [manana], temporada: [todo], entorno: interior }
+monasterio-piedra: { acceso: pago, dura: medio-dia, ideal: [familias, naturaleza], momento: [primera], temporada: [primavera, otono], entorno: exterior }
+
+# ---- País Vasco ----
+museo-guggenheim: { acceso: exterior, dura: "120-180", ideal: [arte, arquitectura], momento: [primera], temporada: [todo], entorno: interior }
+museo-bellas-artes: { dura: "90-120", ideal: [arte], momento: [cualquiera], temporada: [todo], entorno: interior }
+teatro-arriaga: { acceso: programa, dura: "90-120", ideal: [musica], momento: [noche], temporada: [todo], entorno: interior }
+basilica-begona: { acceso: libre, dura: "30-60", ideal: [historia], momento: [manana], temporada: [todo], entorno: interior }
+catedral-santiago-bilbao: { acceso: pago, dura: "30-45", ideal: [historia, arquitectura], momento: [manana], temporada: [todo], entorno: interior }
+ayuntamiento-bilbao: { dura: "15-45", ideal: [arquitectura, historia], momento: [cualquiera], temporada: [todo], entorno: mixto }
+palacio-diputacion-bizkaia: { dura: "15-45", ideal: [arquitectura, historia], momento: [cualquiera], temporada: [todo], entorno: mixto }
+universidad-deusto: { acceso: libre, dura: "20-40", ideal: [arquitectura], momento: [cualquiera], temporada: [todo], entorno: exterior }
+plaza-nueva-bilbao: { acceso: libre, dura: "30-90", ideal: [gastronomia, todos], momento: [comer, atardecer], temporada: [todo], entorno: soportales }
+fundacion-museo-paz-gernika: { acceso: pago, dura: "90", ideal: [historia], momento: [manana], temporada: [todo], entorno: interior }
+casa-juntas-gernika: { acceso: libre, dura: "60", ideal: [historia], momento: [manana], temporada: [todo], entorno: mixto }
+murallas-puertas-hondarribia: { acceso: libre, dura: "45-90", ideal: [historia, parejas], momento: [atardecer], temporada: [todo], entorno: exterior }
+fuerte-guadalupe: { dura: "60-90", ideal: [historia, senderismo], momento: [manana, tarde], temporada: [primavera, verano, otono], entorno: exterior }
+
+# ---- Galicia ----
+catedral-santiago-compostela: { acceso: parcial, dura: "60-120", ideal: [todos, historia], momento: [primera], temporada: [todo], entorno: interior }
+museo-catedral-santiago-compostela: { acceso: pago, dura: "60-120", ideal: [arte, historia], momento: [cualquiera], temporada: [todo], entorno: interior }
+hostal-reyes-catolicos: { dura: "15-45", ideal: [arquitectura, historia], momento: [cualquiera], temporada: [todo], entorno: mixto }
+palacio-raxoi: { acceso: libre, dura: "10-15", ideal: [arquitectura, fotografia], momento: [atardecer], temporada: [todo], entorno: exterior }
+monasterio-san-martin-pinario: { acceso: pago, dura: "60", ideal: [arte, historia], momento: [manana], temporada: [todo], entorno: interior }
+cidade-cultura-santiago: { acceso: parcial, dura: "60-120", ideal: [arquitectura, arte], momento: [tarde], temporada: [todo], entorno: mixto }
+centro-gallego-arte-contemporaneo-cgac: { acceso: libre, dura: "60", ideal: [arte, arquitectura], momento: [cualquiera], temporada: [todo], entorno: interior }
+museo-pueblo-gallego: { acceso: pago, dura: "90", ideal: [historia, familias], momento: [cualquiera], temporada: [todo], entorno: interior }
+muralla-lugo: { acceso: libre, dura: "45-60", ideal: [todos, historia], momento: [atardecer], temporada: [todo], entorno: exterior }
+puente-mayor-ourense: { acceso: libre, dura: "30", ideal: [historia, fotografia], momento: [atardecer], temporada: [todo], entorno: exterior }
+pazo-oca: { acceso: pago, dura: "60-90", ideal: [naturaleza, parejas], momento: [manana, tarde], temporada: [primavera, otono], entorno: exterior }
+
+# ---- Castilla y León ----
+universidad-salamanca: { acceso: exterior, dura: "60-120", ideal: [historia, todos], momento: [manana, atardecer], temporada: [todo], entorno: mixto }
+plaza-mayor-salamanca: { acceso: libre, dura: "30-60", ideal: [todos], momento: [atardecer], temporada: [todo], entorno: soportales }
+catedrales-salamanca: { acceso: pago, dura: "60-120", ideal: [historia, arquitectura], momento: [manana], temporada: [todo], entorno: interior }
+filmoteca-castilla-leon-salamanca: { acceso: libre, dura: "45-120", ideal: [arte], momento: [tarde], temporada: [todo], entorno: interior }
+casa-las-conchas: { acceso: libre, dura: "15-30", ideal: [todos, arquitectura], momento: [tarde], temporada: [todo], entorno: mixto }
+clerecia: { acceso: horas, dura: "45-60", ideal: [fotografia, historia], momento: [atardecer], temporada: [todo], entorno: mixto }
+convento-duenas: { acceso: pago, dura: "30-45", ideal: [arte, parejas], momento: [manana], temporada: [todo], entorno: mixto }
+colegio-mayor-arzobispo-fonseca: { acceso: pago, dura: "20-30", ideal: [arquitectura, parejas], momento: [manana], temporada: [todo], entorno: mixto }
+museo-art-nouveau-art-deco: { acceso: horas, dura: "60-120", ideal: [arte, parejas], momento: [cualquiera], temporada: [todo], entorno: interior }
+domus-artium-2002: { acceso: libre, dura: "45-90", ideal: [arte], momento: [tarde], temporada: [todo], entorno: interior }
+cueva-valporquero: { acceso: pago, dura: "60-90", ideal: [familias, naturaleza], momento: [manana], temporada: [primavera, verano, otono], entorno: interior }
+museo-ciencia-valladolid: { acceso: pago, dura: "120-180", ideal: [familias, ciencia], momento: [manana, tarde], temporada: [todo], entorno: interior }
+castillo-encantado-trigueros-del-valle: { acceso: pago, dura: "60", ideal: [familias], momento: [cualquiera], temporada: [todo], entorno: interior }
+
+# ---- Extremadura ----
+plaza-mayor-caceres: { acceso: libre, dura: "30-60", ideal: [todos, fotografia], momento: [atardecer], temporada: [todo], entorno: soportales }
+torre-bujaco: { acceso: pago, dura: "20-30", ideal: [fotografia, historia], momento: [atardecer], temporada: [todo], entorno: mixto }
+museo-caceres: { dura: "60-90", ideal: [historia, arte], momento: [cualquiera], temporada: [todo], entorno: interior }
+palacio-ovando: { acceso: libre, dura: "10-15", ideal: [arquitectura, historia], momento: [atardecer], temporada: [todo], entorno: exterior }
+palacio-golfines-abajo: { acceso: exterior, dura: "15-30", ideal: [arquitectura, historia], momento: [atardecer], temporada: [todo], entorno: mixto }
+palacio-mayoralgo: { acceso: libre, dura: "10-15", ideal: [arquitectura, historia], momento: [atardecer], temporada: [todo], entorno: exterior }
+palacio-episcopal-caceres: { acceso: libre, dura: "10-15", ideal: [arquitectura, historia], momento: [atardecer], temporada: [todo], entorno: exterior }
+iglesia-concatedral-santa-maria-caceres: { acceso: pago, dura: "30-60", ideal: [historia, fotografia], momento: [manana], temporada: [todo], entorno: interior }
+santuario-nuestra-senora-guadalupe: { acceso: parcial, dura: "60-120", ideal: [historia, arte], momento: [manana], temporada: [todo], entorno: interior }
+conjunto-arqueologico-merida: { acceso: pago, dura: "1-2d", ideal: [historia, familias], momento: [primera, tarde], temporada: [primavera, otono], entorno: exterior }
+
+# ---- Cantabria, Asturias y Murcia ----
+centro-botin: { acceso: exterior, dura: "60-90", ideal: [arte, arquitectura], momento: [atardecer], temporada: [todo], entorno: mixto }
+palacio-magdalena: { acceso: exterior, dura: "60-120", ideal: [familias, parejas], momento: [manana, atardecer], temporada: [todo], entorno: mixto }
+museo-maritimo-cantabrico: { acceso: pago, dura: "90-120", ideal: [familias, ciencia], momento: [cualquiera], temporada: [todo], entorno: interior }
+museo-prehistoria-arqueologia-cantabria: { acceso: pago, dura: "60-90", ideal: [historia, familias], momento: [cualquiera], temporada: [todo], entorno: interior }
+cueva-soplao: { acceso: pago, dura: "60-120", ideal: [familias, naturaleza], momento: [manana], temporada: [todo], entorno: interior }
+santuario-covadonga: { acceso: parcial, dura: "60-90", ideal: [todos, naturaleza], momento: [primera], temporada: [todo], entorno: mixto }
+idolo-pena-tu: { dura: "30-60", ideal: [historia, senderismo], momento: [manana, tarde], temporada: [primavera, verano, otono], entorno: exterior }
+museo-etnografico-oriente-asturias: { acceso: pago, dura: "60-90", ideal: [historia, familias], momento: [manana], temporada: [todo], entorno: mixto }
+museo-jurasico-asturias-muja: { acceso: pago, dura: "90-120", ideal: [familias, ciencia], momento: [manana], temporada: [todo], entorno: interior }
+casino-llanes: { acceso: libre, dura: "10-15", ideal: [arquitectura, fotografia], momento: [cualquiera], temporada: [todo], entorno: exterior }
+iglesia-san-antolin-bedon: { acceso: libre, dura: "20-30", ideal: [historia, fotografia], momento: [tarde], temporada: [todo], entorno: exterior }
+catedral-murcia: { acceso: parcial, dura: "45-90", ideal: [historia, arquitectura], momento: [manana], temporada: [todo], entorno: interior }
+jardin-floridablanca: { acceso: libre, dura: "20-40", ideal: [familias, parejas], momento: [manana, tarde], temporada: [todo], entorno: exterior }
+castillo-lorca-fortaleza-sol: { acceso: pago, dura: "120-180", ideal: [familias, historia], momento: [manana, tarde], temporada: [primavera, otono, invierno], entorno: mixto }
+museo-teatro-romano-cartagena: { acceso: pago, dura: "60-90", ideal: [historia, familias], momento: [manana], temporada: [todo], entorno: mixto }
+basilica-santuario-vera-cruz: { acceso: parcial, dura: "45-90", ideal: [historia], momento: [manana], temporada: [todo], entorno: interior }
+
+# ---- Naturaleza ----
+parque-nacional-caldera-taburiente: { acceso: libre, dura: dia, ideal: [senderismo, naturaleza], momento: [primera], temporada: [primavera, verano, otono], entorno: exterior }
+parque-nacional-cabrera: { dura: dia, ideal: [naturaleza, familias], momento: [manana], temporada: [primavera, verano, otono], entorno: exterior }
+parque-nacional-monfrague: { acceso: libre, dura: dia, ideal: [naturaleza, fotografia], momento: [primera, tarde], temporada: [primavera, otono], entorno: exterior }
+reserva-biosfera-palma: { acceso: libre, dura: "3-7d", ideal: [senderismo, naturaleza], momento: [cualquiera], temporada: [todo], entorno: exterior }
+reserva-biosfera-val-aran: { acceso: libre, dura: "2-4d", ideal: [senderismo, familias], momento: [manana], temporada: [verano, otono, invierno], entorno: exterior }
+parque-nacional-sierra-nieves: { acceso: libre, dura: dia, ideal: [senderismo, naturaleza], momento: [primera], temporada: [primavera, otono], entorno: exterior }
+parque-nacional-teide: { acceso: parcial, dura: dia, ideal: [naturaleza, fotografia], momento: [primera, atardecer], temporada: [todo], entorno: exterior }
+hayedos-espana-declarados-patrimonio-mundial: { dura: medio-dia, ideal: [senderismo, fotografia], momento: [manana], temporada: [otono, primavera], entorno: exterior }
+reserva-biosfera-sierras-bejar-francia: { acceso: libre, dura: "1-3d", ideal: [senderismo, parejas], momento: [manana], temporada: [primavera, otono], entorno: exterior }
+parque-nacional-donana: { acceso: parcial, dura: medio-dia, ideal: [naturaleza, familias], momento: [primera, tarde], temporada: [invierno, primavera, otono], entorno: exterior }
+parque-natural-alcornocales: { acceso: libre, dura: medio-dia, ideal: [senderismo, naturaleza], momento: [manana], temporada: [primavera, otono, invierno], entorno: exterior }
+parque-nacional-timanfaya: { acceso: pago, dura: "120-180", ideal: [familias, fotografia], momento: [primera, tarde], temporada: [todo], entorno: exterior }
+parque-natural-sierra-grazalema: { acceso: libre, dura: dia, ideal: [senderismo, naturaleza], momento: [manana], temporada: [primavera, otono], entorno: exterior }
+parque-natural-bardenas-reales: { acceso: libre, dura: medio-dia, ideal: [fotografia, aventura], momento: [primera, atardecer], temporada: [primavera, otono], entorno: exterior }
+parque-nacional-cabaneros: { acceso: parcial, dura: dia, ideal: [naturaleza, familias], momento: [primera, tarde], temporada: [primavera, otono], entorno: exterior }
+reserva-biosfera-terras-mino: { acceso: libre, dura: medio-dia, ideal: [naturaleza, senderismo], momento: [manana], temporada: [primavera, verano, otono], entorno: exterior }
+parque-nacional-sierra-guadarrama: { acceso: libre, dura: dia, ideal: [senderismo, familias], momento: [primera], temporada: [todo], entorno: exterior }
+parque-natural-dunas-liencres: { acceso: libre, dura: "120-180", ideal: [familias, fotografia], momento: [atardecer], temporada: [primavera, verano, otono], entorno: exterior }
+parque-nacional-picos-europa: { acceso: parcial, dura: "1-3d", ideal: [senderismo, familias], momento: [primera], temporada: [primavera, verano, otono], entorno: exterior }
+parque-natural-cap-creus: { acceso: libre, dura: medio-dia, ideal: [senderismo, fotografia], momento: [primera, atardecer], temporada: [primavera, otono], entorno: exterior }
+parque-nacional-garajonay: { acceso: libre, dura: dia, ideal: [senderismo, naturaleza], momento: [manana], temporada: [todo], entorno: exterior }
+parque-nacional-maritimo-terrestre-islas-atlanticas-galicia: { dura: dia, ideal: [familias, naturaleza], momento: [manana], temporada: [verano, primavera], entorno: exterior }
+parque-natural-cumbre-vieja: { acceso: libre, dura: dia, ideal: [senderismo, naturaleza], momento: [primera], temporada: [primavera, otono], entorno: exterior }
+parque-natural-delta-ebre: { acceso: libre, dura: dia, ideal: [naturaleza, familias], momento: [primera, atardecer], temporada: [primavera, otono], entorno: exterior }
+parque-natural-nieves: { acceso: libre, dura: medio-dia, ideal: [senderismo, naturaleza], momento: [manana], temporada: [todo], entorno: exterior }
+selva-irati: { acceso: parcial, dura: dia, ideal: [senderismo, familias], momento: [manana], temporada: [otono, primavera], entorno: exterior }
+parque-natural-albufera-valencia: { acceso: parcial, dura: medio, ideal: [naturaleza, gastronomia], momento: [atardecer], temporada: [todo], entorno: exterior }
+reserva-biosfera-el-hierro: { acceso: libre, dura: "3-5d", ideal: [naturaleza, senderismo], momento: [cualquiera], temporada: [todo], entorno: exterior }
+parque-nacional-tablas-daimiel: { acceso: libre, dura: medio, ideal: [naturaleza, familias], momento: [primera, atardecer], temporada: [invierno, primavera], entorno: exterior }
+parque-nacional-aiguestortes: { acceso: libre, dura: dia, ideal: [senderismo, naturaleza], momento: [primera], temporada: [verano, otono], entorno: exterior }
+parque-natural-cabo-gata-nijar: { acceso: libre, dura: "1-2d", ideal: [naturaleza, fotografia], momento: [primera, atardecer], temporada: [primavera, otono], entorno: exterior }
+parque-nacional-ordesa-monte-perdido: { acceso: libre, dura: dia, ideal: [senderismo, naturaleza], momento: [primera], temporada: [verano, otono], entorno: exterior }
+reserva-biosfera-urdaibai: { acceso: libre, dura: dia, ideal: [naturaleza, familias], momento: [manana], temporada: [primavera, otono], entorno: exterior }
+parque-nacional-sierra-nevada: { acceso: libre, dura: dia, ideal: [senderismo, naturaleza], momento: [primera], temporada: [verano, primavera, otono], entorno: exterior }
+reserva-biosfera-muniellos: { dura: dia, ideal: [senderismo, naturaleza], momento: [primera], temporada: [otono, primavera], entorno: exterior }
+paisaje-cultural-sierra-tramuntana: { acceso: libre, dura: "1-3d", ideal: [senderismo, parejas], momento: [manana], temporada: [primavera, otono], entorno: exterior }
+parque-natural-saja-besaya: { acceso: libre, dura: dia, ideal: [senderismo, naturaleza], momento: [manana], temporada: [otono, primavera], entorno: exterior }
+reserva-biosfera-rio-eo-osco-terras-buron: { acceso: libre, dura: "1-2d", ideal: [naturaleza, familias], momento: [manana], temporada: [primavera, verano, otono], entorno: exterior }
+parque-natural-zona-volcanica-garrotxa: { acceso: libre, dura: dia, ideal: [senderismo, familias], momento: [manana], temporada: [otono, primavera], entorno: exterior }
+
+# ---- Rutas (sin acceso: cada parada tiene el suyo) ----
+miro: { dura: "3-7d", ideal: [arte], momento: [cualquiera], temporada: [todo], entorno: mixto }
+coche-costa-este-espana: { dura: "7-10d", ideal: [familias, parejas], momento: [cualquiera], temporada: [primavera, verano, otono], entorno: exterior }
+ruta-interior-norte-espana: { dura: "5-7d", ideal: [parejas, gastronomia], momento: [cualquiera], temporada: [primavera, otono], entorno: mixto }
+santiago-compostela-un-dia-cultural: { dura: "1d", ideal: [historia, arte], momento: [manana], temporada: [todo], entorno: mixto }
+valencia-dos-dias: { dura: "2d", ideal: [parejas, familias], momento: [cualquiera], temporada: [todo], entorno: mixto }
+zaragoza-dos-dias: { dura: "2d", ideal: [parejas, historia], momento: [cualquiera], temporada: [todo], entorno: mixto }
+salamanca-un-dia: { dura: "1d", ideal: [todos, historia], momento: [manana], temporada: [todo], entorno: mixto }
+dos-dias-santander: { dura: "2d", ideal: [parejas, familias], momento: [cualquiera], temporada: [primavera, verano, otono], entorno: mixto }
+barcelona-dos-dias: { dura: "2d", ideal: [parejas, arquitectura], momento: [cualquiera], temporada: [todo], entorno: mixto }
+bilbao-dos-dias: { dura: "2d", ideal: [arte, gastronomia], momento: [cualquiera], temporada: [todo], entorno: mixto }
+sevilla-dos-dias: { dura: "2d", ideal: [parejas, historia], momento: [cualquiera], temporada: [primavera, otono, invierno], entorno: mixto }
+madrid-dos-dias: { dura: "2d", ideal: [arte, parejas], momento: [cualquiera], temporada: [todo], entorno: mixto }
+planes-semana-espana-verde: { dura: "7d", ideal: [naturaleza, gastronomia], momento: [cualquiera], temporada: [primavera, verano, otono], entorno: mixto }
+ciudades-villas-medievales-espana: { dura: "3-7d", ideal: [historia, parejas], momento: [cualquiera], temporada: [primavera, otono], entorno: mixto }
+via-plata: { dura: "5-10d", ideal: [historia, aventura], momento: [cualquiera], temporada: [primavera, otono], entorno: mixto }
+velero-baleares: { dura: "7d", ideal: [aventura, parejas], momento: [cualquiera], temporada: [verano, primavera, otono], entorno: exterior }
+camino-lengua-castellana: { dura: "5-7d", ideal: [historia], momento: [cualquiera], temporada: [primavera, otono], entorno: mixto }
+ruta-canal-castilla: { dura: "3-5d", ideal: [naturaleza, familias], momento: [manana], temporada: [primavera, otono], entorno: exterior }
+don-quijote: { dura: "2-4d", ideal: [historia, parejas], momento: [cualquiera], temporada: [primavera, otono], entorno: mixto }
+legado-andalusi: { dura: "5-7d", ideal: [historia, arquitectura], momento: [cualquiera], temporada: [primavera, otono], entorno: mixto }
+camino-santiago-fisterra-muxia: { dura: "4-6d", ideal: [senderismo, naturaleza], momento: [primera], temporada: [primavera, verano, otono], entorno: exterior }
+
+# ---- Actividades ----
+barranquismo-familia-sierra-guara: { acceso: pago, dura: medio, ideal: [aventura, familias], momento: [manana], temporada: [verano], entorno: exterior }
+bulnes-funicular-cueva-queso-cabrales-oviedo: { acceso: pago, dura: medio-dia, ideal: [gastronomia, familias], momento: [manana], temporada: [primavera, verano, otono], entorno: mixto }

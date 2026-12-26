@@ -183,6 +183,27 @@ p { margin: 0 0 1em; max-width: var(--measure); }
 .facts dt { font-weight: 600; color: var(--ink-soft); font-size: 0.9375rem; }
 .facts dd { margin: 0; }
 @media (max-width: 30rem) { .facts { grid-template-columns: 1fr; gap: 0.15rem; } .facts dd { margin-bottom: 0.8rem; } }
+/* Lugares: datos prácticos en rejilla y «Completa tu plan» */
+.place-line { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; margin-top: 1rem; font-size: 0.9375rem; }
+.place-facts { margin: 2rem 0; padding: clamp(1.25rem, 4vw, 2rem); background: var(--surface); border-radius: var(--r-xl); box-shadow: var(--shadow); }
+.place-facts dl { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem 1.5rem; margin: 0; }
+.place-facts dl > div { display: grid; grid-template-columns: 1.25rem 1fr; column-gap: 0.65rem; align-content: start; }
+.place-facts svg { width: 1.25rem; height: 1.25rem; margin-top: 0.1rem; color: var(--ink-soft); }
+.place-facts dt { color: var(--ink-soft); font-size: 0.9375rem; }
+.place-facts dd { grid-column: 2; margin: 0.1rem 0 0; font-weight: 600; line-height: 1.35; overflow-wrap: break-word; hyphens: auto; min-width: 0; }
+.place-facts__foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+.place-facts__foot p { flex: 1 1 16rem; margin: 0; font-size: 0.875rem; }
+@media (max-width: 30rem) { .place-facts { padding: 1.25rem 1rem; } .place-facts dl { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.2rem 0.75rem; } .place-facts dl > div { grid-template-columns: 1.125rem minmax(0, 1fr); column-gap: 0.5rem; } .place-facts svg { width: 1.125rem; height: 1.125rem; } .place-facts dd { font-size: 0.9375rem; } .place-facts dt { font-size: 0.875rem; } }
+.plan-next { margin-block: 2.5rem; }
+.plan-next h2 { font-size: clamp(1.4rem, 3vw, 1.75rem); letter-spacing: -0.03em; margin-bottom: 1rem; }
+.plan-next ul { list-style: none; margin: 0; padding: 0.35rem clamp(1.25rem, 3.5vw, 2rem); background: var(--surface); border-radius: var(--r-xl); box-shadow: var(--shadow); }
+.plan-next li { position: relative; display: flex; align-items: center; gap: 1rem; padding-block: 0.9rem; border-top: 1px solid var(--line); }
+.plan-next li:first-child { border-top: 0; }
+.plan-next img { flex: none; width: 4.5rem; height: 4.5rem; object-fit: cover; border-radius: var(--r-md); }
+.plan-next a { font-weight: 600; color: var(--ink); text-decoration: none; }
+.plan-next a::after { content: ''; position: absolute; inset: 0; }
+.plan-next li:hover a { color: var(--link); text-decoration: underline; }
+.plan-next .plan-meta { margin: 0.15rem 0 0; }
 .notice { border-radius: var(--r-lg); padding: 0.85rem 1.1rem; margin: 1.5rem 0; background: #fff6d6; color: #5c4600; font-size: 0.9375rem; max-width: var(--measure); }
 .button { display: inline-flex; align-items: center; justify-content: center; min-height: 2.75rem; background: var(--accent); color: var(--accent-ink); padding: 0.6rem 1.4rem; border-radius: 999px; text-decoration: none; border: 0; font: inherit; font-weight: 600; letter-spacing: -0.01em; cursor: pointer; transition: filter 0.15s, transform 0.15s; }
 .button:hover { filter: brightness(0.96); transform: translateY(-1px); }
@@ -201,6 +222,7 @@ p { margin: 0 0 1em; max-width: var(--measure); }
 
 /* Ficha ampliada: imagen, texto y preguntas frecuentes */
 .plan-figure { margin: 1.75rem 0 0; }
+.plan-figure figcaption { margin-top: 0.5rem; font-size: 0.8125rem; color: var(--ink-soft); }
 .plan-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin: 1rem 0 0; }
 .plan-gallery figure { margin: 0; }
 .plan-gallery img { display: block; width: 100%; height: auto; border-radius: var(--r-xl); box-shadow: var(--shadow); }
@@ -502,3 +524,19 @@ html:not(.navidad) .widget-navidad { display: none; } /* pasado el 6 de enero, a
 .to-top:hover, .to-top:focus-visible { opacity: 1; background: var(--accent); color: var(--accent-ink); }
 @media (prefers-reduced-motion: reduce) { .to-top { transition: none; transform: none; } }
 @media print { .to-top { display: none; } }
+
+/* ---------- Escapadas de un día ---------- */
+.getaway-picks, .getaways { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--gap); grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); }
+.getaways { grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); }
+.getaway-picks li, .getaways > li { background: var(--surface); border-radius: var(--r-lg); box-shadow: var(--shadow); padding: 1.25rem 1.4rem; }
+.getaway-picks h3, .getaways h3 { margin: 0 0 0.35rem; font-size: var(--s1); letter-spacing: -0.025em; }
+.getaway-picks p, .getaways p { margin: 0; font-size: 0.9375rem; line-height: 1.55; }
+.getaways > li { display: flex; flex-direction: column; scroll-margin-top: 5rem; }
+.getaways > li[hidden] { display: none; }
+.getaways > li:target { box-shadow: 0 0 0 3px var(--accent), var(--shadow); }
+.getaways .plan-meta { margin-bottom: 0.6rem; }
+.getaways .getaway-foot { margin-top: auto; padding-top: 0.8rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.6rem; }
+.getaway-n { display: inline-grid; place-items: center; min-width: 1.7rem; height: 1.7rem; margin-right: 0.5rem; border-radius: 999px; background: var(--accent); color: var(--accent-ink); font-size: 0.875rem; letter-spacing: 0; }
+.getaway-filters { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-bottom: 1.5rem; }
+.getaway-filters[hidden] { display: none; }
+.getaway-filters p { margin: 0 0 0 0.5rem; font-size: 0.9375rem; }

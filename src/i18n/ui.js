@@ -44,6 +44,7 @@ export const url = {
   places: (l) => `${pre(l)}${SEG[l].places}/`,
   ccaa: (l, c) => `${pre(l)}${SEG[l].places}/${c}/`,
   province: (l, c, p) => `${pre(l)}${SEG[l].places}/${c}/${p}/`,
+  getaways: (l, c, p) => `${url.province(l, c, p)}escapadas/`, // solo existe en español
   museums: (l) => `${pre(l)}${SEG[l].museums}/`,
   routes: (l) => `${pre(l)}${SEG[l].routes}/`,
   parks: (l) => `${pre(l)}${SEG[l].parks}/`,
@@ -74,6 +75,7 @@ export function routeUrl(l, r) {
     case 'places': return url.places(l);
     case 'ccaa': return url.ccaa(l, r.c);
     case 'province': return url.province(l, r.c, r.s);
+    case 'getaways': return url.getaways(l, r.c, r.s);
     case 'museums': return url.museums(l);
     case 'routes': return url.routes(l);
     case 'parks': return url.parks(l);

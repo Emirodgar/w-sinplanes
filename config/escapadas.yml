@@ -1,0 +1,300 @@
+# Escapadas de un día: catálogo de pueblos y lugares, y las ciudades desde las que se sale. Solo en castellano.
+# ------------------------------------------------------------
+# `ciudades` genera una página cada una: /lugares/<comunidad>/<provincia>/escapadas/. No hay que decir qué destinos lleva:
+# entran solos todos los del catálogo que están a `max` minutos en coche o menos (y a más de 15).
+# Los tiempos salen de config/escapadas-rutas.json. Al añadir o mover un destino o una ciudad: npm run escapadas-rutas (usa red).
+#
+# ciudades:  id (el de la página), nombre, provincia (como en geo.json), geo [lat, lon], max (minutos), intro,
+#            elige: tres propuestas { para, id, porque }; faq: { p, r }
+# destinos (una línea por destino, para poder revisarlo de un vistazo):
+#   id, nombre, lugar: [Provincia, Municipio], geo: [lat, lon], tipo: pueblo | ciudad | naturaleza | monumento
+#   para:  a qué circunstancias responde: pareja, ninos, lluvia (hay bastante que ver a cubierto). Puede ir vacío.
+#   dura:  medio (media jornada) | dia
+#   plan:  opcional, id de un plan o lugar que ya tiene ficha en la web (se enlaza)
+#   texto: por qué ir y un consejo. Sin horarios ni precios: cambian.
+
+ciudades:
+  - id: madrid
+    nombre: Madrid
+    provincia: Madrid
+    geo: [40.4168, -3.7038]
+    max: 120
+    intro: "Madrid tiene a menos de hora y media seis lugares Patrimonio de la Humanidad, y una sierra entera para cuando apetece monte. Aquí van las escapadas que caben en un día, ordenadas por lo que se tarda en coche."
+    elige:
+      - { para: "Con niños", id: manzanares-el-real, porque: "castillo por la mañana y La Pedriza después, sin pasar mucho rato en el coche" }
+      - { para: "En pareja", id: pedraza, porque: "es un pueblo pequeño y amurallado, para pasear sin prisa y quedarse a comer" }
+      - { para: "Si llueve", id: toledo, porque: "entre la catedral, las sinagogas y los museos se llena el día casi sin pisar la calle" }
+    faq:
+      - { p: "¿Qué escapadas se pueden hacer desde Madrid sin coche?", r: "Toledo, Segovia, Ávila, Aranjuez, El Escorial, Alcalá de Henares, Sigüenza y Cuenca tienen tren. A Cuenca solo se llega en alta velocidad. Su estación y la de alta velocidad de Segovia quedan a las afueras, y hay que tomar un autobús hasta el centro." }
+      - { p: "¿Qué pueblo cerca de Madrid es mejor para ir a comer?", r: "Chinchón y Pedraza son dos clásicos: asados y plaza Mayor en los dos. En fin de semana conviene reservar mesa con días de antelación." }
+      - { p: "¿Dónde ir si solo tengo media jornada?", r: "Alcalá de Henares, Manzanares el Real, El Escorial y Aranjuez son los más cercanos y se ven bien en una mañana o una tarde." }
+  - id: barcelona
+    nombre: Barcelona
+    provincia: Barcelona
+    geo: [41.3874, 2.1686]
+    max: 115
+    intro: "Desde Barcelona se llega en poco más de una hora a la montaña, a la costa y a varios pueblos medievales. Estas son las escapadas de un día que propondríamos, de la más cercana a la más lejana."
+    elige:
+      - { para: "Con niños", id: montserrat, porque: "subir en cremallera o en teleférico ya es media excursión, y arriba hay paseos fáciles" }
+      - { para: "En pareja", id: besalu, porque: "se entra por un puente medieval y se recorre sin mapa en una tarde" }
+      - { para: "Si llueve", id: figueres, porque: "el Teatro-Museo Dalí da para toda la mañana" }
+    faq:
+      - { p: "¿Qué escapadas se pueden hacer desde Barcelona en tren?", r: "Sitges, Tarragona, Girona y Figueres tienen estación. A Montserrat se va en tren y se termina de subir en cremallera o en teleférico. Vic también tiene, pero la línea R3 está en obras y parte del trayecto se hace en autobús: consulta Rodalies antes de salir." }
+      - { p: "¿Qué pueblo medieval está más cerca de Barcelona?", r: "Cardona, Montblanc, Rupit y Besalú son buenos candidatos. Los cuatro se ven en medio día, así que se pueden combinar con otra parada." }
+      - { p: "¿Cuándo es mejor ir a la costa?", r: "Fuera de julio y agosto. Sitges y Tossa de Mar se disfrutan más en primavera, en otoño o en un día soleado de invierno, con menos coches y más sitio para aparcar." }
+  - id: valencia
+    nombre: Valencia
+    provincia: Valencia
+    geo: [39.4699, -0.3763]
+    max: 110
+    intro: "La Albufera está a un paso, y tierra adentro hay castillos, aguas termales y desfiladeros con puentes colgantes. Estas son las escapadas de un día desde Valencia, ordenadas por tiempo de coche."
+    elige:
+      - { para: "Con niños", id: albufera, porque: "está muy cerca y el paseo en barca gusta a cualquier edad" }
+      - { para: "En pareja", id: bocairent, porque: "sus cuestas, sus cuevas y su barrio medieval piden un paseo largo" }
+      - { para: "Con amigos", id: chulilla, porque: "la ruta de los puentes colgantes se hace en grupo y acaba comiendo en el pueblo" }
+    faq:
+      - { p: "¿Qué escapadas se pueden hacer desde Valencia en transporte público?", r: "Sagunto, Xàtiva, Gandia y Cullera tienen tren. A El Palmar, en la Albufera, se puede ir en autobús. Las líneas de Requena y Segorbe llevan tiempo cortadas y se cubren por carretera: mira en Renfe cómo está el servicio antes de contar con ellas." }
+      - { p: "¿Dónde bañarse en el interior cerca de Valencia?", r: "En Montanejos, donde el agua de la Fuente de los Baños mana templada todo el año. En verano hay control de aforo y la entrada es de pago: cómprala con unos días de margen en la web de turismo de Montanejos." }
+      - { p: "¿Qué ver cerca de Valencia en medio día?", r: "La Albufera, Sagunto y Cullera son las opciones más rápidas." }
+  - id: sevilla
+    nombre: Sevilla
+    provincia: Sevilla
+    geo: [37.3891, -5.9845]
+    max: 120
+    intro: "Desde Sevilla se puede ir a una ciudad romana, a un pueblo blanco, a la sierra o a la bahía de Cádiz y volver a cenar. Estas son las escapadas de un día, de la más cercana a la más lejana."
+    elige:
+      - { para: "Con niños", id: aracena, porque: "la Gruta de las Maravillas se visita por debajo del pueblo y no se olvida" }
+      - { para: "En pareja", id: carmona, porque: "está cerca, tiene murallas y un atardecer largo sobre la vega" }
+      - { para: "Si llueve", id: cordoba, porque: "la Mezquita-Catedral es de las visitas que justifican el viaje con cualquier tiempo" }
+    faq:
+      - { p: "¿Qué escapadas se pueden hacer desde Sevilla en tren?", r: "Córdoba, Jerez de la Frontera, Cádiz y Osuna tienen tren. A Itálica, en Santiponce, se llega en autobús metropolitano." }
+      - { p: "¿Dónde ir cerca de Sevilla cuando hace mucho calor?", r: "A la costa, con Cádiz como opción más completa, o a la sierra: en Aracena y Cazalla suele refrescar más por la noche. Écija, Osuna y Córdoba es mejor dejarlas para primavera, otoño o invierno." }
+      - { p: "¿Qué ver cerca de Sevilla en medio día?", r: "Itálica y Carmona. Las dos están muy cerca y se ven en una mañana." }
+  - id: zaragoza
+    nombre: Zaragoza
+    provincia: Zaragoza
+    geo: [41.6488, -0.8891]
+    max: 120
+    intro: "Zaragoza queda en medio de casi todo: el mudéjar al sur, las Cinco Villas al norte y el Prepirineo a hora y media. Estas son las escapadas de un día, ordenadas por tiempo de coche."
+    elige:
+      - { para: "Con niños", id: monasterio-de-piedra, porque: "el paseo entre cascadas y grutas es corto, variado y se hace a pie sin dificultad" }
+      - { para: "En pareja", id: alquezar, porque: "un pueblo en alto, un río debajo y pasarelas para bajar a verlo" }
+      - { para: "Si llueve", id: huesca, porque: "la catedral, San Pedro el Viejo y el tapeo se hacen con paraguas sin problema" }
+    faq:
+      - { p: "¿Qué escapadas se pueden hacer desde Zaragoza en tren?", r: "Huesca, Calatayud y Tudela tienen tren. La línea de Teruel está cerrada por obras desde febrero de 2025 y Renfe hace el viaje en autobús. Para los pueblos del Prepirineo y las Cinco Villas hace falta coche." }
+      - { p: "¿Se puede visitar el Pueblo Viejo de Belchite por libre?", r: "La visita que se ofrece es guiada, dura alrededor de hora y media y tiene pases a horas fijas. Las entradas se compran en la web de Belchite; hazlo antes de ir." }
+      - { p: "¿Dónde ver mudéjar cerca de Zaragoza?", r: "En Calatayud, Tarazona, Daroca y Teruel. El mudéjar de Aragón es Patrimonio Mundial, y Teruel conserva sus torres más conocidas." }
+  - id: malaga
+    nombre: Málaga
+    provincia: Málaga
+    geo: [36.7213, -4.4214]
+    max: 120
+    intro: "Pueblos blancos, el Caminito del Rey, la Alhambra o una playa con acantilados: desde Málaga todo eso cabe en un día. Aquí están las escapadas, de la más cercana a la más lejana."
+    elige:
+      - { para: "Con niños", id: nerja, porque: "las cuevas son enormes y después queda la playa" }
+      - { para: "En pareja", id: frigiliana, porque: "su barrio morisco es de los más bonitos de la Axarquía" }
+      - { para: "Con amigos", id: caminito-del-rey, porque: "es la excursión que todo el mundo tiene pendiente; reservad con antelación" }
+    faq:
+      - { p: "¿Qué escapadas se pueden hacer desde Málaga en tren?", r: "Antequera, Córdoba y Granada tienen tren, y al Caminito del Rey se llega por la estación de El Chorro. La línea de Ronda está en obras y Renfe cubre parte del trayecto por carretera, así que consulta el servicio antes de ir. A Nerja y a Marbella se va en autobús." }
+      - { p: "¿Hay que reservar para el Caminito del Rey?", r: "Es lo recomendable. La entrada se compra en la web oficial, con día y hora. En taquilla solo se venden las que queden libres. Los menores de 8 años no pueden entrar, y a los demás niños les piden un documento que acredite la edad." }
+      - { p: "¿Qué pueblo blanco está más cerca de Málaga?", r: "Mijas es de los más cómodos. Comares y Frigiliana, en la Axarquía, son más tranquilos y tienen mejores vistas de montaña." }
+  - id: bilbao
+    nombre: Bilbao
+    provincia: Bizkaia
+    geo: [43.263, -2.935]
+    max: 100
+    intro: "Desde Bilbao, en hora y media como mucho hay acantilados, puertos pesqueros, San Sebastián, Santander y las bodegas de Rioja Alavesa. Estas son las escapadas de un día, ordenadas por tiempo de coche."
+    elige:
+      - { para: "Con niños", id: gernika, porque: "se ve andando, tiene un museo pensado para entender lo que pasó y la ría de Urdaibai al lado" }
+      - { para: "En pareja", id: laguardia, porque: "murallas, calles sin coches y bodegas bajo tierra" }
+      - { para: "Si llueve", id: vitoria-gasteiz, porque: "tiene buenos museos y soportales, y se come de pintxos bajo techo" }
+    faq:
+      - { p: "¿Hay que reservar para San Juan de Gaztelugatxe?", r: "Algunos días sí: todo el verano, Semana Santa, los puentes y muchos fines de semana de primavera y otoño. La entrada es gratuita y con hora; el resto del año el acceso es libre. El calendario está en la web de la Diputación de Bizkaia." }
+      - { p: "¿Qué escapadas se pueden hacer desde Bilbao en transporte público?", r: "A San Sebastián, Vitoria-Gasteiz, Santander y Castro-Urdiales se va en autobús. A Gernika se llega en tren, y al Puente Bizkaia, en metro." }
+      - { p: "¿Qué pueblo costero está más cerca de Bilbao?", r: "Castro-Urdiales, ya en Cantabria, y Bermeo. Si tienes más tiempo, sigue hasta Lekeitio." }
+  - id: granada
+    nombre: Granada
+    provincia: Granada
+    geo: [37.1773, -3.5986]
+    max: 110
+    intro: "La Alpujarra, la costa tropical, las cuevas de Guadix y el Renacimiento de Úbeda y Baeza quedan a una distancia razonable de Granada. Estas son las escapadas de un día, de la más cercana a la más lejana."
+    elige:
+      - { para: "Con niños", id: guadix, porque: "ver un barrio entero de casas cueva les llama más la atención que cualquier palacio" }
+      - { para: "En pareja", id: ubeda, porque: "dos o tres plazas renacentistas, aceite de oliva y calma" }
+      - { para: "Para caminar", id: capileira, porque: "de sus calles salen senderos por el barranco de Poqueira" }
+    faq:
+      - { p: "¿Cuál es la playa más cercana a Granada?", r: "Las de Salobreña y Motril son las más rápidas por autovía. Almuñécar queda un poco más allá." }
+      - { p: "¿Se puede ver la Alpujarra en un día?", r: "Sí, si te centras en el barranco de Poqueira: Pampaneira, Bubión y Capileira están muy cerca entre sí. La carretera tiene muchas curvas, así que sal pronto." }
+      - { p: "¿Qué escapadas se pueden hacer desde Granada en transporte público?", r: "Hay tren a Guadix, Antequera y Málaga, y autobús a Jaén, Úbeda, Baeza, Almuñécar, Salobreña y los pueblos de la Alpujarra." }
+  - id: valladolid
+    nombre: Valladolid
+    provincia: Valladolid
+    geo: [41.6523, -4.7245]
+    max: 95
+    intro: "Castillos, bodegas, románico y un pueblo lleno de librerías: alrededor de Valladolid, la mayoría está a menos de una hora. Estas son las escapadas de un día, ordenadas por tiempo de coche."
+    elige:
+      - { para: "Con niños", id: penafiel, porque: "el castillo parece un barco de piedra y se ve desde lejos" }
+      - { para: "En pareja", id: uruena, porque: "librerías, murallas y una puesta de sol sobre Tierra de Campos" }
+      - { para: "Si llueve", id: medina-de-rioseco, porque: "sus iglesias y museos guardan más arte del que uno espera" }
+    faq:
+      - { p: "¿Qué pueblo de Valladolid es el de los libros?", r: "Urueña. Es una villa amurallada con más librerías que bares, y tiene además museos dedicados al libro y a la música tradicional." }
+      - { p: "¿Qué escapadas se pueden hacer desde Valladolid en tren?", r: "Palencia, Medina del Campo, Segovia, Burgos y Salamanca tienen tren. En Segovia, la estación de alta velocidad queda a las afueras." }
+      - { p: "¿Dónde visitar bodegas cerca de Valladolid?", r: "En Peñafiel, para Ribera del Duero, y en Toro, para vinos con más cuerpo. La mayoría de las bodegas pide reserva." }
+  - id: salamanca
+    nombre: Salamanca
+    provincia: Salamanca
+    geo: [40.9701, -5.6635]
+    max: 100
+    intro: "La Sierra de Francia, los cañones del Duero y varias ciudades amuralladas quedan entre una hora y hora y media de Salamanca. Estas son las escapadas de un día que propondríamos, de la más cercana a la más lejana."
+    elige:
+      - { para: "Con niños", id: ciudad-rodrigo, porque: "se puede dar la vuelta completa a la muralla y todo está cerca" }
+      - { para: "En pareja", id: mogarraz, porque: "es pequeño, tranquilo y sus fachadas te miran: están llenas de retratos de los vecinos" }
+      - { para: "Si llueve", id: zamora, porque: "tiene una colección de iglesias románicas a pocos minutos unas de otras" }
+    faq:
+      - { p: "¿Qué pueblos de la Sierra de Francia se pueden ver en un día?", r: "La Alberca, Mogarraz, Miranda del Castañar y San Martín del Castañar están muy cerca entre sí. Con calma, dos por la mañana y uno por la tarde es un buen ritmo." }
+      - { p: "¿Qué ver cerca de Salamanca en medio día?", r: "Alba de Tormes y Ledesma son los más próximos: los dos están junto al río Tormes y se recorren en una mañana." }
+      - { p: "¿Qué escapadas se pueden hacer desde Salamanca sin coche?", r: "Hay autobús a Zamora, Ávila, Ciudad Rodrigo, Béjar y Alba de Tormes, y tren a Ávila, Medina del Campo y Valladolid. Para los pueblos de la sierra, lo práctico es el coche." }
+
+destinos:
+  # ---- Centro ----
+  - { id: segovia, nombre: Segovia, lugar: [Segovia, Segovia], geo: [40.9481, -4.1183], tipo: ciudad, para: [pareja, ninos, lluvia], dura: dia, texto: "El acueducto romano, la catedral y el Alcázar quedan en línea, así que se ve entera andando. Baja hasta la pradera de San Marcos para tener la mejor vista del Alcázar." }
+  - { id: la-granja, nombre: "La Granja de San Ildefonso", lugar: [Segovia, Real Sitio de San Ildefonso], geo: [40.9008, -4.0053], tipo: monumento, para: [pareja, ninos], dura: medio, texto: "Un palacio real con jardines y fuentes monumentales al pie de la sierra. Las fuentes solo corren en fechas concretas, y en 2026 se suspendieron antes de tiempo por falta de agua: míralo antes de ir si vas por ellas." }
+  - { id: pedraza, nombre: Pedraza, lugar: [Segovia, Pedraza], geo: [41.1303, -3.8111], tipo: pueblo, para: [pareja], dura: medio, texto: "Villa amurallada con una sola puerta de entrada, plaza porticada y castillo. Es pequeña, así que combínala con una comida larga o con Segovia." }
+  - { id: cuellar, nombre: Cuéllar, lugar: [Segovia, Cuéllar], geo: [41.4009, -4.3136], tipo: pueblo, para: [ninos], dura: medio, texto: "Su castillo-palacio, la muralla y las iglesias mudéjares ocupan bien una mañana. Alrededor, todo es mar de pinares." }
+  - { id: coca, nombre: Coca, lugar: [Segovia, Coca], geo: [41.2178, -4.5222], tipo: pueblo, para: [ninos], dura: medio, texto: "El castillo de Coca, de ladrillo y con foso, es una de las grandes obras del gótico mudéjar. La visita es corta y encaja bien con Cuéllar." }
+  - { id: toledo, nombre: Toledo, lugar: [Toledo, Toledo], geo: [39.8667, -4.0333], tipo: ciudad, para: [pareja, lluvia], dura: dia, texto: "Catedral, sinagogas, mezquita y pintura del Greco dentro del mismo casco. Hay muchas cuestas: calzado cómodo y, al final, la vista desde el mirador del Valle." }
+  - { id: consuegra, nombre: Consuegra, lugar: [Toledo, Consuegra], geo: [39.4619, -3.6064], tipo: pueblo, para: [ninos], dura: medio, texto: "Una hilera de molinos de viento sobre el cerro Calderico, con el castillo al lado. Ve a última hora: el atardecer desde arriba es la mejor parte." }
+  - { id: aranjuez, nombre: Aranjuez, lugar: [Madrid, Aranjuez], geo: [40.0333, -3.6028], tipo: ciudad, para: [pareja, ninos], dura: dia, texto: "Palacio Real y jardines junto al Tajo, declarados paisaje cultural Patrimonio Mundial. En primavera y otoño los jardines ganan mucho." }
+  - { id: el-escorial, nombre: "San Lorenzo de El Escorial", lugar: [Madrid, San Lorenzo de El Escorial], geo: [40.5936, -4.1428], tipo: monumento, para: [pareja, lluvia], dura: dia, texto: "El monasterio de Felipe II necesita un par de horas largas entre basílica, panteón y biblioteca. Si queda tiempo, sube a la Silla de Felipe II o pasea por el bosque de La Herrería." }
+  - { id: alcala-de-henares, nombre: "Alcalá de Henares", lugar: [Madrid, Alcalá de Henares], geo: [40.4818, -3.3643], tipo: ciudad, para: [ninos, lluvia], dura: medio, texto: "La ciudad de Cervantes y de la universidad de Cisneros, con una de las calles con soportales más largas de España. Es llana y cómoda para ir con carrito." }
+  - { id: chinchon, nombre: Chinchón, lugar: [Madrid, Chinchón], geo: [40.1394, -3.4264], tipo: pueblo, para: [pareja], dura: medio, texto: "Su plaza Mayor, redonda e irregular, está rodeada de balcones de madera. El plan es sencillo: paseo, comida con vistas a la plaza y anís." }
+  - { id: patones, nombre: "Patones de Arriba", lugar: [Madrid, Patones], geo: [40.866, -3.4928], tipo: pueblo, para: [pareja], dura: medio, texto: "Un pueblo de pizarra negra encajado en un barranco. Los fines de semana es difícil aparcar arriba; se puede subir a pie desde Patones de Abajo." }
+  - { id: buitrago, nombre: "Buitrago del Lozoya", lugar: [Madrid, Buitrago del Lozoya], geo: [40.9919, -3.6389], tipo: pueblo, para: [ninos], dura: medio, texto: "Conserva la muralla casi completa, rodeada por un meandro del Lozoya. Tiene también un pequeño Museo Picasso, con obras que el pintor regaló a su barbero." }
+  - { id: rascafria, nombre: "Rascafría y El Paular", lugar: [Madrid, Rascafría], geo: [40.9047, -3.8794], tipo: naturaleza, para: [ninos], dura: dia, plan: parque-nacional-sierra-guadarrama, texto: "Puerta al valle del Lozoya: monasterio de El Paular, bosque y paseos fáciles junto al río. En otoño y con nieve se llena, así que madruga." }
+  - { id: manzanares-el-real, nombre: "Manzanares el Real y La Pedriza", lugar: [Madrid, Manzanares el Real], geo: [40.7272, -3.8611], tipo: naturaleza, para: [ninos], dura: dia, plan: parque-nacional-sierra-guadarrama, texto: "Un castillo del siglo XV muy bien conservado y, detrás, el laberinto de granito de La Pedriza. El acceso en coche a La Pedriza tiene cupo y no se reserva: cuando se llena, cierran la barrera. Llega temprano." }
+  - { id: siguenza, nombre: Sigüenza, lugar: [Guadalajara, Sigüenza], geo: [41.0692, -2.6392], tipo: pueblo, para: [pareja], dura: dia, texto: "Una ciudad medieval de bolsillo, con la catedral donde descansa el Doncel y un castillo convertido en parador. Se recorre cuesta arriba, de la Alameda al castillo." }
+  - { id: brihuega, nombre: Brihuega, lugar: [Guadalajara, Brihuega], geo: [40.7606, -2.8692], tipo: pueblo, para: [pareja], dura: medio, texto: "Murallas, jardines y una fuente con doce caños. En julio florecen los campos de lavanda de los alrededores, y es cuando más gente hay." }
+  - { id: cuenca, nombre: Cuenca, lugar: [Cuenca, Cuenca], geo: [40.0717, -2.1344], tipo: ciudad, para: [pareja, lluvia], dura: dia, texto: "Las Casas Colgadas, el puente de San Pablo y el Museo de Arte Abstracto Español, sobre la hoz del Huécar. Quien tenga vértigo puede ver las casas desde abajo." }
+  - { id: avila, nombre: Ávila, lugar: [Ávila, Ávila], geo: [40.6543, -4.6962], tipo: ciudad, para: [pareja, ninos], dura: dia, texto: "Se puede caminar por lo alto de buena parte de su muralla medieval. Para la foto completa, acércate al humilladero de los Cuatro Postes. Lleva abrigo: es la capital de provincia más alta de España." }
+
+  # ---- Castilla y León y norte de Extremadura ----
+  - { id: salamanca, nombre: Salamanca, lugar: [Salamanca, Salamanca], geo: [40.965, -5.6642], tipo: ciudad, para: [pareja, lluvia], dura: dia, plan: salamanca-un-dia, texto: "Dos catedrales, la universidad y una Plaza Mayor que cambia de color al caer la tarde. Quédate hasta que enciendan las luces." }
+  - { id: alba-de-tormes, nombre: "Alba de Tormes", lugar: [Salamanca, Alba de Tormes], geo: [40.8247, -5.5161], tipo: pueblo, para: [], dura: medio, texto: "La villa ducal donde murió santa Teresa, con un torreón de los duques de Alba y un puente de origen medieval sobre el Tormes. Mañana tranquila y vuelta a comer." }
+  - { id: ledesma, nombre: Ledesma, lugar: [Salamanca, Ledesma], geo: [41.0875, -6], tipo: pueblo, para: [pareja], dura: medio, texto: "Villa amurallada sobre un alto junto al Tormes. No te vayas sin probar sus rosquillas ni sin bajar a ver el pueblo desde el río." }
+  - { id: ciudad-rodrigo, nombre: "Ciudad Rodrigo", lugar: [Salamanca, Ciudad Rodrigo], geo: [40.5992, -6.5289], tipo: pueblo, para: [pareja, ninos], dura: dia, texto: "Murallas que se recorren por arriba, catedral, palacios y farinato para comer. En Carnaval se transforma con el Carnaval del Toro." }
+  - { id: la-alberca, nombre: "La Alberca", lugar: [Salamanca, La Alberca], geo: [40.4892, -6.1111], tipo: pueblo, para: [pareja, ninos], dura: dia, plan: reserva-biosfera-sierras-bejar-francia, texto: "Casas de entramado de madera y piedra, y un cerdo que pasea suelto parte del año. Súmale la subida a la Peña de Francia, que se hace en coche." }
+  - { id: mogarraz, nombre: Mogarraz, lugar: [Salamanca, Mogarraz], geo: [40.4919, -6.0528], tipo: pueblo, para: [pareja], dura: medio, texto: "Cientos de retratos de vecinos cuelgan de sus fachadas. Del pueblo sale el Camino del Agua, una ruta circular con obras de arte entre Mogarraz y Monforte." }
+  - { id: miranda-del-castanar, nombre: "Miranda del Castañar", lugar: [Salamanca, Miranda del Castañar], geo: [40.4842, -5.9972], tipo: pueblo, para: [pareja], dura: medio, texto: "Calles estrechas dentro de la muralla y un castillo a la entrada, junto a una plaza de toros de las más antiguas. Se ve en un par de horas." }
+  - { id: san-martin-del-castanar, nombre: "San Martín del Castañar", lugar: [Salamanca, San Martín del Castañar], geo: [40.5231, -6.0647], tipo: pueblo, para: [], dura: medio, texto: "Entramado serrano, plaza de toros antigua y las ruinas de un castillo que hoy acoge el centro de la Reserva de la Biosfera. Buen primer alto antes de La Alberca." }
+  - { id: candelario, nombre: Candelario, lugar: [Salamanca, Candelario], geo: [40.3681, -5.7444], tipo: pueblo, para: [pareja, ninos], dura: medio, texto: "Regaderas de agua que bajan por las calles y casas chacineras con sus batipuertas. Está casi pegado a Béjar, así que se visitan juntos." }
+  - { id: bejar, nombre: Béjar, lugar: [Salamanca, Béjar], geo: [40.3847, -5.7619], tipo: pueblo, para: [ninos], dura: medio, texto: "Pasado textil, un palacio ducal y el jardín renacentista de El Bosque. En invierno, la estación de La Covatilla queda muy cerca." }
+  - { id: arribes-aldeadavila, nombre: "Arribes del Duero en Aldeadávila", lugar: [Salamanca, Aldeadávila de la Ribera], geo: [41.2185, -6.6199], tipo: naturaleza, para: [ninos], dura: dia, texto: "El Duero encajado en un cañón, con Portugal enfrente. Hay miradores con acceso en coche y paseos en barco que conviene reservar." }
+  - { id: hervas, nombre: Hervás, lugar: [Cáceres, Hervás], geo: [40.2739, -5.8658], tipo: pueblo, para: [pareja], dura: dia, texto: "Uno de los barrios judíos mejor conservados de España, con casas de adobe y madera de castaño. En otoño, los bosques del Ambroz son el otro motivo para ir." }
+  - { id: zamora, nombre: Zamora, lugar: [Zamora, Zamora], geo: [41.5033, -5.7556], tipo: ciudad, para: [pareja, lluvia], dura: dia, texto: "Una de las mayores concentraciones de iglesias románicas de Europa y una catedral con cúpula de escamas junto al Duero. Todo se hace a pie." }
+  - { id: toro, nombre: Toro, lugar: [Zamora, Toro], geo: [41.52, -5.3947], tipo: pueblo, para: [pareja], dura: medio, texto: "La colegiata guarda un Pórtico de la Majestad que conserva su policromía. Detrás, un mirador sobre el Duero y, debajo, bodegas." }
+  - { id: valladolid, nombre: Valladolid, lugar: [Valladolid, Valladolid], geo: [41.652, -4.7286], tipo: ciudad, para: [ninos, lluvia], dura: dia, texto: "El Museo Nacional de Escultura y el Campo Grande, con sus pavos reales, dan para grandes y pequeños. Remata con tapas alrededor de la plaza Mayor." }
+  - { id: simancas, nombre: Simancas, lugar: [Valladolid, Simancas], geo: [41.5904, -4.8268], tipo: pueblo, para: [], dura: medio, texto: "Su castillo es la sede del Archivo General desde el siglo XVI. Pequeño y muy cercano, con un puente medieval sobre el Pisuerga." }
+  - { id: tordesillas, nombre: Tordesillas, lugar: [Valladolid, Tordesillas], geo: [41.5009, -5.0005], tipo: pueblo, para: [lluvia], dura: medio, texto: "El convento de Santa Clara, antes palacio, y las casas donde se negoció el Tratado que repartió el Atlántico entre Castilla y Portugal. Aquí pasó encerrada Juana I casi medio siglo." }
+  - { id: medina-del-campo, nombre: "Medina del Campo", lugar: [Valladolid, Medina del Campo], geo: [41.3085, -4.9151], tipo: pueblo, para: [ninos, lluvia], dura: medio, texto: "El castillo de La Mota, en ladrillo rojo, y el palacio donde murió Isabel la Católica. El Museo de las Ferias explica por qué aquí se movía el dinero de Europa." }
+  - { id: medina-de-rioseco, nombre: "Medina de Rioseco", lugar: [Valladolid, Medina de Rioseco], geo: [41.8831, -5.0428], tipo: pueblo, para: [ninos, lluvia], dura: medio, plan: ruta-canal-castilla, texto: "Soportales de madera, grandes iglesias y la dársena donde termina un ramal del Canal de Castilla. Se puede navegar en barco por el canal, salvo parones en invierno." }
+  - { id: uruena, nombre: Urueña, lugar: [Valladolid, Urueña], geo: [41.7269, -5.2033], tipo: pueblo, para: [pareja, lluvia], dura: medio, texto: "La Villa del Libro: librerías dentro de una muralla que se puede recorrer por arriba. Acércate a la ermita de la Anunciada, a los pies del pueblo." }
+  - { id: penafiel, nombre: Peñafiel, lugar: [Valladolid, Peñafiel], geo: [41.5975, -4.1228], tipo: pueblo, para: [pareja, ninos], dura: dia, texto: "Un castillo alargado sobre un cerro, con el Museo Provincial del Vino dentro. Abajo, la plaza del Coso, rodeada de balcones de madera." }
+  - { id: palencia, nombre: Palencia, lugar: [Palencia, Palencia], geo: [42.0167, -4.5333], tipo: ciudad, para: [lluvia], dura: medio, texto: "Le llaman la Bella Desconocida a su catedral, que esconde una cripta visigoda. Al salir, la calle Mayor con soportales y el Cristo del Otero en lo alto." }
+  - { id: lerma, nombre: Lerma, lugar: [Burgos, Lerma], geo: [42.0264, -3.7556], tipo: pueblo, para: [pareja], dura: medio, texto: "Villa ducal del siglo XVII con un palacio enorme, hoy parador, y una plaza a su medida. Lechazo para comer y paseo por los soportales." }
+  - { id: burgos, nombre: Burgos, lugar: [Burgos, Burgos], geo: [42.3408, -3.6997], tipo: ciudad, para: [ninos, lluvia], dura: dia, texto: "La catedral gótica y el Museo de la Evolución Humana, dos visitas a cubierto que se complementan muy bien. Entre una y otra, el paseo del Espolón." }
+
+  # ---- Cataluña ----
+  - { id: montserrat, nombre: Montserrat, lugar: [Barcelona, Monistrol de Montserrat], geo: [41.5934, 1.8375], tipo: naturaleza, para: [pareja, ninos], dura: dia, texto: "Un monasterio metido entre agujas de roca, con senderos para todos los niveles. Se sube en coche, en cremallera o en teleférico." }
+  - { id: sitges, nombre: Sitges, lugar: [Barcelona, Sitges], geo: [41.2339, 1.8042], tipo: pueblo, para: [pareja, ninos], dura: dia, texto: "Playas, casas de indianos y el Cau Ferrat, la casa-museo de Santiago Rusiñol. Fuera del verano se pasea mucho mejor." }
+  - { id: sant-sadurni, nombre: "Sant Sadurní d'Anoia", lugar: [Barcelona, "Sant Sadurní d'Anoia"], geo: [41.4245, 1.7864], tipo: pueblo, para: [pareja], dura: medio, texto: "La capital del cava. El plan es visitar una bodega con cata, casi siempre con reserva; el tren para en el propio pueblo, y así nadie conduce." }
+  - { id: vic, nombre: Vic, lugar: [Barcelona, Vic], geo: [41.9304, 2.2546], tipo: ciudad, para: [lluvia], dura: medio, texto: "Plaza Mayor porticada con mercado los martes y los sábados, y un museo de arte medieval de primer nivel. Vuelve con un fuet." }
+  - { id: cardona, nombre: Cardona, lugar: [Barcelona, Cardona], geo: [41.9141, 1.681], tipo: pueblo, para: [ninos, lluvia], dura: dia, texto: "Un castillo en lo alto y, al lado, una montaña de sal que se visita por dentro, con guía y casco. Lleva algo de abrigo para la mina." }
+  - { id: rupit, nombre: Rupit, lugar: [Barcelona, Rupit i Pruit], geo: [42.0243, 2.4654], tipo: pueblo, para: [pareja, ninos], dura: medio, texto: "Casas de piedra, un puente colgante de madera y un sendero hasta el salto de Sallent. Se aparca a la entrada y se sigue a pie." }
+  - { id: girona, nombre: Girona, lugar: [Girona, Girona], geo: [41.9793, 2.8199], tipo: ciudad, para: [pareja, lluvia], dura: dia, texto: "La catedral y su escalinata, el barrio judío y las casas de colores sobre el Onyar. Sube a la muralla para ver los tejados." }
+  - { id: besalu, nombre: Besalú, lugar: [Girona, Besalú], geo: [42.1989, 2.6986], tipo: pueblo, para: [pareja], dura: medio, texto: "Se entra por un puente medieval con torre y ángulo incluido. Conserva unos baños judíos y se combina bien con la zona volcánica de la Garrotxa." }
+  - { id: figueres, nombre: Figueres, lugar: [Girona, Figueres], geo: [42.2666, 2.9638], tipo: ciudad, para: [ninos, lluvia], dura: medio, plan: teatro-museo-dali, texto: "El Teatro-Museo que Dalí diseñó para sí mismo, donde está enterrado. Compra la entrada por internet, ve a primera hora y evita los lunes: fuera del verano suele cerrar." }
+  - { id: tossa-de-mar, nombre: "Tossa de Mar", lugar: [Girona, Tossa de Mar], geo: [41.7198, 2.9312], tipo: pueblo, para: [pareja, ninos], dura: dia, texto: "Un recinto amurallado sobre la playa, con torres que dan directamente al mar. El tramo de carretera de costa hasta Sant Feliu merece el rodeo." }
+  - { id: tarragona, nombre: Tarragona, lugar: [Tarragona, Tarragona], geo: [41.1175, 1.2528], tipo: ciudad, para: [ninos], dura: dia, texto: "Un anfiteatro romano mirando al mar, murallas y catedral. A las afueras está el acueducto, conocido como Pont del Diable." }
+  - { id: montblanc, nombre: Montblanc, lugar: [Tarragona, Montblanc], geo: [41.3762, 1.1621], tipo: pueblo, para: [pareja, ninos], dura: medio, texto: "Un recinto amurallado con torres y portales, muy ligado a la leyenda de sant Jordi. Muy cerca está el monasterio de Poblet." }
+
+  # ---- Comunitat Valenciana y alrededores ----
+  - { id: albufera, nombre: "La Albufera y El Palmar", lugar: [Valencia, Valencia], geo: [39.3116, -0.3177], tipo: naturaleza, para: [pareja, ninos], dura: medio, plan: parque-natural-albufera-valencia, texto: "Paseo en barca por la laguna, arrozales y paella en El Palmar. Si puedes elegir, ve por la tarde y espera a la puesta de sol." }
+  - { id: sagunto, nombre: Sagunto, lugar: [Valencia, Sagunto], geo: [39.68, -0.2783], tipo: ciudad, para: [ninos], dura: medio, texto: "Teatro romano, judería y un castillo que recorre toda la cresta del monte. Hay poca sombra arriba: mejor por la mañana." }
+  - { id: cullera, nombre: Cullera, lugar: [Valencia, Cullera], geo: [39.166, -0.2527], tipo: ciudad, para: [ninos], dura: medio, texto: "Castillo con vistas a la desembocadura del Júcar y muchos kilómetros de playa. Buena opción para un domingo de invierno con sol." }
+  - { id: xativa, nombre: Xàtiva, lugar: [Valencia, Xàtiva], geo: [38.9881, -0.52], tipo: ciudad, para: [pareja, ninos], dura: dia, texto: "Un castillo doble en lo alto y, abajo, la ciudad de los Borja. En el museo cuelga boca abajo el retrato de Felipe V, que mandó quemar la ciudad." }
+  - { id: gandia, nombre: Gandia, lugar: [Valencia, Gandia], geo: [38.9667, -0.1822], tipo: ciudad, para: [lluvia, ninos], dura: dia, texto: "El palacio de los Borja en el centro y una playa larga a pocos kilómetros. Es la cuna de la fideuà, así que la comida está resuelta." }
+  - { id: bocairent, nombre: Bocairent, lugar: [Valencia, Bocairent], geo: [38.7669, -0.6109], tipo: pueblo, para: [pareja, ninos], dura: dia, texto: "Un barrio medieval en cuesta, una plaza de toros excavada en la roca y las Covetes dels Moros, unas cuevas con ventanas abiertas en el acantilado." }
+  - { id: chulilla, nombre: Chulilla, lugar: [Valencia, Chulilla], geo: [39.6556, -0.8956], tipo: naturaleza, para: [], dura: dia, texto: "La ruta de los Calderones cruza el cañón del Turia por dos puentes colgantes. No hay que reservar, pero se paga una pequeña tasa al empezar. Lleva agua y evita las horas centrales en verano; los fines de semana hay mucha gente." }
+  - { id: requena, nombre: Requena, lugar: [Valencia, Requena], geo: [39.4885, -1.1023], tipo: pueblo, para: [pareja, lluvia], dura: medio, texto: "Bajo el barrio de La Villa hay un laberinto de cuevas que fueron bodegas y silos. Arriba, vino de la tierra y embutido." }
+  - { id: segorbe, nombre: Segorbe, lugar: [Castellón, Segorbe], geo: [39.8519, -0.4896], tipo: pueblo, para: [], dura: medio, plan: catedral-segorbe, texto: "Catedral, restos de muralla y acueducto, y la fuente de los 50 Caños, con los escudos de las provincias. Está a la puerta de la Sierra Calderona." }
+  - { id: montanejos, nombre: Montanejos, lugar: [Castellón, Montanejos], geo: [40.068, -0.5232], tipo: naturaleza, para: [pareja, ninos], dura: dia, texto: "Un manantial de agua templada donde bañarse entre paredes de roca. Fuera de los meses de calor hay menos gente y siguen quedando los senderos." }
+  - { id: peniscola, nombre: Peñíscola, lugar: [Castellón, Peñíscola], geo: [40.3585, 0.4068], tipo: pueblo, para: [pareja, ninos], dura: dia, plan: castillo-peniscola, texto: "Un peñón amurallado dentro del mar, con el castillo del Papa Luna arriba. En temporada baja se pasea casi a solas." }
+  - { id: alcala-del-jucar, nombre: "Alcalá del Júcar", lugar: [Albacete, Alcalá del Júcar], geo: [39.1929, -1.4292], tipo: pueblo, para: [pareja, ninos], dura: dia, texto: "Casas que trepan por la hoz del Júcar, un castillo y cuevas que atraviesan la montaña. Baja al río para ver el pueblo entero." }
+
+  # ---- Andalucía ----
+  - { id: italica, nombre: "Itálica, en Santiponce", lugar: [Sevilla, Santiponce], geo: [37.4419, -6.0453], tipo: monumento, para: [ninos], dura: medio, texto: "La ciudad romana donde nació Trajano, con mosaicos y uno de los mayores anfiteatros del Imperio. Apenas hay sombra: gorra y agua." }
+  - { id: carmona, nombre: Carmona, lugar: [Sevilla, Carmona], geo: [37.4711, -5.6422], tipo: pueblo, para: [pareja], dura: medio, texto: "Necrópolis romana, dos alcázares y murallas sobre la vega. Entra por la Puerta de Sevilla y deja el mirador para el final." }
+  - { id: ecija, nombre: Écija, lugar: [Sevilla, Écija], geo: [37.5411, -5.0794], tipo: ciudad, para: [lluvia], dura: medio, texto: "La ciudad de las torres barrocas, con mosaicos romanos en su museo. En verano hace honor a su apodo de sartén de Andalucía: mejor en otra estación." }
+  - { id: osuna, nombre: Osuna, lugar: [Sevilla, Osuna], geo: [37.2372, -5.1031], tipo: pueblo, para: [pareja], dura: medio, texto: "Palacios barrocos, una colegiata con pinturas de Ribera y una antigua universidad en lo alto. Los fans de Juego de Tronos reconocerán la plaza de toros." }
+  - { id: cazalla, nombre: "Cazalla de la Sierra", lugar: [Sevilla, Cazalla de la Sierra], geo: [37.932, -5.7596], tipo: naturaleza, para: [ninos], dura: dia, texto: "Dehesas, anís y senderos en la Sierra Norte. Cerca, en San Nicolás del Puerto, están las cascadas del Huéznar." }
+  - { id: aracena, nombre: Aracena, lugar: [Huelva, Aracena], geo: [37.8911, -6.5611], tipo: pueblo, para: [ninos, lluvia], dura: dia, plan: gruta-las-maravillas, texto: "Debajo del castillo está la Gruta de las Maravillas, con lagos subterráneos. Reserva la entrada y quédate a comer ibérico." }
+  - { id: el-rocio, nombre: "El Rocío y Doñana", lugar: [Huelva, Almonte], geo: [37.1338, -6.4812], tipo: naturaleza, para: [ninos], dura: dia, plan: parque-nacional-donana, texto: "Calles de arena, una ermita blanca y la marisma delante, con aves casi todo el año. Las visitas guiadas al interior de Doñana se reservan." }
+  - { id: cordoba, nombre: Córdoba, lugar: [Córdoba, Córdoba], geo: [37.89, -4.78], tipo: ciudad, para: [pareja, lluvia], dura: dia, texto: "La Mezquita-Catedral, la Judería y el puente romano en un radio muy corto. En mayo, con los patios, hay que reservar todo con tiempo." }
+  - { id: priego-de-cordoba, nombre: "Priego de Córdoba", lugar: [Córdoba, Priego de Córdoba], geo: [37.4384, -4.198], tipo: pueblo, para: [pareja], dura: medio, texto: "La Fuente del Rey, con más de cien caños, el barrio de la Villa y el Balcón del Adarve. Aceite de oliva del que se compra para llevar." }
+  - { id: jerez, nombre: "Jerez de la Frontera", lugar: [Cádiz, Jerez de la Frontera], geo: [36.7, -6.1167], tipo: ciudad, para: [pareja, lluvia], dura: dia, texto: "Bodegas, caballos y flamenco. Reserva una visita a bodega y come en un tabanco." }
+  - { id: cadiz, nombre: Cádiz, lugar: [Cádiz, Cádiz], geo: [36.535, -6.2975], tipo: ciudad, para: [pareja, ninos], dura: dia, texto: "Una ciudad casi rodeada de mar, con torres mirador, mercado y playa en el mismo casco. Termina en La Caleta, al atardecer." }
+  - { id: arcos, nombre: "Arcos de la Frontera", lugar: [Cádiz, Arcos de la Frontera], geo: [36.7483, -5.8063], tipo: pueblo, para: [pareja], dura: medio, texto: "Un pueblo blanco asomado a un tajo sobre el Guadalete. Aparca abajo y sube andando: las calles de arriba son muy estrechas." }
+  - { id: setenil, nombre: "Setenil de las Bodegas", lugar: [Cádiz, Setenil de las Bodegas], geo: [36.8642, -5.1814], tipo: pueblo, para: [pareja, ninos], dura: medio, texto: "Calles enteras con la roca por techo. Se ve en un par de horas y está muy cerca de Ronda, así que haz las dos." }
+  - { id: ronda, nombre: Ronda, lugar: [Málaga, Ronda], geo: [36.7372, -5.1647], tipo: ciudad, para: [pareja], dura: dia, texto: "El Puente Nuevo sobre un tajo de unos cien metros. Baja por el camino de los Molinos para verlo desde abajo." }
+  - { id: antequera, nombre: Antequera, lugar: [Málaga, Antequera], geo: [37.0184, -4.5597], tipo: ciudad, para: [ninos], dura: dia, texto: "Dólmenes Patrimonio Mundial, alcazaba y, a pocos kilómetros, las rocas apiladas de El Torcal. En El Torcal refresca y hay niebla a menudo." }
+  - { id: mijas, nombre: Mijas, lugar: [Málaga, Mijas], geo: [36.5956, -4.6372], tipo: pueblo, para: [pareja, ninos], dura: medio, texto: "Pueblo blanco con vistas a la costa, muy cerca de Málaga. Es turístico: a primera hora o al atardecer se disfruta más." }
+  - { id: marbella, nombre: Marbella, lugar: [Málaga, Marbella], geo: [36.5114, -4.8834], tipo: ciudad, para: [pareja], dura: medio, texto: "Olvida el puerto deportivo: lo bueno es el casco antiguo y la plaza de los Naranjos. Después, paseo marítimo." }
+  - { id: caminito-del-rey, nombre: "Caminito del Rey", lugar: [Málaga, Ardales], geo: [36.8778, -4.8447], tipo: naturaleza, para: [], dura: dia, texto: "Pasarelas colgadas en el desfiladero de los Gaitanes. La edad mínima es de 8 años y conviene comprar la entrada antes. El recorrido es lineal y de sentido único: un autobús lanzadera une los dos extremos." }
+  - { id: nerja, nombre: Nerja, lugar: [Málaga, Nerja], geo: [36.7469, -3.879], tipo: pueblo, para: [ninos, lluvia], dura: dia, texto: "La Cueva de Nerja, el Balcón de Europa y calas de agua clara. Si llueve o hace demasiado calor, la cueva es buen refugio." }
+  - { id: frigiliana, nombre: Frigiliana, lugar: [Málaga, Frigiliana], geo: [36.7909, -3.8953], tipo: pueblo, para: [pareja], dura: medio, texto: "Un barrio morisco de casas blancas, escalones y macetas. Está a pocos kilómetros de Nerja: se hacen el mismo día." }
+  - { id: comares, nombre: Comares, lugar: [Málaga, Comares], geo: [36.8494, -4.2482], tipo: pueblo, para: [pareja], dura: medio, texto: "Le llaman el balcón de la Axarquía, y se entiende al llegar arriba. La carretera tiene muchas curvas y muy buenas vistas." }
+  - { id: malaga, nombre: Málaga, lugar: [Málaga, Málaga], geo: [36.7167, -4.4167], tipo: ciudad, para: [pareja, ninos, lluvia], dura: dia, texto: "Alcazaba, teatro romano, Museo Picasso y espetos junto al mar. Es la escapada con más museos por si se tuerce el tiempo." }
+  - { id: granada, nombre: Granada, lugar: [Granada, Granada], geo: [37.175, -3.6], tipo: ciudad, para: [pareja, lluvia], dura: dia, texto: "La Alhambra manda en el horario: compra la entrada con semanas de antelación y organiza el día alrededor. Para la tarde, Albaicín y tapas." }
+  - { id: guadix, nombre: Guadix, lugar: [Granada, Guadix], geo: [37.3006, -3.135], tipo: ciudad, para: [ninos], dura: medio, texto: "Un barrio de casas cueva todavía habitado, catedral y un paisaje de cerros arcillosos alrededor. Hay cuevas-museo para verlas por dentro." }
+  - { id: alhama-de-granada, nombre: "Alhama de Granada", lugar: [Granada, Alhama de Granada], geo: [37.0026, -3.9881], tipo: pueblo, para: [pareja], dura: medio, texto: "Un pueblo al borde de un tajo, con baños termales conocidos desde época romana y andalusí. Hay un sendero corto por el fondo de los tajos." }
+  - { id: capileira, nombre: "Capileira y el barranco de Poqueira", lugar: [Granada, Capileira], geo: [36.9614, -3.3586], tipo: naturaleza, para: [pareja], dura: dia, plan: parque-nacional-sierra-nevada, texto: "El pueblo más alto del barranco, con tejados planos y Sierra Nevada encima. Hay rutas señalizadas entre Capileira, Bubión y Pampaneira." }
+  - { id: pampaneira, nombre: Pampaneira, lugar: [Granada, Pampaneira], geo: [36.94, -3.3606], tipo: pueblo, para: [pareja, ninos], dura: medio, texto: "Agua corriendo por las calles, telares y una plaza para tomar algo al sol. Es la primera parada al subir por el barranco de Poqueira." }
+  - { id: lanjaron, nombre: Lanjarón, lugar: [Granada, Lanjarón], geo: [36.9189, -3.4833], tipo: pueblo, para: [], dura: medio, texto: "La puerta de la Alpujarra, conocida por su agua y su balneario. Buena parada si no quieres seguir subiendo curvas." }
+  - { id: montefrio, nombre: Montefrío, lugar: [Granada, Montefrío], geo: [37.3211, -4.0111], tipo: pueblo, para: [pareja], dura: medio, texto: "Una iglesia sobre un peñón y otra redonda en el centro del pueblo. Antes de entrar, para en el mirador de la carretera." }
+  - { id: salobrena, nombre: Salobreña, lugar: [Granada, Salobreña], geo: [36.7467, -3.5869], tipo: pueblo, para: [pareja, ninos], dura: dia, texto: "Casco blanco sobre una roca, castillo y la playa a un paseo. El microclima de la costa tropical ayuda también en invierno." }
+  - { id: almunecar, nombre: Almuñécar, lugar: [Granada, Almuñécar], geo: [36.7339, -3.6911], tipo: ciudad, para: [ninos], dura: dia, texto: "Playa, castillo y restos de una factoría romana de salazones dentro de un parque. Al lado, las calas de La Herradura." }
+  - { id: jaen, nombre: Jaén, lugar: [Jaén, Jaén], geo: [37.7697, -3.7889], tipo: ciudad, para: [lluvia], dura: dia, texto: "Una catedral renacentista enorme, unos baños árabes muy bien conservados y el castillo de Santa Catalina encima, rodeado de olivares." }
+  - { id: baeza, nombre: Baeza, lugar: [Jaén, Baeza], geo: [37.9833, -3.4667], tipo: ciudad, para: [pareja], dura: medio, texto: "Plazas y palacios renacentistas en los que dio clase Antonio Machado. A pocos minutos de Úbeda: lo normal es ver las dos." }
+  - { id: ubeda, nombre: Úbeda, lugar: [Jaén, Úbeda], geo: [38.0117, -3.3717], tipo: ciudad, para: [pareja, lluvia], dura: dia, texto: "La plaza Vázquez de Molina reúne buena parte del mejor Renacimiento andaluz. Busca también la Sinagoga del Agua y los talleres de alfarería." }
+
+  # ---- Aragón, Navarra y Rioja ----
+  - { id: monasterio-de-piedra, nombre: "Monasterio de Piedra", lugar: [Zaragoza, Nuévalos], geo: [41.1933, -1.7823], tipo: naturaleza, para: [pareja, ninos], dura: dia, plan: monasterio-piedra, texto: "Un parque de cascadas, grutas y lagos junto a un monasterio cisterciense. Calzado que agarre: el suelo suele estar mojado." }
+  - { id: belchite, nombre: Belchite, lugar: [Zaragoza, Belchite], geo: [41.3065, -0.7546], tipo: monumento, para: [], dura: medio, texto: "Las ruinas del pueblo arrasado en la Guerra Civil, conservadas como quedaron. Se visitan con guía. Es una visita dura, más para adultos y adolescentes." }
+  - { id: fuendetodos, nombre: Fuendetodos, lugar: [Zaragoza, Fuendetodos], geo: [41.3413, -0.9595], tipo: pueblo, para: [lluvia], dura: medio, texto: "La casa donde nació Goya y un pequeño museo con sus grabados. Queda cerca de Belchite, y se pueden unir en una mañana." }
+  - { id: daroca, nombre: Daroca, lugar: [Zaragoza, Daroca], geo: [41.1132, -1.417], tipo: pueblo, para: [pareja], dura: medio, texto: "Una muralla de varios kilómetros trepando por los cerros y una calle Mayor entre dos puertas monumentales. Desproporcionada para lo pequeña que es." }
+  - { id: calatayud, nombre: Calatayud, lugar: [Zaragoza, Calatayud], geo: [41.35, -1.6333], tipo: ciudad, para: [], dura: medio, texto: "Torre mudéjar de Santa María, Patrimonio Mundial, y un gran conjunto de fortificaciones andalusíes. Cerca están las ruinas de Bílbilis." }
+  - { id: tarazona, nombre: Tarazona, lugar: [Zaragoza, Tarazona], geo: [41.9044, -1.7242], tipo: ciudad, para: [pareja, lluvia], dura: dia, texto: "Catedral con pinturas renacentistas, casas colgadas en la judería y una antigua plaza de toros con viviendas. A un paso, el Moncayo y el monasterio de Veruela." }
+  - { id: uncastillo, nombre: Uncastillo, lugar: [Zaragoza, Uncastillo], geo: [42.3605, -1.131], tipo: pueblo, para: [pareja], dura: medio, texto: "Románico, judería y castillo en una de las Cinco Villas menos concurridas. Únelo a Sos del Rey Católico." }
+  - { id: sos-del-rey-catolico, nombre: "Sos del Rey Católico", lugar: [Zaragoza, Sos del Rey Católico], geo: [42.4973, -1.2157], tipo: pueblo, para: [pareja], dura: dia, texto: "Aquí nació Fernando el Católico y aquí rodó Berlanga La vaquilla. El casco medieval se conserva entero, con cuestas incluidas." }
+  - { id: huesca, nombre: Huesca, lugar: [Huesca, Huesca], geo: [42.1401, -0.4089], tipo: ciudad, para: [lluvia, ninos], dura: medio, texto: "Catedral gótica, el claustro románico de San Pedro el Viejo y el parque Miguel Servet, donde están las Pajaritas. Buen tapeo." }
+  - { id: loarre, nombre: "Castillo de Loarre", lugar: [Huesca, Loarre], geo: [42.3254, -0.6127], tipo: monumento, para: [pareja, ninos], dura: medio, texto: "Uno de los castillos románicos mejor conservados de Europa, asomado a la Hoya de Huesca. Cerca quedan los Mallos de Riglos." }
+  - { id: alquezar, nombre: Alquézar, lugar: [Huesca, Alquézar], geo: [42.1739, 0.0272], tipo: pueblo, para: [pareja], dura: dia, texto: "Colegiata sobre la roca y una ruta de pasarelas por el cañón del Vero, de pago y en sentido único. Lleva calzado con suela que agarre: no dejan pasar con chanclas ni sandalias." }
+  - { id: alcaniz, nombre: Alcañiz, lugar: [Teruel, Alcañiz], geo: [41.0503, -0.133], tipo: ciudad, para: [ninos], dura: medio, texto: "Castillo calatravo con pinturas góticas, colegiata y unos pasadizos medievales bajo la plaza. Es la puerta del Matarraña." }
+  - { id: teruel, nombre: Teruel, lugar: [Teruel, Teruel], geo: [40.3436, -1.1072], tipo: ciudad, para: [pareja, ninos, lluvia], dura: dia, texto: "Torres mudéjares, el mausoleo de los Amantes y Dinópolis para quien vaya con niños. En invierno hace frío de verdad." }
+  - { id: tudela, nombre: Tudela, lugar: [Navarra, Tudela], geo: [42.0653, -1.6067], tipo: ciudad, para: [pareja], dura: medio, plan: parque-natural-bardenas-reales, texto: "Catedral con su Puerta del Juicio, casco de tres culturas y la mejor verdura en primavera. Es la base natural para ver las Bardenas Reales." }
+
+  # ---- País Vasco, Cantabria y Rioja ----
+  - { id: puente-bizkaia, nombre: "Puente Bizkaia y Getxo", lugar: [Bizkaia, Getxo], geo: [43.3226, -3.0177], tipo: monumento, para: [ninos], dura: medio, texto: "Un puente transbordador de 1893, Patrimonio Mundial y todavía en uso: cruza la ría en su barquilla. Luego, paseo por el puerto viejo de Algorta." }
+  - { id: gaztelugatxe, nombre: "San Juan de Gaztelugatxe", lugar: [Bizkaia, Bermeo], geo: [43.4474, -2.7848], tipo: naturaleza, para: [pareja], dura: medio, texto: "Una ermita sobre un islote unido a tierra por un puente y 241 escalones. La vuelta es cuesta arriba, y en temporada alta hace falta reserva gratuita." }
+  - { id: gernika, nombre: "Gernika y Urdaibai", lugar: [Bizkaia, Gernika-Lumo], geo: [43.3144, -2.6779], tipo: ciudad, para: [ninos, lluvia], dura: dia, plan: fundacion-museo-paz-gernika, texto: "La Casa de Juntas con su roble, el Museo de la Paz y la ría de Urdaibai para completar el día. Los lunes hay mercado, pero en parte del año ese día cierra el museo." }
+  - { id: lekeitio, nombre: Lekeitio, lugar: [Bizkaia, Lekeitio], geo: [43.3637, -2.506], tipo: pueblo, para: [pareja, ninos], dura: dia, texto: "Un puerto pesquero con una isla a la que se llega andando con marea baja. Consulta la tabla de mareas antes de cruzar." }
+  - { id: getaria, nombre: Getaria, lugar: [Gipuzkoa, Getaria], geo: [43.3045, -2.2037], tipo: pueblo, para: [pareja, lluvia], dura: medio, texto: "Pescado a la brasa, txakoli y el Museo Balenciaga. Desde Zarautz se puede llegar andando junto al mar." }
+  - { id: san-sebastian, nombre: "San Sebastián", lugar: [Gipuzkoa, Donostia / San Sebastián], geo: [43.3224, -1.9839], tipo: ciudad, para: [pareja, ninos], dura: dia, texto: "La Concha, el Peine del Viento y pintxos en la Parte Vieja. Con niños, el funicular y el parque del monte Igueldo." }
+  - { id: hondarribia, nombre: Hondarribia, lugar: [Gipuzkoa, Hondarribia], geo: [43.3624, -1.7914], tipo: pueblo, para: [pareja], dura: dia, plan: murallas-puertas-hondarribia, texto: "Casco amurallado arriba y barrio de pescadores abajo, con balcones de colores. Una barca cruza a Hendaya en pocos minutos, con horario distinto según la época." }
+  - { id: onati, nombre: "Oñati y Arantzazu", lugar: [Gipuzkoa, Oñati], geo: [43.0329, -2.4137], tipo: pueblo, para: [], dura: dia, texto: "Una universidad renacentista en el pueblo y, arriba en la montaña, el santuario de Arantzazu, con obra de Oteiza y Chillida." }
+  - { id: vitoria-gasteiz, nombre: Vitoria-Gasteiz, lugar: [Álava, Vitoria-Gasteiz], geo: [42.8506, -2.6614], tipo: ciudad, para: [ninos, lluvia], dura: dia, texto: "Casco medieval en forma de almendra y una catedral en restauración que se visita siempre con guía. Con niños, el humedal de Salburua." }
+  - { id: laguardia, nombre: Laguardia, lugar: [Álava, Laguardia], geo: [42.55, -2.5831], tipo: pueblo, para: [pareja], dura: dia, texto: "Villa amurallada sobre un subsuelo lleno de bodegas, entre viñas y con la sierra detrás. Reserva la visita a bodega y decidid quién conduce." }
+  - { id: haro, nombre: Haro, lugar: [La Rioja, Haro], geo: [42.5769, -2.8461], tipo: ciudad, para: [pareja], dura: medio, texto: "El barrio de la Estación reúne varias bodegas centenarias a pocos pasos. Para comer, los bares de la zona de la Herradura." }
+  - { id: castro-urdiales, nombre: Castro-Urdiales, lugar: [Cantabria, Castro-Urdiales], geo: [43.3844, -3.215], tipo: pueblo, para: [pareja, ninos], dura: medio, texto: "Iglesia gótica, castillo-faro y puerto, todo junto sobre el mar. Muy cerca y ya parece otro viaje." }
+  - { id: santander, nombre: Santander, lugar: [Cantabria, Santander], geo: [43.4667, -3.8], tipo: ciudad, para: [ninos, lluvia], dura: dia, plan: dos-dias-santander, texto: "Península de la Magdalena, Centro Botín y playas dentro de la ciudad. Hay plan tanto con sol como con lluvia." }
+  - { id: santillana-del-mar, nombre: "Santillana del Mar", lugar: [Cantabria, Santillana del Mar], geo: [43.3933, -4.1047], tipo: pueblo, para: [pareja, ninos, lluvia], dura: dia, texto: "Calles empedradas, colegiata románica y, a las afueras, la reproducción de la cueva de Altamira en su museo." }

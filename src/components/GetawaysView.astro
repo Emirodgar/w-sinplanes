@@ -1,0 +1,126 @@
+---
+// Escapadas de un día desde una ciudad: /lugares/<comunidad>/<provincia>/escapadas/. Solo en castellano (config/escapadas.yml).
+import Base from '../layouts/Base.astro';
+import PlanMap from './PlanMap.astro';
+import PlanList from './PlanList.astro';
+import { url } from '../i18n/ui.js';
+import { plans, plansNear } from '../lib/data.js';
+import escapadas from '../../data/escapadas.json';
+
+const { lang, route, city: c } = Astro.props;
+const TIPO = { pueblo: 'Pueblo', ciudad: 'Ciudad', naturaleza: 'Naturaleza', monumento: 'Monumento' };
+const PARA = { pareja: 'En pareja', ninos: 'Con niños', lluvia: 'Si llueve' };
+const approx = (min) => {
+  const m = Math.round(min / 5) * 5;
+  if (m < 60) return `${m} min`;
+  return m % 60 ? `${Math.floor(m / 60)} h ${m % 60} min` : `${m / 60} h`;
+};
+const list = c.destinos.map((d, i) => ({ ...d, n: i + 1, time: approx(d.min), ficha: d.plan && plans.find((p) => p.slug === d.plan) }));
+const byId = new Map(list.map((d) => [d.id, d]));
+const picks = c.elige.map((e) => ({ ...e, d: byId.get(e.id) }));
+const groups = [
+  { title: 'A menos de una hora', items: list.filter((d) => d.min < 60) },
+  { title: 'Entre una hora y hora y media', items: list.filter((d) => d.min >= 60 && d.min < 90) },
+  { title: 'A hora y media o más', items: list.filter((d) => d.min >= 90) },
+].filter((g) => g.items.length);
+// Los museos de una ciudad que ya es escapada no son «otro sitio»: van en su propia página.
+const inCity = new Set(list.filter((d) => d.tipo === 'ciudad').flatMap((d) => plansNear(d.geo, { max: 8 }).map((p) => p.slug)));
+const near = plansNear(c.geo, { min: 10, max: 100, exclude: [...list.map((d) => d.plan), ...inCity] });
+const others = escapadas.filter((x) => x.id !== c.id);
+
+const title = `Qué ver cerca de ${c.nombre}: ${list.length} escapadas de un día`;
+const description = `Escapadas de un día desde ${c.nombre} ordenadas por tiempo en coche: ${list.slice(0, 4).map((d) => d.nombre).join(', ')} y más. Ideas en pareja, con niños y para días de lluvia.`;
+const mapa = { titulo: `Mapa de escapadas desde ${c.nombre}`, centro: c.geo, zoom: 8, puntos: list.map((d) => ({ nombre: d.nombre, lat: d.geo[0], lon: d.geo[1], desc: `A ${d.time} en coche, aproximadamente` })) };
+const self = new URL(Astro.url.pathname, Astro.site).href;
+const jsonld = [
+  { '@context': 'https://schema.org', '@type': 'ItemList', name: title, numberOfItems: list.length,
+    itemListElement: list.map((d) => ({ '@type': 'ListItem', position: d.n, name: d.nombre, url: `${self}#${d.id}` })) },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: 'es-ES',
+    mainEntity: c.faq.map((f) => ({ '@type': 'Question', name: f.p, acceptedAnswer: { '@type': 'Answer', text: f.r } })) },
+];
+---
+<Base lang={lang} title={title} description={description} route={route} avail={['es']} jsonld={jsonld}>
+  <header class="page-head">
+    <h1>{title}</h1>
+    <p>{c.intro}</p>
+  </header>
+
+  <section class="section" aria-labelledby="picks">
+    <h2 id="picks">Si no quieres pensarlo mucho</h2>
+    <ul class="getaway-picks">
+      {picks.map((e) => <li><p class="muted">{e.para}</p><h3><a href={`#${e.d.id}`}>{e.d.nombre}</a></h3><p>A {e.d.time}: {e.porque}.</p></li>)}
+    </ul>
+  </section>
+
+  <div class="getaway-filters" role="group" aria-label="Filtrar escapadas" hidden>
+    {Object.entries(PARA).map(([k, v]) => <button class="chip" type="button" data-filter={k} aria-pressed="false">{v}</button>)}
+    <button class="chip" type="button" data-filter="medio" aria-pressed="false">Medio día</button>
+    <button class="chip" type="button" data-filter="cerca" aria-pressed="false">A menos de 1 h</button>
+    <p class="muted" id="getaway-count" aria-live="polite"></p>
+  </div>
+
+  {groups.map((g) => (
+    <section class="section" data-getaway-group>
+      <h2>{g.title}</h2>
+      <ol class="getaways">
+        {g.items.map((d) => (
+          <li id={d.id} value={d.n} data-tags={[...d.para, d.dura === 'medio' && 'medio', d.min < 60 && 'cerca'].filter(Boolean).join(' ')}>
+            <h3><span class="getaway-n" aria-hidden="true">{d.n}</span>{d.nombre}</h3>
+            <p class="plan-meta"><span>{d.time} en coche</span><span>{d.km} km</span><span>{TIPO[d.tipo]}</span><span>{d.dura === 'medio' ? 'Medio día' : 'Día entero'}</span></p>
+            <p>{d.texto}</p>
+            {(d.para.length > 0 || d.ficha) && <p class="getaway-foot">{d.para.map((k) => <span class="tag">{PARA[k]}</span>)}{d.ficha && <a href={url.plan(lang, d.ficha.slug)}>{d.ficha.title.es}</a>}</p>}
+          </li>
+        ))}
+      </ol>
+    </section>
+  ))}
+  <p class="empty" id="getaway-empty" hidden>Ninguna escapada cumple todo a la vez. Quita algún filtro.</p>
+  <p class="muted">Tiempos aproximados, sin tráfico, desde el centro de {c.nombre}. Rutas: OSRM, con datos de <a href="https://www.openstreetmap.org/copyright" rel="noopener">© colaboradores de OpenStreetMap</a>. Antes de salir, confirma horarios y transporte en las webs oficiales.</p>
+
+  <PlanMap mapa={mapa} list={false} />
+
+  {near.length > 0 && <section class="section"><h2>Más sitios en la zona, con ficha</h2><PlanList lang={lang} plans={near} showTopic /></section>}
+
+  <section class="plan-faq" aria-labelledby="faq-title">
+    <h2 id="faq-title">Preguntas frecuentes</h2>
+    {c.faq.map((f) => <details><summary>{f.p}</summary><p>{f.r}</p></details>)}
+  </section>
+
+  <section class="plan-related" aria-labelledby="more-title">
+    <h2 id="more-title">Sigue buscando</h2>
+    <ul>
+      <li><a href={url.province(lang, c.ccaa, c.slug)}>Planes en {c.provincia}</a></li>
+      {others.map((x) => <li><a href={url.getaways(lang, x.ccaa, x.slug)}>Escapadas desde {x.nombre}</a></li>)}
+    </ul>
+  </section>
+</Base>
+
+<script>
+  const bar = document.querySelector<HTMLElement>('.getaway-filters')!;
+  const items = [...document.querySelectorAll<HTMLElement>('.getaways > li')];
+  bar.hidden = false;
+  bar.addEventListener('click', (e) => {
+    const b = (e.target as HTMLElement).closest('[data-filter]');
+    if (!b) return;
+    b.setAttribute('aria-pressed', String(b.getAttribute('aria-pressed') !== 'true'));
+    apply();
+  });
+  // Un enlace a una escapada (de las propuestas o de fuera) tiene que verse aunque haya filtros puestos.
+  document.querySelector('.getaway-picks')!.addEventListener('click', (e) => {
+    if (!(e.target as HTMLElement).closest('a')) return;
+    bar.querySelectorAll('[data-filter]').forEach((b) => b.setAttribute('aria-pressed', 'false'));
+    apply();
+  });
+  function apply() {
+    const on = [...bar.querySelectorAll<HTMLElement>('[aria-pressed="true"]')].map((b) => b.dataset.filter!);
+    let n = 0;
+    for (const li of items) {
+      const tags = li.dataset.tags!.split(' ');
+      li.hidden = !on.every((k) => tags.includes(k));
+      if (!li.hidden) n++;
+    }
+    document.querySelectorAll<HTMLElement>('[data-getaway-group]').forEach((s) => { s.hidden = !s.querySelector('.getaways > li:not([hidden])'); });
+    document.getElementById('getaway-count')!.textContent = on.length ? `${n} de ${items.length} escapadas` : '';
+    document.getElementById('getaway-empty')!.hidden = n > 0;
+  }
+</script>

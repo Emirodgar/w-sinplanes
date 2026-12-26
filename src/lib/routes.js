@@ -1,6 +1,7 @@
 // Enumera todas las páginas (el esqueleto sale solo de config; los eventos solo añaden páginas de plan) del sitio en todos los idiomas a partir de rutas neutras al idioma.
 import { LANGS, routeUrl } from '../i18n/ui.js';
 import curiosidades from '../../data/curiosidades.json';
+import escapadas from '../../data/escapadas.json';
 import { allPlans, topics, geo, byCcaa, byProvince, slugify, hasText } from './data.js';
 
 function specs() {
@@ -15,6 +16,7 @@ function specs() {
       out.push({ type: 'province', c: c.slug, s, geo: c, prov }); // fijas: existan o no eventos (noindex mientras tengan <3 planes)
     }
   }
+  for (const c of escapadas) out.push({ type: 'getaways', c: c.ccaa, s: c.slug, city: c }); // solo en español
   for (let m = 1; m <= 12; m++) out.push({ type: 'month', m });
   return out;
 }
@@ -25,6 +27,7 @@ export function getAllPaths() {
   for (const lang of LANGS) {
     for (const r of all) {
       if (r.type === 'plan' && !hasText(r.plan, lang)) continue;
+      if (r.type === 'getaways' && lang !== 'es') continue;
       const route = routeUrl(lang, r).replace(/^\/|\/$/g, '');
       paths.push({ params: { route: route || undefined }, props: { lang, r } });
     }

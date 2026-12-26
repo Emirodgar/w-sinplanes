@@ -6,6 +6,7 @@ import { load as yamlLoad } from 'js-yaml';
 import { readFileSync } from 'node:fs';
 import { ROOT, slugify, readJSON } from './lib/util.mjs';
 import { readLugares } from './lib/seasonal.mjs';
+import { buildEscapadas } from './lib/escapadas.mjs';
 
 const LANGS = ['es', 'en', 'fr', 'de', 'it', 'pt'];
 const SEG = {
@@ -37,6 +38,8 @@ for (const l of LANGS) {
   MONTHS[l].forEach((m) => expected.push(`${pre}${s.calendar}/${m}`));
   planSlugs.forEach((id) => expected.push(`${pre}${s.plan}/${id}`));
 }
+
+buildEscapadas().forEach((c) => expected.push(`lugares/${c.ccaa}/${c.slug}/escapadas`)); // solo en español
 
 const missing = expected.filter((e) => !existsSync(path.join(ROOT, 'dist', e, 'index.html')));
 console.log(`Esqueleto: ${expected.length} páginas esperadas, ${missing.length} ausentes.`);

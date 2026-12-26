@@ -2,9 +2,11 @@
 import Base from '../layouts/Base.astro';
 import CalendarMenu from './CalendarMenu.astro';
 import PlanMap from './PlanMap.astro';
+import PlaceFacts from './PlaceFacts.astro';
+import { practico, practicoText } from '../i18n/practico.js';
 import { calendarDates } from '../lib/calendar.js';
 import { t, url, LANGS, HREFLANG } from '../i18n/ui.js';
-import { TODAY, fmtWhen, fmtPlace, topicById, isPast, isPlace, textLang, slugify, ptitle, psummary, availLangs, nextSteps, plans, until, hasText } from '../lib/data.js';
+import { TODAY, fmtWhen, fmtPlace, topicById, isPast, isPlace, textLang, slugify, ptitle, psummary, availLangs, nextSteps, plans, plansNear, until, hasText } from '../lib/data.js';
 
 const { lang, plan: p } = Astro.props;
 const L = t[lang];
@@ -21,6 +23,8 @@ const address = { '@type': 'PostalAddress', addressLocality: pl.municipio, addre
 const baseJsonld = isPlace(p) ? (pl.scope !== 'local' ? null : {
   '@context': 'https://schema.org', '@type': 'TouristAttraction',
   name: title, description: summary, inLanguage: HREFLANG[tl || lang], address,
+  ...(p.image ? { image: new URL(p.image, Astro.site).href } : {}),
+  ...(['libre', 'pago', 'horas'].includes(p.practical?.acceso) ? { isAccessibleForFree: p.practical.acceso === 'libre' } : {}),
   ...(p.source?.url ? { url: p.source.url } : {}),
 }) : p.kind !== 'estacional' && pl.scope === 'local' && !past && !p.approx ? {
   '@context': 'https://schema.org', '@type': 'Event',
@@ -40,9 +44,15 @@ const baseJsonld = isPlace(p) ? (pl.scope !== 'local' ? null : {
 
 // Ficha ampliada (texto, imagen y preguntas frecuentes): solo se muestra en el idioma de la página si existe ficha en él.
 const extra = !tl ? p.content?.[lang] || null : null;
+// La foto de un lugar vale en cualquier idioma; la de un evento sale solo con su ficha.
+const showImage = p.image && (extra || isPlace(p));
 const faq = extra?.faq || [];
 const history = p.history || [];
 const related = (p.related || []).map((slug) => plans.find((x) => x.slug === slug)).filter((x) => x && !isPast(x));
+// «Completa tu plan», en las fichas de lugar: los relacionados a mano o, si no hay, los lugares con ficha más cercanos.
+const P = practico[lang];
+const next = !isPlace(p) ? [] : (related.length ? related : pl.lat ? plansNear([pl.lat, pl.lon], { max: 60, exclude: [p.slug] }) : []).filter((x) => hasText(x, lang)).slice(0, 5)
+  .map((x) => ({ x, info: isPlace(x) ? ['acceso', 'dura', 'entorno'].map((k) => practicoText(lang, x.practical, k)).filter(Boolean) : [fmtWhen(lang, x)] }));
 const { soon, evergreen } = past ? nextSteps(p, lang, { exclude: related.map((r) => r.slug) }) : { soon: [], evergreen: [] };
 const faqLd = faq.length ? {
   '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: HREFLANG[lang],
@@ -52,14 +62,15 @@ const faqLd = faq.length ? {
 const main = p.dup && plans.find((x) => x.slug === p.dup && x.slug !== p.slug && hasText(x, lang));
 const jsonld = [baseJsonld, faqLd].filter(Boolean);
 ---
-<Base canonical={main ? url.plan(lang, main.slug) : null} lang={lang} title={title} description={summary || [title, fmtWhen(lang, p), fmtPlace(p, L.allSpain)].filter(Boolean).join(' · ')} route={{ type: 'plan', slug: p.slug }} avail={availLangs(p, LANGS)} noindex={!!tl} jsonld={jsonld.length ? jsonld : null} image={extra && p.image ? p.image : null}>
+<Base canonical={main ? url.plan(lang, main.slug) : null} lang={lang} title={title} description={summary || [title, fmtWhen(lang, p), fmtPlace(p, L.allSpain)].filter(Boolean).join(' · ')} route={{ type: 'plan', slug: p.slug }} avail={availLangs(p, LANGS)} noindex={!!tl} jsonld={jsonld.length ? jsonld : null} image={showImage ? p.image : null}>
   <article class="plan">
     <h1 lang={tl}>{title}</h1>
     {summary && <p class="lead" lang={tl}>{summary}</p>}
 
-    {extra && p.image && (
+    {showImage && (
       <figure class="plan-figure">
-        <img src={p.image} alt={extra.imagen_alt || title} width={p.imageSize?.[0]} height={p.imageSize?.[1]} loading="eager" decoding="async" />
+        <img src={p.image} alt={extra?.imagen_alt || title} width={p.imageSize?.[0]} height={p.imageSize?.[1]} loading="eager" decoding="async" />
+        {p.imageCredit && <figcaption>{P.photo}: <a href={p.imageCredit.original} rel="noopener">{p.imageCredit.autor}</a> · <a href={p.imageCredit.url_licencia} rel="license noopener">{p.imageCredit.licencia}</a></figcaption>}
       </figure>
     )}
 
@@ -74,7 +85,7 @@ const jsonld = [baseJsonld, faqLd].filter(Boolean);
     {past && <p class="notice">{L.past}</p>}
     {p.approx && <p class="notice">{L.approx}</p>}
 
-    <dl class="facts">
+    {isPlace(p) ? <PlaceFacts lang={lang} plan={p} title={title} /> : <dl class="facts">
       <dt>{p.recurring && p.start > TODAY ? L.nextEdition : L.when}</dt><dd>{fmtWhen(lang, p)}{p.recurring && ` (${L.inRecurring})`}</dd>
       <dt>{L.where}</dt>
       <dd>
@@ -89,7 +100,21 @@ const jsonld = [baseJsonld, faqLd].filter(Boolean);
       <dd>{p.topics.map((id, i) => { const tp = topicById(id); return tp && <>{i > 0 && ', '}<a href={url.topic(lang, tp)}>{tp[lang]}</a></>; })}</dd>
       {canCal && <><dt>{L.nav.calendar}</dt><dd><CalendarMenu lang={lang} plan={p} /></dd></>}
       {p.source?.name && p.source.name !== 'sinplanes' && <><dt>{L.sourceLabel}</dt><dd>{p.source.name}{p.source.license && <span class="muted"> ({p.source.license})</span>}</dd></>}
-    </dl>
+    </dl>}
+
+    {next.length > 0 && (
+      <section class="plan-next" aria-labelledby="next-title">
+        <h2 id="next-title">{P.next}</h2>
+        <ul>
+          {next.map(({ x, info }) => (
+            <li>
+              {x.image && <img src={isPlace(x) ? x.image.replace('.webp', '-mini.webp') : x.image} alt="" width="72" height="72" loading="lazy" decoding="async" />}
+              <div><a href={url.plan(lang, x.slug)} lang={textLang(lang, x)}>{ptitle(x, lang)}</a><p class="plan-meta">{info.map((i) => <span>{i}</span>)}</p></div>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
 
     {extra?.texto?.length > 0 && (
       <div class="plan-body">
@@ -127,7 +152,7 @@ const jsonld = [baseJsonld, faqLd].filter(Boolean);
       </section>
     )}
 
-    {related.length > 0 && (
+    {!isPlace(p) && related.length > 0 && (
       <section class="plan-related" aria-labelledby="rel-title">
         <h2 id="rel-title">{L.relatedTitle}</h2>
         <ul>

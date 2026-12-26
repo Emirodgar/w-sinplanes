@@ -10,11 +10,14 @@ import CuriositiesView from './CuriositiesView.astro';
 import CuriosityView from './CuriosityView.astro';
 import SeriesView from './SeriesView.astro';
 import MoviesView from './MoviesView.astro';
+import GetawaysView from './GetawaysView.astro';
+import escapadas from '../../data/escapadas.json';
 import { t, url, monthName } from '../i18n/ui.js';
 import { topics, byTopic, byCcaa, byProvince, slugify, geo, inMonth, currentMonth, cap, inLang, isPlace, byGroup } from '../lib/data.js';
 
 const { lang, r } = Astro.props;
 const L = t[lang];
+const getaway = r.type === 'province' && lang === 'es' && escapadas.find((x) => x.ccaa === r.c && x.slug === r.s);
 const split = (list) => ({ seasonal: list.filter((p) => p.kind === 'estacional'), fixed: list.filter(isPlace), dated: list.filter((p) => p.kind !== 'estacional' && !isPlace(p)) });
 ---
 {r.type === 'home' && <HomeView lang={lang} />}
@@ -38,6 +41,9 @@ const split = (list) => ({ seasonal: list.filter((p) => p.kind === 'estacional')
         <li><a href={url.ccaa(lang, c.slug)}>{c[lang]}<span class="count">{n}</span></a></li>
       ))}
     </ul>
+    {lang === 'es' && <section class="section"><h2>Escapadas de un día</h2><ul class="chips">
+      {escapadas.map((x) => <li><a href={url.getaways(lang, x.ccaa, x.slug)}>Desde {x.nombre}<span class="count">{x.destinos.length}</span></a></li>)}
+    </ul></section>}
   </ListView>
 )}
 
@@ -52,7 +58,13 @@ const split = (list) => ({ seasonal: list.filter((p) => p.kind === 'estacional')
   );
 })()}
 
-{r.type === 'province' && <ListView lang={lang} title={L.inPlace(r.prov)} intro={r.geo[lang]} route={r} {...split(byProvince(r.c, r.s))} />}
+{r.type === 'province' && (
+  <ListView lang={lang} title={L.inPlace(r.prov)} intro={r.geo[lang]} route={r} {...split(byProvince(r.c, r.s))}>
+    {getaway && <p><a class="button" href={url.getaways(lang, r.c, r.s)}>Escapadas de un día desde {getaway.nombre}</a></p>}
+  </ListView>
+)}
+
+{r.type === 'getaways' && <GetawaysView lang={lang} route={r} city={r.city} />}
 
 {r.type === 'museums' && <ListView lang={lang} title={L.museumsTitle} intro={L.museumsIntro} route={r} noindex={false} fixed={byGroup('lugares')} />}
 

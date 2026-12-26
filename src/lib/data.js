@@ -47,6 +47,14 @@ export const byTopic = (id) => plans.filter((p) => p.topics?.includes(id) && !is
 /** Lugares fijos de un grupo de config/lugares.yml (lugares = museos y monumentos, rutas…), ordenados por provincia y nombre. */
 export const byGroup = (g) => plans.filter((p) => p.group === g)
   .sort((a, b) => (a.place?.provincia || '~').localeCompare(b.place?.provincia || '~', 'es') || a.title.es.localeCompare(b.title.es, 'es'));
+/** Lugares fijos a entre `min` y `max` km en línea recta de un punto [lat, lon], del más cercano al más lejano (coordenadas en config/lugares-geo.json). */
+export function plansNear([la, lo], { min = 0, max = 100, exclude = [] } = {}) {
+  const r = Math.PI / 180;
+  const km = (p) => 12742 * Math.asin(Math.sqrt(Math.sin(((p.place.lat - la) * r) / 2) ** 2 + Math.cos(la * r) * Math.cos(p.place.lat * r) * Math.sin(((p.place.lon - lo) * r) / 2) ** 2));
+  return plans.filter((p) => isPlace(p) && p.place?.lat && !exclude.includes(p.slug))
+    .map((p) => ({ p, d: km(p) })).filter(({ d }) => d >= min && d <= max)
+    .sort((a, b) => a.d - b.d).map(({ p }) => p);
+}
 export const byCcaa = (slug) => [...upcoming(), ...plans.filter(isPlace)].filter((p) => p.place?.ccaa === slug);
 export const byProvince = (slug, prov) => byCcaa(slug).filter((p) => slugify(p.place.provincia) === prov);
 

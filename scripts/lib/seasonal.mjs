@@ -1,7 +1,7 @@
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 import { load as yamlLoad } from 'js-yaml';
-import { ROOT, addDays, resolveProvince } from './util.mjs';
+import { ROOT, addDays, readJSON, resolveProvince } from './util.mjs';
 import { readHistorico } from './historico.mjs';
 
 const iso = (y, m, d) => `${y}-${String(m).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
@@ -73,6 +73,9 @@ export function readFichasLugares() {
   const file = path.join(ROOT, 'config/fichas-lugares.yml');
   return existsSync(file) ? yamlLoad(readFileSync(file, 'utf8')) || {} : {};
 }
+
+/** Datos prácticos de los lugares fijos (acceso, duración, mejor momento…), por id, en config/practico-lugares.yml. */
+export const readPractico = () => yamlLoad(readFileSync(path.join(ROOT, 'config/practico-lugares.yml'), 'utf8')) || {};
 
 /** Fichas ampliadas traducidas: <carpeta>/<idioma>.yml (config/traducciones para el calendario, config/traducciones-lugares para los lugares fijos), por id de plan, con la misma forma que `contenido.es`. */
 export function readContentTranslations(folder = 'config/traducciones') {
@@ -156,6 +159,8 @@ export function buildSeasonalPlans(today) {
 
   // Lugares fijos (museos, parques, rutas…): sin fecha, abiertos todo el año. Ver config/lugares.yml.
   const fichas = readFichasLugares();
+  const practico = readPractico();
+  const coords = readJSON('config/lugares-geo.json');
   const i18nLugares = readContentTranslations('config/traducciones-lugares');
   for (const l of readLugares()) {
     const f = fichas[l.id];
@@ -164,9 +169,10 @@ export function buildSeasonalPlans(today) {
       title: { es: l.es[0], en: l.en[0] },
       summary: { es: l.es[1], en: l.en[1] },
       months: [], topics: [...l.temas, ...(GROUP_TOPIC[l.grupo] ? [GROUP_TOPIC[l.grupo]] : [])], ...(l.grupo === 'naturaleza' ? { parkType: parkType(l.es[0]) } : {}),
-      place: placeOf(l.lugar ? { provincia: l.lugar[0], municipio: l.lugar[1] } : null), source: { name: 'sinplanes', url: l.fuente },
+      place: { ...placeOf(l.lugar ? { provincia: l.lugar[0], municipio: l.lugar[1] } : null), ...(coords[l.id] ? { lat: coords[l.id][0], lon: coords[l.id][1] } : {}) }, source: { name: 'sinplanes', url: l.fuente },
+      ...(practico[l.id] ? { practical: practico[l.id] } : {}),
       ...contentOf({ id: l.id, contenido: f?.contenido }, i18nLugares, today),
-      ...(f?.imagen ? { image: f.imagen, imageSize: f.imagen_tam || null } : {}),
+      ...(f?.imagen ? { image: f.imagen, imageSize: f.imagen_tam || null, ...(f.imagen_credito ? { imageCredit: f.imagen_credito } : {}) } : {}),
       ...(f?.galeria ? { gallery: f.galeria } : {}),
       ...(f?.relacionados ? { related: f.relacionados } : {}),
     });
