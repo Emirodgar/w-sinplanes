@@ -2,9 +2,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { isProposal, priceOf, agesOf, placeIndoor, eventIndoor, nearestProvince, rangeOf, recommend } from '../../src/lib/recomendar.js';
+import { isProposal, priceOf, agesOf, placeIndoor, eventIndoor, nearestProvince, rangeOf, isOpen, recommend } from '../../src/lib/recomendar.js';
 import { RECO } from '../../src/i18n/recomendador.js';
+import { load as yamlLoad } from 'js-yaml';
 import { readJSON } from '../lib/util.mjs';
+import { readLugares as lugares } from '../lib/seasonal.mjs';
 
 const D = '2027-03-06', D2 = '2027-03-07';
 const item = (id, o = {}) => ({ id, t: id, pr: 'Madrid', s: D, e: D, d: 0, c: null, g: 'cultura', ...o });
@@ -66,6 +68,35 @@ test('con niños: fuera lo de otra edad y lo que no es infantil; con hermanos, v
   const list = [item('bebes', { k: 1, a: [0, 3] }), item('seis', { k: 1, a: [6, 12] }), item('todos', { k: 1, a: [3, 99] }), item('adultos')];
   assert.deepEqual(ids(run(list, { who: 'ninos', ages: ['8-12'] })).sort(), ['seis', 'todos']);
   assert.deepEqual(ids(run(list, { who: 'ninos', ages: ['0-3', '8-12'] })), ['todos']);
+});
+test('con niños: de los lugares fijos, solo los marcados y para su edad; con adolescentes, cualquiera', () => {
+  const list = [place('banco'), place('parque', { n: [0, 99, 'correr'] }), place('torre', { n: [7, 99, 'subir'] }), place('hadas', { n: [3, 7, 'fantasia'] })];
+  const kids = (ages) => ids(run(list, { who: 'ninos', ages })).sort();
+  assert.deepEqual(kids([]), ['hadas', 'parque', 'torre']);
+  assert.deepEqual(kids(['0-3']), ['hadas', 'parque']);
+  assert.deepEqual(kids(['0-3', '8-12']), ['parque']);
+  assert.deepEqual(kids(['13+']), ['banco', 'hadas', 'parque', 'torre']);
+  assert.deepEqual(run(list, { who: 'ninos', ages: ['8-12'] }).find((r) => r.x.id === 'torre').why[0], ['spot', { m: 'subir', a: 7 }]);
+  assert.equal(run(list, { who: 'pareja' }).length, 4);
+});
+test('un sitio de temporada no se propone cuando cierra', () => {
+  assert.equal(isOpen(['03-01', '12-13'], '2026-12-26'), false);
+  assert.equal(isOpen(['03-01', '12-13'], '2027-03-01'), true);
+  assert.equal(isOpen(['02-12', '01-06'], '2027-01-06'), true);
+  assert.equal(isOpen(['02-12', '01-06'], '2027-01-20'), false);
+  assert.deepEqual(ids(run([place('cueva', { o: ['04-01', '10-31'] }), place('museo')])), ['museo']);
+  assert.equal(run([place('cueva', { o: ['03-07', '10-31'] })], { to: D2 })[0].day, D2);
+});
+test('lugares-visita.yml: ids que existen, edades con sentido y motivos en los seis idiomas', () => {
+  const { ninos, abierto } = yamlLoad(readFileSync(new URL('../../config/lugares-visita.yml', import.meta.url), 'utf8'));
+  const known = new Set(lugares().map((l) => l.id));
+  assert.deepEqual([...Object.keys(ninos), ...Object.keys(abierto)].filter((id) => !known.has(id)), []);
+  for (const [id, n] of Object.entries(ninos)) {
+    assert.ok(n.desde >= 0 && n.desde <= 12 && (n.hasta ?? 99) > n.desde, id);
+    for (const [lang, r] of Object.entries(RECO)) assert.ok(r.spots[n.motivo], `${id} ${lang} ${n.motivo}`);
+  }
+  for (const [id, s] of Object.entries(abierto)) assert.ok(s.length === 2 && s.every((d) => /^\d\d-\d\d$/.test(d)), id);
+  for (const r of Object.values(RECO)) assert.deepEqual(Object.keys(r.spots), Object.keys(RECO.es.spots));
 });
 test('sin niños no se propone lo que es solo para ellos', () => {
   assert.deepEqual(ids(run([item('taller', { k: 1, a: [6, 12] }), item('concierto')], { who: 'pareja' })), ['concierto']);

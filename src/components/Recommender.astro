@@ -2,17 +2,20 @@
 // Recomendador de la portada: tres preguntas (dónde, cuándo, con quién) y unas pocas propuestas con su motivo. El tiempo (Open-Meteo, sin clave)
 // se mira siempre. Los planes de los próximos días van incrustados y se elige en el navegador con src/lib/recomendar.js, que es donde está la lógica.
 // En localStorage: provincia, compañía, edades y lo que el visitante marca como hecho. No sale de su navegador.
+import { readFileSync } from 'node:fs';
+import { load as yamlLoad } from 'js-yaml';
 import { t, url, INTL_LOCALE } from '../i18n/ui.js';
 import { RECO } from '../i18n/recomendador.js';
 import { SOL } from '../lib/sol.js';
 import { plans, TODAY, geo, slugify, isDated, isPlace, isCourse, overlaps, span, ptitle, inLang } from '../lib/data.js';
-import { isProposal, priceOf, agesOf, placeIndoor, eventIndoor, nearestProvince, groupOf, AGES } from '../lib/recomendar.js';
+import { isProposal, priceOf, agesOf, placeIndoor, eventIndoor, nearestProvince, groupOf, isOpen, AGES } from '../lib/recomendar.js';
 import capitals from '../../config/provincias-geo.json';
 
 const { lang } = Astro.props;
 const L = t[lang];
 const S = L.today;
 const R = RECO[lang];
+const visit = yamlLoad(readFileSync('config/lugares-visita.yml', 'utf8')); // qué lugares van con niños y cuáles son de temporada
 
 const addDays = (iso, n) => { const d = new Date(iso + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
 // Margen de un día por detrás por si el despliegue diario se retrasa: el navegador filtra con la fecha real de Madrid.
@@ -34,7 +37,13 @@ for (const p of inLang(plans, lang)) {
   const pr = provinceOf(p);
   if (!pr) continue;
   const it = { id: p.slug, t: ptitle(p, lang), pr, g: groupOf(p.topics) };
-  if (fixed) it.p = 1; else { it.s = p.start; it.e = p.end || p.start; it.d = span(p); }
+  if (fixed) {
+    const kid = visit.ninos[p.slug], season = visit.abierto[p.slug];
+    if (season && !days.some((d) => isOpen(season, d))) continue;
+    it.p = 1;
+    if (kid) it.n = [kid.desde, kid.hasta ?? 99, kid.motivo];
+    if (season) it.o = season;
+  } else { it.s = p.start; it.e = p.end || p.start; it.d = span(p); }
   if (p.time) it.h = p.time;
   const indoor = fixed ? placeIndoor(p) : eventIndoor(p);
   if (indoor != null) it.i = indoor ? 1 : 0;
@@ -151,11 +160,10 @@ const data = { items, provs, base: url.plan(lang, '~'), loc: INTL_LOCALE[lang], 
     const when = [several ? cap(fmt(day, { weekday: 'long' })) : '', x.h || '', !x.p && x.d > 0 ? s.until.replace('{d}', short(x.e)) : ''].filter(Boolean).join(', ');
     const meta = [when, [x.v, x.mu].filter(Boolean).join(', ')].filter(Boolean).map((m) => `<span>${esc(m)}</span>`).join('')
       + (x.c === 0 ? `<span class="tag">${esc(s.free)}</span>` : '') + (x.i === 1 ? `<span class="tag">${esc(s.indoor)}</span>` : '');
-    // Dos motivos bastan; el aviso de horario de los lugares fijos se dice siempre.
-    const keys = [...why.filter(([k]) => k !== 'place').slice(0, 2), ...why.filter(([k]) => k === 'place')];
-    const text = keys.map(([k, v]) => fill(r.why[k], { ...v, d: v.d && short(v.d), c: v.c?.toLocaleString(loc) })).join(' ');
+    const keys = why.filter(([k]) => k !== 'place').slice(0, 2); // dos motivos bastan; el aviso de horario va una vez, bajo la lista
+    const text = keys.map(([k, v]) => k === 'spot' ? r.spots[v.m] + (v.a ? ' ' + fill(r.spotAge, v) : '') : fill(r.why[k], { ...v, d: v.d && short(v.d), c: v.c?.toLocaleString(loc) })).join(' ');
     return `<li><a class="title" href="${esc(base.replace('~', x.id))}">${esc(x.t)}</a>${meta ? `<span class="plan-meta">${meta}</span>` : ''}
-      <p class="reco-why">${esc(text)}</p>
+      ${text ? `<p class="reco-why">${esc(text)}</p>` : ''}
       <button class="reco-did" type="button" data-done="${esc(x.id)}" aria-label="${esc(fill(r.doneLabel, { t: x.t }))}">${esc(r.done)}</button></li>`;
   };
 
@@ -190,7 +198,7 @@ const data = { items, provs, base: url.plan(lang, '~'), loc: INTL_LOCALE[lang], 
     $('reco-sun').innerHTML = from === to && wx[from] ? sunHtml(daily, daily.time.indexOf(from), s.sun) : '';
     $('reco-note').hidden = !st.ended || !list.length;
     $('reco-note').textContent = r.end;
-    $('reco-out').innerHTML = list.length ? `<ol class="plan-list">${list.map((c) => card(c, from !== to)).join('')}</ol>` : `<p class="empty">${esc(fill(r.empty, { city }))}</p>`;
+    $('reco-out').innerHTML = list.length ? `<ol class="plan-list">${list.map((c) => card(c, from !== to)).join('')}</ol>${list.some((c) => c.x.p) ? `<p class="muted reco-hours">${esc(r.why.place)}</p>` : ''}` : `<p class="empty">${esc(fill(st.who === 'ninos' ? r.emptyKids : r.empty, { city }))}</p>`;
     $('reco-others').hidden = list.length < 4 && !st.seen.size;
     $('reco-more').href = provs[city].h;
     $('reco-more').textContent = s.more.replace('{city}', city);
@@ -245,6 +253,7 @@ const data = { items, provs, base: url.plan(lang, '~'), loc: INTL_LOCALE[lang], 
   #reco-title:focus { outline: none; }
   #reco-wx { font-size: 0.9375rem; margin-bottom: 0.75rem; }
   .reco .plan-list li { position: relative; }
+  .reco-hours { font-size: 0.875rem; margin: 0.75rem 0 0; }
   .reco-why { margin: 0; font-size: 0.9375rem; }
   .reco-did, .reco-done button { font: inherit; font-size: 0.875rem; justify-self: start; min-height: 2rem; padding: 0.25rem 0; border: 0; background: none; color: var(--ink-soft); text-decoration: underline; text-underline-offset: 0.2em; text-decoration-color: var(--line); cursor: pointer; }
   .reco-did:hover, .reco-done button:hover { color: var(--ink); text-decoration-color: currentColor; }

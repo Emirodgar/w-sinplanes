@@ -1,0 +1,99 @@
+# Lo que el recomendador de la portada necesita saber de los lugares fijos, por id de config/lugares.yml.
+# ------------------------------------------------------------
+# ninos: qué lugares se proponen a quien va con niños. Si un lugar no está aquí, no se le propone.
+#   desde:  edad orientativa a partir de la que se disfruta. Es criterio editorial de sinplanes, no un límite del sitio, y así se dice
+#           en la web («Mejor desde unos 6 años»). 0 = cualquiera. Escaleras largas, cuevas y visitas de escuchar suben la edad.
+#   hasta:  (opcional) edad a partir de la que se les queda pequeño.
+#   motivo: por qué les puede gustar. Clave de `spots` en src/i18n/recomendador.js (seis idiomas).
+# abierto: fechas [desde, hasta] en MM-DD, incluidas, de los que cierran o no tienen sentido fuera de temporada. Puede cruzar el año.
+#   Las fechas exactas cambian cada año: aquí van aproximadas, y la web pide siempre mirar horario y temporada. Revisado: 2026-12-26.
+
+ninos:
+  # A Coruña, Lugo y Pontevedra
+  cidade-cultura-santiago: { desde: 0, motivo: correr }
+  muralla-lugo: { desde: 3, motivo: muralla }
+  pazo-oca: { desde: 3, motivo: jardin }
+  parque-nacional-maritimo-terrestre-islas-atlanticas-galicia: { desde: 4, motivo: barco }
+  # Asturias y Cantabria
+  museo-jurasico-asturias-muja: { desde: 3, motivo: dinosaurios }
+  bulnes-funicular-cueva-queso-cabrales-oviedo: { desde: 4, motivo: funicular }
+  museo-maritimo-cantabrico: { desde: 0, motivo: acuario }
+  cueva-soplao: { desde: 4, motivo: cueva }              # el turismo aventura es otra visita, desde 12 años (elsoplao.es)
+  palacio-magdalena: { desde: 0, motivo: correr }
+  parque-natural-dunas-liencres: { desde: 3, motivo: paseo }
+  parque-natural-saja-besaya: { desde: 6, motivo: paseo }
+  # Euskadi y Navarra
+  museo-guggenheim: { desde: 3, motivo: esculturas }
+  reserva-biosfera-urdaibai: { desde: 4, motivo: aves }
+  murallas-puertas-hondarribia: { desde: 3, motivo: muralla }
+  parque-natural-bardenas-reales: { desde: 5, motivo: paseo }
+  selva-irati: { desde: 4, motivo: paseo }
+  # Aragón
+  parque-metropolitano-agua-luis-bunuel: { desde: 0, motivo: juegos }
+  monasterio-piedra: { desde: 5, motivo: cascadas }      # la gruta Iris tiene muchas escaleras
+  palacio-aljaferia: { desde: 6, motivo: castillo }
+  museo-foro-caesaraugusta: { desde: 8, motivo: romanos }
+  barranquismo-familia-sierra-guara: { desde: 8, motivo: barranco } # cada empresa fija su mínimo, entre 6 y 8 años
+  # Cataluña
+  park-guell: { desde: 3, motivo: mosaicos }
+  casa-batllo: { desde: 6, motivo: mar }
+  casa-mila-pedrera: { desde: 6, motivo: azotea }
+  sagrada-familia: { desde: 6, motivo: formas }
+  teatro-museo-dali: { desde: 6, motivo: formas }
+  parque-natural-zona-volcanica-garrotxa: { desde: 5, motivo: volcan }
+  parque-natural-delta-ebre: { desde: 4, motivo: aves }
+  # Comunitat Valenciana, Murcia y Baleares
+  ciudad-artes-ciencias: { desde: 3, motivo: acuario }
+  museo-las-ciencias: { desde: 5, motivo: tocar }
+  miguelete: { desde: 7, motivo: subir }                 # 207 escalones de caracol
+  parque-natural-albufera-valencia: { desde: 3, motivo: barca }
+  castillo-peniscola: { desde: 4, motivo: castillo }
+  castillo-santa-barbara: { desde: 4, motivo: castillo }
+  palmeral: { desde: 0, motivo: correr }
+  castillo-lorca-fortaleza-sol: { desde: 4, motivo: castillo }
+  museo-teatro-romano-cartagena: { desde: 6, motivo: romanos }
+  jardin-floridablanca: { desde: 0, motivo: jardin }
+  parque-nacional-cabrera: { desde: 6, motivo: barco }
+  # Madrid, Castilla y León, Castilla-La Mancha y Extremadura
+  parque-buen-retiro: { desde: 0, motivo: juegos }
+  museo-nacional-prado: { desde: 7, motivo: cuadros }
+  museo-thyssen-bornemisza: { desde: 7, motivo: cuadros }
+  parque-nacional-sierra-guadarrama: { desde: 6, motivo: paseo }
+  museo-ciencia-valladolid: { desde: 4, motivo: tocar }
+  castillo-encantado-trigueros-del-valle: { desde: 5, hasta: 12, motivo: fantasia }
+  cueva-valporquero: { desde: 6, motivo: cueva }         # 322 escalones y unos 7 °C
+  universidad-salamanca: { desde: 4, motivo: buscar }    # la rana
+  catedrales-salamanca: { desde: 5, motivo: buscar }     # el astronauta
+  clerecia: { desde: 7, motivo: subir }                  # sin ascensor y con caracol estrecho
+  reserva-biosfera-sierras-bejar-francia: { desde: 6, motivo: paseo }
+  parque-nacional-tablas-daimiel: { desde: 4, motivo: aves } # circuito de la Isla del Pan, 2 km (miteco.gob.es)
+  parque-nacional-cabaneros: { desde: 6, motivo: paseo }
+  conjunto-arqueologico-merida: { desde: 6, motivo: romanos }
+  torre-bujaco: { desde: 6, motivo: subir }
+  parque-nacional-monfrague: { desde: 5, motivo: aves }
+  # Andalucía
+  plaza-espana-sevilla: { desde: 3, motivo: barca }
+  parque-maria-luisa: { desde: 0, motivo: correr }
+  giralda: { desde: 5, motivo: subir }
+  torre-oro: { desde: 6, motivo: subir }
+  metropol-parasol: { desde: 4, motivo: subir }
+  alcazaba-malaga: { desde: 5, motivo: castillo }
+  teatro-romano-malaga: { desde: 7, motivo: romanos }
+  parque-nacional-sierra-nieves: { desde: 6, motivo: paseo }
+  gruta-las-maravillas: { desde: 5, motivo: cueva }
+  parque-nacional-donana: { desde: 5, motivo: aves }
+  parque-natural-cabo-gata-nijar: { desde: 3, motivo: paseo }
+  parque-natural-sierra-grazalema: { desde: 6, motivo: paseo }
+  parque-natural-alcornocales: { desde: 6, motivo: paseo }
+  # Canarias
+  parque-nacional-timanfaya: { desde: 5, motivo: volcan }
+  parque-nacional-teide: { desde: 6, motivo: volcan }
+  parque-nacional-garajonay: { desde: 5, motivo: paseo }
+
+abierto:
+  cueva-valporquero: ["03-01", "12-13"]                  # temporada 2026
+  museo-jurasico-asturias-muja: ["02-01", "12-31"]       # enero cerrado (turismoasturias.es)
+  casa-salvador-dali-portlligat: ["02-12", "01-06"]      # cierre anual (salvador-dali.org, 2024 y 2025)
+  barranquismo-familia-sierra-guara: ["06-01", "09-30"]  # con niños, solo en los meses de calor
+  parque-nacional-cabrera: ["04-01", "10-31"]            # sin barcos regulares confirmados en invierno
+  parque-nacional-maritimo-terrestre-islas-atlanticas-galicia: ["04-01", "10-31"] # en invierno, solo algunos fines de semana

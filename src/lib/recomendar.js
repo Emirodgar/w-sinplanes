@@ -90,6 +90,13 @@ export function weatherKind(w) {
   return w.p <= 25 && w.t >= 12 ? 'good' : null;
 }
 
+/** ¿Está abierto ese día un sitio de temporada? `season`: [desde, hasta] en MM-DD, incluidos; puede cruzar el año. Sin temporada, siempre. */
+export function isOpen(season, day) {
+  if (!season) return true;
+  const md = day.slice(5), [a, b] = season;
+  return a <= b ? md >= a && md <= b : md >= a || md <= b;
+}
+
 /** Días que abarca una respuesta, con la misma regla de fin de semana que weekendRange(). Ya de noche, el fin de semana empieza mañana. */
 export function rangeOf(when, today, now = '') {
   const add = (n) => new Date(Date.parse(today + 'T12:00:00Z') + n * 864e5).toISOString().slice(0, 10);
@@ -102,8 +109,9 @@ export function rangeOf(when, today, now = '') {
 export const LATE = '21:00'; // a partir de aquí, el día ya casi no tiene nada que ofrecer
 
 /**
- * Elige hasta `n` propuestas variadas. Cada item: { id, t, pr, s, e, d, h, i, c, k, a, g, p, tr }
- * (p = lugar fijo, sin fecha; c = precio, 0 gratis; a = edades; g = grupo; tr = en tendencia).
+ * Elige hasta `n` propuestas variadas. Cada item: { id, t, pr, s, e, d, h, i, c, k, a, g, p, tr, n, o }
+ * (p = lugar fijo, sin fecha; c = precio, 0 gratis; a = edades; g = grupo; tr = en tendencia;
+ * en los lugares, de config/lugares-visita.yml: n = [desde, hasta, motivo] si va bien con niños; o = temporada en la que abre, en MM-DD).
  * Devuelve [{ x, day, why: [[clave, valores]] }], con los motivos por orden de peso.
  */
 export function recommend(items, { city, from, to, today, now = '', who = null, ages = [], budget = null, wx = {}, done = new Set(), skip = new Set(), n = 4 }) {
@@ -128,8 +136,11 @@ export function recommend(items, { city, from, to, today, now = '', who = null, 
         score += 3;
       }
       // Un plan con fecha que no está marcado como infantil no se propone con niños, salvo con adolescentes.
+      // Los lugares fijos solo se proponen si están marcados para niños y para su edad; con adolescentes, vale cualquiera.
       const teen = bands.length > 0 && bands.every(([lo]) => lo >= 13);
-      if (!x.k && !x.p && !teen) continue;
+      const spot = x.n && bands.every(([lo, hi]) => x.n[0] <= hi && x.n[1] >= lo);
+      if (!x.k && !spot && !teen) continue;
+      if (spot) { score += 3; why.push(['spot', { m: x.n[2], a: x.n[0] }, 6]); }
       if (x.k) score += 3; else if (x.g === 'naturaleza') score += 1.5;
       if (x.a) why.push([x.a[1] >= 18 ? 'ageFrom' : 'age', { a: x.a[0], b: x.a[1] }, 6]);
       else if (x.k) why.push(['kids', {}, 2]);
@@ -147,17 +158,18 @@ export function recommend(items, { city, from, to, today, now = '', who = null, 
       if (!k) return 0;
       return x.i === 1 ? 3 : x.i === 0 ? -4 : 0;
     };
-    let day = first;
+    let day = isOpen(x.o, first) ? first : null;
     for (let i = 1; i <= daysBetween(first, last); i++) {
       const c = new Date(Date.parse(first + 'T12:00:00Z') + i * 864e5).toISOString().slice(0, 10);
-      if (fit(c) > fit(day)) day = c;
+      if (isOpen(x.o, c) && (!day || fit(c) > fit(day))) day = c;
     }
+    if (!day) continue; // cerrado por temporada
     const f = fit(day), kind = weatherKind(wx[day]);
     score += f;
     if (f > 0) why.push([kind === 'good' ? 'dry' : kind, { p: wx[day].p, t: wx[day].t }, 5]);
 
     // Oportunidad
-    if (x.p) { score -= 1; if (x.i !== 0 || !why.length) why.push(['place', {}, 0]); }
+    if (x.p) { score -= 1; why.push(['place', {}, 0]); }
     else if (x.d === 0) { score += 3; why.push(['once', {}, 3]); }
     else {
       score += x.d <= 14 ? 1 : 0;
