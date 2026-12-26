@@ -89,6 +89,17 @@ ninos:
   parque-nacional-timanfaya: { desde: 5, motivo: volcan }
   parque-nacional-teide: { desde: 6, motivo: volcan }
   parque-nacional-garajonay: { desde: 5, motivo: paseo }
+  # Provincias que no tenían ninguno: Granada, Jaén, Baleares, La Rioja, Lleida, Soria, Albacete y Ourense
+  parque-ciencias-granada: { desde: 3, motivo: tocar }
+  castillo-santa-catalina-jaen: { desde: 4, motivo: castillo }
+  palma-aquarium: { desde: 0, motivo: acuario }
+  cuevas-drach: { desde: 4, motivo: cueva } # hay escalones y no entran sillas de ruedas (cuevasdeldrach.com)
+  casa-ciencias-logrono: { desde: 4, motivo: tocar }
+  seu-vella-lleida: { desde: 6, motivo: subir }
+  aula-paleontologica-villar-del-rio: { desde: 3, motivo: dinosaurios }
+  parque-natural-lagunas-ruidera: { desde: 4, motivo: paseo }
+  parque-natural-canon-rio-lobos: { desde: 4, motivo: paseo }
+  balcones-madrid-parada-sil: { desde: 5, motivo: mirador }
 
 abierto:
   cueva-valporquero: ["03-01", "12-13"]                  # temporada 2026
@@ -97,3 +108,4 @@ abierto:
   barranquismo-familia-sierra-guara: ["06-01", "09-30"]  # con niños, solo en los meses de calor
   parque-nacional-cabrera: ["04-01", "10-31"]            # sin barcos regulares confirmados en invierno
   parque-nacional-maritimo-terrestre-islas-atlanticas-galicia: ["04-01", "10-31"] # en invierno, solo algunos fines de semana
+  aula-paleontologica-villar-del-rio: ["04-11", "10-31"] # en invierno cierra; el resto, de viernes a domingo (turismocastillayleon.com)

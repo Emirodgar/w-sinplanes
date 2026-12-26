@@ -235,3 +235,15 @@ camino-santiago-fisterra-muxia: { dura: "4-6d", ideal: [senderismo, naturaleza],
 # ---- Actividades ----
 barranquismo-familia-sierra-guara: { acceso: pago, dura: medio, ideal: [aventura, familias], momento: [manana], temporada: [verano], entorno: exterior }
 bulnes-funicular-cueva-queso-cabrales-oviedo: { acceso: pago, dura: medio-dia, ideal: [gastronomia, familias], momento: [manana], temporada: [primavera, verano, otono], entorno: mixto }
+
+# ---- Con niños, en provincias que no tenían ninguno (datos de las webs oficiales, 2026-12-26) ----
+parque-ciencias-granada: { acceso: pago, dura: medio, ideal: [familias, ciencia], momento: [manana, tarde], temporada: [todo], entorno: mixto }
+castillo-santa-catalina-jaen: { acceso: pago, dura: "60", ideal: [historia, familias], momento: [manana, tarde], temporada: [todo], entorno: mixto }
+palma-aquarium: { acceso: pago, dura: "120-180", ideal: [familias, naturaleza], momento: [manana], temporada: [todo], entorno: mixto }
+cuevas-drach: { acceso: pago, dura: "60", ideal: [familias, naturaleza], momento: [cualquiera], temporada: [todo], entorno: interior }
+casa-ciencias-logrono: { acceso: libre, dura: "60-120", ideal: [familias, ciencia], momento: [manana, tarde], temporada: [todo], entorno: interior }
+seu-vella-lleida: { acceso: pago, dura: "60-120", ideal: [historia, arquitectura, familias], momento: [manana, tarde], temporada: [todo], entorno: mixto }
+aula-paleontologica-villar-del-rio: { acceso: libre, dura: "30-60", ideal: [familias, ciencia], momento: [manana, tarde], temporada: [primavera, verano, otono], entorno: mixto }
+parque-natural-lagunas-ruidera: { acceso: libre, dura: medio-dia, ideal: [naturaleza, senderismo, familias], momento: [manana], temporada: [primavera, otono], entorno: exterior }
+parque-natural-canon-rio-lobos: { acceso: libre, dura: medio, ideal: [naturaleza, senderismo, familias], momento: [manana], temporada: [primavera, otono], entorno: exterior }
+balcones-madrid-parada-sil: { dura: "30", ideal: [naturaleza, fotografia], momento: [manana, atardecer], temporada: [todo], entorno: exterior }

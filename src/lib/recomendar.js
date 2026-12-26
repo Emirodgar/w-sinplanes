@@ -60,6 +60,8 @@ export function eventIndoor(p) {
 
 /** Los lugares fijos no dicen si son a cubierto: se deduce solo cuando el nombre no deja dudas. */
 export function placeIndoor(p) {
+  const env = p.practical?.entorno; // config/practico-lugares.yml; si es «mixto», no se dice nada
+  if (env) return env === 'mixto' ? null : env === 'interior';
   const name = p.title?.es || '';
   if (/^(cueva|gruta)\b/i.test(name)) return true;
   if (p.topics?.some((t) => t === 'parques' || t === 'naturaleza')) return false;

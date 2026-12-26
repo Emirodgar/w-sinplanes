@@ -42,6 +42,8 @@ test('lugares fijos: a cubierto solo si el nombre lo deja claro', () => {
   assert.equal(placeIndoor(p('Museo Nacional del Prado', { topics: ['museos'] })), true);
   assert.equal(placeIndoor(p('Parque del Buen Retiro', { topics: ['naturaleza', 'museos'] })), false);
   assert.equal(placeIndoor(p('Gruta de las Maravillas', { topics: ['naturaleza'] })), true);
+  assert.equal(placeIndoor({ ...p('Cuevas del Drach', { topics: ['naturaleza'] }), practical: { entorno: 'interior' } }), true);
+  assert.equal(placeIndoor({ ...p('Parque de las Ciencias', { topics: ['naturaleza'] }), practical: { entorno: 'mixto' } }), null);
   assert.equal(placeIndoor(p('Torre de Bujaco', { topics: ['museos'] })), null);
 });
 test('sin provincia pero con coordenadas: la capital más cercana', () => {
