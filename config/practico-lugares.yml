@@ -296,3 +296,11 @@ catedral-toledo: { acceso: pago, dura: "60-120", ideal: [arte, historia], moment
 castillo-zamora: { acceso: libre, dura: "30-60", ideal: [historia, familias], momento: [manana, tarde], temporada: [todo], entorno: mixto }
 centro-lobo-iberico: { acceso: pago, dura: "90", ideal: [familias, naturaleza], momento: [manana, tarde], temporada: [todo], entorno: mixto }
 parque-natural-lago-sanabria-alrededores: { acceso: libre, dura: dia, ideal: [naturaleza, familias], momento: [manana], temporada: [primavera, verano, otono], entorno: exterior }
+parque-florida: { acceso: libre, dura: "30-60", ideal: [familias, naturaleza], momento: [manana, tarde], temporada: [todo], entorno: exterior }
+cuatro-postes-avila: { acceso: libre, dura: "30", ideal: [parejas, familias], momento: [atardecer], temporada: [todo], entorno: exterior }
+parque-fuentes-blancas-burgos: { acceso: libre, dura: "60-120", ideal: [familias, naturaleza], momento: [manana, tarde], temporada: [todo], entorno: exterior }
+parque-miguel-servet-huesca: { acceso: libre, dura: "30-60", ideal: [familias, naturaleza], momento: [manana, tarde], temporada: [todo], entorno: exterior }
+parque-mitjana-lleida: { acceso: libre, dura: "60-120", ideal: [familias, naturaleza], momento: [manana, tarde], temporada: [todo], entorno: exterior }
+parque-quevedo-leon: { acceso: libre, dura: "30-60", ideal: [familias, naturaleza], momento: [manana, tarde], temporada: [todo], entorno: exterior }
+cerro-calderico-doce-molinos: { acceso: libre, dura: "60", ideal: [familias, historia], momento: [manana, atardecer], temporada: [todo], entorno: exterior }
+bosque-valorio-zamora: { acceso: libre, dura: "60-120", ideal: [familias, naturaleza], momento: [manana, tarde], temporada: [todo], entorno: exterior }

@@ -152,6 +152,15 @@ ninos:
   castillo-zamora: { desde: 4, motivo: castillo }
   centro-lobo-iberico: { desde: 5, motivo: lobos }
   parque-natural-lago-sanabria-alrededores: { desde: 4, motivo: paseo }
+  # Al aire libre y siempre abiertos, para los festivos
+  parque-florida: { desde: 0, motivo: jardin }
+  cuatro-postes-avila: { desde: 3, motivo: mirador }
+  parque-fuentes-blancas-burgos: { desde: 0, motivo: juegos }
+  parque-miguel-servet-huesca: { desde: 0, motivo: cuento }
+  parque-mitjana-lleida: { desde: 3, motivo: aves }
+  parque-quevedo-leon: { desde: 0, motivo: animales }
+  cerro-calderico-doce-molinos: { desde: 3, motivo: molinos }
+  bosque-valorio-zamora: { desde: 2, motivo: aves }
 
 abierto:
   cueva-valporquero: ["03-01", "12-13"]                  # temporada 2026

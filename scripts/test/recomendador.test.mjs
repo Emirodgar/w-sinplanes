@@ -189,3 +189,15 @@ test('cada motivo tiene texto en los seis idiomas y las mismas claves', () => {
   }
   for (const k of keys) assert.ok(src.includes(`'${k}'`) || src.includes(`${k}:`), k);
 });
+
+test('estas provincias tienen un sitio al aire libre que no cierra nunca, para los festivos', () => {
+  const lee = (f) => yamlLoad(readFileSync(new URL(`../../config/${f}`, import.meta.url), 'utf8'));
+  const visita = lee('lugares-visita.yml');
+  const practico = lee('practico-lugares.yml');
+  const lugares = Object.values(lee('lugares.yml')).filter(Array.isArray).flat();
+  for (const prov of ['Álava', 'Ávila', 'Burgos', 'Huesca', 'Lleida', 'León', 'Toledo', 'Zamora']) {
+    const siempre = lugares.filter((l) => l.lugar?.[0] === prov && visita.ninos[l.id]
+      && practico[l.id]?.entorno === 'exterior' && !visita.cierra[l.id] && !visita.abierto[l.id]);
+    assert.ok(siempre.length, `${prov} se queda sin propuestas con niños en festivos`);
+  }
+});
