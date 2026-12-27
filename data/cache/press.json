@@ -34802,5 +34802,641 @@
   "src": "prensa-elcomercio-culturas",
   "publicado": "2026-12-25",
   "es_plan": false
+ },
+ "b2426ff884": {
+  "url": "https://elpais.com/cultura/2026-12-27/una-espana-polarizada-se-entrega-a-la-gran-fiesta-de-la-generacion-del-27.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-27",
+  "es_plan": true,
+  "titulo": "Celebración del Centenario de la Generación del 27 en España",
+  "resumen": "A partir del 1 de enero de 2027, se conmemorará el centenario de la Generación del 27 con más de 600 actividades culturales en toda España. El evento busca ofrecer una visión poliédrica de este influyente grupo de creadores.",
+  "en": {
+   "titulo": "Celebration of the Centenary of the Generation of '27 in Spain",
+   "resumen": "Starting January 1, 2027, the centenary of the Generation of '27 will be commemorated with over 600 cultural activities throughout Spain. The event aims to offer a multifaceted view of this influential group of creators."
+  },
+  "inicio": "2027-01-01",
+  "fin": "2027-01-01",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "bea318f86e": {
+  "url": "https://elpais.com/cultura/2026-12-27/josepe-manglano-hakuna-es-dios-libertad-y-rock-and-roll.html",
+  "fuente": "El País (Cultura)",
+  "src": "prensa-elpais-cultura",
+  "publicado": "2026-12-27",
+  "es_plan": true,
+  "titulo": "Concierto de Hakuna en el Palau Sant Jordi de Barcelona",
+  "resumen": "El grupo musical Hakuna, liderado por Josepe Manglano, ofrecerá un concierto el 9 de enero en el Palau Sant Jordi de Barcelona. La asociación de fieles busca conectar con la juventud a través de su música.",
+  "en": {
+   "titulo": "Hakuna Concert at Palau Sant Jordi in Barcelona",
+   "resumen": "The musical group Hakuna, led by Josepe Manglano, will perform a concert on January 9 at the Palau Sant Jordi in Barcelona. The association of faithful aims to connect with youth through their music."
+  },
+  "inicio": "2027-01-09",
+  "fin": "2027-01-09",
+  "hora": null,
+  "lugar": "Palau Sant Jordi",
+  "municipio": "Barcelona",
+  "provincia": "Barcelona",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "562abc5f87": {
+  "url": "https://www.lavanguardia.com/cultura/20261227/11717625/macia-pudo-escoger-momento-mas-apropiado-morir.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-27",
+  "es_plan": false
+ },
+ "4665a531c5": {
+  "url": "https://www.lavanguardia.com/internacional/20261227/11717600/nueve-muertas-camerun-concierto-rapero-tiakola.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-27",
+  "es_plan": false
+ },
+ "57f7ce6225": {
+  "url": "https://www.ara.cat/cultura/musica/concert-sant-esteve-esdeve-clam-pau_1_5954646.html",
+  "fuente": "Ara (Cultura)",
+  "src": "prensa-ara-cultura",
+  "publicado": "2026-12-27",
+  "es_plan": true,
+  "titulo": "Concert de Sant Esteve en el Palau de la Música Catalana",
+  "resumen": "El Palau de la Música Catalana celebró el tradicional Concert de Sant Esteve con el lema 'Terra de pau'. La 113ª edición contó con el Orfeó Català y estrenó una cantata sobre la paz.",
+  "en": {
+   "titulo": "Concert de Sant Esteve at the Palau de la Música Catalana",
+   "resumen": "The Palau de la Música Catalana held the traditional Concert de Sant Esteve with the theme 'Terra de pau'. The 113th edition featured the Orfeó Català and premiered a cantata about peace."
+  },
+  "inicio": "2026-12-27",
+  "fin": "2026-12-27",
+  "hora": null,
+  "lugar": "Palau de la Música Catalana",
+  "municipio": "Barcelona",
+  "provincia": "Barcelona",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura",
+   "ninos"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "425b9129e5": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/27/muere-pianista-rosa-capilla-sufrir-atraco-dia-navidad-vilasar-mar-barcelona-2080160.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-27",
+  "es_plan": false
+ },
+ "5412f8a3ef": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/27/critica-pelicula-cine-jumanji-mundo-abierto-2080144.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-27",
+  "es_plan": false
+ },
+ "6bf79f726e": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/27/pancho-varona-69anos-joaquin-sabina-estudio-grabacion-primera-hora-aparecia-doce-noche-2080143.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-27",
+  "es_plan": true,
+  "titulo": "Gira de conciertos de Pancho Varona",
+  "resumen": "Pancho Varona, tras su separación de Joaquín Sabina, anuncia un disco en solitario y una gira de conciertos. Actuará en Zaragoza el 16 de enero y en Madrid el 29 de enero.",
+  "en": {
+   "titulo": "Pancho Varona Concert Tour",
+   "resumen": "Pancho Varona, after his separation from Joaquín Sabina, announces a solo album and a concert tour. He will perform in Zaragoza on January 16 and in Madrid on January 29."
+  },
+  "inicio": "2027-01-16",
+  "fin": "2027-01-29",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "c1ba035737": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/27/gonzalo-valdivia-adios-heroes-silencio-dinero-fama-olvidar-enrique-bunbury-juan-amigos-2080142.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-27",
+  "es_plan": false
+ },
+ "58b9c583a3": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/27/joan-manuel-serrat-cumple-hoy-83anos-naci-creci-casa-50metros-miembros-familia-epoca-feliz-2079164.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-27",
+  "es_plan": false
+ },
+ "30dff03486": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/27/melendi-47anos-espana-dinero-ganas-llevan-impuestos-ven-costuras-invasion-ceuta-accidentes-tren-2076800.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-27",
+  "es_plan": false
+ },
+ "27d516e52e": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/27/kaseo-46anos-zaragoza-ciudad-conservadora-militares-curas-mantener-compostura-2079500.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-27",
+  "es_plan": true,
+  "titulo": "Gira de Kase.O con 'Camisa de fuerza'",
+  "resumen": "Kase.O inicia el 16 de enero en La Coruña la gira de presentación de su disco 'Camisa de fuerza'. Los conciertos recorrerán España y América.",
+  "en": {
+   "titulo": "Kase.O Tour with 'Camisa de fuerza'",
+   "resumen": "Kase.O begins the presentation tour for his album 'Camisa de fuerza' on January 16 in La Coruña. The concerts will tour Spain and America."
+  },
+  "inicio": "2027-01-16",
+  "fin": "2027-01-16",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "b36f91bb7d": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/27/miguel-bose-70anos-dejar-atrasano-personas-comenzamos-era-totalmente-nueva-2079880.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-27",
+  "es_plan": false
+ },
+ "bed72d6ddf": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/27/gran-wyoming-propietario-19-viviendas-gran-tenedor-favor-administracion-intervenga-tema-2078334.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-27",
+  "es_plan": false
+ },
+ "3653227d5b": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/27/paloma-san-basilio-76anos-desayuno-comida-favorita-dia-mucha-proteina-nueces-huevo-pasado-agua-zumo-naranja-lino-dorado-tostada-integral-2077791.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-27",
+  "es_plan": false
+ },
+ "e74a09f301": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/27/cine-jumanji-mundo-abierto-echa-cierre-trilogia-filmica-2080098.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-27",
+  "es_plan": false
+ },
+ "10000d07be": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/27/blanca-paloma-domingos-desayuno-churros-chocolate-sobrino-encantan-2079353.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-27",
+  "es_plan": false
+ },
+ "eec4f2ea2d": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/27/maximo-huerta-planes-nochevieja-madre-yo-sueno-vida-espana-solitaria-otra-realidad-2078359.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-27",
+  "es_plan": false
+ },
+ "7d6c3a1dfd": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/27/dani-martin-ultimo-dia-vida-comeria-pizza-napolitana-agua-gas-amigos-paella-2078082.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-27",
+  "es_plan": true,
+  "titulo": "Dani Martín: Gira 25 Años en España",
+  "resumen": "El cantante Dani Martín realizará 16 conciertos en España entre marzo y julio de 2027 como parte de su gira \"25 P*T*S AÑOS\".",
+  "en": {
+   "titulo": "Dani Martín: 25 Years Tour in Spain",
+   "resumen": "Singer Dani Martín will perform 16 concerts in Spain between March and July 2027 as part of his \"25 P*T*S AÑOS\" tour."
+  },
+  "inicio": "2027-03-19",
+  "fin": "2027-07-10",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.85
+ },
+ "970ff1b64c": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/27/asi-era-casa-concha-velasco-paco-marso-madrid-salon-enorme-libreria-medida-sofas-flores-banco-terciopelo-2077881.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-27",
+  "es_plan": false
+ },
+ "4f05fa1c53": {
+  "url": "https://www.ideal.es/culturas/grandes-conciertos-granada-20261220000036-nt.html",
+  "fuente": "Ideal (Culturas)",
+  "src": "prensa-ideal-culturas",
+  "publicado": "2026-12-27",
+  "es_plan": true,
+  "titulo": "Grandes conciertos en Granada en 2027",
+  "resumen": "Granada acogerá en 2027 conciertos de artistas como Vetusta Morla, Siloé, Viva Suecia, Alejandro Sanz, Pablo Alborán, Lori Meyers y Fito.",
+  "en": {
+   "titulo": "Major concerts in Granada in 2027",
+   "resumen": "Granada will host concerts by artists such as Vetusta Morla, Siloé, Viva Suecia, Alejandro Sanz, Pablo Alborán, Lori Meyers, and Fito in 2027."
+  },
+  "inicio": "2027-01-01",
+  "fin": "2027-12-31",
+  "hora": null,
+  "lugar": null,
+  "municipio": "Granada",
+  "provincia": "Granada",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.7
+ },
+ "fb33e9d993": {
+  "url": "https://www.elcorreo.com/culturas/musica/fito-demuestra-saber-magia-teatro-primera-noche-20261226235017-nt.html",
+  "fuente": "El Correo (Culturas)",
+  "src": "prensa-elcorreo-culturas",
+  "publicado": "2026-12-27",
+  "es_plan": false
+ },
+ "a04c19c5ec": {
+  "url": "https://www.elcorreo.com/culturas/musica/mejores-discos-conciertos-2026-criticos-correo-20261226001441-nt.html",
+  "fuente": "El Correo (Culturas)",
+  "src": "prensa-elcorreo-culturas",
+  "publicado": "2026-12-27",
+  "es_plan": false
+ },
+ "a8bac9b563": {
+  "url": "https://www.elcorreo.com/culturas/teatro/humillante-era-tiraban-huevos-fruta-podrida-20261227001925-nt.html",
+  "fuente": "El Correo (Culturas)",
+  "src": "prensa-elcorreo-culturas",
+  "publicado": "2026-12-27",
+  "es_plan": false
+ },
+ "89bbb9f87e": {
+  "url": "https://www.elcorreo.com/culturas/arte/mejor-arte-espectaculos-2026-20261226002019-nt.html",
+  "fuente": "El Correo (Culturas)",
+  "src": "prensa-elcorreo-culturas",
+  "publicado": "2026-12-27",
+  "es_plan": false
+ },
+ "06af706602": {
+  "url": "https://www.diariovasco.com/culturas/zinemaldia/jose-luis-rebordinos-festival-preocupacion-entra-vox-20261227000009-nt.html",
+  "fuente": "El Diario Vasco (Culturas)",
+  "src": "prensa-diariovasco-culturas",
+  "publicado": "2026-12-27",
+  "es_plan": false
+ },
+ "d22c1e0d2d": {
+  "url": "https://www.lasprovincias.es/culturas/tv/juego-pelotas-concierto-manuel-carrasco-programa-visto-sabado-20261227115748-nt.html",
+  "fuente": "Las Provincias (Culturas)",
+  "src": "prensa-lasprovincias-culturas",
+  "publicado": "2026-12-27",
+  "es_plan": false
+ },
+ "999f394737": {
+  "url": "https://www.lasprovincias.es/culturas/tv/tve-emite-aclamada-comedia-francesa-premiada-goya-20261226232603-nt.html",
+  "fuente": "Las Provincias (Culturas)",
+  "src": "prensa-lasprovincias-culturas",
+  "publicado": "2026-12-27",
+  "es_plan": true,
+  "titulo": "Estreno de comedia en TVE el domingo 27 de diciembre",
+  "resumen": "TVE emitirá este domingo 27 de diciembre una comedia premiada en los Goya, basada en hechos reales, en horario de máxima audiencia.",
+  "en": {
+   "titulo": "Premiere of a comedy on TVE on Sunday, December 27",
+   "resumen": "TVE will broadcast a Goya Award-winning comedy, based on real events, this Sunday, December 27, in prime time."
+  },
+  "inicio": "2026-12-27",
+  "fin": "2026-12-27",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": true,
+  "precio": null,
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "bc33b455c6": {
+  "url": "https://www.lasprovincias.es/culturas/musica/valencia-disputa-vals-ano-nuevo-viena-20261116000442-nt.html",
+  "fuente": "Las Provincias (Culturas)",
+  "src": "prensa-lasprovincias-culturas",
+  "publicado": "2026-12-27",
+  "es_plan": true,
+  "titulo": "Vals de Año Nuevo en Valencia el 1 de enero de 2027",
+  "resumen": "El Roig Arena de Valencia acogerá el 1 de enero de 2027 un concierto extraordinario de vals de Año Nuevo con una orquesta internacional.",
+  "en": {
+   "titulo": "New Year's Waltz in Valencia on January 1, 2027",
+   "resumen": "The Roig Arena in Valencia will host an extraordinary New Year's Waltz concert with an international orchestra on January 1, 2027."
+  },
+  "inicio": "2027-01-01",
+  "fin": "2027-01-01",
+  "hora": null,
+  "lugar": "Roig Arena",
+  "municipio": "València",
+  "provincia": "València",
+  "ambito": "local",
+  "gratis": false,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "98b60fb2c6": {
+  "url": "https://www.eldiariomontanes.es/torrelavega/centro-arte-lechera-abrira-puertas-febrero-reforzara-20261227073829-nt.html",
+  "fuente": "El Diario Montañés (Culturas)",
+  "src": "prensa-diariomontanes-culturas",
+  "publicado": "2026-12-27",
+  "es_plan": true,
+  "titulo": "Apertura del Centro de Arte La Lechera en febrero",
+  "resumen": "El Centro de Arte La Lechera, que abrirá sus puertas en febrero en Torrelavega, presentará una muestra inaugural con más de cuarenta obras de la Colección Norte.",
+  "en": {
+   "titulo": "Opening of La Lechera Art Center in February",
+   "resumen": "The La Lechera Art Center, set to open in February in Torrelavega, will feature an inaugural exhibition with over forty works from the Norte Collection."
+  },
+  "inicio": "2027-02-01",
+  "fin": "2027-02-01",
+  "hora": null,
+  "lugar": "Centro de Arte La Lechera",
+  "municipio": "Torrelavega",
+  "provincia": "Cantabria",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true,
+  "confianza": 0.9
+ },
+ "f7f84b18aa": {
+  "url": "https://www.larioja.com/culturas/musica/fiesta-asociacion-metal-rock-fundicion-20261227121107-nt.html",
+  "fuente": "La Rioja (Culturas)",
+  "src": "prensa-larioja-culturas",
+  "publicado": "2026-12-27",
+  "es_plan": true,
+  "titulo": "Fiesta de la Asociación Metal Rock en la Fundición",
+  "resumen": "La Asociación Metal Rock celebra una fiesta con conciertos de Resistiendo y Trago Largo, sesiones de DJ y sorteos. El evento comienza el domingo a las 13:00 y se extenderá hasta la noche.",
+  "en": {
+   "titulo": "Metal Rock Association Party at La Fundición",
+   "resumen": "The Metal Rock Association is holding a party with concerts by Resistiendo and Trago Largo, DJ sets, and raffles. The event starts on Sunday at 1:00 PM and will last until the evening."
+  },
+  "inicio": "2026-12-27",
+  "fin": "2026-12-27",
+  "hora": "13:00",
+  "lugar": "La Fundición",
+  "municipio": null,
+  "provincia": "La Rioja",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "fiestas"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "a902ffec22": {
+  "url": "https://www.lavanguardia.com/cultura/musica/20261226/11717343/concierto-sant-esteve-convierte-clamor-paz.html",
+  "fuente": "La Vanguardia (Cultura)",
+  "src": "prensa-lavanguardia-cultura",
+  "publicado": "2026-12-26",
+  "es_plan": true,
+  "titulo": "Concierto de Sant Esteve: Clamor por la Paz en el Palau de la Música",
+  "resumen": "El Palau de la Música Catalana celebra el tradicional Concierto de Sant Esteve con el lema 'Tierra de paz'. Participarán más de 300 voces del Orfeó Català y se estrenará la cantata 'La paz depende de ti'.",
+  "en": {
+   "titulo": "Sant Esteve Concert: A Call for Peace at Palau de la Música",
+   "resumen": "The Palau de la Música Catalana celebrates the traditional Sant Esteve Concert with the theme 'Land of Peace'. Over 300 voices from the Orfeó Català will participate, and the cantata 'Peace Depends on You' will premiere."
+  },
+  "inicio": "2026-12-26",
+  "fin": "2026-12-26",
+  "hora": null,
+  "lugar": "Palau de la Música Catalana",
+  "municipio": "Barcelona",
+  "provincia": "Barcelona",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "2110344dc1": {
+  "url": "https://www.ara.cat/cultura/teatre/grup-focus-garanteix-funcions-cap-d-any-als-teatres-condal-goya-malgrat-convocatoria-vaga-cnt_1_5954208.html",
+  "fuente": "Ara (Cultura)",
+  "src": "prensa-ara-cultura",
+  "publicado": "2026-12-26",
+  "es_plan": true,
+  "titulo": "Funciones de Fin de Año en Teatros Condal y Goya (Barcelona)",
+  "resumen": "Grup Focus asegura que las funciones de Año Nuevo en los teatros Condal y Goya de Barcelona se mantendrán, a pesar de la huelga convocada por la CNT. Se podrán ver 'Un sogre de lloguer' y 'Bons i dolents'.",
+  "en": {
+   "titulo": "New Year's Eve Performances at Condal and Goya Theaters (Barcelona)",
+   "resumen": "Grup Focus assures that New Year's Eve performances at Barcelona's Condal and Goya theaters will proceed despite the CNT strike. 'Un sogre de lloguer' and 'Bons i dolents' will be shown."
+  },
+  "inicio": "2026-12-31",
+  "fin": "2026-12-31",
+  "hora": null,
+  "lugar": "Teatre Condal y Teatre Goya",
+  "municipio": "Barcelona",
+  "provincia": "Barcelona",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "7b6130226c": {
+  "url": "https://www.ara.cat/media/rosalia-mes-colossal-televisio_129_5954158.html",
+  "fuente": "Ara (Cultura)",
+  "src": "prensa-ara-cultura",
+  "publicado": "2026-12-26",
+  "es_plan": false
+ },
+ "9102b09cbb": {
+  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/26/diez-anos-musica-entre-libros-rockoteca-casetas-unica-zaragoza-es-historia-viva-2080012.html",
+  "fuente": "Heraldo de Aragón (Ocio y cultura)",
+  "src": "prensa-heraldo-ocio",
+  "publicado": "2026-12-26",
+  "es_plan": true,
+  "titulo": "Aniversario de la 'rockoteca' municipal de Casetas (Zaragoza)",
+  "resumen": "La bibliotecaria Pilar Garro celebra diez años de la 'rockoteca' de Casetas, un espacio único en Zaragoza dedicado a la música rock. El lunes 28 de diciembre hay un concierto de 'Versiones imposibles'.",
+  "en": {
+   "titulo": "Casetas Municipal 'Rock Library' Anniversary (Zaragoza)",
+   "resumen": "Librarian Pilar Garro celebrates ten years of the 'rock library' in Casetas, a unique space in Zaragoza dedicated to rock music. On Monday, December 28th, there will be a concert of 'Impossible Covers'."
+  },
+  "inicio": "2026-12-28",
+  "fin": "2026-12-28",
+  "hora": null,
+  "lugar": "Biblioteca de Casetas",
+  "municipio": "Casetas",
+  "provincia": "Zaragoza",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "1bd4cdb97d": {
+  "url": "https://www.diariosur.es/culturas/cine/monica-gallego-productora-debutante-estreno-goya-20261222180252-nt.html",
+  "fuente": "Diario Sur (Culturas)",
+  "src": "prensa-diariosur-culturas",
+  "publicado": "2026-12-26",
+  "es_plan": false
+ },
+ "8ac9dcc3ff": {
+  "url": "https://www.elcorreo.com/culturas/enrique-portocarrero-resucitar-estrellas-negocio-vida-20261226235554-nt.html",
+  "fuente": "El Correo (Culturas)",
+  "src": "prensa-elcorreo-culturas",
+  "publicado": "2026-12-26",
+  "es_plan": true,
+  "titulo": "Clark Gable 'resucita' en miniserie de IA en Shortical",
+  "resumen": "La aplicación Shortical estrena una miniserie de 20 episodios que utiliza inteligencia artificial para 'resucitar' a Clark Gable, explorando el negocio de la vida póstuma de las estrellas.",
+  "en": {
+   "titulo": "Clark Gable 'Resurrected' in AI Miniseries on Shortical",
+   "resumen": "The Shortical app premieres a 20-episode miniseries using artificial intelligence to 'resurrect' Clark Gable, exploring the business of posthumous stardom."
+  },
+  "inicio": "2026-12-26",
+  "fin": "2026-12-26",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.7
+ },
+ "381a1b35f5": {
+  "url": "https://www.diariovasco.com/tolosa-goierri/villabona/grupo-samaria-gospel-singers-actuara-iglesia-martes-20261226093017-nt.html",
+  "fuente": "El Diario Vasco (Culturas)",
+  "src": "prensa-diariovasco-culturas",
+  "publicado": "2026-12-26",
+  "es_plan": true,
+  "titulo": "Samaria Gospel Singers en concierto en la iglesia el martes",
+  "resumen": "El grupo Samaria Gospel Singers actuará en la iglesia el martes dentro de la 21ª edición del Ciclo Gospel, presentando el espectáculo 'Go Marching In'.",
+  "en": {
+   "titulo": "Samaria Gospel Singers Concert in Church on Tuesday",
+   "resumen": "The group Samaria Gospel Singers will perform in church on Tuesday as part of the 21st Gospel Cycle, presenting the show 'Go Marching In'."
+  },
+  "inicio": "2026-12-29",
+  "fin": "2026-12-29",
+  "hora": null,
+  "lugar": "Iglesia",
+  "municipio": null,
+  "provincia": "Gipuzkoa",
+  "ambito": "local",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.9
+ },
+ "268d658f8d": {
+  "url": "https://www.lasprovincias.es/culturas/tv/nueva-miniserie-basada-novela-lindsay-lohan-shailene-20261225232545-nt.html",
+  "fuente": "Las Provincias (Culturas)",
+  "src": "prensa-lasprovincias-culturas",
+  "publicado": "2026-12-26",
+  "es_plan": true,
+  "titulo": "Nueva miniserie en Disney+ con Lindsay Lohan y Shailene Woodley",
+  "resumen": "Disney+ estrena una nueva miniserie basada en una novela, protagonizada por Lindsay Lohan, Shailene Woodley y Kit Harington. Los tres primeros episodios estarán disponibles el día del estreno, seguidos de uno cada martes.",
+  "en": {
+   "titulo": "New Miniseries on Disney+ with Lindsay Lohan and Shailene Woodley",
+   "resumen": "Disney+ premieres a new novel-based miniseries starring Lindsay Lohan, Shailene Woodley, and Kit Harington. The first three episodes will be available on release day, followed by one each Tuesday."
+  },
+  "inicio": "2026-12-26",
+  "fin": "2026-12-26",
+  "hora": null,
+  "lugar": null,
+  "municipio": null,
+  "provincia": null,
+  "ambito": "nacional",
+  "gratis": null,
+  "precio": null,
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": null,
+  "confianza": 0.7
+ },
+ "0a4d81eccd": {
+  "url": "https://www.lasprovincias.es/culturas/tv/septima-prepara-revolucion-programacion-espacio-deportivo-competir-20261225161541-nt.html",
+  "fuente": "Las Provincias (Culturas)",
+  "src": "prensa-lasprovincias-culturas",
+  "publicado": "2026-12-26",
+  "es_plan": false
  }
 }
