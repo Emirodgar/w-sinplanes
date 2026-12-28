@@ -27,13 +27,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "2296757622": {
-  "url": "https://www.lasprovincias.es/culturas/musica/cientos-personas-estafadas-entradas-falsas-concierto-melendi-20261213091949-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-12-13",
-  "es_plan": false
- },
  "2959590595": {
   "url": "https://www.20minutos.es/musica/emotiva-historia-detras-tema-mente-bolboreta-cancion-que-explica-como-es-vivir-con-ela_7055178_0.html",
   "fuente": "20minutos (Cultura)",
@@ -5080,34 +5073,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "db6e85e503": {
-  "url": "https://www.ideal.es/culturas/granada-celebra-dia-internacional-flamenco-gala-internacional-20261113133815-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-13",
-  "es_plan": true,
-  "titulo": "Granada celebra el Día Internacional del Flamenco",
-  "resumen": "Granada conmemorará el Día Internacional del Flamenco con una gala internacional en el Teatro Isabel la Católica y un 'flashmob' callejero, incluyendo la entrega de los XI Premios Silverio Franconetti.",
-  "en": {
-   "titulo": "Granada celebrates International Flamenco Day",
-   "resumen": "Granada will commemorate International Flamenco Day with an international gala at the Teatro Isabel la Católica and a street 'flashmob', including the presentation of the XI Silverio Franconetti Awards."
-  },
-  "inicio": "2026-11-17",
-  "fin": "2026-11-17",
-  "hora": null,
-  "lugar": "Teatro Isabel la Católica",
-  "municipio": "Granada",
-  "provincia": "Granada",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "musica"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
  "885e4e9e39": {
   "url": "https://www.ideal.es/culturas/jose-coronado-recibira-lorca-honor-gala-especial-20261113114559-nt.html",
   "fuente": "Ideal (Culturas)",
@@ -5528,34 +5493,6 @@
   "a_cubierto": true,
   "confianza": 0.5
  },
- "bcc943ad08": {
-  "url": "https://www.eldiariomontanes.es/culturas/eduardo-paniagua-cesar-carazo-templo-sonoro-miradas-20261115194857-nt.html",
-  "fuente": "El Diario Montañés (Culturas)",
-  "src": "prensa-diariomontanes-culturas",
-  "publicado": "2026-11-15",
-  "es_plan": true,
-  "titulo": "Eduardo Paniagua y César Carazo en 'El templo sonoro' en Cantabria",
-  "resumen": "Los músicos Eduardo Paniagua y César Carazo actuarán el martes en la iglesia del Cristo dentro del ciclo 'El templo sonoro' de Otras Miradas en Cantabria.",
-  "en": {
-   "titulo": "Eduardo Paniagua and César Carazo in 'El templo sonoro' in Cantabria",
-   "resumen": "Musicians Eduardo Paniagua and César Carazo will perform on Tuesday at the Cristo church as part of the 'El templo sonoro' cycle of Otras Miradas in Cantabria."
-  },
-  "inicio": "2026-11-17",
-  "fin": "2026-11-17",
-  "hora": null,
-  "lugar": "Iglesia del Cristo",
-  "municipio": null,
-  "provincia": "Cantabria",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
  "f28604f239": {
   "url": "https://www.eldiariomontanes.es/culturas/amor-brujo-falla-dialoga-musica-contemporanea-palacio-20261115074711-nt.html",
   "fuente": "El Diario Montañés (Culturas)",
@@ -5641,33 +5578,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "b955cd14b8": {
-  "url": "https://www.20minutos.es/musica/karol-g-aplaza-por-salud-su-ultimo-concierto-ciudad-mexico-reprograma-para-martes_7061655_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-11-16",
-  "es_plan": true,
-  "titulo": "Concierto de Karol G aplazado en Ciudad de México",
-  "resumen": "El concierto de Karol G en Ciudad de México, originalmente previsto para el domingo 16 de noviembre, ha sido aplazado por motivos de salud. La nueva fecha será el martes 17 de noviembre en el mismo recinto, y las entradas adquiridas serán válidas.",
-  "en": {
-   "titulo": "Karol G Concert Postponed in Mexico City",
-   "resumen": "Karol G's concert in Mexico City, originally scheduled for Sunday, November 16th, has been postponed due to health reasons. The new date is Tuesday, November 17th, at the same venue, and purchased tickets will be valid."
-  },
-  "inicio": "2026-11-17",
-  "fin": "2026-11-17",
-  "hora": null,
-  "lugar": "Estadio GNP Seguros",
-  "municipio": "Ciudad de México",
-  "provincia": null,
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.5
- },
  "0f462017df": {
   "url": "https://elpais.com/cultura/musica/2026-11-16/quince-anos-despues-es-c-tangana-quien-presenta-a-agorazein.html",
   "fuente": "El País (Cultura)",
@@ -5724,33 +5634,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.9
- },
- "8a3910d231": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/16/karol-g-reprograma-concierto-mexico-salud-2068990.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-16",
-  "es_plan": true,
-  "titulo": "Karol G reprograma concierto en México por salud",
-  "resumen": "Karol G ha pospuesto su concierto del 15 de noviembre en Ciudad de México por motivos de salud, reprogramándolo para el martes 17 de noviembre. La gira mundial llegará a España en junio de 2027.",
-  "en": {
-   "titulo": "Karol G Reschedules Concert in Mexico Due to Health",
-   "resumen": "Karol G has postponed her November 15th concert in Mexico City due to health reasons, rescheduling it for Tuesday, November 17th. Her world tour will reach Spain in June 2027."
-  },
-  "inicio": "2026-11-17",
-  "fin": "2026-11-17",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Ciudad de México",
-  "provincia": null,
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.5
  },
  "1d1c33445d": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/16/eva-amaral-ultimos-dias-disfrutar-maravilla-ilusiona-contaros-diseno-escenario-gira-2068059.html",
@@ -6004,62 +5887,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "7d76765dcf": {
-  "url": "https://elpais.com/cultura/cine/2026-11-17/la-transicion-como-casi-nunca-se-ha-visto.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-17",
-  "es_plan": true,
-  "titulo": "Proyección de cine de la Transición en Gijón",
-  "resumen": "El festival de Gijón proyecta cinco piezas audiovisuales restauradas de los años setenta. La sesión 'Interior / Exterior' explora la memoria fílmica olvidada de la época.",
-  "en": {
-   "titulo": "Film Screening of the Transition in Gijón",
-   "resumen": "The Gijón festival screens five restored audiovisual pieces from the seventies. The 'Interior / Exterior' session explores the forgotten film memory of the era."
-  },
-  "inicio": "2026-11-17",
-  "fin": "2026-11-17",
-  "hora": null,
-  "lugar": "Festival de cine de Gijón",
-  "municipio": "Gijón",
-  "provincia": "Asturias",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "e9ee2ce8b6": {
-  "url": "https://elpais.com/cultura/2026-11-17/chiara-oliver-ser-artistas-abiertamente-queer-es-una-forma-de-decir-que-no-nos-van-a-callar.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-17",
-  "es_plan": true,
-  "titulo": "Concierto de Chiara Oliver en Barcelona",
-  "resumen": "Chiara Oliver ofrece un concierto acústico en Barcelona con motivo de la Music Week de LOS40. Presentará temas de su álbum 'no fue real' y su próxima edición deluxe.",
-  "en": {
-   "titulo": "Chiara Oliver Concert in Barcelona",
-   "resumen": "Chiara Oliver offers an acoustic concert in Barcelona for LOS40 Music Week. She will present songs from her album 'no fue real' and its upcoming deluxe edition."
-  },
-  "inicio": "2026-11-17",
-  "fin": "2026-11-17",
-  "hora": null,
-  "lugar": "Convent dels Àngels",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
  "40a7995e2d": {
   "url": "https://www.lavanguardia.com/cultura/musica/20261117/11686534/pecos-anuncian-gira-despedida-medio-siglo-carrera.html",
   "fuente": "La Vanguardia (Cultura)",
@@ -6078,89 +5905,6 @@
   "lugar": null,
   "municipio": null,
   "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "dfa7c6ec17": {
-  "url": "https://www.lavanguardia.com/cultura/20261117/11686451/la-forma-humana-cuerpos-amantes-teatro.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-17",
-  "es_plan": true,
-  "titulo": "Estreno de 'La forma humana' en Salt",
-  "resumen": "El Canal de Salt acoge el estreno absoluto de 'La forma humana' de Pablo Messiez, una obra inspirada en Francis Bacon y Agustín Gómez Arcos.",
-  "en": {
-   "titulo": "Premiere of 'La forma humana' in Salt",
-   "resumen": "El Canal de Salt hosts the absolute premiere of 'La forma humana' by Pablo Messiez, a play inspired by Francis Bacon and Agustín Gómez Arcos."
-  },
-  "inicio": "2026-11-17",
-  "fin": "2026-11-17",
-  "hora": null,
-  "lugar": "El Canal",
-  "municipio": "Salt",
-  "provincia": "Girona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "b6fd25ad24": {
-  "url": "https://www.lavanguardia.com/cultura/20261117/11685853/biennal-robert-gerhard-disfrutar-reflexionar.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-17",
-  "es_plan": true,
-  "titulo": "Biennal Robert Gerhard en Cataluña",
-  "resumen": "La Biennal Robert Gerhard presenta un concierto con el Cuarteto op. 22 de Anton Webern y otras interpretaciones musicales.",
-  "en": {
-   "titulo": "Biennal Robert Gerhard in Catalonia",
-   "resumen": "The Biennal Robert Gerhard presents a concert featuring Anton Webern's Quartet op. 22 and other musical performances."
-  },
-  "inicio": "2026-11-17",
-  "fin": "2026-11-17",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": "Cataluña",
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "25cbfae82b": {
-  "url": "https://www.lavanguardia.com/cultura/musica/20261117/11686196/salen-venta-entradas-conciertos-estopa-como-comprarlas-venta-general.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-17",
-  "es_plan": true,
-  "titulo": "Entradas para los conciertos de Estopa",
-  "resumen": "Salen a la venta las entradas para los conciertos de Estopa en el marco de 'La Gira la MKT'. La venta general comienza el 17 de noviembre a las 22:22h.",
-  "en": {
-   "titulo": "Tickets for Estopa Concerts",
-   "resumen": "Tickets for Estopa's concerts as part of 'La Gira la MKT' go on sale. General sales begin on November 17th at 10:22 PM."
-  },
-  "inicio": "2026-11-17",
-  "fin": "2026-11-17",
-  "hora": "22:22",
-  "lugar": null,
-  "municipio": null,
-  "provincia": "Cataluña",
   "ambito": "nacional",
   "gratis": null,
   "precio": null,
@@ -6446,34 +6190,6 @@
   "temas": [
    "pantalla",
    "actividades"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
- "00e77a5df2": {
-  "url": "https://www.diariosur.es/culturas/embargado-hacienda-horno-esculturas-odisea-zoilo-blanca-20261116054700-nt.html",
-  "fuente": "Diario Sur (Culturas)",
-  "src": "prensa-diariosur-culturas",
-  "publicado": "2026-11-17",
-  "es_plan": true,
-  "titulo": "Exposición 'Drôlerie' de Zoilo Blanca en Madrid",
-  "resumen": "El artista Zoilo Blanca inaugura 'Drôlerie' en WIT Gallery, su primera exposición individual en Madrid. La muestra presenta pinturas y esculturas.",
-  "en": {
-   "titulo": "'Drôlerie' exhibition by Zoilo Blanca in Madrid",
-   "resumen": "Artist Zoilo Blanca inaugurates 'Drôlerie' at WIT Gallery, his first solo exhibition in Madrid. The show features paintings and sculptures."
-  },
-  "inicio": "2026-11-17",
-  "fin": "2026-11-17",
-  "hora": null,
-  "lugar": "WIT Gallery",
-  "municipio": "Madrid",
-  "provincia": "Madrid",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "museos"
   ],
   "a_cubierto": true,
   "confianza": 0.85
@@ -7612,62 +7328,6 @@
   "lugar": "Galería de las Colecciones Reales",
   "municipio": "Madrid",
   "provincia": "Madrid",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "museos"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
- "60c3167b4d": {
-  "url": "https://elpais.com/suscripciones/elpaismas/experiencias/2026-11-17/el-zorro-el-musical-en-el-teatro-la-latina.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-17",
-  "es_plan": true,
-  "titulo": "'El Zorro, El Musical' en el Teatro La Latina",
-  "resumen": "El Teatro La Latina presenta 'El Zorro, El Musical', una aventura teatral ambientada entre España y Los Ángeles. El espectáculo combina acción, música y coreografías.",
-  "en": {
-   "titulo": "'El Zorro, El Musical' at Teatro La Latina",
-   "resumen": "Teatro La Latina presents 'El Zorro, El Musical', a theatrical adventure set between Spain and Los Angeles. The show combines action, music, and choreography."
-  },
-  "inicio": "2026-11-17",
-  "fin": "2026-11-17",
-  "hora": null,
-  "lugar": "Teatro La Latina",
-  "municipio": "Madrid",
-  "provincia": "Madrid",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "musica"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
- "51cefa6e16": {
-  "url": "https://www.lavanguardia.com/cultura/20261117/11686777/histeria-protesta-naturaleza-refugio-loop-toma-hotel-almanac.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-17",
-  "es_plan": true,
-  "titulo": "Feria de videoarte Loop en Barcelona",
-  "resumen": "La feria de videoarte Loop se celebra en Barcelona, ocupando el hotel Almanac. Presenta obras de 34 galerías internacionales que exploran temas como la misoginia y la naturaleza.",
-  "en": {
-   "titulo": "Loop video art fair in Barcelona",
-   "resumen": "The Loop video art fair takes place in Barcelona, occupying the Almanac hotel. It features works from 34 international galleries exploring themes such as misogyny and nature."
-  },
-  "inicio": "2026-11-17",
-  "fin": "2026-11-17",
-  "hora": null,
-  "lugar": "Hotel Almanac",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
   "ambito": "local",
   "gratis": null,
   "precio": null,
@@ -23823,34 +23483,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "0aa79837a9": {
-  "url": "https://elpais.com/cultura/2026-12-13/alex-grijelmo-ante-su-ingreso-en-la-rae-el-lenguaje-es-un-termometro-de-la-sociedad-nos-dice-si-esta-mas-o-menos-enferma.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-13",
-  "es_plan": false
- },
- "c6bfb73055": {
-  "url": "https://elpais.com/cultura/2026-12-13/las-cartas-de-amor-de-chopin-a-otros-hombres-desmienten-al-mujeriego-de-su-nuevo-biopic.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-13",
-  "es_plan": false
- },
- "994f3e8050": {
-  "url": "https://elpais.com/cultura/2026-12-13/marta-robles-dicen-que-soy-estirada-pero-lo-mio-es-puro-miedo.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-13",
-  "es_plan": false
- },
- "1975d74536": {
-  "url": "https://www.lavanguardia.com/gente/20261213/11707437/j-k-rowling-asistira-preestreno-harry-potter-motivos-familiares.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-13",
-  "es_plan": false
- },
  "d2eb97776e": {
   "url": "https://www.lavanguardia.com/cultura/20261213/11705084/barca-gana-partido-mas-solidario.html",
   "fuente": "La Vanguardia (Cultura)",
@@ -23908,20 +23540,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "188bfbc67a": {
-  "url": "https://www.lavanguardia.com/cultura/20261213/11706919/mundo-mercado-londres-smithfield.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-13",
-  "es_plan": false
- },
- "083d32d182": {
-  "url": "https://www.lavanguardia.com/cultura/20261213/11706918/como-entrenar-estrella-rosalia-vetro-tacones-mar-aranda-jonbi-belategia.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-13",
-  "es_plan": false
- },
  "14932f413d": {
   "url": "https://www.lavanguardia.com/cultura/20261213/11704009/jubilo-mesias-devocion-bach-navidad-mas-espiritual-palau-musica-catalana-brl.html",
   "fuente": "La Vanguardia (Cultura)",
@@ -23950,13 +23568,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "408a03356b": {
-  "url": "https://www.lavanguardia.com/local/valencia/20261213/11705178/albena-11-000-noches-libro-celebrar-30-anos-gran-familia-teatral.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-13",
-  "es_plan": false
  },
  "0d69776894": {
   "url": "https://www.lavanguardia.com/cultura/20261213/11707151/arte-inteligente-suma.html",
@@ -24043,83 +23654,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "2e6b8a93b0": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/13/hallan-muerto-jose-hernandez-cantante-calis-canada-real-madrid-2076887.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-13",
-  "es_plan": false
- },
- "a41dfb21a4": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/13/alex-grijelmo-ingresa-rae-discurso-libro-estilo-aristoteles-2076882.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-13",
-  "es_plan": false
- },
- "f675c4bc94": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/13/critica-concierto-enrique-bunbury-zaragoza-mutacion-2076837.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-13",
-  "es_plan": false
- },
- "090d127f81": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/13/muere-lee-majors-actor-icono-hombre-los-seis-millones-dolares-2076833.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-13",
-  "es_plan": false
- },
- "76ca1f31ff": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/13/angelina-jolie-luce-cuento-con-un-caftan-seda-tejido-mano-gala-time-100-next-india-2076825.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-13",
-  "es_plan": false
- },
- "6dc05ce212": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/13/isabel-gemio-raices-rurales-padres-campesinos-trabajaban-sin-descanso-infancia-silencios-calles-tierra-2072356.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-13",
-  "es_plan": false
- },
- "6a1e4f6842": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/13/cara-cona-senuelo-triunfan-certamen-cortometrajes-bujaraloz-2076779.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-13",
-  "es_plan": false
- },
- "eafadd3141": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/13/lagrimas-locura-bunbury-concierto-zaragoza-2076766.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-13",
-  "es_plan": false
- },
- "54ad530a2b": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/13/joan-manuel-serrat-82anos-madre-aragonesa-trabajaba-mula-eso-oficialmente-llama-sus-labores-2072324.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-13",
-  "es_plan": false
- },
- "b0e7f987c2": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/13/joaquin-sabina-77anos-auge-nacionalismos-patria-muchisimo-grande-lengua-espanola-2073630.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-13",
-  "es_plan": false
- },
- "6160557592": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/13/frase-maria-montessori-educacion-hijos-unica-forma-conseguir-disciplina-ninos-mediante-libertad-2043640.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-13",
-  "es_plan": false
- },
  "6a19527556": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/13/eva-amaral-juan-aguirre-bastante-timidos-vida-hubieramos-podido-ponernos-casco-habriamos-hecho-2075800.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -24148,13 +23682,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "4a065e5ded": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/13/ocio-vermu-domingo-maximo-huerta-mejor-tirita-viaje-2076694.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-13",
-  "es_plan": false
- },
  "ca44c1d7b5": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/13/musica-tenemos-once-doce-canciones-nuevas-esperamos-grabar-algun-momento-2076688.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -24182,20 +23709,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "6af5400459": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/13/manuela-carmena-pongo-arbol-navidad-cuelgan-riquisimas-galletas-forma-estrellas-inventamos-juegos-especiales-2076469.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-13",
-  "es_plan": false
- },
- "454b589d14": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/13/mario-casas-mejor-navidad-estar-familia-pata-jamon-asada-madre-peor-tener-salir-nochevieja-2076444.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-13",
-  "es_plan": false
  },
  "cc68055baf": {
   "url": "https://www.elnortedecastilla.es/culturas/musica/once-doce-canciones-nuevas-esperamos-grabar-momento-20261213000107-ntrc.html",
@@ -24253,13 +23766,6 @@
   "a_cubierto": null,
   "confianza": 0.7
  },
- "8ac6b9264b": {
-  "url": "https://www.ideal.es/culturas/jose-antonio-lacarcel-concepcion-fernandez-vivas-trompeta-alcaide-calvo-clausuro-20261213151337-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-12-13",
-  "es_plan": false
- },
  "3b98f2ed50": {
   "url": "https://www.ideal.es/culturas/musica/personalidad-indiscutible-kiki-morente-20261213121006-nt.html",
   "fuente": "Ideal (Culturas)",
@@ -24287,55 +23793,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.9
- },
- "30a5c88f63": {
-  "url": "https://www.elcorreo.com/culturas/arquitectos-dibujan-ria-20261212003546-nt.html",
-  "fuente": "El Correo (Culturas)",
-  "src": "prensa-elcorreo-culturas",
-  "publicado": "2026-12-13",
-  "es_plan": false
- },
- "56c8012713": {
-  "url": "https://www.elcorreo.com/culturas/arte/velazquez-vuelve-roma-gran-exposicion-20261212002259-nt.html",
-  "fuente": "El Correo (Culturas)",
-  "src": "prensa-elcorreo-culturas",
-  "publicado": "2026-12-13",
-  "es_plan": false
- },
- "392713c954": {
-  "url": "https://www.elcorreo.com/culturas/enrique-portocarrero-cine-espanol-euforia-matizada-20261212000134-nt.html",
-  "fuente": "El Correo (Culturas)",
-  "src": "prensa-elcorreo-culturas",
-  "publicado": "2026-12-13",
-  "es_plan": false
- },
- "a47ae64036": {
-  "url": "https://www.diariovasco.com/culturas/musica/concierto-navidad-mantiene-pese-huelga-euskadiko-orkestra-20261213000526-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-12-13",
-  "es_plan": false
- },
- "fff14f3ccd": {
-  "url": "https://www.diariovasco.com/culturas/musica/mundo-alucina-peiremans-20261213000532-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-12-13",
-  "es_plan": false
- },
- "7d014a49c4": {
-  "url": "https://www.lasprovincias.es/culturas/musica/coro-universitat-politecnica-canta-valencia-ninos-hospitalizados-20261213135236-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-12-13",
-  "es_plan": false
- },
- "eafd3245a2": {
-  "url": "https://www.lasprovincias.es/culturas/tv/programa-visto-television-sabado-20261213120720-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-12-13",
-  "es_plan": false
  },
  "f3a69be0d3": {
   "url": "https://www.lasprovincias.es/culturas/musica/fuga-conmemorara-anos-trayectoria-concierto-roig-arena-20261213114934-nt.html",
@@ -24365,48 +23822,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "f3e6b550b0": {
-  "url": "https://www.lasprovincias.es/culturas/musica/melendi-debuta-roig-arena-noche-grandes-exitos-20261212000613-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-12-13",
-  "es_plan": false
- },
- "054a13f056": {
-  "url": "https://www.lasprovincias.es/culturas/cine/victor-erice-cine-practicamente-muerto-hoy-hablamos-20261212183432-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-12-13",
-  "es_plan": false
- },
- "0bc871e343": {
-  "url": "https://www.lasprovincias.es/culturas/escenas-mejor-valencia-lideres-empresariales-20261204002636-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-12-13",
-  "es_plan": false
- },
- "a75d7b2172": {
-  "url": "https://www.laverdad.es/culturas/abaran-convierte-fiesta-literaria-entrega-premios-dos-20261213124700-nt.html",
-  "fuente": "La Verdad (Culturas)",
-  "src": "prensa-laverdad-culturas",
-  "publicado": "2026-12-13",
-  "es_plan": false
- },
- "74f6a5ccb4": {
-  "url": "https://www.laverdad.es/culturas/musica/intima-despedida-murcia-gira-cercana-arde-bogota-20261213080701-nt.html",
-  "fuente": "La Verdad (Culturas)",
-  "src": "prensa-laverdad-culturas",
-  "publicado": "2026-12-13",
-  "es_plan": false
- },
- "a6ef39417f": {
-  "url": "https://www.eldiariomontanes.es/culturas/cine/disolucion-vidas-20261213111547-nt.html",
-  "fuente": "El Diario Montañés (Culturas)",
-  "src": "prensa-diariomontanes-culturas",
-  "publicado": "2026-12-13",
-  "es_plan": false
- },
  "93ff66e3f9": {
   "url": "https://www.eldiariomontanes.es/culturas/obra-emma-meruelo-clausura-ciclo-expositivo-2026-20261213104527-nt.html",
   "fuente": "El Diario Montañés (Culturas)",
@@ -24434,20 +23849,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.85
- },
- "1f693e5fb8": {
-  "url": "https://www.eldiariomontanes.es/culturas/zugaza-director-bellas-artes-bilbao-cerrara-miradas-20261213074331-nt.html",
-  "fuente": "El Diario Montañés (Culturas)",
-  "src": "prensa-diariomontanes-culturas",
-  "publicado": "2026-12-13",
-  "es_plan": false
- },
- "bbf4a13183": {
-  "url": "https://www.larioja.com/culturas/exposicion-marta-munilla-esdir-muestra-arte-joven-rioja-20261212171730-nt.html",
-  "fuente": "La Rioja (Culturas)",
-  "src": "prensa-larioja-culturas",
-  "publicado": "2026-12-13",
-  "es_plan": false
  },
  "fdeae558a0": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/12/bunbury-muta-zaragoza-desata-entusiasmo-con-un-gran-concierto-2076751.html",
