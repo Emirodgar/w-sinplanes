@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "terms": [
   {
    "term": "cayetana álvarez de toledo",
@@ -19,16 +19,6 @@
     "El SEPE denegará desde el 1 de enero el subsidio para mayores de 52 años a los solicitantes con rentas superiores a 964,50 euros",
     "Dos buenas noticias para los mayores de 52 años: así mejorará el subsidio del SEPE a partir de enero",
     "Ignacio Solsona, abogado experto en pensiones: \"Un autónomo que ha pasado toda su vida dado de alta en el RETA no podrá acceder a este subsidio\""
-   ]
-  },
-  {
-   "term": "estudiante",
-   "traffic": 10000,
-   "lastSeen": "2026-12-14",
-   "news": [
-    "Fallece en una avalancha de nieve un estudiante de la Universidade de Vigo que estaba de Erasmus en Bulgaria",
-    "Muere un alumno de la Escuela de Ingeniería Aeroespacial del campus de Ourense en una avalancha de nieve en Bulgaria",
-    "Muere un estudiante de Erasmus de la Universidad de Vigo de 20 años en una avalancha de nieve en Bulgaria"
    ]
   },
   {
@@ -59,6 +49,16 @@
     "Supermercados y tiendas abiertas en Nochebuena y Navidad en la Región de Murcia: horarios de Mercadona, Consum, Lidl, Aldi y Carrefour",
     "¿Qué centros comerciales estarán abiertos hoy, 25 de diciembre, en Barcelona y Catalunya? Horarios de La Maquinista, Diagonal Mar...",
     "Horario especial de Mercadona hoy, jueves 24 de diciembre, por Nochebuena"
+   ]
+  },
+  {
+   "term": "julio fernández prol",
+   "traffic": 10000,
+   "lastSeen": "2026-12-29",
+   "news": [
+    "Fallece a los 58 años el empresario ourensano Julio Fernández Prol",
+    "Conmoción en O Couto por la muerte de Julio Fernández Prol",
+    "Muere a los 58 años el empresario Julio Fernández Prol tras caer de un cuarto piso en Orense"
    ]
   },
   {
@@ -119,6 +119,26 @@
     "LaLiga FC Futures, en directo: ¡el desenlace de la fase de grupos está que arde!",
     "Barcelona, Real Madrid, Atlético, Espanyol y PSG, clasificados; del derbi sevillano sólo puede pasar uno",
     "EL SEVILLA FC AFRONTA, UNA NAVIDAD MÁS, EL TORNEO LALIGA FC FUTURES INTERNACIONAL EN LAS PALMAS"
+   ]
+  },
+  {
+   "term": "audiencia",
+   "traffic": 5000,
+   "lastSeen": "2026-12-29",
+   "news": [
+    "Mediaset confía en Nacho Abad con un trasvase de cadenas para recuperar a Telecinco de su desplome de audiencias",
+    "El arma secreta de Telecinco es Nacho Abad: esta será su nueva estrategia de programación",
+    "Mediaset toma una drástica decisión por sus audiencias: el programa de Nacho Abad dejará de emitirse en Cuatro"
+   ]
+  },
+  {
+   "term": "aemet",
+   "traffic": 5000,
+   "lastSeen": "2026-12-29",
+   "news": [
+    "Las dos Españas en Nochevieja: una despedirá el año inmersa en lluvias, nieblas y heladas... y la otra con una temperatura de 20 grados",
+    "Nochevieja y Año Nuevo bajo cero en la Comunitat Valenciana: un chorro polar cruzará España y Aemet pronostica la vuelta del frío",
+    "Aviso especial de AEMET por Nochevieja en España: vuelven las lluvias y la nieve"
    ]
   },
   {
@@ -658,13 +678,23 @@
    ]
   },
   {
-   "term": "atalanta contra genoa",
-   "traffic": 500,
-   "lastSeen": "2026-12-14",
+   "term": "centro nacional de inteligencia",
+   "traffic": 1000,
+   "lastSeen": "2026-12-29",
    "news": [
-    "Atalanta - Genoa en directo | Última hora de Serie A en vivo hoy",
-    "Atalanta - Genova en directo - Serie A: Resultados y resúmenes de Fútbol - 14/12/2026",
-    "Atalanta – Génova: horario y dónde ver hoy por TV el partido de fútbol de la Serie A"
+    "La Audiencia Nacional ordena al CNI descifrar los archivos del líder de Jardun investigado por terrorismo",
+    "La Audiencia Nacional ratifica la prisión provisional para uno de los detenidos en Irun por supuesto terrorismo",
+    "La Audiencia Nacional ratifica la prisión provisional para uno de los detenidos en Irun por terrorismo"
+   ]
+  },
+  {
+   "term": "vuelo",
+   "traffic": 1000,
+   "lastSeen": "2026-12-29",
+   "news": [
+    "Las aerolíneas suspenden sus vuelos a Cuba y evitan su espacio aéreo tras los ataques de EE.UU.",
+    "Air Europa y Sabadell, a la expectativa del ataque de EEUU en Cuba",
+    "Air Europa, American Airlines y Lufthansa cancelan los vuelos a Cuba por el ataque"
    ]
   },
   {
@@ -1231,66 +1261,6 @@
     "Mientras España apuesta todo a la TDT, Portugal quiere apagarla para siempre y cambiarla por esta alternativa para ver la televisión, y tiene todo el sentido",
     "Mientras España estrena el 4K en la TDT, las cadenas portuguesas quieren un apagón a lo bestia: solo televisión gratis por Internet",
     "Portugal planea apagar la TDT en 2031 y sustituirla por televisión gratuita a través de internet"
-   ]
-  },
-  {
-   "term": "español",
-   "traffic": 200,
-   "lastSeen": "2026-12-14",
-   "news": [
-    "Los mejores libros de 2026: estas son las 20 mejores novelas en español",
-    "'En nombre de otro': el thriller hitchcockiano de Oriol Paulo que vacuna contra el tedio",
-    "Netflix acaba de estrenar la mejor película de suspense española de diciembre y tiene un misterio al más puro estilo de Agatha Christie"
-   ]
-  },
-  {
-   "term": "guardians",
-   "traffic": 200,
-   "lastSeen": "2026-12-14",
-   "news": [
-    "Guardians Season in Review: Colin Holderman",
-    "Colin Holderman’s First Season With the Guardians Was a Success",
-    "Guardians Season in Review: Colin Holderman"
-   ]
-  },
-  {
-   "term": "sorianoticias",
-   "traffic": 200,
-   "lastSeen": "2026-12-14",
-   "news": [
-    "AMPLIACIÓN | Herido con quemaduras por el incendio de una furgoneta en Almazán",
-    "Arde una furgoneta en Almazán",
-    "Fallecen dos insignes de Soria, El Negro y Donoso"
-   ]
-  },
-  {
-   "term": "hull city",
-   "traffic": 200,
-   "lastSeen": "2026-12-14",
-   "news": [
-    "Tottenham - Hull City: İlk 5'teki takımlarla aradaki farkı kapatmak için bir fırsat.",
-    "Sergej Jakirovic'ten Premier League İtirafı: 18 Ay Önce İzliyordum",
-    "Semi Ajayi: 'Rakipler için kabusa çevireceğiz!'"
-   ]
-  },
-  {
-   "term": "bruce willis",
-   "traffic": 200,
-   "lastSeen": "2026-12-14",
-   "news": [
-    "Exclusive | Bruce Willis’ 'barely able to communicate' as family rally around him for Christmas",
-    "Emma Heming Willis Shares Holiday Guidance for Dementia Families",
-    "Tallulah Willis Challenges Anonymous Claims About Bruce Willis"
-   ]
-  },
-  {
-   "term": "dani martín",
-   "traffic": 200,
-   "lastSeen": "2026-12-14",
-   "news": [
-    "Dani Martín, 49 años: «Desayuno fruta y un cracker con proteína, huevo y aguacate o unos crepes de avena por lo general. También bebo mucha agua»",
-    "El refugio de Dani Martín cuando quiere desconectar: playas infinitas, atún rojo y tranquilidad hasta en invierno",
-    "El rincón español que ha enamorado a Dani Martín: “Tiene las playas más bonitas que he visto”"
    ]
   },
   {
@@ -2288,13 +2258,53 @@
    ]
   },
   {
-   "term": "radu celta",
-   "traffic": 100,
-   "lastSeen": "2026-12-14",
+   "term": "taxista",
+   "traffic": 200,
+   "lastSeen": "2026-12-29",
    "news": [
-    "La Policía investiga un robo con violencia en la vivienda del portero del Celta Ionut Radu",
-    "Investigan un robo en la casa del portero del Celta Radu, que estaba dentro y fue maniatado",
-    "Asaltan la casa de Ionut Radu, portero del Celta de Vigo, y lo dejan maniatado junto a un amigo"
+    "Descubren en Lugo a un taxista jubilado que llevaba cuatro años transportando viajeros",
+    "Transporte ilegal, infracciones en As Gándaras y alcoholemias marcan los controles viales en Lugo",
+    "Ingresa en prisión un taxista acusado de utilizar su vehículo para distribuir droga en Zaragoza"
+   ]
+  },
+  {
+   "term": "iturrama",
+   "traffic": 200,
+   "lastSeen": "2026-12-29",
+   "news": [
+    "Se va a hacer un recado a Iturrama, deja el coche aparcado en doble fila y con las llaves y se lo roban",
+    "Le roban el coche en Iturrama tras dejarlo aparcado en doble fila con las llaves puestas",
+    "El Ayuntamiento renovará 848 luminarias del alumbrado público en San Juan, Iturrama, Ermitagaña, Azpilagaña y Rochapea para mejorar su eficiencia energética"
+   ]
+  },
+  {
+   "term": "henry cavill",
+   "traffic": 200,
+   "lastSeen": "2026-12-29",
+   "news": [
+    "11 years later, Star Citizen spin-off Squadron 42 gets a release date, but it's struggling to hide its age",
+    "After 14 years, Star Citizen devs are finally releasing a game: a spin-off to their unfinished space MMO that's also been over a decade in the making",
+    "Squadron 42, Star Citizen's singleplayer campaign, is finally set to launch in June 2027—15 years after it was announced"
+   ]
+  },
+  {
+   "term": "paddy pimblett",
+   "traffic": 200,
+   "lastSeen": "2026-12-29",
+   "news": [
+    "Paddy Pimblett: \"A Topuria lo voy a derrotar, es así de pequeño\"",
+    "Paddy Pimblett: “¿Topuria? Mira lo enano que es para mi categoría",
+    "Pimblett quiere mandar a Topuria de vuelta al peso pluma y se burla de su tamaño: \"Es enano\""
+   ]
+  },
+  {
+   "term": "catarroja",
+   "traffic": 200,
+   "lastSeen": "2026-12-29",
+   "news": [
+    "Cae un clan familiar en Catarroja por narcotráfico y blanqueo: cuatro detenidos y casi 70.000 euros incautados",
+    "Detienen en Catarroja a cuatro miembros de una familia por tráfico de droga",
+    "Cae un clan familiar por narcotráfico en Catarroja: más de 69.000 euros y un alijo de droga"
    ]
   },
   {
