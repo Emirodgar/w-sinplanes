@@ -98066,5 +98066,1244 @@
    "cultura"
   ],
   "a_cubierto": null
+ },
+ "480cf85303": {
+  "id": "6f4f88c849",
+  "es": {
+   "titulo": "Fotovoz: Jóvenes y su Barrio",
+   "resumen": "Jóvenes de 12 a 17 años pueden participar en esta actividad grupal para detectar necesidades del barrio a través de la fotografía. El objetivo es debatir sobre los problemas locales y proponer soluciones."
+  },
+  "en": {
+   "titulo": "Photovoice: Youth and Their Neighborhood",
+   "resumen": "Young people aged 12 to 17 can participate in this group activity to identify neighborhood needs through photography. The goal is to discuss local issues and propose solutions."
+  },
+  "temas": [
+   "cultura",
+   "actividades",
+   "ninos"
+  ],
+  "a_cubierto": null
+ },
+ "6b8434780b": {
+  "id": "c8b7c16ede",
+  "es": {
+   "titulo": "Bocetos de viaje: Concierto de piano",
+   "resumen": "Mario Fierro ofrece un concierto de piano como parte del Festival Alicia de Larrocha. Entrada libre hasta completar aforo."
+  },
+  "en": {
+   "titulo": "Travel Sketches: Piano Concert",
+   "resumen": "Mario Fierro presents a piano concert as part of the Alicia de Larrocha Festival. Free admission until capacity is reached."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "c7baadf38a": {
+  "id": "46109efbe4",
+  "es": {
+   "titulo": "Bosque y Patrimonio: Un paisaje para comprender el pasado y proyectar el futuro",
+   "resumen": "Actividad en la Biblioteca Pública Municipal San Fermín sobre la relación entre el bosque, el patrimonio y la proyección del futuro."
+  },
+  "en": {
+   "titulo": "Forest and Heritage: A Landscape to Understand the Past and Project the Future",
+   "resumen": "An event at the San Fermín Municipal Public Library discussing the relationship between forests, heritage, and future projections."
+  },
+  "temas": [
+   "naturaleza",
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": true
+ },
+ "1791e989bd": {
+  "id": "a2bd633b94",
+  "es": {
+   "titulo": "Cabalgata de los Reyes Magos de El Cañaveral",
+   "resumen": "La tradicional Cabalgata de Reyes Magos recorrerá las calles de El Cañaveral el 4 de enero a las 17:30h, comenzando en la avenida Miguel Delibes."
+  },
+  "en": {
+   "titulo": "Three Kings Parade in El Cañaveral",
+   "resumen": "The traditional Three Kings Parade will take place in El Cañaveral on January 4th at 5:30 PM, starting on Miguel Delibes Avenue."
+  },
+  "temas": [
+   "fiestas",
+   "ninos",
+   "navidad"
+  ],
+  "a_cubierto": false
+ },
+ "fc44d6380f": {
+  "id": "7d0550486d",
+  "es": {
+   "titulo": "Cabalgata de los Reyes Magos en Valdebernardo",
+   "resumen": "El 5 de enero a las 17:30h, la Cabalgata de Reyes Magos partirá del bulevar de Indalecio Prieto en Valdebernardo, recorriendo varias calles hasta el recinto ferial."
+  },
+  "en": {
+   "titulo": "Three Kings Parade in Valdebernardo",
+   "resumen": "On January 5th at 5:30 PM, the Three Kings Parade will start from Indalecio Prieto boulevard in Valdebernardo, traveling through several streets to the fairgrounds."
+  },
+  "temas": [
+   "fiestas",
+   "ninos",
+   "navidad"
+  ],
+  "a_cubierto": false
+ },
+ "2aa11fa86d": {
+  "id": "34b1362dbb",
+  "es": {
+   "titulo": "TARAMKALPU: Teatro visual para bebés",
+   "resumen": "Experiencia participativa de teatro visual con sombras, sonido y tecnología para la primera infancia. 'Taralkampu' dura 30 minutos y está recomendada para niños de 18 meses a 4 años."
+  },
+  "en": {
+   "titulo": "TARAMKALPU: Visual Theater for Babies",
+   "resumen": "'Taralkampu' is a 30-minute participatory visual theater experience using shadows, sound, and technology for early childhood. Recommended for ages 18 months to 4 years."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "c9cfb11155": {
+  "id": "786af766fc",
+  "es": {
+   "titulo": "Cinefórum en la Biblioteca José Hierro: 'Los descendientes'",
+   "resumen": "Proyección y debate de la película 'Los descendientes' en la Biblioteca Pública Municipal José Hierro."
+  },
+  "en": {
+   "titulo": "Cineforum at José Hierro Library: 'The Descendants'",
+   "resumen": "Screening and discussion of the film 'The Descendants' at the José Hierro Municipal Public Library."
+  },
+  "temas": [
+   "pantalla",
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "1bec5a40fe": {
+  "id": "78c5f6c5c4",
+  "es": {
+   "titulo": "Cinefórum: 'Joyas de cine'",
+   "resumen": "Sesión de cinefórum en la Biblioteca Pública Municipal Iván de Vargas con la proyección de 'Joyas de cine'."
+  },
+  "en": {
+   "titulo": "Cineforum: 'Movie Gems'",
+   "resumen": "A cineforum session at the Iván de Vargas Municipal Public Library featuring a screening of 'Movie Gems'."
+  },
+  "temas": [
+   "pantalla",
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "204d8e535e": {
+  "id": "e7833d5714",
+  "es": {
+   "titulo": "Concierto de Disney por la Banda de Música de la Policía Municipal",
+   "resumen": "La Banda de Música de la Policía Municipal de Madrid interpreta música de Disney en un concierto gratuito hasta completar aforo."
+  },
+  "en": {
+   "titulo": "Disney Concert by the Municipal Police Band",
+   "resumen": "The Madrid Municipal Police Band performs Disney music in a free concert until capacity is reached."
+  },
+  "temas": [
+   "musica",
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "04c2c40176": {
+  "id": "6231dc47d9",
+  "es": {
+   "titulo": "Concierto de la Big Band Contrapunto",
+   "resumen": "Disfruta de un concierto de jazz a cargo de la Big Band Contrapunto. Entrada libre hasta completar aforo."
+  },
+  "en": {
+   "titulo": "Concert by the Contrapunto Big Band",
+   "resumen": "Enjoy a jazz concert by the Contrapunto Big Band. Free admission until capacity is reached."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "951fbe65f4": {
+  "id": "7fef92869b",
+  "es": {
+   "titulo": "Concierto de la Orquesta Musical Pulso y Púa de Alcorcón",
+   "resumen": "La Orquesta Musical Pulso y Púa de Alcorcón ofrece un concierto. Entrada libre hasta completar aforo."
+  },
+  "en": {
+   "titulo": "Concert by the Alcorcón Musical Orchestra Pulso y Púa",
+   "resumen": "The Alcorcón Musical Orchestra Pulso y Púa presents a concert. Free admission until capacity is reached."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "824d45bc4b": {
+  "id": "8bcb15444a",
+  "es": {
+   "titulo": "Concierto `Arabic Spirits´",
+   "resumen": "El trío Agrupación Modalí explora la música árabe y mediterránea en el concierto 'Arabic Spirits'. Entrada libre hasta completar aforo."
+  },
+  "en": {
+   "titulo": "Concert 'Arabic Spirits'",
+   "resumen": "The trio Agrupación Modalí explores Arabic and Mediterranean music in the 'Arabic Spirits' concert. Free admission until capacity is reached."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "674a5aca1b": {
+  "id": "4bc47063a8",
+  "es": {
+   "titulo": "Conferencia: Gladiadores",
+   "resumen": "Paco Álvarez ofrece una conferencia sobre la vida y mitos de los gladiadores, incluyendo un combate en vivo. Parte de las Tardes Romanas en Arganzuela."
+  },
+  "en": {
+   "titulo": "Lecture: Gladiators",
+   "resumen": "Paco Álvarez gives a lecture on the life and myths of gladiators, including a live combat demonstration. Part of the Roman Afternoons in Arganzuela."
+  },
+  "temas": [
+   "cultura",
+   "deporte",
+   "historia"
+  ],
+  "a_cubierto": true
+ },
+ "58d1a699bc": {
+  "id": "9c3da73128",
+  "es": {
+   "titulo": "Conferencia: Mens sana in gym sano",
+   "resumen": "Paco Álvarez aborda la gimnasia, salud, dietas y deportes en la antigua Roma. Una charla sobre cómo mantenerse en forma, parte de las Tardes Romanas en Arganzuela."
+  },
+  "en": {
+   "titulo": "Lecture: Mens sana in gym sano",
+   "resumen": "Paco Álvarez discusses gymnastics, health, diets, and sports in ancient Rome. A talk on staying fit, part of the Roman Afternoons in Arganzuela."
+  },
+  "temas": [
+   "cultura",
+   "deporte",
+   "historia"
+  ],
+  "a_cubierto": true
+ },
+ "75777e185b": {
+  "id": "e5a5a8ce94",
+  "es": {
+   "titulo": "De la tierra a la luna: Teatro infantil",
+   "resumen": "Compañía Nelson Calderón presenta 'De la tierra a la luna', un viaje teatral para niños de 3 a 8 años sobre valentía y superación. Entrada libre."
+  },
+  "en": {
+   "titulo": "From Earth to the Moon: Children's Theater",
+   "resumen": "Nelson Calderón Company presents 'From Earth to the Moon', a theatrical journey for children aged 3 to 8 about bravery and overcoming challenges. Free admission."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "teatro"
+  ],
+  "a_cubierto": true
+ },
+ "31b3e41d8b": {
+  "id": "d6481762f8",
+  "es": {
+   "titulo": "Eclèctic: Exposición de pintura",
+   "resumen": "Exposición de pintura de Angel Rueda titulada 'Eclèctic'. Abierta al público en la Sala de Exposiciones Maruja Mallo."
+  },
+  "en": {
+   "titulo": "Eclèctic: Painting Exhibition",
+   "resumen": "An exhibition of paintings by Angel Rueda titled 'Eclèctic'. Open to the public at the Maruja Mallo Exhibition Hall."
+  },
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true
+ },
+ "ea486989ae": {
+  "id": "4105f447db",
+  "es": {
+   "titulo": "Exposición de Pintura `Ellas´",
+   "resumen": "Gloria Piqueras presenta 'Ellas', una exposición de pintura centrada en la imagen femenina con su característico estilo de cómic."
+  },
+  "en": {
+   "titulo": "Painting Exhibition 'Ellas'",
+   "resumen": "Gloria Piqueras presents 'Ellas', a painting exhibition focused on the female image with her characteristic comic-book style."
+  },
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true
+ },
+ "874ecfe636": {
+  "id": "70c6bb3e52",
+  "es": {
+   "titulo": "EXPOSICIÓN. Francisco Morilla y Laura Martínez: 'Reposo Nato'",
+   "resumen": "Exposición conjunta de Francisco Morilla y Laura Martínez titulada 'Reposo Nato' en el Centro Cultural Príncipe de Asturias."
+  },
+  "en": {
+   "titulo": "EXHIBITION. Francisco Morilla and Laura Martínez: 'Reposo Nato'",
+   "resumen": "Joint exhibition by Francisco Morilla and Laura Martínez titled 'Reposo Nato' at the Príncipe de Asturias Cultural Center."
+  },
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true
+ },
+ "8ff7543905": {
+  "id": "984a7f53f5",
+  "es": {
+   "titulo": "Haru: Cine sobre relaciones en la era digital",
+   "resumen": "Proyección de la película 'Haru', que explora las relaciones amorosas y la comunicación online en sus inicios, adelantándose a su tiempo."
+  },
+  "en": {
+   "titulo": "Haru: Film about Relationships in the Digital Age",
+   "resumen": "Screening of the film 'Haru', which explores romantic relationships and early online communication, ahead of its time."
+  },
+  "temas": [
+   "pantalla",
+   "cultura",
+   "romance"
+  ],
+  "a_cubierto": true
+ },
+ "1dda7152e2": {
+  "id": "666817d618",
+  "es": {
+   "titulo": "Exposición Fotográfica: `Desmaterialización´",
+   "resumen": "Yuri Ferrioli presenta 'Desmaterialización', una exposición fotográfica que explora la arquitectura a través de la luz, sombra y transformación. Entrada libre."
+  },
+  "en": {
+   "titulo": "Photographic Exhibition: 'Dematerialization'",
+   "resumen": "Yuri Ferrioli presents 'Dematerialization', a photographic exhibition exploring architecture through light, shadow, and transformation. Free admission."
+  },
+  "temas": [
+   "cultura",
+   "museos",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "5a8fcddc05": {
+  "id": "e6622d7093",
+  "es": {
+   "titulo": "PEPINCHO REPÚA: Teatro infantil sobre límites",
+   "resumen": "El erizo Pepincho busca amigos en esta obra infantil recomendada para mayores de 4 años. Una historia sobre la importancia de poner límites."
+  },
+  "en": {
+   "titulo": "PEPINCHO REPÚA: Children's Theater about Boundaries",
+   "resumen": "The hedgehog Pepincho looks for friends in this children's play recommended for ages 4 and up. A story about the importance of setting boundaries."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "teatro"
+  ],
+  "a_cubierto": true
+ },
+ "c6565ea5b7": {
+  "id": "2d262bb15b",
+  "es": {
+   "titulo": "ZÄKRATA ZÄKRATA: Teatro infantil sobre el miedo y la propiedad",
+   "resumen": "Frufru el Clown presenta 'Zräkata Zräkata', una obra para todos los públicos a partir de 3 años que aborda el miedo al otro y la propiedad a través del juego y la poesía visual."
+  },
+  "en": {
+   "titulo": "ZÄKRATA ZÄKRATA: Children's Theater on Fear and Ownership",
+   "resumen": "Frufru the Clown presents 'Zräkata Zräkata', a show for all audiences aged 3 and up that addresses fear of the other and ownership through play and visual poetry."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "teatro"
+  ],
+  "a_cubierto": true
+ },
+ "8f076ac90b": {
+  "id": "31326ebb4f",
+  "es": {
+   "titulo": "La música de las palabras: Concierto-recital de poemas",
+   "resumen": "El Grupo Retablo ofrece un concierto-recital de poemas de Rafael Alberti, con Mayte Domínguez y Pablo Bethencourt. Entrada libre hasta completar aforo."
+  },
+  "en": {
+   "titulo": "The Music of Words: Poetry Concert-Recital",
+   "resumen": "Grupo Retablo presents a concert-recital of poems by Rafael Alberti, featuring Mayte Domínguez and Pablo Bethencourt. Free admission until capacity is reached."
+  },
+  "temas": [
+   "musica",
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": true
+ },
+ "45a4034ee8": {
+  "id": "d7a9fed6f2",
+  "es": {
+   "titulo": "Laboratorio de K-pop",
+   "resumen": "Taller de baile K-pop para jóvenes de 8 a 16 años. Se imparte en dos turnos los jueves de enero a junio. Inscripción previa necesaria."
+  },
+  "en": {
+   "titulo": "K-pop Workshop",
+   "resumen": "K-pop dance workshop for young people aged 8 to 16. Offered in two sessions on Thursdays from January to June. Pre-registration required."
+  },
+  "temas": [
+   "musica",
+   "deporte",
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "8dd742c004": {
+  "id": "e820babf55",
+  "es": {
+   "titulo": "Las Variaciones de Violeta: Cine y coloquio",
+   "resumen": "Proyección del cortometraje 'Las Variaciones de Violeta' y coloquio sobre la visibilización del dolor crónico a través del arte. Para público adulto."
+  },
+  "en": {
+   "titulo": "Violeta's Variations: Film and Discussion",
+   "resumen": "Screening of the short film 'Violeta's Variations' and a discussion on visualizing chronic pain through art. For adult audiences."
+  },
+  "temas": [
+   "pantalla",
+   "cultura",
+   "salud"
+  ],
+  "a_cubierto": true
+ },
+ "de6c9a688a": {
+  "id": "bae1ea2ff2",
+  "es": {
+   "titulo": "Last Christmas Carol con Gabriela Franco",
+   "resumen": "La cantante Gabriela Franco celebra la festividad de Reyes con un concierto que mezcla villancicos clásicos y novedades. Disfruta de un espectáculo navideño que promete emocionar y transmitir las enseñanzas de la Navidad."
+  },
+  "en": {
+   "titulo": "Last Christmas Carol with Gabriela Franco",
+   "resumen": "Singer Gabriela Franco celebrates the Epiphany with a concert blending classic Christmas carols and new songs. Enjoy a festive show promising to move audiences and convey the true spirit of Christmas."
+  },
+  "temas": [
+   "musica",
+   "navidad",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "dbf23c350c": {
+  "id": "138a6c9001",
+  "es": {
+   "titulo": "Los batracios: Cine-Foro",
+   "resumen": "Una velada entre amigos se convierte en un reflejo de las grietas, afectos e incomodidades de las relaciones. La película explora cómo nos relacionamos al bajar la guardia, con una mezcla de humor y vulnerabilidad."
+  },
+  "en": {
+   "titulo": "Los batracios: Film Forum",
+   "resumen": "An evening among friends becomes a reflection of the cracks, affections, and discomforts in relationships. The film explores how we interact when we let our guard down, with a mix of humor and vulnerability."
+  },
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "636a37d65e": {
+  "id": "712e535010",
+  "es": {
+   "titulo": "Madrid a Tempo: Recital de piano",
+   "resumen": "Emilio Zarza ofrece un recital de piano en el Retiro, interpretando obras de Brahms, Crumb y Albéniz. Una mañana de música clásica para disfrutar en el Centro Cultural Casa de Vacas."
+  },
+  "en": {
+   "titulo": "Madrid a Tempo: Piano Recital",
+   "resumen": "Emilio Zarza presents a piano recital in Retiro, performing works by Brahms, Crumb, and Albéniz. Enjoy a morning of classical music at the Casa de Vacas Cultural Center."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "4ccd57bc0f": {
+  "id": "d3bd7e3120",
+  "es": {
+   "titulo": "Magicadabra: Espectáculo de magia infantil",
+   "resumen": "Dani O’ Magic presenta un show de magia y humor interactivo para niños de 4 a 12 años. Una hora de ilusionismo y participación directa del público en el Centro Cultural Las Californias."
+  },
+  "en": {
+   "titulo": "Magicadabra: Children's Magic Show",
+   "resumen": "Dani O’ Magic presents an interactive magic and humor show for children aged 4 to 12. An hour of illusionism and direct audience participation at the Las Californias Cultural Center."
+  },
+  "temas": [
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "66bc7b4a4f": {
+  "id": "93a94d6413",
+  "es": {
+   "titulo": "Miradas cruzadas Madrid-Beijing: Exposición",
+   "resumen": "Una exposición que presenta el trabajo de los artistas Miao Du y Jinzhong Ráo, explorando la conexión visual entre Madrid y Beijing. Descubre sus obras en el Centro Cultural Casa de Vacas."
+  },
+  "en": {
+   "titulo": "Crossed Gaze Madrid-Beijing: Exhibition",
+   "resumen": "An exhibition showcasing the work of artists Miao Du and Jinzhong Ráo, exploring the visual connection between Madrid and Beijing. Discover their art at the Casa de Vacas Cultural Center."
+  },
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true
+ },
+ "d18f439f1e": {
+  "id": "4748993c0f",
+  "es": {
+   "titulo": "Mist en Cineteca Madrid",
+   "resumen": "Proyección de la película 'Mist' en la Cineteca de Madrid. Una oportunidad para disfrutar del cine en un espacio dedicado a la cultura cinematográfica."
+  },
+  "en": {
+   "titulo": "Mist at Cineteca Madrid",
+   "resumen": "Screening of the film 'Mist' at Cineteca Madrid. An opportunity to enjoy cinema in a space dedicated to film culture."
+  },
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "65cf3f1a64": {
+  "id": "1d2e85cec1",
+  "es": {
+   "titulo": "SIN SOMBRERO: Concierto Generación del 27",
+   "resumen": "La compañía TRIA rinde homenaje a la Generación del 27 con un concierto que fusiona música tradicional y sonidos electrónicos. Una propuesta que celebra la cultura española."
+  },
+  "en": {
+   "titulo": "SIN SOMBRERO: Generation of '27 Concert",
+   "resumen": "The TRIA company pays tribute to the Generation of '27 with a concert blending traditional music and electronic sounds. A performance celebrating Spanish culture."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "33620a2652": {
+  "id": "ae0c8f14b5",
+  "es": {
+   "titulo": "Diálogo musical: Patxi Pascual y Javier Coble",
+   "resumen": "Un dúo de piano, flauta y saxo que explora el diálogo entre la música clásica y la experimentación contemporánea. Disfruta de este concierto en el Centro Cultural Príncipe de Asturias."
+  },
+  "en": {
+   "titulo": "Musical Dialogue: Patxi Pascual and Javier Coble",
+   "resumen": "A piano, flute, and saxophone duo exploring the dialogue between classical music and contemporary experimentation. Enjoy this concert at the Príncipe de Asturias Cultural Center."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "0c420cdf4d": {
+  "id": "ea0249a1c6",
+  "es": {
+   "titulo": "VENTANAS AL SUR: Gaspar Paya y Clara Serrano",
+   "resumen": "Gaspar Paya y Clara Serrano presentan 'Ventas al Sur', un concierto con un repertorio de músicas del mundo, desde el bolero hasta el tango. Un viaje sonoro por Latinoamérica y Brasil."
+  },
+  "en": {
+   "titulo": "VENTANAS AL SUR: Gaspar Paya and Clara Serrano",
+   "resumen": "Gaspar Paya and Clara Serrano present 'Ventas al Sur', a concert featuring world music, from bolero to tango. A sonic journey through Latin America and Brazil."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "d8e7abde22": {
+  "id": "049d382eb6",
+  "es": {
+   "titulo": "Cine: The ring (1927) de Alfred Hitchcock",
+   "resumen": "Proyección de la película muda 'The ring' (1927) de Alfred Hitchcock. Una historia de boxeo, celos y rivalidad amorosa que precede a la fama del director."
+  },
+  "en": {
+   "titulo": "Film: The ring (1927) by Alfred Hitchcock",
+   "resumen": "Screening of Alfred Hitchcock's silent film 'The ring' (1927). A story of boxing, jealousy, and romantic rivalry predating the director's fame."
+  },
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "6da688a3d2": {
+  "id": "77965984a1",
+  "es": {
+   "titulo": "Presentación y cuentacuentos: 'Sé tú misma'",
+   "resumen": "Presentación del cuento infantil 'Sé tú misma', que aborda la identidad y la autovaloración más allá de los diagnósticos. Una actividad para niños de 6 a 14 años con juegos y sorpresas."
+  },
+  "en": {
+   "titulo": "Presentation and Storytelling: 'Be Yourself'",
+   "resumen": "Presentation of the children's book 'Be Yourself', which addresses identity and self-worth beyond diagnoses. An activity for children aged 6-14 with games and surprises."
+  },
+  "temas": [
+   "ninos",
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "a94aacb597": {
+  "id": "d2dedd2016",
+  "es": {
+   "titulo": "Senda guiada: Las aves del Retiro",
+   "resumen": "Iniciación a la ornitología con una ruta guiada por el Parque del Retiro para observar e identificar aves. Actividad gratuita para adultos, requiere reserva previa."
+  },
+  "en": {
+   "titulo": "Guided Walk: Birds of Retiro Park",
+   "resumen": "An introduction to ornithology with a guided walk through Retiro Park to observe and identify birds. A free activity for adults, requiring prior reservation."
+  },
+  "temas": [
+   "naturaleza",
+   "rutas",
+   "parques"
+  ],
+  "a_cubierto": null
+ },
+ "57f0b4435f": {
+  "id": "3c8f3fe5ca",
+  "es": {
+   "titulo": "Senda guiada: Las maravillas del Retiro",
+   "resumen": "Descubre los árboles singulares del Parque del Retiro en esta ruta botánica e histórica guiada. Una actividad gratuita para adultos que requiere reserva previa."
+  },
+  "en": {
+   "titulo": "Guided Walk: The Wonders of Retiro Park",
+   "resumen": "Discover the unique trees of Retiro Park on this guided botanical and historical route. A free activity for adults that requires prior reservation."
+  },
+  "temas": [
+   "naturaleza",
+   "rutas",
+   "parques"
+  ],
+  "a_cubierto": null
+ },
+ "178421e670": {
+  "id": "0938d22acc",
+  "es": {
+   "titulo": "Senda guiada: Usos de las plantas",
+   "resumen": "Ruta botánica guiada para conocer los usos tradicionales de diversas plantas del Parque del Retiro. Actividad gratuita para adultos, requiere reserva previa."
+  },
+  "en": {
+   "titulo": "Guided Walk: Uses of Plants",
+   "resumen": "A guided botanical route to learn about the traditional uses of various plants in Retiro Park. A free activity for adults, requiring prior reservation."
+  },
+  "temas": [
+   "naturaleza",
+   "rutas",
+   "parques"
+  ],
+  "a_cubierto": null
+ },
+ "ef4a8bcb26": {
+  "id": "bdebed21ba",
+  "es": {
+   "titulo": "Soy Jon y estoy muerto: Ciencia y teatro",
+   "resumen": "Una propuesta que combina ciencia y teatro en el Conde Duque para reflexionar sobre las pseudoterapias. Una mirada crítica y escénica a temas de actualidad."
+  },
+  "en": {
+   "titulo": "I Am Jon and I Am Dead: Science and Theatre",
+   "resumen": "A performance combining science and theatre at Conde Duque to reflect on pseudotherapies. A critical and staged look at current issues."
+  },
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "0019e86ef1": {
+  "id": "ff9b22ce05",
+  "es": {
+   "titulo": "Taller de creación de fanzines",
+   "resumen": "Aprende a crear tus propios fanzines en este taller práctico en la Biblioteca Pública Municipal Iván de Vargas. Una oportunidad para explorar la autoedición y la creatividad."
+  },
+  "en": {
+   "titulo": "Zine Creation Workshop",
+   "resumen": "Learn to create your own zines in this hands-on workshop at the Iván de Vargas Municipal Public Library. An opportunity to explore self-publishing and creativity."
+  },
+  "temas": [
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": true
+ },
+ "d65c74d4fb": {
+  "id": "147940c4cd",
+  "es": {
+   "titulo": "Taller de reconocimiento de cantos de aves",
+   "resumen": "Actividad familiar para aprender a reconocer cantos de aves mediante dinámicas participativas y recorridos por el Parque del Retiro. A partir de 8 años, requiere reserva."
+  },
+  "en": {
+   "titulo": "Birdsong Recognition Workshop",
+   "resumen": "A family activity to learn bird songs through interactive sessions and walks in Retiro Park. For ages 8 and up, requires reservation."
+  },
+  "temas": [
+   "naturaleza",
+   "ninos",
+   "parques"
+  ],
+  "a_cubierto": null
+ },
+ "cde36771d3": {
+  "id": "56b9624c8a",
+  "es": {
+   "titulo": "Taller de viverismo familiar",
+   "resumen": "Taller de viverismo para familias (4-7 años) con recorridos por el parque y actividades creativas. Aprende sobre plantas en el Aula Ambiental La Cabaña del Retiro, requiere reserva."
+  },
+  "en": {
+   "titulo": "Family Nursery Workshop",
+   "resumen": "A nursery workshop for families (ages 4-7) including park walks and creative activities. Learn about plants at the La Cabaña del Retiro Environmental Classroom, requires reservation."
+  },
+  "temas": [
+   "naturaleza",
+   "ninos",
+   "parques"
+  ],
+  "a_cubierto": null
+ },
+ "2e135fc915": {
+  "id": "e25f35f2b1",
+  "es": {
+   "titulo": "Taller herramientas de vida: 'Dar espacio a lo que quieres que suceda'",
+   "resumen": "Elena Naranjo imparte un taller sobre herramientas vitales para dar espacio a lo que deseamos que ocurra. Una sesión de crecimiento personal en la Biblioteca José Hierro."
+  },
+  "en": {
+   "titulo": "Life Tools Workshop: 'Making Space for What You Want to Happen'",
+   "resumen": "Elena Naranjo leads a workshop on life tools to make space for what we wish to happen. A personal growth session at the José Hierro Library."
+  },
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "54b47c124b": {
+  "id": "201929fc3c",
+  "es": {
+   "titulo": "Taller infantil: Vidrieras de invierno",
+   "resumen": "Taller de manualidades para niños (5-12 años) donde crearán vidrieras de invierno con papel de seda. Dos turnos disponibles en el Centro Cultural Fuente de San Pedro."
+  },
+  "en": {
+   "titulo": "Children's Workshop: Winter Stained Glass",
+   "resumen": "A craft workshop for children (ages 5-12) to create winter stained glass with tissue paper. Two sessions available at the Fuente de San Pedro Cultural Center."
+  },
+  "temas": [
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "7660c2e79a": {
+  "id": "92c94019db",
+  "es": {
+   "titulo": "Taller: Iniciación a la astronomía",
+   "resumen": "Actividad familiar para iniciarse en la astronomía con dinámicas participativas y recorridos. Para grupos familiares a partir de 8 años, requiere reserva previa."
+  },
+  "en": {
+   "titulo": "Workshop: Introduction to Astronomy",
+   "resumen": "A family activity to introduce astronomy through interactive sessions and walks. For families with children aged 8 and up, requires prior reservation."
+  },
+  "temas": [
+   "naturaleza",
+   "ninos",
+   "actividades"
+  ],
+  "a_cubierto": null
+ },
+ "15d09610a1": {
+  "id": "cf319cb233",
+  "es": {
+   "titulo": "Talleres infantiles: Marionetas de los Reyes Magos",
+   "resumen": "Taller de manualidades para niños (5-12 años) para crear sus propias marionetas de los Reyes Magos. Dos turnos disponibles en el Centro Cultural Fuente de San Pedro."
+  },
+  "en": {
+   "titulo": "Children's Workshops: Three Kings Puppets",
+   "resumen": "A craft workshop for children (ages 5-12) to create their own Three Kings puppets. Two sessions available at the Fuente de San Pedro Cultural Center."
+  },
+  "temas": [
+   "ninos",
+   "navidad",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "b9e47976bb": {
+  "id": "30d8e7b905",
+  "es": {
+   "titulo": "Talleres infantiles: Móvil atrapasueños de invierno",
+   "resumen": "Taller de manualidades para niños (5-12 años) para crear un móvil atrapasueños de invierno. Dos turnos disponibles en el Centro Cultural Fuente de San Pedro."
+  },
+  "en": {
+   "titulo": "Children's Workshops: Winter Dreamcatcher Mobile",
+   "resumen": "A craft workshop for children (ages 5-12) to create a winter dreamcatcher mobile. Two sessions available at the Fuente de San Pedro Cultural Center."
+  },
+  "temas": [
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "3d2abf8c2d": {
+  "id": "53b6bd8564",
+  "es": {
+   "titulo": "TIC, TAC, TOC: Comedia teatral",
+   "resumen": "Una comedia teatral que reúne a doce personajes con Trastorno Obsesivo-Compulsivo en la consulta de un médico. Una obra que explora las peculiaridades humanas."
+  },
+  "en": {
+   "titulo": "TIC, TAC, TOC: Theatrical Comedy",
+   "resumen": "A theatrical comedy bringing together twelve characters with Obsessive-Compulsive Disorder in a doctor's office. A play exploring human peculiarities."
+  },
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "80716c78a9": {
+  "id": "22ebafeb54",
+  "es": {
+   "titulo": "COMEDIA PSICOANALÍTICA: Patricia",
+   "resumen": "Una payasa se enfrenta al mundo del psicoanálisis cuando debe impartir un seminario de Lacán. Una comedia que explora el inconsciente a través del humor y la interpretación."
+  },
+  "en": {
+   "titulo": "PSYCHOANALYTIC COMEDY: Patricia",
+   "resumen": "A clown faces the world of psychoanalysis when she must lead a Lacanian seminar. A comedy exploring the unconscious through humor and performance."
+  },
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "10ea1a9f23": {
+  "id": "f0a03a032f",
+  "es": {
+   "titulo": "Teatro: Proyecto Ramen",
+   "resumen": "Cuatro amigas se reencuentran para cenar en un local de ramen, pero la aparente normalidad oculta tensiones y grietas en sus vidas. La obra explora cómo afrontan los cambios y la necesidad de empezar de nuevo."
+  },
+  "en": {
+   "titulo": "Theater: Project Ramen",
+   "resumen": "Four friends reunite for dinner at a ramen place, but the apparent normality hides tensions and cracks in their lives. The play explores how they face changes and the need to start anew."
+  },
+  "temas": [
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": true
+ },
+ "d10730cd6d": {
+  "id": "4734746712",
+  "es": {
+   "titulo": "Visita guiada a la Fuente del Berro",
+   "resumen": "Explora la Fuente del Berro en una visita guiada gratuita para adultos. Se requiere inscripción previa y un mínimo de cuatro participantes. La actividad se cancelará en caso de alerta meteorológica naranja o roja."
+  },
+  "en": {
+   "titulo": "Guided tour of Fuente del Berro",
+   "resumen": "Explore the Fuente del Berro on a free guided tour for adults. Advance registration is required and a minimum of four participants. The activity will be canceled in case of orange or red weather alerts."
+  },
+  "temas": [
+   "naturaleza",
+   "rutas",
+   "agua"
+  ],
+  "a_cubierto": false
+ },
+ "95ba476e64": {
+  "id": "6afc15d2bc",
+  "es": {
+   "titulo": "Misión Reyes Magos: la fábrica de ilusiones",
+   "resumen": "Aventura navideña para niños y familias donde deberán resolver enigmas y descubrir secretos para ayudar a los Reyes Magos. Incluye participación en la Cabalgata de Reyes."
+  },
+  "en": {
+   "titulo": "Mission Three Kings: the factory of illusions",
+   "resumen": "Christmas adventure for children and families where they must solve enigmas and discover secrets to help the Three Kings. Includes participation in the Three Kings Parade."
+  },
+  "temas": [
+   "navidad",
+   "ninos",
+   "fiestas"
+  ],
+  "a_cubierto": false
+ },
+ "adabd1b6cb": {
+  "id": "621cb9adc1",
+  "es": {
+   "titulo": "Teatro: Vosotros no",
+   "resumen": "Obra de teatro para público adulto escrita por Francisco Pastor y dirigida por Rafael Molina. Las entradas son gratuitas hasta completar aforo y se reparten una hora antes."
+  },
+  "en": {
+   "titulo": "Theater: Vosotros no",
+   "resumen": "A play for adult audiences written by Francisco Pastor and directed by Rafael Molina. Tickets are free until full capacity and are distributed one hour in advance."
+  },
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "43f6c3ad29": {
+  "id": "2ee9d66654",
+  "es": {
+   "titulo": "Yincana 'Explorando el Retiro con brújula'",
+   "resumen": "Actividad familiar en el Parque del Retiro que combina recorridos con brújula y talleres creativos. Dirigida a mayores de 8 años, requiere inscripción previa y un mínimo de participantes."
+  },
+  "en": {
+   "titulo": "Scavenger hunt 'Exploring Retiro with a compass'",
+   "resumen": "Family activity in Retiro Park combining compass routes and creative workshops. Aimed at ages 8 and up, it requires prior registration and a minimum number of participants."
+  },
+  "temas": [
+   "parques",
+   "rutas",
+   "ninos",
+   "actividades"
+  ],
+  "a_cubierto": false
+ },
+ "fcb24d8303": {
+  "id": "c061e91876",
+  "es": {
+   "titulo": "Yincana 'Todos los animales están conectados'",
+   "resumen": "Yincana familiar en el Parque del Retiro con recorridos y talleres creativos sobre la conexión entre animales. Diseñada para niños de 4 a 7 años, requiere inscripción previa."
+  },
+  "en": {
+   "titulo": "Scavenger hunt 'All animals are connected'",
+   "resumen": "Family scavenger hunt in Retiro Park with routes and creative workshops about the connection between animals. Designed for children aged 4 to 7, it requires prior registration."
+  },
+  "temas": [
+   "parques",
+   "ninos",
+   "actividades",
+   "naturaleza"
+  ],
+  "a_cubierto": false
+ },
+ "f538ec58b0": {
+  "id": "663da57277",
+  "es": {
+   "titulo": "Teatro infantil: Zafira",
+   "resumen": "Obra de teatro infantil de la compañía Sonrisas Mágicas, donde Zafira, ayudante de los Reyes Magos, debe interpretar historias mágicas. Recomendada para niños de 3 a 8 años."
+  },
+  "en": {
+   "titulo": "Children's theater: Zafira",
+   "resumen": "Children's play by the company Sonrisas Mágicas, where Zafira, an assistant to the Three Kings, must interpret magical stories. Recommended for children aged 3 to 8."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "fiestas"
+  ],
+  "a_cubierto": true
+ },
+ "aaac14c3a3": {
+  "id": "e0264e801a",
+  "es": {
+   "titulo": "Taller infantil: 'Pequeños Hortelanos'",
+   "resumen": "Taller familiar en el Aula Ambiental La Cabaña del Retiro para niños de 4 a 7 años. Incluye recorridos y actividades creativas para fomentar el contacto con la naturaleza y la horticultura."
+  },
+  "en": {
+   "titulo": "Children's workshop: 'Little Gardeners'",
+   "resumen": "Family workshop at La Cabaña del Retiro Environmental Classroom for children aged 4 to 7. It includes tours and creative activities to encourage contact with nature and horticulture."
+  },
+  "temas": [
+   "parques",
+   "ninos",
+   "actividades",
+   "naturaleza"
+  ],
+  "a_cubierto": false
+ },
+ "258b88f9f2": {
+  "id": "a10c40354c",
+  "es": {
+   "titulo": "Concierto: 'Wolframio: El secreto de Bergara'",
+   "resumen": "Concierto de Neopercusión con sonidos contemporáneos, parte del ciclo Madrid Actual 2027. Dirigido a público adulto y con entrada libre hasta completar aforo."
+  },
+  "en": {
+   "titulo": "Concert: 'Wolframio: The Secret of Bergara'",
+   "resumen": "Neopercussion concert with contemporary sounds, part of the Madrid Actual 2027 cycle. Aimed at an adult audience with free admission until full capacity."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "93d181cd41": {
+  "id": "dfe2aad164",
+  "es": {
+   "titulo": "Cuentacuentos: '1, 2, 3 te lo cuento otra vez'",
+   "resumen": "Sesión de cuentacuentos para niños a partir de 4 años, a cargo de Silvina Rodríguez. Una actividad para despertar la imaginación y el amor por los libros. Requiere inscripción previa."
+  },
+  "en": {
+   "titulo": "Storytelling: '1, 2, 3 I'll tell it to you again'",
+   "resumen": "Storytelling session for children aged 4 and up, by Silvina Rodríguez. An activity to spark imagination and a love for books. Prior registration required."
+  },
+  "temas": [
+   "libros",
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "6dbad352e5": {
+  "id": "b771afcc5c",
+  "es": {
+   "titulo": "Cuentacuentos: '1, 2, 3 te lo cuento otra vez'",
+   "resumen": "Silvina Rodríguez ofrece una sesión de cuentacuentos para niños a partir de 4 años, diseñada para fomentar la imaginación y el gusto por la lectura. Plazas limitadas, inscripción previa."
+  },
+  "en": {
+   "titulo": "Storytelling: '1, 2, 3 I'll tell it to you again'",
+   "resumen": "Silvina Rodríguez offers a storytelling session for children aged 4 and up, designed to foster imagination and a love for reading. Limited spots, prior registration required."
+  },
+  "temas": [
+   "libros",
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "1db5cdc48c": {
+  "id": "8a2e166238",
+  "es": {
+   "titulo": "Cuentacuentos: 'Animaladas' con Pingüi",
+   "resumen": "Sesión de cuentacuentos para niños a partir de 3 años, presentada por Pingüi. Una actividad para despertar la imaginación y el amor por las historias. Entrada libre hasta completar aforo."
+  },
+  "en": {
+   "titulo": "Storytelling: 'Animaladas' with Pingüi",
+   "resumen": "Storytelling session for children aged 3 and up, presented by Pingüi. An activity to spark imagination and a love for stories. Free entry until full capacity."
+  },
+  "temas": [
+   "libros",
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "9b68fd6385": {
+  "id": "5811314d27",
+  "es": {
+   "titulo": "Cuentacuentos: 'Como cuento por su casa'",
+   "resumen": "Andrea Ortúzar narra cuentos para niños de 2 a 4 años, fomentando la imaginación y el amor por la lectura. Requiere inscripción previa y tiene plazas limitadas."
+  },
+  "en": {
+   "titulo": "Storytelling: 'Like a story through the house'",
+   "resumen": "Andrea Ortúzar tells stories for children aged 2 to 4, fostering imagination and a love for reading. Prior registration is required and spots are limited."
+  },
+  "temas": [
+   "libros",
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "41bbf465ae": {
+  "id": "76a0aaf3f3",
+  "es": {
+   "titulo": "Cuentacuentos: 'Como cuento por su casa'",
+   "resumen": "Sesión de cuentacuentos con Andrea Ortúzar para niños a partir de 4 años, enfocada en despertar la imaginación y el amor por los libros. Entrada libre hasta completar aforo."
+  },
+  "en": {
+   "titulo": "Storytelling: 'Like a story through the house'",
+   "resumen": "Storytelling session with Andrea Ortúzar for children aged 4 and up, focused on sparking imagination and a love for books. Free entry until full capacity."
+  },
+  "temas": [
+   "libros",
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "ac4ab48ba0": {
+  "id": "56229795d2",
+  "es": {
+   "titulo": "Ciclo 'Con Lorcura Teatro' en Biblioteca David Gistau",
+   "resumen": "Ciclo de lecturas dramatizadas y eventos culturales organizados por 'Con Lorcura Teatro', incluyendo adaptaciones de novelas y homenajes literarios. Dirigido a mayores de 18 años."
+  },
+  "en": {
+   "titulo": "Cycle 'Con Lorcura Teatro' at David Gistau Library",
+   "resumen": "Cycle of dramatized readings and cultural events organized by 'Con Lorcura Teatro', including novel adaptations and literary tributes. For ages 18 and up."
+  },
+  "temas": [
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": true
+ },
+ "e346643b18": {
+  "id": "b4fd0efb83",
+  "es": {
+   "titulo": "Ciclo 'Con Lorcura Teatro' en Biblioteca Gerardo Diego",
+   "resumen": "Grupo de teatro aficionado 'Con Lorcura Teatro' presenta lecturas dramatizadas con expresividad corporal y vocal. El ciclo incluye diferentes formatos y fechas, con acceso libre."
+  },
+  "en": {
+   "titulo": "Cycle 'Con Lorcura Teatro' at Gerardo Diego Library",
+   "resumen": "Amateur theater group 'Con Lorcura Teatro' presents dramatized readings with body and vocal expressiveness. The cycle includes different formats and dates, with free access."
+  },
+  "temas": [
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": true
+ },
+ "7384913f8e": {
+  "id": "7b128da1f1",
+  "es": {
+   "titulo": "Cuentacuentos: 'Cuenta conmigo' con Yoana Siri",
+   "resumen": "Yoana Siri ofrece una sesión de cuentacuentos para niños a partir de 3 años, fomentando la imaginación y el amor por la lectura. Requiere inscripción previa y tiene plazas limitadas."
+  },
+  "en": {
+   "titulo": "Storytelling: 'Count on me' with Yoana Siri",
+   "resumen": "Yoana Siri offers a storytelling session for children aged 3 and up, fostering imagination and a love for reading. Prior registration is required and spots are limited."
+  },
+  "temas": [
+   "libros",
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "a8507fe331": {
+  "id": "5315942fb4",
+  "es": {
+   "titulo": "Cuentacuentos: 'Cuentos a todas horas'",
+   "resumen": "Roberto Mezquita presenta una sesión de cuentacuentos para niños a partir de 4 años, pensada para despertar la imaginación y el amor por los libros. Entrada libre hasta completar aforo."
+  },
+  "en": {
+   "titulo": "Storytelling: 'Stories at all hours'",
+   "resumen": "Roberto Mezquita presents a storytelling session for children aged 4 and up, designed to spark imagination and a love for books. Free entry until full capacity."
+  },
+  "temas": [
+   "libros",
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "8326930cfa": {
+  "id": "cee892ff9c",
+  "es": {
+   "titulo": "Cuentacuentos: 'Cuentos bajo la manta'",
+   "resumen": "Margalida Albertí narra cuentos para niños a partir de 4 años, fomentando la imaginación y el amor por la lectura. Entrada libre hasta completar aforo."
+  },
+  "en": {
+   "titulo": "Storytelling: 'Stories under the blanket'",
+   "resumen": "Margalida Albertí tells stories for children aged 4 and up, fostering imagination and a love for reading. Free entry until full capacity."
+  },
+  "temas": [
+   "libros",
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "ea3e7ea7be": {
+  "id": "a8744b3220",
+  "es": {
+   "titulo": "Cuentacuentos: 'Cuentos de empezar y no terminar'",
+   "resumen": "Pingüi ofrece una sesión de cuentacuentos para niños a partir de 3 años, diseñada para despertar la imaginación y el amor por los libros. Requiere inscripción previa."
+  },
+  "en": {
+   "titulo": "Storytelling: 'Stories to start and not finish'",
+   "resumen": "Pingüi offers a storytelling session for children aged 3 and up, designed to spark imagination and a love for books. Prior registration required."
+  },
+  "temas": [
+   "libros",
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "bb1353f62f": {
+  "id": "823ce8c384",
+  "es": {
+   "titulo": "Actividad en Biblioteca Ángel González",
+   "resumen": "Información sobre una actividad en la Biblioteca Pública Municipal Ángel González. No se especifican detalles sobre el contenido o temática."
+  },
+  "en": {
+   "titulo": "Activity at Ángel González Library",
+   "resumen": "Information about an activity at the Ángel González Municipal Public Library. No specific details about the content or theme are provided."
+  },
+  "temas": [],
+  "a_cubierto": null
+ },
+ "b80e8e0a27": {
+  "id": "cb1f3a997e",
+  "es": {
+   "titulo": "Actividad en Biblioteca Eugenio Trías",
+   "resumen": "Información sobre una actividad en la Biblioteca Pública Municipal Eugenio Trías, ubicada en la Casa de Fieras de El Retiro. No se especifican detalles sobre el contenido."
+  },
+  "en": {
+   "titulo": "Activity at Eugenio Trías Library",
+   "resumen": "Information about an activity at the Eugenio Trías Municipal Public Library, located in the Casa de Fieras of El Retiro. No specific details about the content are provided."
+  },
+  "temas": [],
+  "a_cubierto": null
+ },
+ "4eda3ea99f": {
+  "id": "50a74bcd66",
+  "es": {
+   "titulo": "Cuentacuentos: '¡Qué jaleo, Timoteo!'",
+   "resumen": "Alicia Cuenteando presenta una sesión de cuentacuentos para niños a partir de 3 años, fomentando la imaginación y el amor por los libros. Requiere inscripción previa."
+  },
+  "en": {
+   "titulo": "Storytelling: 'What a fuss, Timoteo!'",
+   "resumen": "Alicia Cuenteando presents a storytelling session for children aged 3 and up, fostering imagination and a love for books. Prior registration required."
+  },
+  "temas": [
+   "libros",
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "461136042a": {
+  "id": "220e053d68",
+  "es": {
+   "titulo": "Taller infantil: Emocionario",
+   "resumen": "Taller infantil en la Biblioteca Pública de León para mayores de 6 años, centrado en el desarrollo emocional a través de cuentos. Se trabajan diferentes emociones y estrategias de resolución de conflictos."
+  },
+  "en": {
+   "titulo": "Children's workshop: Emocionario (Emotional Dictionary)",
+   "resumen": "Children's workshop at the León Public Library for ages 6 and up, focused on emotional development through stories. Different emotions and conflict resolution strategies are explored."
+  },
+  "temas": [
+   "ninos",
+   "libros",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "f3ba9adfaa": {
+  "id": "648ec210f5",
+  "es": {
+   "titulo": "Cuentacuentos: 'Un copo de nieve en el bolsillo'",
+   "resumen": "Cuentacuentos para niños a partir de 4 años en la Biblioteca de Castilla y León. La historia trata sobre la amistad y el cariño, y se centra en el descubrimiento de la nieve. Requiere inscripción."
+  },
+  "en": {
+   "titulo": "Storytelling: 'A snowflake in the pocket'",
+   "resumen": "Storytelling for children aged 4 and up at the Library of Castilla y León. The story is about friendship and affection, focusing on the discovery of snow. Registration required."
+  },
+  "temas": [
+   "libros",
+   "ninos",
+   "cultura"
+  ],
+  "a_cubierto": true
  }
 }
