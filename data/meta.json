@@ -1,19 +1,18 @@
 {
-  "generated": "2026-12-30T11:54:39.038Z",
+  "generated": "2026-12-30T13:14:27.884Z",
   "today": "2026-12-30",
-  "events": 15801,
+  "events": 15866,
   "review": 16,
   "ai": {
-    "calls": 0,
-    "seconds": 69,
+    "calls": 12,
+    "seconds": 178,
     "tripped": false
   },
   "sources": [
     {
       "id": "madrid-agenda",
-      "nombre": "Agenda de actividades del Ayuntamiento de Madrid",
-      "status": "error",
-      "detail": "The operation was aborted due to timeout"
+      "status": "ok",
+      "count": 1075
     },
     {
       "id": "jcyl-agenda",
@@ -97,7 +96,7 @@
     {
       "id": "prensa-ideal-culturas",
       "status": "ok",
-      "count": 10,
+      "count": 12,
       "candidatos": true
     },
     {
@@ -145,7 +144,7 @@
     {
       "id": "prensa-larioja-culturas",
       "status": "ok",
-      "count": 7,
+      "count": 8,
       "candidatos": true
     },
     {
