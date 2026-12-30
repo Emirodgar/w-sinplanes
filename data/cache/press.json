@@ -2046,34 +2046,6 @@
   "a_cubierto": null,
   "confianza": 0.5
  },
- "02b554ca06": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/30/playstation-pulse-auriculares-ps5-precio-fecha-lanzamiento-2064536.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-10-30",
-  "es_plan": true,
-  "titulo": "Nuevos auriculares PlayStation Pulse llegan a España",
-  "resumen": "Sony lanza los nuevos auriculares inalámbricos PlayStation Pulse para PS5 el 19 de noviembre en España, con sonido de baja latencia y Bluetooth. Ya están disponibles para reserva a 99,99 euros.",
-  "en": {
-   "titulo": "New PlayStation Pulse headphones arrive in Spain",
-   "resumen": "Sony is launching the new wireless PlayStation Pulse headphones for PS5 on November 19th in Spain, featuring low-latency sound and Bluetooth. They are now available for pre-order at 99.99 euros."
-  },
-  "inicio": "2026-11-19",
-  "fin": "2026-11-19",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": false,
-  "precio": "99,99 euros",
-  "temas": [
-   "pantalla",
-   "actividades"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
  "fde8c08b9f": {
   "url": "https://www.ideal.es/culturas/pintas-guinness-pub-lerse-ulises-james-joyce-20261028171101-nt.html",
   "fuente": "Ideal (Culturas)",
@@ -2098,35 +2070,6 @@
   "temas": [
    "libros",
    "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "a608d07085": {
-  "url": "https://www.lavanguardia.com/neo/20261101/11673337/videojuegos-esperados-noviembre-2026-calendario-lanzamientos-ps5-xbox-nintendo-switch-2-pc.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-01",
-  "es_plan": true,
-  "titulo": "Lanzamiento de 'Grand Theft Auto VI' y 'Zelda: Ocarina of Time' en noviembre",
-  "resumen": "Noviembre será un mes destacado para los videojuegos con el esperado lanzamiento de 'Grand Theft Auto VI' el 19 de noviembre, trece años después de su predecesor.",
-  "en": {
-   "titulo": "'Grand Theft Auto VI' and 'Zelda: Ocarina of Time' releases in November",
-   "resumen": "November will be a significant month for video games with the highly anticipated release of 'Grand Theft Auto VI' on November 19th, thirteen years after its predecessor."
-  },
-  "inicio": "2026-11-19",
-  "fin": "2026-11-19",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla",
-   "actividades"
   ],
   "a_cubierto": null,
   "confianza": 0.85
@@ -4423,35 +4366,6 @@
   "a_cubierto": true,
   "confianza": 0.95
  },
- "3d25b49f3c": {
-  "url": "https://www.lavanguardia.com/cultura/20261110/11681035/festival-loop-lleva-videoarte-floristeria-barberia-toda-vida.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-10",
-  "es_plan": true,
-  "titulo": "Festival Loop de videoarte en Barcelona",
-  "resumen": "El festival Loop de videoarte se celebra en Barcelona del 17 al 19 de noviembre, con una feria en el hotel Almanac y proyecciones en diversos espacios de la ciudad, incluyendo una barbería.",
-  "en": {
-   "titulo": "Loop Video Art Festival in Barcelona",
-   "resumen": "The Loop video art festival takes place in Barcelona from November 17th to 19th, featuring a fair at the Almanac hotel and screenings in various city spaces, including a barbershop."
-  },
-  "inicio": "2026-11-17",
-  "fin": "2026-11-19",
-  "hora": null,
-  "lugar": "Hotel Almanac y otros espacios",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "actividades",
-   "museos"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.95
- },
  "5a13d58abf": {
   "url": "https://www.lavanguardia.com/cultura/20261110/11681023/mirada-femenina-prerrafaelismo-delirios-vanguardia-paseo-recoletos.html",
   "fuente": "La Vanguardia (Cultura)",
@@ -5943,34 +5857,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "f7295ca4ae": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/17/gta-vi-llega-19-noviembre-tras-13-anos-espera-con-10-millones-reservas-2069303.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-17",
-  "es_plan": true,
-  "titulo": "GTA VI desata la locura mundial: el videojuego más esperado llega tras 13 años",
-  "resumen": "El esperado videojuego GTA VI se lanza el 19 de noviembre, tras 13 años de desarrollo. Se esperan cifras récord de ventas y ingresos, consolidando a los videojuegos como la mayor industria cultural.",
-  "en": {
-   "titulo": "GTA VI unleashes global frenzy: the most anticipated video game arrives after 13 years",
-   "resumen": "The highly anticipated video game GTA VI launches on November 19th, after 13 years of development. Record sales and revenue figures are expected, solidifying video games as the largest cultural industry."
-  },
-  "inicio": "2026-11-19",
-  "fin": "2026-11-19",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
  "38b09bba60": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/17/lola-herrera-91anos-mujer-entender-otra-votar-santiago-abascal-2069273.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -6079,34 +5965,6 @@
    "actividades"
   ],
   "a_cubierto": null,
-  "confianza": 0.85
- },
- "2027f9fd62": {
-  "url": "https://www.elnortedecastilla.es/culturas/tv/belen-esteban-regresa-casa-gran-hermano-vip-20261117000014-ntrc.html",
-  "fuente": "El Norte de Castilla (Culturas)",
-  "src": "prensa-nortecastilla-culturas",
-  "publicado": "2026-11-17",
-  "es_plan": true,
-  "titulo": "Gran Hermano VIP: Estreno de la novena edición",
-  "resumen": "Telecinco estrena este miércoles la novena edición de 'Gran Hermano VIP'. El reality show regresa con una casa renovada en Tres Cantos.",
-  "en": {
-   "titulo": "Gran Hermano VIP: Premiere of the ninth edition",
-   "resumen": "Telecinco premieres the ninth edition of 'Gran Hermano VIP' this Wednesday. The reality show returns with a renovated house in Tres Cantos."
-  },
-  "inicio": "2026-11-19",
-  "fin": "2026-11-19",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Tres Cantos",
-  "provincia": "Madrid",
-  "ambito": "nacional",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "pantalla",
-   "actividades"
-  ],
-  "a_cubierto": true,
   "confianza": 0.85
  },
  "18ac6a59db": {
@@ -7227,63 +7085,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "f964c75815": {
-  "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-11-19/la-cultura-del-gta-vi-mas-alla-del-juego.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-19",
-  "es_plan": true,
-  "titulo": "Lanzamiento del videojuego GTA VI",
-  "resumen": "El esperado videojuego GTA VI se estrena este 19 de noviembre, prometiendo superar el éxito de entregas anteriores con una producción ambiciosa y fotorrealismo.",
-  "en": {
-   "titulo": "Launch of the video game GTA VI",
-   "resumen": "The highly anticipated video game GTA VI is released this November 19th, promising to surpass the success of previous installments with ambitious production and photorealism."
-  },
-  "inicio": "2026-11-19",
-  "fin": "2026-11-19",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla",
-   "actividades"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
- "e69b17cf21": {
-  "url": "https://elpais.com/cultura/2026-11-19/les-indes-la-agitada-historia-de-un-cuadro-de-velazquez-en-clave-de-road-movie-barroca.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-19",
-  "es_plan": true,
-  "titulo": "Proyección de 'Les Indes' en el Festival de Cine de Gijón",
-  "resumen": "La película 'Les Indes', una 'road movie' barroca sobre un cuadro de Velázquez, se proyecta este jueves en el Festival de Cine de Gijón.",
-  "en": {
-   "titulo": "Screening of 'Les Indes' at the Gijón Film Festival",
-   "resumen": "The film 'Les Indes', a baroque 'road movie' about a Velázquez painting, is screened this Thursday at the Gijón Film Festival."
-  },
-  "inicio": "2026-11-19",
-  "fin": "2026-11-19",
-  "hora": null,
-  "lugar": "Festival de Cine de Gijón",
-  "municipio": "Gijón",
-  "provincia": "Asturias",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
  "729d4fd217": {
   "url": "https://www.lavanguardia.com/cultura/musica/20261119/11688198/belen-nueva-orleans-joni-witzi-trae-villancicos-siempre-clave-jazz.html",
   "fuente": "La Vanguardia (Cultura)",
@@ -7369,62 +7170,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "502dac8840": {
-  "url": "https://www.lavanguardia.com/cultura/20261119/11687615/peeping-tom-revisita-temporada-alta.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-19",
-  "es_plan": true,
-  "titulo": "Peeping Tom revisita su salón en Temporada Alta",
-  "resumen": "Temporada Alta presenta un fin de semana de espectáculos de primer nivel con nombres como Peeping Tom, Agnès Mateus y Quim Tarrida, Oligor y Microscopía, y Xavier Bobés. El festival reúne a 80 profesionales de nueve países en su semana de programadores.",
-  "en": {
-   "titulo": "Peeping Tom revisits its stage at Temporada Alta",
-   "resumen": "Temporada Alta presents a weekend of top-tier performances featuring artists like Peeping Tom, Agnès Mateus and Quim Tarrida, Oligor y Microscopía, and Xavier Bobés. The festival brings together 80 professionals from nine countries for its programmers' week."
-  },
-  "inicio": "2026-11-19",
-  "fin": "2026-11-19",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": "Girona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "musica"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.7
- },
- "85e1ba3278": {
-  "url": "https://www.lavanguardia.com/cultura/20261119/11687580/xavier-alberti-teatro-pacto-convivencia-necesitamos-humanos.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-19",
-  "es_plan": true,
-  "titulo": "Xavier Albertí dirige 'La ira de Narciso' en el Teatro de la Abadía",
-  "resumen": "El dramaturgo catalán Xavier Albertí dirige 'La ira de Narciso', del autor francouruguayo Sergio Blanco, en el Teatro de la Abadía de Madrid. La obra se presenta en la programación del Festival de Otoño, siendo su estreno en España.",
-  "en": {
-   "titulo": "Xavier Albertí directs 'The Wrath of Narcissus' at La Abadía Theatre",
-   "resumen": "Catalan playwright Xavier Albertí directs 'The Wrath of Narcissus', by Franco-Uruguayan author Sergio Blanco, at the Teatro de la Abadía in Madrid. The play is part of the Autumn Festival program and marks its Spanish premiere."
-  },
-  "inicio": "2026-11-19",
-  "fin": "2026-11-19",
-  "hora": null,
-  "lugar": "Teatro de la Abadía",
-  "municipio": "Madrid",
-  "provincia": "Madrid",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "musica"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
  "8e2a971a2f": {
   "url": "https://www.lavanguardia.com/cultura/20261119/11682478/eduard-fernandez-el-mal-padre-tener-hijo-mas-dificil-bonito.html",
   "fuente": "La Vanguardia (Cultura)",
@@ -7453,34 +7198,6 @@
   "a_cubierto": true,
   "confianza": 0.75
  },
- "8800fd2f30": {
-  "url": "https://www.ara.cat/cultura/musica/joan-chamorro-promoc-comencin-improvisar-des-mes-petits_1_5914962.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-11-19",
-  "es_plan": true,
-  "titulo": "Sant Andreu Jazz Band celebra 20 años en el Festival de Jazz de Barcelona",
-  "resumen": "La Sant Andreu Jazz Band, liderada por Joan Chamorro, celebra sus 20 años con conciertos especiales en el Festival de Jazz de Barcelona, donde recibirán la Medalla de Oro. El proyecto ha formado a músicos como Andrea Motis y Rita Payés.",
-  "en": {
-   "titulo": "Sant Andreu Jazz Band celebrates 20 years at the Barcelona Jazz Festival",
-   "resumen": "The Sant Andreu Jazz Band, led by Joan Chamorro, celebrates its 20th anniversary with special concerts at the Barcelona Jazz Festival, where they will receive the Gold Medal. The project has trained musicians like Andrea Motis and Rita Payés."
-  },
-  "inicio": "2026-11-19",
-  "fin": "2026-11-19",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
  "7d47d5b8fe": {
   "url": "https://www.ara.cat/cultura/art/vols-comencar-col-leccionar-art-setmana-l-art-t-ho-posa-facil_1_5914395.html",
   "fuente": "Ara (Cultura)",
@@ -7508,33 +7225,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "077aaa3d9f": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/19/carlos-herrera-feijoo-arraso-sanchez-debate-luego-psoe-gano-post-debate-veces-tiene-mas-efecto-opinion-publicada-2070042.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-19",
-  "es_plan": true,
-  "titulo": "Debate electoral entre Pedro Sánchez y Alberto Núñez Feijóo",
-  "resumen": "El presidente del Gobierno y el líder del PP se enfrentan en el único cara a cara televisado antes de las elecciones generales del 29 de noviembre. El debate se celebra este jueves a las 22:00 en Tres Cantos (Madrid) y será moderado por María Casado.",
-  "en": {
-   "titulo": "Electoral debate between Pedro Sánchez and Alberto Núñez Feijóo",
-   "resumen": "The Prime Minister and the leader of the PP face off in the only televised debate before the general elections on November 29th. The debate takes place this Thursday at 10:00 PM in Tres Cantos (Madrid) and will be moderated by María Casado."
-  },
-  "inicio": "2026-11-19",
-  "fin": "2026-11-19",
-  "hora": "22:00",
-  "lugar": "Plató A de Madrid Content City",
-  "municipio": "Tres Cantos",
-  "provincia": "Madrid",
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "pantalla"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
  },
  "47718d970c": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/19/andres-roca-rey-30anos-vivo-solo-casa-campo-disfruto-mucho-estar-metido-mi-2066723.html",
@@ -7591,61 +7281,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "16992b443d": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/19/lola-herrera-91-anos-soy-mujer-no-puedo-entender-otra-mujer-pueda-votar-santiago-abascal-no-tiene-sentido-2069273.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-19",
-  "es_plan": true,
-  "titulo": "Lola Herrera de gira con 'Camino a la Meca'",
-  "resumen": "A sus 91 años, Lola Herrera continúa de gira por España con la obra de teatro 'Camino a la Meca', compartiendo escenario con su hija Natalia Dicenta. Las próximas paradas son Alcorcón y Barbastro.",
-  "en": {
-   "titulo": "Lola Herrera on tour with 'Camino a la Meca'",
-   "resumen": "At 91 years old, Lola Herrera continues her tour across Spain with the play 'Camino a la Meca', sharing the stage with her daughter Natalia Dicenta. The next stops are Alcorcón and Barbastro."
-  },
-  "inicio": "2026-11-19",
-  "fin": "2026-11-19",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
- "e3677697ab": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/19/julio-jose-iglesias-53anos-encanta-gente-diga-quiera-gustaria-vinieran-concierto-vean-historia-cuento-2066110.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-19",
-  "es_plan": true,
-  "titulo": "Julio José Iglesias inicia gira en España homenajeando a su padre",
-  "resumen": "Julio Iglesias Jr. inicia en España una gira de conciertos para rendir homenaje a su padre, Julio Iglesias, interpretando sus grandes éxitos. El artista se siente \"muy español\" y mantiene un fuerte vínculo con su país.",
-  "en": {
-   "titulo": "Julio José Iglesias begins tribute tour in Spain honoring his father",
-   "resumen": "Julio Iglesias Jr. kicks off a concert tour in Spain paying tribute to his father, Julio Iglesias, by performing his greatest hits. The artist feels \"very Spanish\" and maintains a strong connection to his country."
-  },
-  "inicio": "2026-11-19",
-  "fin": "2026-11-19",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
  "3571e4d242": {
   "url": "https://www.diariovasco.com/oarsoaldea/pasaia/vuelve-cine-revela-riqueza-natural-esconde-fondo-mar-20261118163234-nt.html",
   "fuente": "El Diario Vasco (Culturas)",
@@ -7676,34 +7311,6 @@
   "a_cubierto": true,
   "confianza": 0.7
  },
- "935d58257f": {
-  "url": "https://www.diariovasco.com/bajo-deba/eibar/olatz-gorrotxategi-lleva-coliseo-historia-memoria-familiar-20261118162540-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-11-19",
-  "es_plan": true,
-  "titulo": "Olatz Gorrotxategi lleva al Coliseo la historia de una memoria familiar con '43º 13' 44'' N'",
-  "resumen": "La actriz y dramaturga Olatz Gorrotxategi presenta este viernes en el Coliseo una pieza de teatro documental sobre la vida de su tío abuelo.",
-  "en": {
-   "titulo": "Olatz Gorrotxategi brings a family memory story to the Coliseo with '43º 13' 44'' N'",
-   "resumen": "Actress and playwright Olatz Gorrotxategi presents a documentary theatre piece about her great-uncle's life this Friday at the Coliseo."
-  },
-  "inicio": "2026-11-19",
-  "fin": "2026-11-19",
-  "hora": "19:00",
-  "lugar": "Coliseo",
-  "municipio": null,
-  "provincia": "Gipuzkoa",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "libros"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
  "c3d1a08140": {
   "url": "https://www.diariovasco.com/culturas/musica/coro-ciudadano-abestu-euskadiko-orkestrarekin-ultima-estreno-20261119070140-nt.html",
   "fuente": "El Diario Vasco (Culturas)",
@@ -7731,62 +7338,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "26f89aa0e1": {
-  "url": "https://www.diariovasco.com/culturas/musica/musikene-orfeon-usandizaga-20261119174034-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-11-19",
-  "es_plan": true,
-  "titulo": "Jesús Echeverría dirige este viernes en el Kursaal 'Las golondrinas' de Usandizaga",
-  "resumen": "Con motivo del 25 aniversario de Musikene, Jesús Echeverría dirigirá la obra 'Las golondrinas' de Usandizaga este viernes en el Kursaal.",
-  "en": {
-   "titulo": "Jesús Echeverría conducts Usandizaga's 'Las golondrinas' this Friday at the Kursaal",
-   "resumen": "To commemorate Musikene's 25th anniversary, Jesús Echeverría will conduct Usandizaga's work 'Las golondrinas' this Friday at the Kursaal."
-  },
-  "inicio": "2026-11-19",
-  "fin": "2026-11-19",
-  "hora": null,
-  "lugar": "Kursaal",
-  "municipio": null,
-  "provincia": "Gipuzkoa",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "musica"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
- "6cdac13caa": {
-  "url": "https://www.lasprovincias.es/culturas/musica/abogados-valencianos-juegan-hombres-bad-bunny-20261117164409-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-19",
-  "es_plan": true,
-  "titulo": "Los abogados valencianos que juegan a ser Hombres G y Bad Bunny",
-  "resumen": "La banda de abogados Imperio de la Ley, junto a Los Improcedentes, ofrecerán un concierto este viernes en Palau Alameda.",
-  "en": {
-   "titulo": "Valencian lawyers who play as Hombres G and Bad Bunny",
-   "resumen": "The lawyer band Imperio de la Ley, along with Los Improcedentes, will perform a concert this Friday at Palau Alameda."
-  },
-  "inicio": "2026-11-19",
-  "fin": "2026-11-19",
-  "hora": null,
-  "lugar": "Palau Alameda",
-  "municipio": null,
-  "provincia": "Comunitat Valenciana",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.5
  },
  "90cce63f67": {
   "url": "https://www.laverdad.es/culturas/escritora-maria-duenas-presenta-sabado-cartagena-nuevo-20261119111705-nt.html",
@@ -24334,146 +23885,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "a38c6555f3": {
-  "url": "https://www.20minutos.es/musica/guitarricadelafuente-lady-gaga-taylor-swift-charlie-xcx-avanzan-preseleccion-premio-mejor-cancion-los-oscar_7073980_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-12-15",
-  "es_plan": false
- },
- "17133cbb27": {
-  "url": "https://www.20minutos.es/cultura/sale-subasta-una-coleccion-reunida-por-un-espanol-autografos-celebridades-marilyn-hitler-brad-pitt-james-dean_7073855_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-12-15",
-  "es_plan": false
- },
- "b618ecbdec": {
-  "url": "https://www.20minutos.es/cultura/los-premios-nacionales-cultura-reconocen-aplauden-compositora-fallecida-tren-urda-marisa-manchado_7073712_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-12-15",
-  "es_plan": false
- },
- "7928d4ebb8": {
-  "url": "https://www.20minutos.es/cultura/ines-fernandez-ordonez-directora-rae-no-me-dejare-presionar-por-ser-primera-mujer-pero-se-que-me-examinaran-con-lupa_7073088_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-12-15",
-  "es_plan": false
- },
- "64c0e15bd7": {
-  "url": "https://www.20minutos.es/musica/dionne-warwick-anuncia-su-retiro-oficial-los-escenarios-los-86-anos_7073584_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-12-15",
-  "es_plan": false
- },
- "c6acfaabfa": {
-  "url": "https://elpais.com/cultura/premios-goya/2026-12-15/las-nominaciones-a-los-41-premios-goya.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-15",
-  "es_plan": false
- },
- "9b603da1c3": {
-  "url": "https://elpais.com/us/entretenimiento/2026-12-15/la-bola-negra-allana-su-camino-hacia-los-oscar-al-ser-preseleccionada-en-cinco-categorias.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-15",
-  "es_plan": false
- },
- "4f29a1cacd": {
-  "url": "https://elpais.com/cultura/premios-goya/2026-12-15/todos-los-nominados-a-los-premios-goya-2027.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-15",
-  "es_plan": false
- },
- "06087f0a6b": {
-  "url": "https://elpais.com/cultura/2026-12-15/la-novela-de-anoche.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-15",
-  "es_plan": false
- },
- "067ce2e2d6": {
-  "url": "https://elpais.com/cultura/premios-goya/2026-12-15/donde-ver-las-peliculas-nominadas-a-los-goya-2027-de-la-bola-negra-a-el-ser-querido.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-15",
-  "es_plan": false
- },
- "90376dcf73": {
-  "url": "https://elpais.com/espana/2026-12-15/el-constitucional-suspende-la-orden-de-castilla-y-leon-que-vetaba-las-ayudas-al-cine-por-adoctrinamiento.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-15",
-  "es_plan": false
- },
- "803d59bcb0": {
-  "url": "https://elpais.com/cultura/cine/2026-12-15/la-bola-negra-puede-ganar-el-oscar-por-su-direccion-de-casting-pero-no-ganara-el-goya.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-15",
-  "es_plan": false
- },
- "4fb60bc03b": {
-  "url": "https://elpais.com/cultura/2026-12-15/gabi-martinez-escritor-gritar-es-euforia-placer-liberacion.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-15",
-  "es_plan": false
- },
- "455c872230": {
-  "url": "https://elpais.com/cultura/branded/faro-santander/2026-12-15/para-aprender-hay-que-jugar.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-15",
-  "es_plan": false
- },
- "4411c1bdde": {
-  "url": "https://www.lavanguardia.com/cultura/20261215/11709456/mario-santana-xxxv-premi-internacional-ramon-llull-catalanistica-impulso-estudios-catalanes-estados-unidos.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-15",
-  "es_plan": false
- },
- "198282356c": {
-  "url": "https://www.lavanguardia.com/cultura/20261215/11708979/els-artistes-proper-mapatge-casa-batllo-guardonats-els-primers-premis-l-academia-les-arts-digitals-catalunya.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-15",
-  "es_plan": false
- },
- "bed17bb656": {
-  "url": "https://www.lavanguardia.com/cultura/20261215/11709452/artistas-proximo-mapeo-casa-batllo-galardonados-primeros-premios-academia-les-arts-digitals-catalunya.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-15",
-  "es_plan": false
- },
- "095c4c5097": {
-  "url": "https://www.lavanguardia.com/cultura/20261215/11709424/bola-negra-pasa-primer-corte-oscar-cinco-categorias.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-15",
-  "es_plan": false
- },
- "825452f5d3": {
-  "url": "https://www.lavanguardia.com/cultura/20261215/11709331/eva-vines-debuta-comic-historico-conquista-sicilia-pere-gran.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-15",
-  "es_plan": false
- },
- "b050d537b5": {
-  "url": "https://www.lavanguardia.com/cultura/20261215/11709218/netflix-presenta-segundo-trailer-narnia-sobrino-mago-meryl-streep-aslan.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-15",
-  "es_plan": false
- },
  "76c08d39d8": {
   "url": "https://www.lavanguardia.com/gente/20261215/11709104/backstreet-s-back-20-noches-backstreet-boys-anuncian-gira-verano-residencia-londres.html",
   "fuente": "La Vanguardia (Cultura)",
@@ -24502,20 +23913,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "0f48ae4ace": {
-  "url": "https://www.lavanguardia.com/cultura/20261215/11709021/ovacion-reyes-marisa-manchado-premio-nacional-musica-fallecida-urda.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-15",
-  "es_plan": false
- },
- "04356be440": {
-  "url": "https://www.lavanguardia.com/cultura/20261215/11709043/constitucional-suspende-ayudas-cine-castilla-leon-impugnadas-gobierno.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-15",
-  "es_plan": false
- },
  "8b7bcaa005": {
   "url": "https://www.lavanguardia.com/cultura/20261215/11708812/warner-bros-estrena-primer-trailer-senor-anillos-caza-gollum.html",
   "fuente": "La Vanguardia (Cultura)",
@@ -24543,20 +23940,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "a2d2b7f674": {
-  "url": "https://www.lavanguardia.com/encatala/20261215/11708694/nit-gimnastica-editorial-premis-gremi-editors-catalunya-victoria-camps.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-15",
-  "es_plan": false
- },
- "9de27ba2c6": {
-  "url": "https://www.lavanguardia.com/cultura/20261215/11708632/noche-gimnasia-editorial-premios-gremi-editors-catalunya-victoria-camps.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-15",
-  "es_plan": false
  },
  "208d310110": {
   "url": "https://www.lavanguardia.com/cultura/cine/20261215/11708291/premios-goya-nominados-fecha-horario.html",
@@ -24614,41 +23997,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "b1845adf02": {
-  "url": "https://www.lavanguardia.com/cultura/20261215/11708623/desenfundar-heidegger.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-15",
-  "es_plan": false
- },
- "8896f346b4": {
-  "url": "https://www.ara.cat/media/jose-luis-moreno-s-enfronta-possible-condemna-56-anys-mig-preso_1_5943904.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-12-15",
-  "es_plan": false
- },
- "462146696c": {
-  "url": "https://www.heraldo.es/ocio-y-cultura/video-gran-recibimiento-alana-s-portero-presentacion-cosamala-zaragoza-2077552-2.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-15",
-  "es_plan": false
- },
- "7aac0c99c2": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/15/muere-historico-bailador-coreografo-jose-miguel-pamplona-renovador-jota-fundador-baluarte-aragones-2077503.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-15",
-  "es_plan": false
- },
- "9e02a3f0aa": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/15/bola-negra-pasa-primer-corte-oscar-cinco-categorias-incluyendo-mejor-pelicula-internacional-2077530.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-15",
-  "es_plan": false
- },
  "4a0ea7b10b": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/15/concha-lasso-su-academia-danza-llevan-una-bella-durmiente-tecnologica-teatro-alcaniz-2077473.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -24677,27 +24025,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "374ec8244b": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/15/bola-negra-arrasa-20-nominaciones-goya-2027-2077311.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-15",
-  "es_plan": false
- },
- "51bf2ce343": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/15/critica-concierto-camerata-virtuosi-auditorio-zaragoza-dos-obras-renacidas-2077442.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-15",
-  "es_plan": false
- },
- "6c30259ade": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/15/alaska-63anos-dia-estaba-zaragoza-40000personas-tuve-sensacion-rara-todavia-faltase-algo-2072786.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-15",
-  "es_plan": false
  },
  "028c1bd642": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/15/las-tres-gracias-robo-una-comedia-enredos-humor-absurdo-teatro-mercado-2077435.html",
@@ -24756,41 +24083,6 @@
   "a_cubierto": true,
   "confianza": 0.5
  },
- "da39d4d16c": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/15/aragon-enhorabuena-con-los-premios-goya-yasmina-praderas-isabel-pena-nominadas-2077307.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-15",
-  "es_plan": false
- },
- "40fed4c441": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/15/festival-pirineos-sur-ojo-los-colectivos-propalestinos-campana-para-frenar-adjudicacion-empresa-riff-star-2077291.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-15",
-  "es_plan": false
- },
- "93c3a83827": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/15/juan-jose-padilla-53-anos-sobre-cogida-zaragoza-toro-coger-sentia-me-moria-perdida-ojo-2077348.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-15",
-  "es_plan": false
- },
- "2f7d9e613e": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/15/jaime-cantizano-despide-ser-querido-despues-meses-entradas-salidas-hospital-enfrentarse-propio-sistema-inmune-no-podido-mas-2077349.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-15",
-  "es_plan": false
- },
- "6aedd8cff7": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/15/guitarricadelafuente-reacciona-dardo-jordan-firstman-barcelona-gente-alli-tambien-buena-2077320.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-15",
-  "es_plan": false
- },
  "f04abd63c4": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/15/eva-amaral-54anos-nina-gane-concurso-dibujo-colegio-zaragoza-no-dieron-premio-pensaban-habia-hecho-padre-2073217.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -24847,13 +24139,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "eb41b74233": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/15/santiago-abascal-50anos-levanto-primero-hago-beber-vaso-agua-cafe-desayuno-2073209.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-15",
-  "es_plan": false
- },
  "705b914525": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/15/kaseo-46anos-caminaba-calle-alfonso-zaragoza-chico-entrego-cosa-todavia-conservo-emociono-2071254.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -24881,13 +24166,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "95a9beb721": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/15/joaquin-sabina-77anos-auge-pequenos-nacionalismos-siento-patria-grande-lengua-espanola-2073630.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-15",
-  "es_plan": false
  },
  "e5c3c40b93": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/15/bola-negra-ser-querido-amarga-navidad-favoritas-las-nominaciones-los-goya-2027-2077264.html",

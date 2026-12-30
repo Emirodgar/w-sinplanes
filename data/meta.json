@@ -1,23 +1,24 @@
 {
-  "generated": "2026-12-29T14:02:57.172Z",
-  "today": "2026-12-29",
-  "events": 15689,
+  "generated": "2026-12-30T11:54:39.038Z",
+  "today": "2026-12-30",
+  "events": 15801,
   "review": 16,
   "ai": {
-    "calls": 15,
-    "seconds": 243,
+    "calls": 0,
+    "seconds": 69,
     "tripped": false
   },
   "sources": [
     {
       "id": "madrid-agenda",
-      "status": "ok",
-      "count": 1078
+      "nombre": "Agenda de actividades del Ayuntamiento de Madrid",
+      "status": "error",
+      "detail": "The operation was aborted due to timeout"
     },
     {
       "id": "jcyl-agenda",
       "status": "ok",
-      "count": 299
+      "count": 296
     },
     {
       "id": "euskadi-kulturklik",
@@ -27,7 +28,7 @@
     {
       "id": "coruna-agenda",
       "status": "ok",
-      "count": 146
+      "count": 183
     },
     {
       "id": "tmdb-estrenos",
@@ -42,13 +43,13 @@
     {
       "id": "prensa-europapress-cultura",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "candidatos": true
     },
     {
       "id": "prensa-20minutos-cultura",
       "status": "ok",
-      "count": 9,
+      "count": 14,
       "candidatos": true
     },
     {
@@ -66,19 +67,19 @@
     {
       "id": "prensa-ara-cultura",
       "status": "ok",
-      "count": 6,
+      "count": 5,
       "candidatos": true
     },
     {
       "id": "prensa-heraldo-ocio",
       "status": "ok",
-      "count": 18,
+      "count": 16,
       "candidatos": true
     },
     {
       "id": "prensa-nortecastilla-culturas",
       "status": "ok",
-      "count": 3,
+      "count": 4,
       "candidatos": true
     },
     {
@@ -90,7 +91,7 @@
     {
       "id": "prensa-diariosur-culturas",
       "status": "ok",
-      "count": 5,
+      "count": 4,
       "candidatos": true
     },
     {
@@ -108,19 +109,19 @@
     {
       "id": "prensa-elcorreo-culturas",
       "status": "ok",
-      "count": 11,
+      "count": 12,
       "candidatos": true
     },
     {
       "id": "prensa-diariovasco-culturas",
       "status": "ok",
-      "count": 9,
+      "count": 7,
       "candidatos": true
     },
     {
       "id": "prensa-lasprovincias-culturas",
       "status": "ok",
-      "count": 10,
+      "count": 13,
       "candidatos": true
     },
     {
@@ -132,7 +133,7 @@
     {
       "id": "prensa-diariomontanes-culturas",
       "status": "ok",
-      "count": 6,
+      "count": 8,
       "candidatos": true
     },
     {
@@ -144,7 +145,7 @@
     {
       "id": "prensa-larioja-culturas",
       "status": "ok",
-      "count": 9,
+      "count": 7,
       "candidatos": true
     },
     {
