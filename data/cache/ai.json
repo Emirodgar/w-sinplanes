@@ -100930,5 +100930,1558 @@
    "cultura"
   ],
   "a_cubierto": true
+ },
+ "1716bab388": {
+  "id": "b5df3098aa",
+  "es": {
+   "titulo": "Aquí no paga nadie",
+   "resumen": "Una obra de teatro que retrata las dificultades de la sociedad actual a través de la rebelión de un grupo de mujeres contra la subida de precios en un supermercado. Situaciones disparatadas y divertidas garantizadas."
+  },
+  "en": {
+   "titulo": "Nobody Pays Here",
+   "resumen": "A play that portrays the difficulties of today's society through the rebellion of a group of women against rising prices in a supermarket. Absurd and funny situations guaranteed."
+  },
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "18012f6b73": {
+  "id": "87aa759aa3",
+  "es": {
+   "titulo": "Cabalgata de los Reyes Magos en Barajas",
+   "resumen": "La tradicional Cabalgata de Reyes Magos llega a Barajas con un recorrido que comienza en el Parque Juan Carlos I y finaliza en el Recinto Ferial. Disfruta de música, animación y la llegada de Sus Majestades."
+  },
+  "en": {
+   "titulo": "Three Kings Parade in Barajas",
+   "resumen": "The traditional Three Kings Parade arrives in Barajas with a route starting at Juan Carlos I Park and ending at the Fairgrounds. Enjoy music, entertainment, and the arrival of Their Majesties."
+  },
+  "temas": [
+   "fiestas",
+   "ninos"
+  ],
+  "a_cubierto": false
+ },
+ "4e3f045cca": {
+  "id": "505b6bbd26",
+  "es": {
+   "titulo": "Cabalgata de los Reyes Magos en Carabanchel",
+   "resumen": "El recorrido de la Cabalgata de Reyes Magos en el distrito de Carabanchel. Un desfile lleno de ilusión para dar la bienvenida a Melchor, Gaspar y Baltasar."
+  },
+  "en": {
+   "titulo": "Three Kings Parade in Carabanchel",
+   "resumen": "The route of the Three Kings Parade in the Carabanchel district. A parade full of excitement to welcome Melchior, Gaspar, and Balthazar."
+  },
+  "temas": [
+   "fiestas",
+   "ninos"
+  ],
+  "a_cubierto": false
+ },
+ "ebe782656d": {
+  "id": "a76e21c9fa",
+  "es": {
+   "titulo": "Cabalgata de los Reyes Magos en Chamartín",
+   "resumen": "La magia de la Navidad recorre Chamartín con la Cabalgata de Reyes. Acompaña a Melchor, Gaspar y Baltasar en su desfile lleno de música, color y alegría hasta el Parque de Berlín."
+  },
+  "en": {
+   "titulo": "Three Kings Parade in Chamartín",
+   "resumen": "The magic of Christmas travels through Chamartín with the Kings' Parade. Accompany Melchior, Gaspar, and Balthazar in their parade full of music, color, and joy to Berlin Park."
+  },
+  "temas": [
+   "fiestas",
+   "ninos"
+  ],
+  "a_cubierto": false
+ },
+ "160f6e05d8": {
+  "id": "73830bd833",
+  "es": {
+   "titulo": "Cabalgata de los Reyes Magos en Ciudad Lineal",
+   "resumen": "La Cabalgata de Reyes Magos en el distrito de Ciudad Lineal. Un evento para disfrutar en familia de la ilusión y la magia de la noche más esperada del año."
+  },
+  "en": {
+   "titulo": "Three Kings Parade in Ciudad Lineal",
+   "resumen": "The Three Kings Parade in the Ciudad Lineal district. An event for the whole family to enjoy the magic and excitement of the most anticipated night of the year."
+  },
+  "temas": [
+   "fiestas",
+   "ninos"
+  ],
+  "a_cubierto": false
+ },
+ "233ab01480": {
+  "id": "906273a0fb",
+  "es": {
+   "titulo": "Cabalgata de los Reyes Magos en Hortaleza (Sanchinarro)",
+   "resumen": "La Cabalgata de Reyes Magos en Sanchinarro (Hortaleza) recorrerá varias avenidas hasta el Centro Cultural Sanchinarro, donde se realizará la recepción a Sus Majestades."
+  },
+  "en": {
+   "titulo": "Three Kings Parade in Hortaleza (Sanchinarro)",
+   "resumen": "The Three Kings Parade in Sanchinarro (Hortaleza) will travel along several avenues to the Sanchinarro - Hispanidad Cultural Center, where Their Majesties will be received."
+  },
+  "temas": [
+   "fiestas",
+   "ninos"
+  ],
+  "a_cubierto": false
+ },
+ "426849fcc8": {
+  "id": "084030df56",
+  "es": {
+   "titulo": "Cabalgata de los Reyes Magos en Hortaleza (Valdebebas)",
+   "resumen": "El desfile de Reyes Magos en Valdebebas (Hortaleza) tendrá un recorrido circular por varias avenidas, finalizando con la recepción de Sus Majestades en el Centro Cultural Alfonso Ussía."
+  },
+  "en": {
+   "titulo": "Three Kings Parade in Hortaleza (Valdebebas)",
+   "resumen": "The Three Kings Parade in Valdebebas (Hortaleza) will have a circular route along several avenues, concluding with the reception of Their Majesties at the Alfonso Ussía Cultural Center."
+  },
+  "temas": [
+   "fiestas",
+   "ninos"
+  ],
+  "a_cubierto": false
+ },
+ "bda9f583f4": {
+  "id": "fdebe955a6",
+  "es": {
+   "titulo": "Cabalgata de los Reyes Magos en San Blas - Canillejas",
+   "resumen": "La Cabalgata de Reyes Magos de San Blas - Canillejas recorrerá diversas calles del distrito, culminando con la entrega de las llaves del distrito a Sus Majestades."
+  },
+  "en": {
+   "titulo": "Three Kings Parade in San Blas - Canillejas",
+   "resumen": "The Three Kings Parade in San Blas - Canillejas will travel through various streets of the district, culminating with the handing over of the district keys to Their Majesties."
+  },
+  "temas": [
+   "fiestas",
+   "ninos"
+  ],
+  "a_cubierto": false
+ },
+ "23bbeb49ad": {
+  "id": "154e758e54",
+  "es": {
+   "titulo": "Cabalgata de los Reyes Magos en Tetuán",
+   "resumen": "El tradicional desfile de Reyes Magos recorrerá la calle Bravo Murillo en Tetuán, culminando con un espectáculo infantil en la Junta Municipal."
+  },
+  "en": {
+   "titulo": "Three Kings Parade in Tetuán",
+   "resumen": "The traditional Three Kings parade will run along Bravo Murillo street in Tetuán, concluding with a children's show at the Municipal Board."
+  },
+  "temas": [
+   "fiestas",
+   "ninos"
+  ],
+  "a_cubierto": false
+ },
+ "15f425c403": {
+  "id": "fe3d1c25d7",
+  "es": {
+   "titulo": "Cabalgata de los Reyes Magos en Usera",
+   "resumen": "La Cabalgata de Reyes Magos en Usera partirá del Centro Cultural San Fermín y recorrerá diversas avenidas hasta la explanada de la Junta Municipal."
+  },
+  "en": {
+   "titulo": "Three Kings Parade in Usera",
+   "resumen": "The Three Kings Parade in Usera will start from the San Fermín Cultural Center and travel along various avenues to the Usera Municipal Board esplanade."
+  },
+  "temas": [
+   "fiestas",
+   "ninos"
+  ],
+  "a_cubierto": false
+ },
+ "f01de47751": {
+  "id": "cec9baa3fa",
+  "es": {
+   "titulo": "Cabalgata de los Reyes Magos en Vicálvaro (casco histórico)",
+   "resumen": "La Cabalgata de Reyes Magos del casco histórico de Vicálvaro partirá del bulevar de Indalecio Prieto y recorrerá varias calles hasta el recinto ferial."
+  },
+  "en": {
+   "titulo": "Three Kings Parade in Vicálvaro (historic center)",
+   "resumen": "The Three Kings Parade of Vicálvaro's historic center will depart from Indalecio Prieto boulevard and travel through several streets to the fairgrounds."
+  },
+  "temas": [
+   "fiestas",
+   "ninos"
+  ],
+  "a_cubierto": false
+ },
+ "897ada7893": {
+  "id": "66fda27eb0",
+  "es": {
+   "titulo": "Cabalgata de los Reyes Magos en Vicálvaro (El Cañaveral)",
+   "resumen": "La Cabalgata de Reyes Magos de El Cañaveral en Vicálvaro comenzará en la avenida Miguel Delibes y finalizará en el mismo punto tras un recorrido circular."
+  },
+  "en": {
+   "titulo": "Three Kings Parade in Vicálvaro (El Cañaveral)",
+   "resumen": "The Three Kings Parade in El Cañaveral, Vicálvaro, will begin on Miguel Delibes avenue and end at the same point after a circular route."
+  },
+  "temas": [
+   "fiestas",
+   "ninos"
+  ],
+  "a_cubierto": false
+ },
+ "781208afec": {
+  "id": "2960b5fe58",
+  "es": {
+   "titulo": "Cabalgata de los Reyes Magos en Villa de Vallecas",
+   "resumen": "La Cabalgata de Reyes Magos en Villa de Vallecas saldrá de la calle Rayo Vallecano y finalizará en la plaza de Juan de Malasaña, donde los niños podrán entregar sus cartas."
+  },
+  "en": {
+   "titulo": "Three Kings Parade in Villa de Vallecas",
+   "resumen": "The Three Kings Parade in Villa de Vallecas will start from Rayo Vallecano street and end in Juan de Malasaña square, where children can deliver their letters."
+  },
+  "temas": [
+   "fiestas",
+   "ninos"
+  ],
+  "a_cubierto": false
+ },
+ "325434d40c": {
+  "id": "2615ad3827",
+  "es": {
+   "titulo": "Cabalgata de los Reyes Magos en Villaverde",
+   "resumen": "Villaverde celebra la Cabalgata de Reyes Magos con dos recorridos y espectáculos, incluyendo un tramo silencioso para personas con diversidad funcional."
+  },
+  "en": {
+   "titulo": "Three Kings Parade in Villaverde",
+   "resumen": "Villaverde celebrates the Three Kings Parade with two routes and shows, including a silent section for people with functional diversity."
+  },
+  "temas": [
+   "fiestas",
+   "ninos"
+  ],
+  "a_cubierto": false
+ },
+ "2f0ca0b39a": {
+  "id": "abd1ca51e6",
+  "es": {
+   "titulo": "Cartero Real en el Centro Cultural Sanchinarro Hispanidad",
+   "resumen": "El Cartero Real y su paje estarán en el Centro Cultural Sanchinarro para recoger las cartas de los niños dirigidas a los Reyes Magos."
+  },
+  "en": {
+   "titulo": "Royal Postman at Sanchinarro Hispanidad Cultural Center",
+   "resumen": "The Royal Postman and his page will be at the Sanchinarro Cultural Center to collect children's letters for the Three Kings."
+  },
+  "temas": [
+   "fiestas",
+   "ninos"
+  ],
+  "a_cubierto": true
+ },
+ "0642d722b9": {
+  "id": "ec2e3db856",
+  "es": {
+   "titulo": "Charlie, el superperro",
+   "resumen": "Una película familiar sobre Charlie, un perro con un don extraordinario para entender a los demás y vivir aventuras increíbles. Apta para mayores de 7 años."
+  },
+  "en": {
+   "titulo": "Charlie, the Superdog",
+   "resumen": "A family film about Charlie, a dog with an extraordinary gift for understanding others and experiencing incredible adventures. Suitable for ages 7 and up."
+  },
+  "temas": [
+   "pantalla",
+   "ninos"
+  ],
+  "a_cubierto": true
+ },
+ "92d8e873d0": {
+  "id": "78adcdae58",
+  "es": {
+   "titulo": "Ciclo Las 7 maravillas del Mundo Antiguo",
+   "resumen": "Primera conferencia del ciclo: 'El origen de las maravillas: Guiza y Babilonia'. Descubre la majestuosidad de la Pirámide de Guiza y los legendarios Jardines Colgantes."
+  },
+  "en": {
+   "titulo": "Cycle: The 7 Wonders of the Ancient World",
+   "resumen": "First lecture of the cycle: 'The origin of the wonders: Giza and Babylon'. Discover the majesty of the Pyramid of Giza and the legendary Hanging Gardens."
+  },
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true
+ },
+ "f19983bdf0": {
+  "id": "e5a9cf7813",
+  "es": {
+   "titulo": "Cien años de soledad: los secretos detrás de una obra maestra",
+   "resumen": "Conferencia sobre 'Cien años de soledad' de Gabriel García Márquez, explorando su creación, anécdotas y su adaptación televisiva. Apta para mayores de 16 años."
+  },
+  "en": {
+   "titulo": "One Hundred Years of Solitude: Secrets Behind a Masterpiece",
+   "resumen": "A lecture on Gabriel García Márquez's 'One Hundred Years of Solitude', exploring its creation, anecdotes, and television adaptation. Suitable for ages 16 and up."
+  },
+  "temas": [
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": true
+ },
+ "220dc4ee31": {
+  "id": "533045ae51",
+  "es": {
+   "titulo": "Club de escritura",
+   "resumen": "Taller de escritura creativa de enero a junio. En enero, aprende sobre errores comunes al empezar una novela y cómo crear personajes."
+  },
+  "en": {
+   "titulo": "Writing Club",
+   "resumen": "Creative writing workshop from January to June. In January, learn about common mistakes when starting a novel and how to create characters."
+  },
+  "temas": [
+   "libros",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "39870c4613": {
+  "id": "577c17caa5",
+  "es": {
+   "titulo": "Cómo funciona nuestro sexto sentido",
+   "resumen": "Conferencia sobre cómo el cerebro capta detalles sutiles y los relaciona con experiencias pasadas, explorando el concepto del sexto sentido."
+  },
+  "en": {
+   "titulo": "How Our Sixth Sense Works",
+   "resumen": "A lecture on how the brain captures subtle details and relates them to past experiences, exploring the concept of the sixth sense."
+  },
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "6a3e21d689": {
+  "id": "2278a77782",
+  "es": {
+   "titulo": "Conferencia: Mariana de Austria, el retrato del poder",
+   "resumen": "Conferencia sobre la imagen de Mariana de Austria, reina y regente, a través de los retratos de Velázquez y sus sucesores, en el marco de una exposición del Prado."
+  },
+  "en": {
+   "titulo": "Lecture: Mariana of Austria, the Portrait of Power",
+   "resumen": "A lecture on the image of Mariana of Austria, queen and regent, through the portraits of Velázquez and his successors, in the context of a Prado exhibition."
+  },
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true
+ },
+ "f6d4f3d7d3": {
+  "id": "1624018026",
+  "es": {
+   "titulo": "Damien Jalet | Kohei Nawa | Ballet del Gran Teatro de Ginebra",
+   "resumen": "El Ballet del Gran Teatro de Ginebra estrena 'Mirage', una colaboración entre el coreógrafo Damien Jalet y el artista Kohei Nawa, explorando la naturaleza en metamorfosis."
+  },
+  "en": {
+   "titulo": "Damien Jalet | Kohei Nawa | Grand Theatre de Genève Ballet",
+   "resumen": "The Grand Theatre de Genève Ballet premieres 'Mirage', a collaboration between choreographer Damien Jalet and artist Kohei Nawa, exploring nature in metamorphosis."
+  },
+  "temas": [
+   "cultura",
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "6c1d88f881": {
+  "id": "3d0e99718d",
+  "es": {
+   "titulo": "Damien Jalet y Kohei Nawa",
+   "resumen": "Evento relacionado con Damien Jalet y Kohei Nawa en el Centro Danza Matadero (CDM)."
+  },
+  "en": {
+   "titulo": "Damien Jalet and Kohei Nawa",
+   "resumen": "Event related to Damien Jalet and Kohei Nawa at the Matadero Dance Center (CDM)."
+  },
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "8ebf1fd8e5": {
+  "id": "25087f9544",
+  "es": {
+   "titulo": "De París a Praga",
+   "resumen": "Concierto de barítono y piano con canciones de Fauré, Brahms y Dvorak. Entrada gratuita hasta completar aforo."
+  },
+  "en": {
+   "titulo": "From Paris to Prague",
+   "resumen": "Baritone and piano concert featuring songs by Fauré, Brahms, and Dvorak. Free admission until capacity is reached."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "7a5b121985": {
+  "id": "4f8c3c0e8f",
+  "es": {
+   "titulo": "Diver_gentes",
+   "resumen": "Muestra del grupo de autogestores de la Fundación Funprodami para visibilizar la diversidad, romper etiquetas y sensibilizar sobre la inteligencia límite y la salud mental."
+  },
+  "en": {
+   "titulo": "Diver_gentes",
+   "resumen": "Exhibition by the self-advocacy group of the Funprodami Foundation to raise awareness about diversity, break down labels, and promote understanding of borderline intelligence and mental health."
+  },
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "1e99478f61": {
+  "id": "fdc42daa45",
+  "es": {
+   "titulo": "El Retiro a través de sus fotografías",
+   "resumen": "Recorrido por los monumentos y edificios emblemáticos del Parque del Retiro, comparando su estado actual con fotografías históricas. La actividad, de unas 2 horas, está dirigida a público adulto y requiere inscripción previa."
+  },
+  "en": {
+   "titulo": "El Retiro Through Its Photographs",
+   "resumen": "A tour of the emblematic monuments and buildings of Retiro Park, comparing their current state with historical photographs. This activity, lasting approximately 2 hours, is for adults and requires prior registration."
+  },
+  "temas": [
+   "cultura",
+   "rutas",
+   "parques"
+  ],
+  "a_cubierto": null
+ },
+ "7f086702d9": {
+  "id": "d1df44ccaa",
+  "es": {
+   "titulo": "El show de magia de David Morales",
+   "resumen": "Espectáculo de magia de 60 minutos en el Centro Cultural Benjamín Palencia, apto para mayores de 16 años. Prepárate para sorpresas, humor y música en un show participativo donde lo imposible cobra vida."
+  },
+  "en": {
+   "titulo": "David Morales' Magic Show",
+   "resumen": "A 60-minute magic show at the Benjamín Palencia Cultural Center, suitable for ages 16 and up. Prepare for surprises, humor, and music in an interactive performance where the impossible comes to life."
+  },
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "9759aecdfb": {
+  "id": "5dbce75ed5",
+  "es": {
+   "titulo": "El tigre",
+   "resumen": "Drama/Thriller español de 2025 (109 min) sobre dos hermanos buzos cuya precaria situación económica se complica tras un accidente. Una película para mayores de 12 años."
+  },
+  "en": {
+   "titulo": "The Tiger",
+   "resumen": "Spanish drama/thriller from 2025 (109 min) about two diver brothers whose precarious financial situation worsens after an accident. A film for audiences over 12 years old."
+  },
+  "temas": [
+   "pantalla",
+   "deporte"
+  ],
+  "a_cubierto": true
+ },
+ "4b1fa31e77": {
+  "id": "515f3021e9",
+  "es": {
+   "titulo": "El truco de las etiquetas",
+   "resumen": "Taller presencial de 2.5 horas sobre derechos del consumidor y consumo sostenible, con sesión teórica y práctica en el Parque del Retiro. Dirigido a mayores de 16 años, requiere inscripción."
+  },
+  "en": {
+   "titulo": "The Label Trick",
+   "resumen": "A 2.5-hour in-person workshop on consumer rights and sustainable consumption, with theoretical and practical sessions in Retiro Park. Aimed at those over 16, it requires registration."
+  },
+  "temas": [
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "81e4930567": {
+  "id": "82f9e77126",
+  "es": {
+   "titulo": "En el último trago",
+   "resumen": "Homenaje a Chavela Vargas con el Dúo Albalate (voz y guitarra) en un concierto de 60 minutos. Un recorrido por sus canciones de amor y desamor, apto para todos los públicos."
+  },
+  "en": {
+   "titulo": "In the Last Drink",
+   "resumen": "A tribute to Chavela Vargas by Dúo Albalate (vocals and guitar) in a 60-minute concert. A journey through her songs of love and heartbreak, suitable for all audiences."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "ff63ed36f7": {
+  "id": "330c529675",
+  "es": {
+   "titulo": "Escuela enlazadora de lenguas quebradas",
+   "resumen": "Actividad en Matadero Madrid."
+  },
+  "en": {
+   "titulo": "School for Linking Broken Languages",
+   "resumen": "Activity at Matadero Madrid."
+  },
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": null
+ },
+ "49fcff2a76": {
+  "id": "2f412e2a07",
+  "es": {
+   "titulo": "Historia de un vecindario",
+   "resumen": "Película ambientada en el Japón de posguerra sobre un niño abandonado y la viuda que lo acoge. Se proyecta en la Cineteca Madrid."
+  },
+  "en": {
+   "titulo": "Story of a Neighborhood",
+   "resumen": "A post-war Japanese film about an abandoned child and the grumpy widow who takes him in. Screened at Cineteca Madrid."
+  },
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "80ac2c70f9": {
+  "id": "511b1e4475",
+  "es": {
+   "titulo": "La puja",
+   "resumen": "Obra teatral contemporánea que combina drama, intriga y humor social. Aborda temas como la ambición y las relaciones de poder. Pospuesta al 18 de marzo de 2027."
+  },
+  "en": {
+   "titulo": "The Bid",
+   "resumen": "A contemporary play blending drama, intrigue, and social commentary. It explores themes of ambition and power dynamics. Postponed to March 18, 2027."
+  },
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "28fd5a1407": {
+  "id": "6a3c30af05",
+  "es": {
+   "titulo": "Las cartas boca abajo",
+   "resumen": "Obra de teatro en el Teatro Español."
+  },
+  "en": {
+   "titulo": "The Cards Face Down",
+   "resumen": "Theater play at Teatro Español."
+  },
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "7eda629b30": {
+  "id": "b86e79585b",
+  "es": {
+   "titulo": "Loca",
+   "resumen": "Espectáculo poético y musical de tango de 60 minutos, protagonizado por Jimena González. Explora los miedos y deseos de una mujer atemporal. Apto para mayores de 18 años."
+  },
+  "en": {
+   "titulo": "Crazy",
+   "resumen": "A 60-minute poetic and musical tango show starring Jimena González. It explores the fears and desires of a timeless woman. Suitable for ages 18 and up."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "4b2d731755": {
+  "id": "dec907c1c1",
+  "es": {
+   "titulo": "Lost Paradise",
+   "resumen": "Película que narra una intensa historia de amor prohibido y adulterio en el Japón contemporáneo. Aborda el conflicto entre emociones personales y normas sociales."
+  },
+  "en": {
+   "titulo": "Lost Paradise",
+   "resumen": "A film depicting an intense forbidden love and adultery story in contemporary Japan. It addresses the conflict between personal emotions and social norms."
+  },
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "b712e7879b": {
+  "id": "96d2fdbde2",
+  "es": {
+   "titulo": "Marwán",
+   "resumen": "Evento en el Teatro Circo Price."
+  },
+  "en": {
+   "titulo": "Marwán",
+   "resumen": "Event at Teatro Circo Price."
+  },
+  "temas": [
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "eae79cad27": {
+  "id": "1915433134",
+  "es": {
+   "titulo": "Mirar Madrid: imágenes de una ciudad. Visita-taller",
+   "resumen": "Recorrido por la memoria artística y documental de Madrid, seguido de un taller creativo para elaborar un cuaderno bitácora personal sobre la ciudad. Para público adulto."
+  },
+  "en": {
+   "titulo": "Looking at Madrid: Images of a City. Visit-Workshop",
+   "resumen": "A tour through Madrid's artistic and documentary memory, followed by a creative workshop to create a personal logbook about the city. For adult audiences."
+  },
+  "temas": [
+   "cultura",
+   "rutas",
+   "actividades"
+  ],
+  "a_cubierto": null
+ },
+ "05fb2046d1": {
+  "id": "a512bc10d2",
+  "es": {
+   "titulo": "Mirar Madrid: imágenes de una ciudad. Visita-taller",
+   "resumen": "Recorrido por la memoria artística y documental de Madrid, seguido de un taller creativo para elaborar un cuaderno bitácora personal sobre la ciudad. Para público adulto."
+  },
+  "en": {
+   "titulo": "Looking at Madrid: Images of a City. Visit-Workshop",
+   "resumen": "A tour through Madrid's artistic and documentary memory, followed by a creative workshop to create a personal logbook about the city. For adult audiences."
+  },
+  "temas": [
+   "cultura",
+   "rutas",
+   "actividades"
+  ],
+  "a_cubierto": null
+ },
+ "bfc680f1d0": {
+  "id": "ca2eeb6025",
+  "es": {
+   "titulo": "MÚSICA. PABLO MORENO presenta, 'LAS CANCIONES DE NUESTRA VIDA'",
+   "resumen": "Concierto íntimo de Pablo Moreno que reinterpreta grandes éxitos de los 70 a los 2000. Un viaje musical y emocional a través de canciones que forman parte de la memoria colectiva."
+  },
+  "en": {
+   "titulo": "MUSIC. PABLO MORENO presents, 'THE SONGS OF OUR LIVES'",
+   "resumen": "An intimate concert by Pablo Moreno, reinterpreting major hits from the 70s to the 2000s. A musical and emotional journey through songs that are part of collective memory."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "1ecba268c7": {
+  "id": "636928df9c",
+  "es": {
+   "titulo": "Película: Una chica en cada puerto (1928)",
+   "resumen": "Clásico del cine mudo de Howard Hawks sobre dos marineros cuya amistad se pone a prueba por la aparición de una mujer. Proyectada en el Centro Dotacional Integrado Arganzuela."
+  },
+  "en": {
+   "titulo": "Film: A Girl in Every Port (1928)",
+   "resumen": "Howard Hawks' silent film classic about two sailors whose friendship is tested by the appearance of a woman. Screened at the Arganzuela Integrated Cultural Center."
+  },
+  "temas": [
+   "pantalla",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "05f901ac9e": {
+  "id": "ae35b7eab6",
+  "es": {
+   "titulo": "Satélites de observación. Los guardianes de la Tierra",
+   "resumen": "Actividad en la Biblioteca Pública Municipal José Saramago."
+  },
+  "en": {
+   "titulo": "Observation Satellites. The Guardians of the Earth",
+   "resumen": "Activity at the José Saramago Municipal Public Library."
+  },
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "bb3bb0cd58": {
+  "id": "b15ff940c4",
+  "es": {
+   "titulo": "Sesiones temáticas de huerto",
+   "resumen": "Sesiones independientes para adultos sobre huertos, alimentación sostenible y biodiversidad. Incluye dinámicas participativas y reflexión. Requiere inscripción previa."
+  },
+  "en": {
+   "titulo": "Themed Garden Sessions",
+   "resumen": "Independent sessions for adults focusing on gardens, sustainable food, and biodiversity. Includes participatory dynamics and reflection. Prior registration is required."
+  },
+  "temas": [
+   "naturaleza",
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "28e8e1d8bb": {
+  "id": "5d6375387f",
+  "es": {
+   "titulo": "Tertulias viajeras",
+   "resumen": "Presentación de 'Hans Geilinger: vuelta al mundo a vela' por DIAPOTECA. Relatos de un viaje alrededor del mundo en velero, enfocándose en la lentitud y los encuentros."
+  },
+  "en": {
+   "titulo": "Traveler's Talks",
+   "resumen": "Presentation of 'Hans Geilinger: Round the World by Sail' by DIAPOTECA. Stories from a circumnavigation by sailboat, focusing on slowness and encounters."
+  },
+  "temas": [
+   "cultura",
+   "rutas",
+   "naturaleza"
+  ],
+  "a_cubierto": true
+ },
+ "a6be7212d7": {
+  "id": "a3a934eb6f",
+  "es": {
+   "titulo": "Trilogía andaluza",
+   "resumen": "Concierto de música clásica española 'Trilogía Andaluza' de Miguel Ángel Villalba, inspirado en Andalucía. Incluye proyecciones audiovisuales."
+  },
+  "en": {
+   "titulo": "Andalusian Trilogy",
+   "resumen": "Concert of Spanish classical music 'Andalusian Trilogy' by Miguel Ángel Villalba, inspired by Andalusia. Includes audiovisual projections."
+  },
+  "temas": [
+   "musica",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "eb91bdfae8": {
+  "id": "993f71ee7f",
+  "es": {
+   "titulo": "Turismo sostenible: viajar hoy, preservar el mañana",
+   "resumen": "Conferencia de 60 minutos sobre la importancia del turismo responsable para armonizar economía, medio ambiente y patrimonio cultural. Apta para mayores de 16 años."
+  },
+  "en": {
+   "titulo": "Sustainable Tourism: Traveling Today, Preserving Tomorrow",
+   "resumen": "A 60-minute conference on the importance of responsible tourism to balance economy, environment, and cultural heritage. Suitable for ages 16 and up."
+  },
+  "temas": [
+   "cultura",
+   "naturaleza"
+  ],
+  "a_cubierto": true
+ },
+ "97b741b474": {
+  "id": "a6288ec7d7",
+  "es": {
+   "titulo": "VI Certamen de fotografía en Villa de Vallecas",
+   "resumen": "Concurso de fotografía con plazo de inscripción hasta el 8 de febrero de 2027."
+  },
+  "en": {
+   "titulo": "VI Photography Contest in Villa de Vallecas",
+   "resumen": "Photography contest with registration deadline until February 8, 2027."
+  },
+  "temas": [
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": null
+ },
+ "43f5fba906": {
+  "id": "1eb609789f",
+  "es": {
+   "titulo": "Visita guiada al Invernadero de Arganzuela",
+   "resumen": "Recorrido guiado gratuito para público adulto por el Invernadero de la Arganzuela. Requiere inscripción previa."
+  },
+  "en": {
+   "titulo": "Guided Tour of the Arganzuela Greenhouse",
+   "resumen": "A free guided tour for adults of the Arganzuela Greenhouse. Prior registration is required."
+  },
+  "temas": [
+   "naturaleza",
+   "parques",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "19b9fd99ab": {
+  "id": "ca7871ad5e",
+  "es": {
+   "titulo": "Visita teatralizada: Un día de 1926",
+   "resumen": "Recorrido teatralizado de 45 minutos por la exposición 'El Antiguo Madrid' para descubrir la historia de la muestra de 1926. Se ofrecen dos pases y requiere inscripción."
+  },
+  "en": {
+   "titulo": "Theatrical Visit: A Day in 1926",
+   "resumen": "A 45-minute theatrical tour of the 'Old Madrid' exhibition to discover the history of the 1926 show. Two sessions are offered and registration is required."
+  },
+  "temas": [
+   "cultura",
+   "museos",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "c05ae0e87e": {
+  "id": "209eb5ec8c",
+  "es": {
+   "titulo": "Exploradores del cielo de Madrid: Taller familiar",
+   "resumen": "Conviértete en un explorador del cielo madrileño en esta visita-taller. Descubre cómo la luz, los colores y las nubes inspiran a artistas y fotógrafos, y aprende a observar el cielo como parte del paisaje y la historia de Madrid. Actividad para niños de 8 a 12 años y sus acompañantes."
+  },
+  "en": {
+   "titulo": "Madrid Sky Explorers: Family Workshop",
+   "resumen": "Become a Madrid sky explorer in this workshop visit. Discover how light, colors, and clouds inspire artists and photographers, and learn to observe the sky as part of Madrid's landscape and history. Activity for children aged 8-12 and their guardians."
+  },
+  "temas": [
+   "cultura",
+   "ninos",
+   "actividades"
+  ],
+  "a_cubierto": null
+ },
+ "92b02f1cec": {
+  "id": "06b1f9e0fa",
+  "es": {
+   "titulo": "Recital de poesía 'Las fugas' con Sami Halawa",
+   "resumen": "Sumérgete en la poesía de Sami Halawa en un recital que combina la lectura de su libro 'Las Fugas' con reflexiones sobre sus temas y emociones. El autor compartirá las claves de sus versos, invitando a descubrir la riqueza del lenguaje poético."
+  },
+  "en": {
+   "titulo": "Poetry Recital 'Las fugas' with Sami Halawa",
+   "resumen": "Immerse yourself in Sami Halawa's poetry at a recital combining readings from his book 'Las Fugas' with reflections on its themes and emotions. The author will share insights into his verses, inviting you to discover the richness of poetic language."
+  },
+  "temas": [
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": null
+ },
+ "942e897730": {
+  "id": "682dd451df",
+  "es": {
+   "titulo": "Conversación: 'Las reglas invisibles de España' con Irina Mikhovich",
+   "resumen": "Participa en una conversación con la periodista rusa Irina Mikhovich sobre 'Las reglas invisibles de España'. Un encuentro para reflexionar sobre aspectos culturales y sociales del país."
+  },
+  "en": {
+   "titulo": "Conversation: 'The Invisible Rules of Spain' with Irina Mikhovich",
+   "resumen": "Join a conversation with Russian journalist Irina Mikhovich on 'The Invisible Rules of Spain'. An event to reflect on cultural and social aspects of the country."
+  },
+  "temas": [
+   "cultura"
+  ],
+  "a_cubierto": null
+ },
+ "d47d4313ec": {
+  "id": "d631f0fc9a",
+  "es": {
+   "titulo": "Pintar la luz de Madrid: Taller para adultos",
+   "resumen": "Descubre el cielo de Madrid a través de la pintura en este taller creativo para adultos. Inspírate en la luz, los colores y las atmósferas del paisaje madrileño y plasma tus observaciones en papel."
+  },
+  "en": {
+   "titulo": "Painting Madrid's Light: Workshop for Adults",
+   "resumen": "Discover Madrid's sky through painting in this creative workshop for adults. Be inspired by the light, colors, and atmospheres of the Madrid landscape and capture your observations on paper."
+  },
+  "temas": [
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": null
+ },
+ "8e8a76f3c8": {
+  "id": "9b30ea18ac",
+  "es": {
+   "titulo": "¡Viajeros en el tiempo: destino Madrid! Taller familiar",
+   "resumen": "Viaja al Madrid de hace cien años en este taller familiar. Descubre cómo era la ciudad, cómo vivían sus habitantes y transforma tu visión del pasado, presente y futuro de Madrid. Para niños de 8 a 12 años y sus acompañantes."
+  },
+  "en": {
+   "titulo": "Time Travelers: Destination Madrid! Family Workshop",
+   "resumen": "Journey to Madrid from a century ago in this family workshop. Discover what the city was like, how its inhabitants lived, and transform your vision of Madrid's past, present, and future. For children aged 8-12 and their guardians."
+  },
+  "temas": [
+   "cultura",
+   "ninos",
+   "actividades"
+  ],
+  "a_cubierto": null
+ },
+ "e6a38700e6": {
+  "id": "e782d0afe9",
+  "es": {
+   "titulo": "Conversaciones en inglés en la Biblioteca Miguel de Cervantes",
+   "resumen": "Mejora tu fluidez en inglés en estas sesiones de conversación gratuitas y presenciales. Participa en un ambiente dinámico y cercano, ideal para adultos con nivel medio o alto de inglés."
+  },
+  "en": {
+   "titulo": "English Conversation Sessions at Miguel de Cervantes Library",
+   "resumen": "Improve your English fluency in these free, in-person conversation sessions. Participate in a dynamic and friendly environment, ideal for adults with intermediate or advanced English levels."
+  },
+  "temas": [
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "79e5db1c04": {
+  "id": "b637650e0c",
+  "es": {
+   "titulo": "Exposición 'Hoy te hablo desde aquí' de Jesús Castañeda",
+   "resumen": "Descubre la obra poética de Jesús Castañeda Sáez en esta exposición que traduce la poesía a lenguaje visual. Una oportunidad para ver y sentir sus poemas, inspirados en la vida, el amor y los recuerdos."
+  },
+  "en": {
+   "titulo": "Exhibition 'Hoy te hablo desde aquí' by Jesús Castañeda",
+   "resumen": "Discover the poetic work of Jesús Castañeda Sáez in this exhibition that translates poetry into visual language. An opportunity to see and feel his poems, inspired by life, love, and memories."
+  },
+  "temas": [
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": true
+ },
+ "c2f3fb712f": {
+  "id": "9f5545bdaf",
+  "es": {
+   "titulo": "Conversaciones en francés en la Biblioteca Gonzalo de Berceo",
+   "resumen": "Practica tu francés en estas sesiones de conversación gratuitas para adultos. Debate sobre cultura, viajes y actualidad en un ambiente de apoyo mutuo, coordinado por la Alianza Francesa."
+  },
+  "en": {
+   "titulo": "French Conversation Sessions at Gonzalo de Berceo Library",
+   "resumen": "Practice your French in these free conversation sessions for adults. Discuss culture, travel, and current events in a supportive environment, coordinated by the Alliance Française."
+  },
+  "temas": [
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "e6fbe1c1a2": {
+  "id": "7e492f27f4",
+  "es": {
+   "titulo": "Encuentros con el arte: César Loza (músico)",
+   "resumen": "Conoce al músico César Loza, con una trayectoria internacional que incluye giras con Celia Cruz. Comparte un encuentro sobre su pasión por la música y su experiencia vital."
+  },
+  "en": {
+   "titulo": "Encounters with Art: César Loza (Musician)",
+   "resumen": "Meet musician César Loza, who has an international career including tours with Celia Cruz. Share an encounter about his passion for music and his life experiences."
+  },
+  "temas": [
+   "cultura",
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "9fbc841a56": {
+  "id": "cc79dc4025",
+  "es": {
+   "titulo": "Taller de iniciación al ajedrez para adultos",
+   "resumen": "Aprende los fundamentos del ajedrez en este taller de iniciación para adultos. Un curso semestral para desarrollar tu estrategia y mejorar tu juego."
+  },
+  "en": {
+   "titulo": "Beginner Chess Workshop for Adults",
+   "resumen": "Learn the fundamentals of chess in this beginner workshop for adults. A semester-long course to develop your strategy and improve your game."
+  },
+  "temas": [
+   "deporte",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "800922205d": {
+  "id": "f25dbccd8f",
+  "es": {
+   "titulo": "Taller de escritura creativa",
+   "resumen": "Desarrolla tu creatividad y aprende los recursos básicos para escribir literatura en este taller. Crea tus propios textos narrativos con la guía de una experta en escritura creativa."
+  },
+  "en": {
+   "titulo": "Creative Writing Workshop",
+   "resumen": "Develop your creativity and learn the basic resources for writing literature in this workshop. Create your own narrative texts with guidance from a creative writing expert."
+  },
+  "temas": [
+   "cultura",
+   "libros",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "d0ca88dbdb": {
+  "id": "50cbb1bb7c",
+  "es": {
+   "titulo": "Presentación del libro 'El sacramento de la materia' de Luis Ramos",
+   "resumen": "Presentación del ensayo de Luis Ramos sobre la poesía de Claudio Rodríguez, explorando la conexión entre el individuo, la materia y la salvación a través de la palabra. Incluye música de clarinete."
+  },
+  "en": {
+   "titulo": "Book Presentation: 'El sacramento de la materia' by Luis Ramos",
+   "resumen": "Presentation of Luis Ramos's essay on Claudio Rodríguez's poetry, exploring the connection between the individual, matter, and salvation through words. Includes clarinet music."
+  },
+  "temas": [
+   "cultura",
+   "libros",
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "055adc8ad9": {
+  "id": "13dbd56aa9",
+  "es": {
+   "titulo": "'Hasta las gotas': Espectáculo de clown sobre el agua",
+   "resumen": "Disfruta de 'Hasta las gotas', un espectáculo de clown con temática ambiental. La obra aborda la importancia del agua y las consecuencias de su contaminación de forma cómica y reflexiva."
+  },
+  "en": {
+   "titulo": "'Hasta las gotas': Clown Show about Water",
+   "resumen": "Enjoy 'Hasta las gotas', a clown show with an environmental theme. The play addresses the importance of water and the consequences of its pollution in a humorous and thought-provoking way."
+  },
+  "temas": [
+   "cultura",
+   "agua",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "1ae263197e": {
+  "id": "9f38976915",
+  "es": {
+   "titulo": "Conversaciones en inglés en la Biblioteca Gonzalo de Berceo",
+   "resumen": "Mejora tu fluidez en inglés en estas sesiones de conversación gratuitas y presenciales. Participa en un ambiente dinámico y cercano, ideal para adultos con nivel medio o alto de inglés."
+  },
+  "en": {
+   "titulo": "English Conversation Sessions at Gonzalo de Berceo Library",
+   "resumen": "Improve your English fluency in these free, in-person conversation sessions. Participate in a dynamic and friendly environment, ideal for adults with intermediate or advanced English levels."
+  },
+  "temas": [
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "475abe9b68": {
+  "id": "937471349a",
+  "es": {
+   "titulo": "Cine en francés: 'Personne n' y comprend rien' (V.O.S.)",
+   "resumen": "Proyección del documental 'Personne n' y comprend rien' que investiga el escándalo de la financiación libia de la campaña presidencial de Nicolas Sarkozy. Una oportunidad para entender un caso polémico."
+  },
+  "en": {
+   "titulo": "French Cinema: 'Personne n' y comprend rien' (V.O.S.)",
+   "resumen": "Screening of the documentary 'Personne n' y comprend rien', which investigates the scandal of Libyan funding for Nicolas Sarkozy's presidential campaign. An opportunity to understand a controversial case."
+  },
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "6ce95dcbb6": {
+  "id": "15dd5b1438",
+  "es": {
+   "titulo": "Conversaciones en francés en la Biblioteca Miguel de Cervantes",
+   "resumen": "Practica tu francés en estas sesiones de conversación gratuitas para adultos. Debate sobre cultura, viajes y actualidad en un ambiente de apoyo mutuo, coordinado por la Alianza Francesa."
+  },
+  "en": {
+   "titulo": "French Conversation Sessions at Miguel de Cervantes Library",
+   "resumen": "Practice your French in these free conversation sessions for adults. Discuss culture, travel, and current events in a supportive environment, coordinated by the Alliance Française."
+  },
+  "temas": [
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "cc47c13118": {
+  "id": "f79184c3e2",
+  "es": {
+   "titulo": "Taller de escritura creativa \"Zuk Zeuk Idatzi\"",
+   "resumen": "Encuentra tu propia voz y aprende técnicas narrativas en este taller de escritura creativa. Desarrolla tu estilo y produce textos literarios con mayor flexibilidad y calidad."
+  },
+  "en": {
+   "titulo": "Creative Writing Workshop \"Zuk Zeuk Idatzi\"",
+   "resumen": "Find your own voice and learn narrative techniques in this creative writing workshop. Develop your style and produce literary texts with greater flexibility and quality."
+  },
+  "temas": [
+   "cultura",
+   "libros",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "bcbae4c55a": {
+  "id": "6336398840",
+  "es": {
+   "titulo": "Taller de escritura creativa (avanzado)",
+   "resumen": "Profundiza en la técnica narrativa, el tratamiento de conflictos y los giros argumentales en este taller para escritores con experiencia. Mejora tu habilidad en géneros como el drama o el suspense."
+  },
+  "en": {
+   "titulo": "Creative Writing Workshop (Advanced)",
+   "resumen": "Deepen your narrative technique, conflict treatment, and plot twists in this workshop for experienced writers. Improve your skills in genres like drama or suspense."
+  },
+  "temas": [
+   "cultura",
+   "libros",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "a5445a28a3": {
+  "id": "59761c5487",
+  "es": {
+   "titulo": "Taller de escritura emocional",
+   "resumen": "Mejora tus habilidades narrativas y desarrolla tu imaginación en este taller de escritura emocional. Aprende recursos de estilo, corrige errores y explora diferentes temas y géneros."
+  },
+  "en": {
+   "titulo": "Emotional Writing Workshop",
+   "resumen": "Improve your narrative skills and develop your imagination in this emotional writing workshop. Learn stylistic resources, correct errors, and explore different themes and genres."
+  },
+  "temas": [
+   "cultura",
+   "libros",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "604ae0d39a": {
+  "id": "16742ac241",
+  "es": {
+   "titulo": "Ciclo de cine Nosferatu 2026: Homenaje a Billy Wilder",
+   "resumen": "Explora la filmografía de Billy Wilder en el ciclo Nosferatu. Un recorrido por su obra como guionista y director, desde sus inicios hasta sus icónicas películas de Hollywood."
+  },
+  "en": {
+   "titulo": "Nosferatu Cinema Cycle 2026: Tribute to Billy Wilder",
+   "resumen": "Explore Billy Wilder's filmography in the Nosferatu cycle. A journey through his work as a screenwriter and director, from his beginnings to his iconic Hollywood films."
+  },
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "a45fba0503": {
+  "id": "b0a7c7471e",
+  "es": {
+   "titulo": "Grupos de apoyo LGTBIQ+ en Aldarte",
+   "resumen": "Únete a los grupos de encuentro, apoyo mutuo y socialización para personas LGTBIQ+. Un espacio seguro para expresar vivencias, compartir experiencias y encontrar una comunidad."
+  },
+  "en": {
+   "titulo": "LGTBIQ+ Support Groups at Aldarte",
+   "resumen": "Join the encounter, mutual support, and socialization groups for LGTBIQ+ individuals. A safe space to express experiences, share stories, and find a community."
+  },
+  "temas": [
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "48685fa0ca": {
+  "id": "79a8a9d1ec",
+  "es": {
+   "titulo": "Programa de danza vasca 'Dantza Plazetan' 2026",
+   "resumen": "Disfruta de la danza y el folklore vasco en las calles de Bilbao con 'Dantza Plazetan'. Un programa anual de romerías, kalejiras y espectáculos para acercar la tradición a la ciudadanía."
+  },
+  "en": {
+   "titulo": "Basque Dance Program 'Dantza Plazetan' 2026",
+   "resumen": "Enjoy Basque dance and folklore in the streets of Bilbao with 'Dantza Plazetan'. An annual program of traditional dances, parades, and performances to bring tradition closer to the public."
+  },
+  "temas": [
+   "cultura",
+   "fiestas",
+   "musica"
+  ],
+  "a_cubierto": true
+ },
+ "ea198ddcbc": {
+  "id": "e7eb77ac89",
+  "es": {
+   "titulo": "Dantza Plazetan 2026: Danzas Vascas en las Plazas de Bilbao",
+   "resumen": "Bilbao celebra \"Dantza Plazetan 2026\", un año de eventos gratuitos de folklore vasco en sus barrios. Desde enero hasta junio, disfruta de romerías, kalejiras y danzas tradicionales para poner en valor la cultura vasca."
+  },
+  "en": {
+   "titulo": "Dantza Plazetan 2026: Basque Dances in Bilbao's Squares",
+   "resumen": "Bilbao celebrates \"Dantza Plazetan 2026\", a year of free Basque folklore events in its neighborhoods. From January to June, enjoy traditional dances, parades, and gatherings to showcase Basque culture."
+  },
+  "temas": [
+   "cultura",
+   "fiestas"
+  ],
+  "a_cubierto": false
+ },
+ "546c5c34f7": {
+  "id": "cd50d1f110",
+  "es": {
+   "titulo": "Exposición \"Nor gara gu?\" en Sabin Etxea: Nuestra Historia",
+   "resumen": "Descubre la historia y la cultura vasca a través de la exposición semipermanente \"Nor gara gu?\" en Sabin Etxea. Explora fragmentos de historias que han marcado la identidad, el idioma y la sociedad vasca."
+  },
+  "en": {
+   "titulo": "\"Nor gara gu?\" Exhibition at Sabin Etxea: Our History",
+   "resumen": "Discover Basque history and culture through the semi-permanent exhibition \"Nor gara gu?\" at Sabin Etxea. Explore stories that have shaped Basque identity, language, and society."
+  },
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true
+ },
+ "faa4f373ff": {
+  "id": "6f5f8d28fb",
+  "es": {
+   "titulo": "Exposición Inmersiva \"Luna VR\": Siéntete como un Astronauta",
+   "resumen": "Viaja a la Luna en Realidad Virtual con \"Luna VR\" en Bilbao. Revive la primera misión lunar en una experiencia inmersiva, educativa y emocionante, recomendada a partir de 10 años."
+  },
+  "en": {
+   "titulo": "Immersive Exhibition \"Luna VR\": Feel Like a Real Astronaut",
+   "resumen": "Travel to the Moon in Virtual Reality with \"Luna VR\" in Bilbao. Relive the first lunar mission in an immersive, educational, and emotional experience, recommended for ages 10 and up."
+  },
+  "temas": [
+   "pantalla",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "7b5033aae7": {
+  "id": "0c6fe5af69",
+  "es": {
+   "titulo": "Invasion Bilbao: Combate Aliens en Realidad Virtual",
+   "resumen": "Defiende Bilbao de una invasión alienígena en \"Invasion Bilbao\", una experiencia de acción en Realidad Virtual. Lucha en lugares emblemáticos de la ciudad, recomendado para grupos y mayores de 10 años."
+  },
+  "en": {
+   "titulo": "Invasion Bilbao: Fight Aliens in Virtual Reality",
+   "resumen": "Defend Bilbao from an alien invasion in \"Invasion Bilbao\", an action-packed Virtual Reality experience. Battle through iconic city locations, recommended for groups and ages 10+."
+  },
+  "temas": [
+   "pantalla",
+   "deporte",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "8df9e98028": {
+  "id": "04a623b1a0",
+  "es": {
+   "titulo": "Colección Museográfica de Javier Ciga en Pamplona",
+   "resumen": "Pamplona alberga la Colección Museográfica de Javier Ciga, con 133 obras del pintor. La exposición recorre su realismo social y su militancia política, ofreciendo reflexión y goce artístico."
+  },
+  "en": {
+   "titulo": "Javier Ciga Museum Collection in Pamplona",
+   "resumen": "Pamplona hosts the Javier Ciga Museum Collection, featuring 133 works by the painter. The exhibition explores his social realism and political activism, offering reflection and artistic enjoyment."
+  },
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true
+ },
+ "27fbdc300e": {
+  "id": "d6c0d24f83",
+  "es": {
+   "titulo": "Exposición \"W74: Razón, Poder y Futuro\" sobre el Wolframio",
+   "resumen": "El Museo Laboratorium presenta \"W74: Razón, Poder y Futuro\", una exposición inmersiva sobre la historia, presente y futuro del wolframio, descubriendo la importancia de este material."
+  },
+  "en": {
+   "titulo": "Exhibition \"W74: Reason, Power and Future\" on Tungsten",
+   "resumen": "The Laboratorium Museum presents \"W74: Reason, Power and Future\", an immersive exhibition on the history, present, and future of tungsten, revealing the importance of this material."
+  },
+  "temas": [
+   "museos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "d04284666e": {
+  "id": "40224d042b",
+  "es": {
+   "titulo": "Exposición \"Itsas paleta\": Cuadros sobre el Mar",
+   "resumen": "Miembros del taller de arte Benito Barruteta presentan \"Itsas paleta\", una exposición de cuadros y fotografías que representan imágenes del mar, tanto cercanas como lejanas."
+  },
+  "en": {
+   "titulo": "Exhibition \"Itsas paleta\": Paintings of the Sea",
+   "resumen": "Members of the Benito Barruteta art workshop present \"Itsas paleta\", an exhibition of paintings and photographs depicting images of the sea, both near and far."
+  },
+  "temas": [
+   "cultura",
+   "naturaleza",
+   "agua"
+  ],
+  "a_cubierto": true
+ },
+ "cdbb2b2a29": {
+  "id": "493d7edb94",
+  "es": {
+   "titulo": "Donostia en Postales de Galarza: Evolución Urbana",
+   "resumen": "Explora la evolución urbanística y social de Donostia a través de \"Donostia en las postales de Galarza\". La exposición muestra imágenes de barrios, playas y parques de la ciudad hasta septiembre."
+  },
+  "en": {
+   "titulo": "Donostia in Galarza Postcards: Urban Evolution",
+   "resumen": "Explore the urban and social evolution of Donostia through \"Donostia in Galarza Postcards\". The exhibition showcases images of the city's neighborhoods, beaches, and parks until September."
+  },
+  "temas": [
+   "cultura",
+   "museos",
+   "rutas"
+  ],
+  "a_cubierto": true
+ },
+ "2b7bd56f7b": {
+  "id": "738ee7ca26",
+  "es": {
+   "titulo": "Exposición \"Tubo de Torre. Una pregunta de 12.000 años\"",
+   "resumen": "Visita la exposición \"Tubo de Torre. Una pregunta de 12.000 años\" en Ekainberri. Descubre una pieza excepcional del arte mueble paleolítico, decorada con grabados animales y humanos hace 12.000 años."
+  },
+  "en": {
+   "titulo": "Exhibition \"Torre Tube. A 12,000-Year-Old Question\"",
+   "resumen": "Visit the \"Torre Tube. A 12,000-Year-Old Question\" exhibition at Ekainberri. Discover an exceptional piece of Paleolithic portable art, decorated with animal and human engravings 12,000 years ago."
+  },
+  "temas": [
+   "museos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "600f49ee6c": {
+  "id": "95e9a1b98c",
+  "es": {
+   "titulo": "Exposición Fotográfica Clubes Deportivos San Andrés",
+   "resumen": "Con motivo del 20 aniversario del polideportivo de San Andrés, se inaugura una exposición fotográfica cedida por clubes de gimnasia, bádminton, tenis de mesa, hockey subacuático y natación sincronizada."
+  },
+  "en": {
+   "titulo": "Photographic Exhibition of Sports Clubs at San Andrés",
+   "resumen": "To celebrate the 20th anniversary of the San Andrés sports center, a photographic exhibition featuring clubs for gymnastics, badminton, table tennis, underwater hockey, and synchronized swimming is inaugurated."
+  },
+  "temas": [
+   "deporte",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "564990a12a": {
+  "id": "25fb82ff76",
+  "es": {
+   "titulo": "Concurso de Poesía Donostia Kultura 2026",
+   "resumen": "Participa en el 10º Concurso de Poesía Donostia Kultura, dirigido a autores menores de 35 años. El premio incluye 1.000€, publicación y participación en recitales."
+  },
+  "en": {
+   "titulo": "Donostia Kultura Poetry Contest 2026",
+   "resumen": "Enter the 10th Donostia Kultura Poetry Contest, aimed at authors under 35. The prize includes €1,000, publication, and participation in recitals."
+  },
+  "temas": [
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": null
+ },
+ "26d296954b": {
+  "id": "fa41e83a3f",
+  "es": {
+   "titulo": "Curso Gratuito Artes Escénicas Euskadi: Gestión y Derechos",
+   "resumen": "Profesionales de las artes escénicas con vinculación a Euskadi pueden acceder a un curso online gratuito sobre gestión de creaciones, derechos de autoría, streaming y licencias."
+  },
+  "en": {
+   "titulo": "Free Course for Performing Arts Professionals in Euskadi",
+   "resumen": "Performing arts professionals connected to Euskadi can access a free online course on managing creations, copyright, streaming, and licensing."
+  },
+  "temas": [
+   "cultura",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "fde78990c2": {
+  "id": "5db49f3575",
+  "es": {
+   "titulo": "Exposición \"Noúmeno\" de Nori Ushijima en Donostia",
+   "resumen": "La exposición \"Noúmeno\" de Nori Ushijima presenta 32 obras que abarcan cuatro décadas, explorando la conexión entre lo visible y lo invisible a través de una técnica mixta de fresco y encáustica."
+  },
+  "en": {
+   "titulo": "\"Noumeno\" Exhibition by Nori Ushijima in Donostia",
+   "resumen": "The \"Noumeno\" exhibition by Nori Ushijima features 32 works spanning four decades, exploring the connection between the visible and invisible through a mixed technique of fresco and encaustic."
+  },
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true
+ },
+ "051f04d882": {
+  "id": "9b27a15a8e",
+  "es": {
+   "titulo": "Exposición \"Montejurra 1976-2026: El Trazo de la Memoria\"",
+   "resumen": "El Museo del Carlismo presenta \"Montejurra 1976-2026: El Trazo de la Memoria\", una exposición que dialoga entre las obras de Joaquín Resano (1976) y Nicolás Aznárez (2026) sobre la tragedia de Montejurra."
+  },
+  "en": {
+   "titulo": "Exhibition \"Montejurra 1976-2026: The Stroke of Memory\"",
+   "resumen": "The Carlist Museum presents \"Montejurra 1976-2026: The Stroke of Memory\", an exhibition that dialogues between the works of Joaquín Resano (1976) and Nicolás Aznárez (2026) on the Montejurra tragedy."
+  },
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true
+ },
+ "b4579dda65": {
+  "id": "0ec4132e58",
+  "es": {
+   "titulo": "Gazte Artea Ezkerraldean 2026: Jóvenes Artistas",
+   "resumen": "La XIV edición de Gazte Artea Ezkerraldean recorre Portugalete, Barakaldo, Sestao y Santurtzi hasta enero de 2027, mostrando pintura, escultura y propuestas de cuatro jóvenes artistas locales."
+  },
+  "en": {
+   "titulo": "Gazte Artea Ezkerraldean 2026: Young Artists",
+   "resumen": "The 14th edition of Gazte Artea Ezkerraldean tours Portugalete, Barakaldo, Sestao, and Santurtzi until January 2027, showcasing painting, sculpture, and works by four emerging local artists."
+  },
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true
+ },
+ "703873fd01": {
+  "id": "492057b6f8",
+  "es": {
+   "titulo": "Talleres Abiertos \"Bor-Bor\" en el Museo (Oct-Dic 2026)",
+   "resumen": "El museo ofrece talleres familiares los domingos de octubre a diciembre: \"Bor-Bor\" invita a explorar el arte contemporáneo con técnicas como collage, frottage y prácticas botánicas."
+  },
+  "en": {
+   "titulo": "\"Bor-Bor\" Open Weekend Workshops at the Museum (Oct-Dec 2026)",
+   "resumen": "The museum offers family workshops on Sundays from October to December: \"Bor-Bor\" invites participants to explore contemporary art through techniques like collage, frottage, and botanical practices."
+  },
+  "temas": [
+   "ninos",
+   "cultura",
+   "actividades"
+  ],
+  "a_cubierto": true
+ },
+ "0db83aaa56": {
+  "id": "f6444d3324",
+  "es": {
+   "titulo": "Divulgación Científica \"Arkeologi Museoa: Koadernoak\"",
+   "resumen": "Los \"Cuadernos del Arkeologi\" son una iniciativa de divulgación científica que acerca al público trabajos del museo sobre arte, industria prehistórica, necrópolis y la investigación en museos."
+  },
+  "en": {
+   "titulo": "Scientific Outreach \"Arkeologi Museoa: Koadernoak\"",
+   "resumen": "The \"Arkeologi Notebooks\" are a scientific outreach initiative that brings museum work on art, prehistoric industry, necropolises, and museum research to the public."
+  },
+  "temas": [
+   "museos",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "b983171f78": {
+  "id": "4fd9edac6d",
+  "es": {
+   "titulo": "Exposición \"Un día precioso para el apocalipsis\" de Ramón Churruca",
+   "resumen": "Ramón Churruca presenta \"Un día precioso para el Apocalipsis\" en Getxo hasta diciembre. Una exposición que juega con la idea de un apocalipsis sereno y luminoso, explorando la belleza en la quietud."
+  },
+  "en": {
+   "titulo": "Exhibition \"A Beautiful Day for the Apocalypse\" by Ramón Churruca",
+   "resumen": "Ramón Churruca presents \"A Beautiful Day for the Apocalypse\" in Getxo until December. An exhibition that plays with the idea of a serene and luminous apocalypse, exploring beauty in stillness."
+  },
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true
+ },
+ "b76fd45462": {
+  "id": "2ba6aaad5a",
+  "es": {
+   "titulo": "Collages Vintage de AnaLy Castro en Pamplona",
+   "resumen": "La Biblioteca Pública Yamaguchi acoge la exposición de Collages Vintage de AnaLy Castro. La creadora, con más de 17 años de experiencia, presenta su trabajo en formato tradicional y digital."
+  },
+  "en": {
+   "titulo": "Vintage Collages by AnaLy Castro in Pamplona",
+   "resumen": "The Yamaguchi Public Library hosts the Vintage Collages exhibition by AnaLy Castro. The artist, with over 17 years of experience, presents her work in both traditional and digital formats."
+  },
+  "temas": [
+   "cultura",
+   "libros"
+  ],
+  "a_cubierto": true
+ },
+ "73a33bc78e": {
+  "id": "465bb3d0d0",
+  "es": {
+   "titulo": "Exposición \"Bidaia emozionala zeramikan\" de Iñaki Jauregialtzo",
+   "resumen": "La Casa de Cultura Clara Campoamor presenta \"Bidaia emozionala zeramikan\", una exposición de Iñaki Jauregialtzo que estará disponible durante todo el mes de diciembre."
+  },
+  "en": {
+   "titulo": "Exhibition \"Bidaia emozionala zeramikan\" by Iñaki Jauregialtzo",
+   "resumen": "The Clara Campoamor Cultural Center presents \"Bidaia emozionala zeramikan\", an exhibition by Iñaki Jauregialtzo, available throughout December."
+  },
+  "temas": [
+   "cultura",
+   "museos"
+  ],
+  "a_cubierto": true
+ },
+ "831f0a7557": {
+  "id": "620408f849",
+  "es": {
+   "titulo": "Concurso Fotografía Matemática \"Azaroa, Zientziaroa 2026\"",
+   "resumen": "Participa en el Concurso Internacional de Fotografía Matemática \"Azaroa, Zientziaroa 2026\" hasta el 31 de diciembre. Las imágenes premiadas se expondrán itinerantemente."
+  },
+  "en": {
+   "titulo": "Mathematical Photography Contest \"Azaroa, Zientziaroa 2026\"",
+   "resumen": "Enter the \"Azaroa, Zientziaroa 2026\" International Mathematical Photography Contest until December 31st. Award-winning images will be part of a traveling exhibition."
+  },
+  "temas": [
+   "cultura",
+   "pantalla",
+   "actividades"
+  ],
+  "a_cubierto": null
+ },
+ "745af6e56a": {
+  "id": "1b03756e3d",
+  "es": {
+   "titulo": "Cine Infantil: Proyección de \"Frozen\"",
+   "resumen": "Disfruta de una proyección gratuita de la película infantil \"Frozen\" en el Centro Cultural Aiete. Una aventura helada para toda la familia."
+  },
+  "en": {
+   "titulo": "Children's Cinema: Screening of \"Frozen\"",
+   "resumen": "Enjoy a free screening of the children's film \"Frozen\" at the Aiete Cultural Center. An icy adventure for the whole family."
+  },
+  "temas": [
+   "ninos",
+   "pantalla"
+  ],
+  "a_cubierto": true
+ },
+ "c976dc1648": {
+  "id": "fb4b15f2fe",
+  "es": {
+   "titulo": "Programa de Navidad 2026-2027 de Lekeitio",
+   "resumen": "Lekeitio celebra la Navidad con un programa de actividades que se desarrollará del 1 al 30 de diciembre, ofreciendo eventos para disfrutar de las fiestas."
+  },
+  "en": {
+   "titulo": "Christmas Program 2026-2027 in Lekeitio",
+   "resumen": "Lekeitio celebrates Christmas with a program of activities running from December 1st to 30th, offering events to enjoy the festive season."
+  },
+  "temas": [
+   "navidad",
+   "fiestas",
+   "cultura"
+  ],
+  "a_cubierto": true
+ },
+ "52e5f1c77c": {
+  "id": "f84cc99bb9",
+  "es": {
+   "titulo": "Kultur Gabonak 2026-2027: Navidad Cultural en Bilbao",
+   "resumen": "Bilbao celebra \"Kultur Gabonak\", un programa navideño con más de 40 actividades gratuitas en diciembre: conciertos, teatro, romerías y más, para todos los públicos en todos los barrios."
+  },
+  "en": {
+   "titulo": "Kultur Gabonak 2026-2027: Cultural Christmas in Bilbao",
+   "resumen": "Bilbao celebrates \"Kultur Gabonak\", a Christmas program with over 40 free events in December: concerts, theater, traditional dances, and more, for all audiences across all neighborhoods."
+  },
+  "temas": [
+   "navidad",
+   "cultura",
+   "musica",
+   "fiestas"
+  ],
+  "a_cubierto": true
+ },
+ "54f66851c3": {
+  "id": "200ae81890",
+  "es": {
+   "titulo": "Talleres \"JoLabs\" para Niños en Donostia (Vacaciones)",
+   "resumen": "JoLabs ofrece talleres creativos de arte y tecnología para niños de 8 a 12 años en Donostia durante las vacaciones. Experimenta con collage, textil, fotografía y sonido."
+  },
+  "en": {
+   "titulo": "\"JoLabs\" Workshops for Children in Donostia (Holidays)",
+   "resumen": "JoLabs offers creative art and technology workshops for children aged 8-12 in Donostia during the holidays. Experiment with collage, textiles, photography, and sound."
+  },
+  "temas": [
+   "ninos",
+   "actividades",
+   "pantalla"
+  ],
+  "a_cubierto": true
  }
 }

@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-31T12:20:52.926Z",
+  "generated": "2026-12-31T13:33:46.644Z",
   "today": "2026-12-31",
-  "events": 16035,
+  "events": 16047,
   "review": 16,
   "ai": {
-    "calls": 0,
-    "seconds": 33,
+    "calls": 14,
+    "seconds": 234,
     "tripped": false
   },
   "sources": [
@@ -101,9 +101,9 @@
     },
     {
       "id": "prensa-hoy-culturas",
-      "status": "ok",
-      "count": 4,
-      "candidatos": true
+      "nombre": "Hoy (Culturas)",
+      "status": "error",
+      "detail": "HTTP 403 en https://www.hoy.es/rss/2.0/?section=culturas"
     },
     {
       "id": "prensa-elcorreo-culturas",
@@ -137,9 +137,9 @@
     },
     {
       "id": "prensa-elcomercio-culturas",
-      "status": "ok",
-      "count": 7,
-      "candidatos": true
+      "nombre": "El Comercio (Culturas)",
+      "status": "error",
+      "detail": "HTTP 403 en https://www.elcomercio.es/rss/2.0/?section=culturas"
     },
     {
       "id": "prensa-larioja-culturas",
