@@ -1,11 +1,11 @@
 {
-  "generated": "2027-01-01T12:50:09.894Z",
+  "generated": "2027-01-01T14:00:48.832Z",
   "today": "2027-01-01",
-  "events": 16103,
+  "events": 16114,
   "review": 16,
   "ai": {
-    "calls": 0,
-    "seconds": 33,
+    "calls": 12,
+    "seconds": 168,
     "tripped": false
   },
   "sources": [
@@ -54,13 +54,13 @@
     {
       "id": "prensa-elpais-cultura",
       "status": "ok",
-      "count": 12,
+      "count": 13,
       "candidatos": true
     },
     {
       "id": "prensa-lavanguardia-cultura",
       "status": "ok",
-      "count": 19,
+      "count": 20,
       "candidatos": true
     },
     {
