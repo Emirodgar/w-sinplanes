@@ -136,33 +136,6 @@
   "a_cubierto": true,
   "confianza": 0.82
  },
- "515e49def5": {
-  "url": "https://www.laverdad.es/culturas/ecos-festival-celebra-decima-edicion-municipios-sierra-20261019190524-nt.html",
-  "fuente": "La Verdad (Culturas)",
-  "src": "prensa-laverdad-culturas",
-  "publicado": "2026-10-19",
-  "es_plan": true,
-  "titulo": "Ecos Festival en Sierra Espuña",
-  "resumen": "Del 30 de octubre al 21 de noviembre, seis conciertos recorren Aledo, Totana, Mula, Pliego, Alhama de Murcia y Librilla en la décima edición del festival.",
-  "en": {
-   "titulo": "Ecos Festival in Sierra Espuña",
-   "resumen": "From 30 October to 21 November, six concerts tour Aledo, Totana, Mula, Pliego, Alhama de Murcia and Librilla in the festival's tenth edition."
-  },
-  "inicio": "2026-10-30",
-  "fin": "2026-11-21",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Totana",
-  "provincia": "Murcia",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
  "557c73d538": {
   "url": "https://www.20minutos.es/musica/solo-casa-llega-madrid-con-un-concierto-sinfonico-para-revivir-clasico-navideno-pantalla-gigante_7050915_0.html",
   "fuente": "20minutos (Cultura)",
@@ -808,34 +781,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "f5d36a6e33": {
-  "url": "https://www.lavanguardia.com/cultura/20261024/11667493/artista-mariaelena-roque.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-10-24",
-  "es_plan": true,
-  "titulo": "Exposición de Mariaelena Roque en Galería Rocío Santa Cruz",
-  "resumen": "La galería Rocío Santa Cruz presenta una exposición de la artista plástica Mariaelena Roque, conocida por sus colaboraciones escenográficas. La muestra explora ejes como la prostitución y sigue la línea de exposiciones anteriores.",
-  "en": {
-   "titulo": "Mariaelena Roque Exhibition at Rocío Santa Cruz Gallery",
-   "resumen": "The Rocío Santa Cruz gallery presents an exhibition by visual artist Mariaelena Roque, known for her scenographic collaborations. The show explores themes such as prostitution and follows the line of previous exhibitions."
-  },
-  "inicio": "2026-10-24",
-  "fin": "2026-11-21",
-  "hora": null,
-  "lugar": "Galería Rocío Santa Cruz",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "museos"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
  "e708a2afb7": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/10/24/concurso-musical-pop-rock-busca-zaragoza-sus-semifinalistas-2062457.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -1453,35 +1398,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.5
- },
- "20bbc64a1a": {
-  "url": "https://www.ideal.es/culturas/cleopatra-frida-kahlo-mujeres-hicieron-historia-toman-20261028131838-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-10-28",
-  "es_plan": true,
-  "titulo": "Espectáculo 'Mujeres de Historia' en Granada",
-  "resumen": "El espectáculo 'Mujeres de Historia', que recupera las vidas de grandes figuras femeninas a través de danza, música y teatro, llega a Granada el sábado 21 de noviembre.",
-  "en": {
-   "titulo": "'Mujeres de Historia' show in Granada",
-   "resumen": "The show 'Mujeres de Historia', which revisits the lives of great female figures through dance, music, and theater, arrives in Granada on Saturday, November 21st."
-  },
-  "inicio": "2026-11-21",
-  "fin": "2026-11-21",
-  "hora": null,
-  "lugar": "Teatro Isabel la Católica",
-  "municipio": "Granada",
-  "provincia": "Granada",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "musica",
-   "actividades"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
  },
  "26936f6196": {
   "url": "https://www.ideal.es/culturas/almeria/cajamar-classijazz-impulsan-produccion-propia-lelisir-damore-20261028140741-nt.html",
@@ -2232,33 +2148,6 @@
   "temas": [
    "cultura",
    "museos"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
- "779472b56c": {
-  "url": "https://www.larioja.com/culturas/logrono-noviembre-encuentro-cultura-rioja-20261102131534-nt.html",
-  "fuente": "La Rioja (Culturas)",
-  "src": "prensa-larioja-culturas",
-  "publicado": "2026-11-02",
-  "es_plan": true,
-  "titulo": "III Encuentro de la Cultura de La Rioja en Logroño",
-  "resumen": "Logroño acogerá los días 20 y 21 de noviembre el III Encuentro de la Cultura de La Rioja, un foro para compartir experiencias y retos del sector cultural.",
-  "en": {
-   "titulo": "III Meeting of La Rioja Culture in Logroño",
-   "resumen": "Logroño will host the III Meeting of La Rioja Culture on November 20th and 21st, a forum to share experiences and challenges in the cultural sector."
-  },
-  "inicio": "2026-11-20",
-  "fin": "2026-11-21",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Logroño",
-  "provincia": "La Rioja",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura"
   ],
   "a_cubierto": null,
   "confianza": 0.9
@@ -3580,34 +3469,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "d5bcc7fd39": {
-  "url": "https://www.eldiariomontanes.es/culturas/escritor-alejandro-gandara-cerrara-encuentros-2026-torre-20261108080935-nt.html",
-  "fuente": "El Diario Montañés (Culturas)",
-  "src": "prensa-diariomontanes-culturas",
-  "publicado": "2026-11-08",
-  "es_plan": true,
-  "titulo": "Alejandro Gándara cierra los encuentros 2026 de la Torre de Don Borja",
-  "resumen": "El escritor Alejandro Gándara clausurará los encuentros 2026 de la Torre de Don Borja el día 21 en Santillana, conversando sobre su trayectoria y su obra 'Los textos robados a la felicidad'.",
-  "en": {
-   "titulo": "Alejandro Gándara closes the 2026 encounters at Torre de Don Borja",
-   "resumen": "Writer Alejandro Gándara will close the 2026 encounters at Torre de Don Borja on the 21st in Santillana, discussing his career and his work 'Los textos robados a la felicidad'."
-  },
-  "inicio": "2026-11-21",
-  "fin": "2026-11-21",
-  "hora": null,
-  "lugar": "Torre de Don Borja",
-  "municipio": "Santillana del Mar",
-  "provincia": "Cantabria",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "libros"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
  "01b7206738": {
   "url": "https://www.larioja.com/culturas/auditorio-logrono-noviembre-concierto-solidario-proyecto-hombre-20261108110339-nt.html",
   "fuente": "La Rioja (Culturas)",
@@ -4336,35 +4197,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "25b891b1af": {
-  "url": "https://www.20minutos.es/libros/escucha-como-genero-literario-sonara-festival-poetas-2026-casa-encendida-madrid_7059388_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-11-12",
-  "es_plan": true,
-  "titulo": "Festival POETAS 2026 en La Casa Encendida, Madrid",
-  "resumen": "La 21ª edición del festival POETAS se celebrará en La Casa Encendida de Madrid los días 20 y 21 de noviembre, centrándose en la escucha como género literario con 19 proyectos escénicos que fusionan poesía, música y artes vivas.",
-  "en": {
-   "titulo": "POETAS 2026 Festival at La Casa Encendida, Madrid",
-   "resumen": "The 21st edition of the POETAS festival will take place at La Casa Encendida in Madrid on November 20 and 21, focusing on listening as a literary genre with 19 performance projects blending poetry, music, and live arts."
-  },
-  "inicio": "2026-11-20",
-  "fin": "2026-11-21",
-  "hora": null,
-  "lugar": "La Casa Encendida",
-  "municipio": "Madrid",
-  "provincia": "Madrid",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "musica",
-   "libros"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
  "e3cbf7a735": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/12/sagrada-familia-inaugura-escultura-colaborado-presos-cataluna-2068015.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -4840,34 +4672,6 @@
   "temas": [
    "cultura",
    "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "f2f5f807a1": {
-  "url": "https://www.ara.cat/llengua/portar-gel-laba-vol-dir-no-integrat-parlen-catalans-fills-d-immigrants_130_5908250.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-11-14",
-  "es_plan": true,
-  "titulo": "Congreso MigrAccions en Barcelona",
-  "resumen": "El Ateneu Barcelonès acoge el congreso MigrAccions del 19 al 21 de noviembre. El evento aborda la cohesión social y los efectos de los cambios demográficos en Catalunya.",
-  "en": {
-   "titulo": "MigrAccions Congress in Barcelona",
-   "resumen": "The Ateneu Barcelonès hosts the MigrAccions congress from November 19th to 21st. The event addresses social cohesion and the effects of demographic changes in Catalonia."
-  },
-  "inicio": "2026-11-19",
-  "fin": "2026-11-21",
-  "hora": null,
-  "lugar": "Ateneu Barcelonès",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "actividades"
   ],
   "a_cubierto": null,
   "confianza": 0.85
@@ -5379,62 +5183,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "cb3ecffd76": {
-  "url": "https://www.ideal.es/culturas/jaen/banda-musica-blanco-najera-celebra-anos-gran-20261113212816-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-15",
-  "es_plan": true,
-  "titulo": "Concierto 20 aniversario Banda Blanco Nájera en Jaén",
-  "resumen": "La Banda de Música Blanco Nájera celebra sus 20 años con un concierto en la Universidad de Jaén el 21 de noviembre a las 19:30 horas en el Aula Magna del Campus de Las Lagunillas.",
-  "en": {
-   "titulo": "20th Anniversary Concert of Banda Blanco Nájera in Jaén",
-   "resumen": "The Blanco Nájera Music Band celebrates its 20th anniversary with a concert at the University of Jaén on November 21st at 7:30 PM in the Aula Magna of the Las Lagunillas Campus."
-  },
-  "inicio": "2026-11-21",
-  "fin": "2026-11-21",
-  "hora": "19:30",
-  "lugar": "Aula Magna del Campus de Las Lagunillas",
-  "municipio": "Jaén",
-  "provincia": "Jaén",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "musica"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.95
- },
- "1d8e741b96": {
-  "url": "https://www.laverdad.es/culturas/manuel-perez-estrena-estudio-tres-plantas-rincon-20261114150147-nt.html",
-  "fuente": "La Verdad (Culturas)",
-  "src": "prensa-laverdad-culturas",
-  "publicado": "2026-11-15",
-  "es_plan": true,
-  "titulo": "Manuel Pérez estrena estudio artístico en Rincón de Seca",
-  "resumen": "El pintor y escultor Manuel Pérez inaugura su nuevo estudio de tres plantas en Rincón de Seca el próximo sábado 21 de noviembre. El espacio servirá como taller y galería.",
-  "en": {
-   "titulo": "Manuel Pérez opens new art studio in Rincón de Seca",
-   "resumen": "Painter and sculptor Manuel Pérez inaugurates his new three-story studio in Rincón de Seca next Saturday, November 21st. The space will serve as a workshop and gallery."
-  },
-  "inicio": "2026-11-21",
-  "fin": "2026-11-21",
-  "hora": null,
-  "lugar": "Estudio artístico",
-  "municipio": "Murcia",
-  "provincia": "Murcia",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "actividades"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.95
- },
  "9213e006ce": {
   "url": "https://www.europapress.es/cultura/noticia-trabajos-traslado-pinturas-profanas-sijena-huesca-comienzan-martes-20261117072153.html",
   "fuente": "Europa Press (Cultura)",
@@ -5514,34 +5262,6 @@
   "precio": null,
   "temas": [
    "musica",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "a51ee32300": {
-  "url": "https://www.lavanguardia.com/cultura/20261117/11685900/juegos-hambre-amanecer-cosecha-siembra-semilla-revolucion-panem.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-17",
-  "es_plan": true,
-  "titulo": "Estreno de 'Los juegos del hambre. Amanecer en la cosecha'",
-  "resumen": "Se estrena la precuela cinematográfica 'Los juegos del hambre. Amanecer en la cosecha', ambientada 24 años antes de la historia original y rodada parcialmente en Asturias.",
-  "en": {
-   "titulo": "Premiere of 'The Hunger Games. The Ballad of Songbirds & Snakes'",
-   "resumen": "The prequel film 'The Hunger Games. The Ballad of Songbirds & Snakes' premieres, set 24 years before the original story and partially filmed in Asturias."
-  },
-  "inicio": "2026-11-21",
-  "fin": "2026-11-21",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": "Asturias",
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "pantalla",
    "cultura"
   ],
   "a_cubierto": null,
@@ -5799,35 +5519,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "08a5671128": {
-  "url": "https://www.ideal.es/culturas/jaen/musica-directo-gastronomia-unen-fin-semana-jaen-20261117134819-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-17",
-  "es_plan": true,
-  "titulo": "II Sardinada Solidaria en Jaén",
-  "resumen": "La música en directo y la gastronomía se unen en la II Sardinada Solidaria este sábado, 21 de noviembre, en el Parque de la Concordia de Jaén. La recaudación será para Manos Unidas.",
-  "en": {
-   "titulo": "II Solidarity Sardine Festival in Jaén",
-   "resumen": "Live music and gastronomy unite at the II Solidarity Sardine Festival this Saturday, November 21st, in Jaén's Parque de la Concordia. Proceeds will go to Manos Unidas."
-  },
-  "inicio": "2026-11-21",
-  "fin": "2026-11-21",
-  "hora": "12:00",
-  "lugar": "Parque de la Concordia",
-  "municipio": "Jaén",
-  "provincia": "Jaén",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica",
-   "gastronomia",
-   "fiestas"
-  ],
-  "a_cubierto": false,
-  "confianza": 0.85
- },
  "771fb2181a": {
   "url": "https://www.diariovasco.com/culturas/musica/secretos-daran-concierto-kursaal-proxima-primavera-dentro-20261117122311-nt.html",
   "fuente": "El Diario Vasco (Culturas)",
@@ -6082,34 +5773,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "8954b7e5bf": {
-  "url": "https://www.20minutos.es/libros/festival-literario-rosa-negro-que-dirige-marta-robles-regresa-con-nuevo-escenario-ser-humano-pide-amor-hasta-que-muere_7060381_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-11-18",
-  "es_plan": true,
-  "titulo": "Festival literario 'Rosa&Negro' en Madrid",
-  "resumen": "La tercera edición del festival literario 'Rosa&Negro' se celebra en Carabanchel (Madrid) del 19 al 21 de noviembre, reuniendo a más de 30 escritores.",
-  "en": {
-   "titulo": "'Rosa&Negro' literary festival in Madrid",
-   "resumen": "The third edition of the 'Rosa&Negro' literary festival takes place in Carabanchel (Madrid) from November 19 to 21, bringing together over 30 writers."
-  },
-  "inicio": "2026-11-19",
-  "fin": "2026-11-21",
-  "hora": null,
-  "lugar": "Centro Cultural Fernando Lázaro Carreter",
-  "municipio": "Madrid",
-  "provincia": "Madrid",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "libros"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
  "bfe61e7878": {
   "url": "https://www.lavanguardia.com/cultura/20261118/11687131/museo-dali-figueres-expone-retrato-artista-hizo-madre-16-anos.html",
   "fuente": "La Vanguardia (Cultura)",
@@ -6192,62 +5855,6 @@
    "libros"
   ],
   "a_cubierto": null,
-  "confianza": 0.9
- },
- "9d2e31faec": {
-  "url": "https://www.lavanguardia.com/cultura/20261118/11686861/vicent-enric-belda-josep-maria-fulquet-premios-literarios-gandia-mirada-compartida.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-18",
-  "es_plan": true,
-  "titulo": "Premios literarios de Gandia",
-  "resumen": "Vicent Enric Belda y Josep Maria Fulquet recibirán este viernes los premios literarios de Gandia en el palacio Ducal, reconociendo sus obras sobre la posguerra franquista.",
-  "en": {
-   "titulo": "Gandia literary awards",
-   "resumen": "Vicent Enric Belda and Josep Maria Fulquet will receive the Gandia literary awards this Friday at the Ducal Palace, recognizing their works on the Francoist post-war period."
-  },
-  "inicio": "2026-11-21",
-  "fin": "2026-11-21",
-  "hora": null,
-  "lugar": "Palacio Ducal",
-  "municipio": "Gandia",
-  "provincia": "Valencia",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "libros",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
- },
- "5de87c7b81": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/18/comedia-teatral-53-domingos-cesc-gay-llega-olimpia-huesca-doble-sesion-2069672.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-18",
-  "es_plan": true,
-  "titulo": "La comedia '53 domingos' de Cesc Gay llega al Olimpia de Huesca",
-  "resumen": "La obra teatral '53 domingos', escrita y dirigida por Cesc Gay, se representará en el Teatro Olimpia de Huesca el viernes 20 y sábado 21 de noviembre a las 20:30. Las entradas tienen un precio de 28 € en venta anticipada.",
-  "en": {
-   "titulo": "Cesc Gay's Comedy '53 Domingos' Arrives at Olimpia Theater in Huesca",
-   "resumen": "The play '53 Domingos', written and directed by Cesc Gay, will be performed at the Olimpia Theater in Huesca on Friday, November 20th, and Saturday, November 21st, at 8:30 PM. Advance tickets cost €28."
-  },
-  "inicio": "2026-11-20",
-  "fin": "2026-11-21",
-  "hora": "20:30",
-  "lugar": "Teatro Olimpia",
-  "municipio": "Huesca",
-  "provincia": "Huesca",
-  "ambito": "local",
-  "gratis": false,
-  "precio": "28 € en venta anticipada",
-  "temas": [
-   "cultura",
-   "actividades"
-  ],
-  "a_cubierto": true,
   "confianza": 0.9
  },
  "8be19607c5": {
@@ -6442,33 +6049,6 @@
    "musica"
   ],
   "a_cubierto": null,
-  "confianza": 0.85
- },
- "7f9db0e005": {
-  "url": "https://www.lasprovincias.es/culturas/tv/wow-valencia-plataforma-television-emitira-sabado-directo-20261116003653-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-18",
-  "es_plan": true,
-  "titulo": "Combate de MMA en directo este sábado en Valencia",
-  "resumen": "La plataforma WOW 34 Valencia emitirá en directo este sábado un combate de MMA desde el Roig Arena. El evento busca repetir el éxito del pasado 11 de abril.",
-  "en": {
-   "titulo": "Live MMA fight this Saturday in Valencia",
-   "resumen": "The WOW 34 Valencia platform will broadcast live this Saturday an MMA fight from the Roig Arena. The event aims to repeat the success of last April 11th."
-  },
-  "inicio": "2026-11-21",
-  "fin": "2026-11-21",
-  "hora": null,
-  "lugar": "Roig Arena",
-  "municipio": "Valencia",
-  "provincia": "Valencia",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "deporte"
-  ],
-  "a_cubierto": true,
   "confianza": 0.85
  },
  "10a89098bf": {
@@ -6750,34 +6330,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "8e2a971a2f": {
-  "url": "https://www.lavanguardia.com/cultura/20261119/11682478/eduard-fernandez-el-mal-padre-tener-hijo-mas-dificil-bonito.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-19",
-  "es_plan": true,
-  "titulo": "Estreno de 'El mal padre' con Eduard Fernández",
-  "resumen": "Eduard Fernández protagoniza 'El mal padre', un drama familiar dirigido por Roberto Bueso que se estrena este viernes tras su paso por el festival de San Sebastián. La película narra la historia de un académico enfermo que reúne a sus hijos distanciados por Navidad.",
-  "en": {
-   "titulo": "Premiere of 'The Bad Father' starring Eduard Fernández",
-   "resumen": "Eduard Fernández stars in 'The Bad Father', a family drama directed by Roberto Bueso, premiering this Friday after its screening at the San Sebastián festival. The film tells the story of a sick academic who reunites his estranged children for Christmas."
-  },
-  "inicio": "2026-11-21",
-  "fin": "2026-11-21",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.75
  },
  "7d47d5b8fe": {
   "url": "https://www.ara.cat/cultura/art/vols-comencar-col-leccionar-art-setmana-l-art-t-ho-posa-facil_1_5914395.html",
@@ -7454,119 +7006,6 @@
   "a_cubierto": true,
   "confianza": 0.95
  },
- "29d6f19502": {
-  "url": "https://www.diariovasco.com/culturas/musica/catherine-russell-reivindica-linaje-clasico-jazz-sabado-20261120070939-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-11-20",
-  "es_plan": true,
-  "titulo": "Catherine Russell en concierto de jazz en el Kursaal",
-  "resumen": "Catherine Russell reivindica el jazz clásico este sábado en el Kursaal, repasando grandes estándares y blues de los años veinte, treinta y cuarenta.",
-  "en": {
-   "titulo": "Catherine Russell in jazz concert at Kursaal",
-   "resumen": "Catherine Russell celebrates classic jazz this Saturday at the Kursaal, performing great standards and blues from the 1920s, 30s, and 40s."
-  },
-  "inicio": "2026-11-21",
-  "fin": "2026-11-21",
-  "hora": null,
-  "lugar": "Kursaal",
-  "municipio": "Donostia/San Sebastián",
-  "provincia": "Gipuzkoa",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.95
- },
- "a0dcf19d71": {
-  "url": "https://www.diariovasco.com/culturas/musica/zahara-concierto-san-sebastian-dabadaba-20261120185255-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-11-20",
-  "es_plan": true,
-  "titulo": "Zahara presenta 'ZAHARAVE:lite' en Dabadaba",
-  "resumen": "La cantante Zahara lleva su faceta más techno y la versión de club de su espectáculo rave, 'ZAHARAVE:lite', a la pista de baile de Dabadaba este sábado.",
-  "en": {
-   "titulo": "Zahara presents 'ZAHARAVE:lite' at Dabadaba",
-   "resumen": "Singer Zahara brings her techno side and the club version of her rave show, 'ZAHARAVE:lite', to the Dabadaba dance floor this Saturday."
-  },
-  "inicio": "2026-11-21",
-  "fin": "2026-11-21",
-  "hora": null,
-  "lugar": "Dabadaba",
-  "municipio": "Donostia/San Sebastián",
-  "provincia": "Gipuzkoa",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura",
-   "fiestas"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.95
- },
- "74231eed83": {
-  "url": "https://www.20minutos.es/musica/rosalia-reina-absoluta-los40-music-awards-2026_7063002_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-11-21",
-  "es_plan": true,
-  "titulo": "Rosalía triunfa en los Los40 Music Awards 2026",
-  "resumen": "Rosalía se corona como la gran triunfadora de los Los40 Music Awards 2026, celebrados en Barcelona, al obtener cuatro galardones, incluyendo Artista Global del Año y Mejor Álbum por 'Lux'. La gala también reconoció a otros artistas nacionales e internacionales.",
-  "en": {
-   "titulo": "Rosalía triumphs at the Los40 Music Awards 2026",
-   "resumen": "Rosalía is crowned the big winner of the Los40 Music Awards 2026, held in Barcelona, taking home four awards, including Global Artist of the Year and Best Album for 'Lux'. The gala also recognized other national and international artists."
-  },
-  "inicio": "2026-11-21",
-  "fin": "2026-11-21",
-  "hora": null,
-  "lugar": "Palau Sant Jordi",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
- "d1d48ec5a4": {
-  "url": "https://elpais.com/cultura/2026-11-21/alberto-cortes-el-creador-escenico-de-culto-que-encarna-a-lorca-hay-que-tener-cuidado-para-no-mercantilizar-los-iconos.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-21",
-  "es_plan": true,
-  "titulo": "Alberto Cortés presenta sus trabajos en el Festival de Otoño",
-  "resumen": "El creador escénico Alberto Cortés presenta sus últimos trabajos en el Festival de Otoño en Madrid, antes de iniciar una gira europea por París. El artista, conocido por su enfoque vanguardista, encarna a Lorca.",
-  "en": {
-   "titulo": "Alberto Cortés presents his works at the Autumn Festival",
-   "resumen": "Stage creator Alberto Cortés presents his latest works at the Autumn Festival in Madrid before embarking on a European tour in Paris. The artist, known for his avant-garde approach, embodies Lorca."
-  },
-  "inicio": "2026-11-21",
-  "fin": "2026-11-21",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Madrid",
-  "provincia": "Madrid",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "musica"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.7
- },
  "f470596d63": {
   "url": "https://elpais.com/cultura/2026-11-21/cervantes-y-el-quijote-reviven-en-madrid-en-un-mundo-de-realidad-virtual-interactiva.html",
   "fuente": "El País (Cultura)",
@@ -7596,34 +7035,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "af496af301": {
-  "url": "https://www.lavanguardia.com/cultura/20261121/11689808/agnes-mateus-inunda-sangre-escenario-guerras-religion.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-21",
-  "es_plan": true,
-  "titulo": "La Veronal abre la Big Bang en Salt con 'Living & leaving'",
-  "resumen": "El festival Temporada Alta 2026 en Girona arranca su fase culminante, la Big Bang, con la actuación de La Veronal y su obra 'Living & leaving', que aborda las guerras de religión. El evento atrae a programadores internacionales.",
-  "en": {
-   "titulo": "La Veronal opens Big Bang in Salt with 'Living & leaving'",
-   "resumen": "The Temporada Alta 2026 festival in Girona begins its culminating phase, Big Bang, with La Veronal's performance of 'Living & leaving', which addresses religious wars. The event attracts international programmers."
-  },
-  "inicio": "2026-11-21",
-  "fin": "2026-11-21",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Salt",
-  "provincia": "Girona",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "musica"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
  "6e9aca4c5e": {
   "url": "https://www.lavanguardia.com/cultura/culturas/20261121/11686625/libro-pincha.html",
   "fuente": "La Vanguardia (Cultura)",
@@ -7651,118 +7062,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.7
- },
- "871b060834": {
-  "url": "https://www.ara.cat/cultura/musica/rosalia-triomfa-gran-festival-los40-music-awards_1_5918150.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-11-21",
-  "es_plan": true,
-  "titulo": "Rosalía triunfa en el gran festival de LOS40 Music Awards en Barcelona",
-  "resumen": "Rosalía es la gran protagonista de los LOS40 Music Awards celebrados en el Palau Sant Jordi de Barcelona, alzándose con cuatro premios, incluyendo Artista Global del Año y Mejor Álbum. La gala contó con la presencia de artistas nacionales e internacionales.",
-  "en": {
-   "titulo": "Rosalía triumphs at the LOS40 Music Awards festival in Barcelona",
-   "resumen": "Rosalía is the main star of the LOS40 Music Awards held at Palau Sant Jordi in Barcelona, winning four awards, including Global Artist of the Year and Best Album. The gala featured national and international artists."
-  },
-  "inicio": "2026-11-21",
-  "fin": "2026-11-21",
-  "hora": null,
-  "lugar": "Palau Sant Jordi",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
- "b8ed72961e": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/21/rosalia-su-lux-triunfan-barcelona-con-cuatro-galardones-los40-music-awards-2070577.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-21",
-  "es_plan": true,
-  "titulo": "Rosalía y su 'Lux' triunfan en Barcelona con cuatro galardones en Los40 Music Awards",
-  "resumen": "Rosalía ha sido reconocida en Barcelona con cuatro premios en Los40 Music Awards, incluyendo Artista Global del Año y Mejor Álbum por 'Lux'. La gala también premió a otros artistas internacionales y latinos.",
-  "en": {
-   "titulo": "Rosalía and her 'Lux' triumph in Barcelona with four awards at Los40 Music Awards",
-   "resumen": "Rosalía has been recognized in Barcelona with four awards at the Los40 Music Awards, including Global Artist of the Year and Best Album for 'Lux'. The gala also awarded other international and Latin artists."
-  },
-  "inicio": "2026-11-21",
-  "fin": "2026-11-21",
-  "hora": null,
-  "lugar": "Palau Sant Jordi",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
- "4f0568267b": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/21/paquito-d-rivera-jazz-es-algo-imposible-definir-pero-muy-facil-reconocer-2069350.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-21",
-  "es_plan": true,
-  "titulo": "Paquito D'Rivera actúa en el Festival de Jazz de Zaragoza",
-  "resumen": "El músico cubano Paquito D'Rivera actuará en trío este sábado 21 de noviembre a las 21:00 en la sala Multiusos del Auditorio de Zaragoza, dentro del XLIII Festival de Jazz.",
-  "en": {
-   "titulo": "Paquito D'Rivera performs at Zaragoza Jazz Festival",
-   "resumen": "Cuban musician Paquito D'Rivera will perform in a trio this Saturday, November 21st, at 9:00 PM in the Multiusos hall of the Zaragoza Auditorium, as part of the XLIII Jazz Festival."
-  },
-  "inicio": "2026-11-21",
-  "fin": "2026-11-21",
-  "hora": "21:00",
-  "lugar": "Sala Multiusos del Auditorio de Zaragoza",
-  "municipio": "Zaragoza",
-  "provincia": "Zaragoza",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
- "586ca4c070": {
-  "url": "https://www.ideal.es/culturas/almeria/tom-berenger-regresa-almeria-anos-despues-platoon-20261121142549-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-21",
-  "es_plan": true,
-  "titulo": "Tom Berenger recibe el Premio 'Almería, tierra de cine'",
-  "resumen": "El actor Tom Berenger recibirá este sábado el Premio 'Almería, tierra de cine' en Almería, 40 años después de su participación en 'Platoon'.",
-  "en": {
-   "titulo": "Tom Berenger receives the 'Almería, land of cinema' Award",
-   "resumen": "Actor Tom Berenger will receive the 'Almería, land of cinema' Award this Saturday in Almería, 40 years after his role in 'Platoon'."
-  },
-  "inicio": "2026-11-21",
-  "fin": "2026-11-21",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": "Almería",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
  },
  "b5eb5025d2": {
   "url": "https://www.ideal.es/culturas/jaen/rayo-barro-rinde-tributo-miguel-hernandez-museo-20261121133537-nt.html",
@@ -7792,88 +7091,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "07fcf83e40": {
-  "url": "https://www.elcorreo.com/culturas/drogas-baja-escenario-largo-tiempo-tras-concierto-20261121001452-nt.html",
-  "fuente": "El Correo (Culturas)",
-  "src": "prensa-elcorreo-culturas",
-  "publicado": "2026-11-21",
-  "es_plan": true,
-  "titulo": "Último concierto de El Drogas antes de un largo parón",
-  "resumen": "El músico El Drogas se despide de los escenarios por un tiempo indefinido tras su concierto este sábado en Bilbao. El evento marca el fin de una etapa antes de un descanso.",
-  "en": {
-   "titulo": "El Drogas' Last Concert Before a Long Hiatus",
-   "resumen": "Musician El Drogas bids farewell to the stage for an indefinite period after his concert this Saturday in Bilbao. The event marks the end of an era before a break."
-  },
-  "inicio": "2026-11-21",
-  "fin": "2026-11-21",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Bilbao",
-  "provincia": "Vizcaya",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "493ffb3a70": {
-  "url": "https://www.lasprovincias.es/culturas/tv/disney-estrena-fin-semana-tercera-temporada-series-20261120002011-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-21",
-  "es_plan": true,
-  "titulo": "Estreno de temporada de serie en Disney+",
-  "resumen": "Disney+ estrena este fin de semana los dos primeros episodios de la tercera temporada de una de sus series más populares, superando en audiencia a títulos de Marvel y Star Wars.",
-  "en": {
-   "titulo": "Series Season Premiere on Disney+",
-   "resumen": "Disney+ premieres the first two episodes of the third season of one of its most popular series this weekend, outperforming Marvel and Star Wars titles in viewership."
-  },
-  "inicio": "2026-11-21",
-  "fin": "2026-11-21",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "pantalla"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
- "6a320dd033": {
-  "url": "https://www.lasprovincias.es/culturas/tv/telecinco-emite-hoy-sabado-clasico-moderno-cine-20261120001943-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-21",
-  "es_plan": true,
-  "titulo": "Emisión de película de acción en Telecinco",
-  "resumen": "Telecinco emite este sábado un clásico moderno del cine de acción protagonizado por Denzel Washington. Se recomienda también consultar la programación de TDT.",
-  "en": {
-   "titulo": "Action Movie Broadcast on Telecinco",
-   "resumen": "Telecinco broadcasts a modern action film classic starring Denzel Washington this Saturday. Viewers are also advised to check TDT programming."
-  },
-  "inicio": "2026-11-21",
-  "fin": "2026-11-21",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "pantalla"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
  "9c7065fe8e": {
   "url": "https://www.laverdad.es/culturas/bob-pop-elige-region-murcia-despedir-exitosa-20261118070000-nt.html",
   "fuente": "La Verdad (Culturas)",
@@ -7900,62 +7117,6 @@
    "actividades"
   ],
   "a_cubierto": null,
-  "confianza": 0.9
- },
- "4295978e44": {
-  "url": "https://www.larioja.com/culturas/encuentro-cultura-reune-logrono-profesionales-empresas-asociaciones-20261121131959-nt.html",
-  "fuente": "La Rioja (Culturas)",
-  "src": "prensa-larioja-culturas",
-  "publicado": "2026-11-21",
-  "es_plan": true,
-  "titulo": "Encuentro de la Cultura en Logroño",
-  "resumen": "Logroño acoge el Encuentro de la Cultura, reuniendo a profesionales, empresas, asociaciones y administraciones para debatir sobre el sector.",
-  "en": {
-   "titulo": "Culture Meeting in Logroño",
-   "resumen": "Logroño hosts the Culture Meeting, bringing together professionals, companies, associations, and administrations to discuss the sector."
-  },
-  "inicio": "2026-11-21",
-  "fin": "2026-11-21",
-  "hora": null,
-  "lugar": "Riojafórum",
-  "municipio": "Logroño",
-  "provincia": "La Rioja",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "actividades"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "5294e938ef": {
-  "url": "https://www.larioja.com/culturas/madame-butterfly-levanta-telon-riojaforum-20261120093844-nt.html",
-  "fuente": "La Rioja (Culturas)",
-  "src": "prensa-larioja-culturas",
-  "publicado": "2026-11-21",
-  "es_plan": true,
-  "titulo": "Ópera 'Madame Butterfly' en Logroño",
-  "resumen": "La ópera 'Madame Butterfly' de Puccini se representa en Logroño este sábado a las 19:00 horas en Riojafórum, a cargo de la compañía Leonor Gago y la Ópera Nacional de Moldavia.",
-  "en": {
-   "titulo": "'Madame Butterfly' Opera in Logroño",
-   "resumen": "Puccini's opera 'Madame Butterfly' is performed in Logroño this Saturday at 7:00 PM at Riojafórum, by the Leonor Gago company and the National Opera of Moldova."
-  },
-  "inicio": "2026-11-21",
-  "fin": "2026-11-21",
-  "hora": "19:00",
-  "lugar": "Riojafórum",
-  "municipio": "Logroño",
-  "provincia": "La Rioja",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "musica"
-  ],
-  "a_cubierto": true,
   "confianza": 0.9
  },
  "578694ff32": {
@@ -8380,61 +7541,6 @@
   "a_cubierto": false,
   "confianza": 0.85
  },
- "ab59ea14a6": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/21/los-incombustibles-hombres-g-repasan-todos-sus-himnos-ante-un-graderio-extasiado-2070667.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-21",
-  "es_plan": true,
-  "titulo": "Hombres G en concierto en Zaragoza",
-  "resumen": "La banda Hombres G repasó sus grandes éxitos en el pabellón Príncipe Felipe de Zaragoza ante un público entregado. La gira 'Los mejores años de nuestra vida' colgó el cartel de 'no hay entradas'.",
-  "en": {
-   "titulo": "Hombres G in concert in Zaragoza",
-   "resumen": "The band Hombres G played their greatest hits at the Príncipe Felipe pavilion in Zaragoza to an enthusiastic audience. The 'Best Years of Our Lives' tour sold out."
-  },
-  "inicio": "2026-11-21",
-  "fin": "2026-11-21",
-  "hora": null,
-  "lugar": "Pabellón Príncipe Felipe",
-  "municipio": "Zaragoza",
-  "provincia": "Zaragoza",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "2c54935d6c": {
-  "url": "https://www.heraldo.es/ocio-y-cultura/fotos-concierto-hombres-g-zaragoza-2070724-1.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-21",
-  "es_plan": true,
-  "titulo": "Concierto de Hombres G en Zaragoza",
-  "resumen": "La gira 'Los mejores años de nuestra vida' de Hombres G llenó el pabellón Príncipe Felipe de Zaragoza este sábado.",
-  "en": {
-   "titulo": "Hombres G Concert in Zaragoza",
-   "resumen": "The 'Los mejores años de nuestra vida' tour by Hombres G filled the Príncipe Felipe pavilion in Zaragoza this Saturday."
-  },
-  "inicio": "2026-11-21",
-  "fin": "2026-11-21",
-  "hora": null,
-  "lugar": "Pabellón Príncipe Felipe",
-  "municipio": "Zaragoza",
-  "provincia": "Zaragoza",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
  "82811af51b": {
   "url": "https://www.elnortedecastilla.es/culturas/musica/ana-maria-valderrama-alba-ventura-cuarteto-ribera-20261120222133-nt.html",
   "fuente": "El Norte de Castilla (Culturas)",
@@ -8520,62 +7626,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "21cebaf70e": {
-  "url": "https://www.ideal.es/culturas/almeria/william-levy-regresa-fical-estreno-mundial-bajo-20261121191520-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-21",
-  "es_plan": true,
-  "titulo": "Estreno de 'Bajo un fuego' en Fical con William Levy",
-  "resumen": "William Levy presenta el estreno mundial de la película 'Bajo un fuego' en Fical, junto a su hija Kailey.",
-  "en": {
-   "titulo": "Premiere of 'Under a Fire' at Fical with William Levy",
-   "resumen": "William Levy presents the world premiere of the film 'Under a Fire' at Fical, alongside his daughter Kailey."
-  },
-  "inicio": "2026-11-21",
-  "fin": "2026-11-21",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "pantalla",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.8
- },
- "6afb5ab5e9": {
-  "url": "https://www.ideal.es/culturas/almeria/paula-echevarria-regresa-almeria-recibir-premio-almeria-20261121165840-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-21",
-  "es_plan": true,
-  "titulo": "Paula Echevarría recibe el Premio 'Almería, tierra de cine'",
-  "resumen": "Paula Echevarría regresa a Almería para recibir el Premio 'Almería, tierra de cine' y descubrir su estrella en Fical.",
-  "en": {
-   "titulo": "Paula Echevarría Receives 'Almería, Land of Cinema' Award",
-   "resumen": "Paula Echevarría returns to Almería to receive the 'Almería, Land of Cinema' Award and unveil her star at Fical."
-  },
-  "inicio": "2026-11-21",
-  "fin": "2026-11-21",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "pantalla",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.8
- },
  "04953bc6a7": {
   "url": "https://www.elcorreo.com/culturas/arte/anos-bilbaoarte-traves-obra-setenta-artistas-coleccion-20261119230149-nt.html",
   "fuente": "El Correo (Culturas)",
@@ -8604,62 +7654,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "62226df117": {
-  "url": "https://www.lasprovincias.es/culturas/musica/tardor-rompe-silencio-tres-anos-cantos-amor-20261121201657-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-21",
-  "es_plan": true,
-  "titulo": "Concierto de Tardor en Valencia",
-  "resumen": "La banda Tardor ofrece un concierto en Valencia, combinando sus temas clásicos con material de su próximo disco de 2027.",
-  "en": {
-   "titulo": "Tardor Concert in Valencia",
-   "resumen": "The band Tardor performs a concert in Valencia, mixing their classic songs with material from their upcoming 2027 album."
-  },
-  "inicio": "2026-11-21",
-  "fin": "2026-11-21",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Valencia",
-  "provincia": "Valencia",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "f076d2dae1": {
-  "url": "https://www.lasprovincias.es/culturas/apoteosis-cultura-japonesa-valencia-20261121171418-nt.html",
-  "fuente": "Las Provincias (Culturas)",
-  "src": "prensa-lasprovincias-culturas",
-  "publicado": "2026-11-21",
-  "es_plan": true,
-  "titulo": "Feria de anime y manga en Valencia",
-  "resumen": "Miles de personas asisten a la mayor feria de España de anime y manga en Valencia, con gran afluencia de público joven y cosplayers.",
-  "en": {
-   "titulo": "Anime and Manga Fair in Valencia",
-   "resumen": "Thousands of people attend Spain's largest anime and manga fair in Valencia, with a large turnout of young attendees and cosplayers."
-  },
-  "inicio": "2026-11-21",
-  "fin": "2026-11-21",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Valencia",
-  "provincia": "Valencia",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "fiestas",
-   "ninos"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
  "b21d85208c": {
   "url": "https://www.eldiariomontanes.es/culturas/pasos-desvios-arte-hoy-20261121153658-nt.html",
   "fuente": "El Diario Montañés (Culturas)",
@@ -8687,34 +7681,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "66187bbe03": {
-  "url": "https://www.larioja.com/culturas/maridaje-moda-vino-francoespanolas-logrono-20261121183411-nt.html",
-  "fuente": "La Rioja (Culturas)",
-  "src": "prensa-larioja-culturas",
-  "publicado": "2026-11-21",
-  "es_plan": true,
-  "titulo": "XII Mercado de la Moda y el Vino en Logroño",
-  "resumen": "La bodega Franco-Españolas en Logroño celebra su XII Mercado de la Moda y el Vino, con más de veinte expositores.",
-  "en": {
-   "titulo": "12th Fashion and Wine Market in Logroño",
-   "resumen": "The Franco-Españolas winery in Logroño celebrates its 12th Fashion and Wine Market, featuring over twenty exhibitors."
-  },
-  "inicio": "2026-11-21",
-  "fin": "2026-11-21",
-  "hora": null,
-  "lugar": "Bodega Franco-Españolas",
-  "municipio": "Logroño",
-  "provincia": "La Rioja",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "gastronomia",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
  },
  "4783193202": {
   "url": "https://www.20minutos.es/musica/leticia-sabater-lanza-su-tradicional-villancico-navideno-con-un-mensaje-sus-criticos-que-le-pique-que-se-rasque_7064542_0.html",
@@ -23359,13 +22325,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "7504c5caf4": {
-  "url": "https://www.20minutos.es/musica/virginia-bejar-nueva-directora-academia-musica-espana_7074683_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-12-17",
-  "es_plan": false
- },
  "c8a389c846": {
   "url": "https://www.20minutos.es/musica/beyonce-se-unira-jay-z-escenario-durante-espectaculo-medio-tiempo-super-bowl_7074651_0.html",
   "fuente": "20minutos (Cultura)",
@@ -23422,20 +22381,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "41662aba88": {
-  "url": "https://elpais.com/cultura/2026-12-17/banksy-reaparece-en-gales-con-un-mural-en-una-tienda-de-vapeadores.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-17",
-  "es_plan": false
- },
- "445d42468b": {
-  "url": "https://elpais.com/cultura/2026-12-17/el-auge-de-la-autoedicion-ventajas-polemicas-y-riesgos-de-un-fenomeno-al-alza.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-17",
-  "es_plan": false
  },
  "c3f294d5f7": {
   "url": "https://elpais.com/cultura/2026-12-17/las-peliculas-de-manolo-millares-cuando-el-gran-artista-de-la-abstraccion-conto-sus-inquietudes-con-una-camara.html",
@@ -23494,13 +22439,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "aeebdaa894": {
-  "url": "https://elpais.com/cultura/2026-12-17/de-fukuoka-al-niagara-juan-luis-guerra-convierte-ifema-en-una-fiesta-caribena.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-17",
-  "es_plan": false
- },
  "1773f00de9": {
   "url": "https://elpais.com/cultura/2026-12-17/50-anos-de-historias-de-la-editorial-pre-textos-del-gesto-inesperado-de-nick-cave-a-la-gran-idea-de-dos-nietos-de-valle-inclan.html",
   "fuente": "El País (Cultura)",
@@ -23528,13 +22466,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "09a968708d": {
-  "url": "https://www.lavanguardia.com/cultura/cine/20261217/11710781/bola-negra-javis-supera-primer-corte-oscar-cinco-categorias.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-17",
-  "es_plan": false
  },
  "93b669b3e0": {
   "url": "https://www.lavanguardia.com/cultura/20261217/11710190/que-videojuego-clasica.html",
@@ -23565,27 +22496,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "26b9867551": {
-  "url": "https://www.ara.cat/cultura/cinema/critiques/ray-gunn-utopia-carrerons-foscos-brad-bird_1_5945583.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-12-17",
-  "es_plan": false
- },
- "4b18587222": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/17/loquillo-65anos-mi-abuelo-buen-aragones-noble-seco-honrado-rudo-seco-pensado-mejor-parte-2075723.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-17",
-  "es_plan": false
- },
- "a3f23fa0ee": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/17/mario-vaquerizo-vamos-adquirir-edificio-dos-locales-gran-via-pensando-nuestro-futuro-2063830.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-17",
-  "es_plan": false
- },
  "5b97e825f1": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/17/critica-hijo-comica-teatro-principal-zaragoza-arco-iris-jose-sacristan-2077931.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -23612,13 +22522,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "8585750036": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/17/ni-busco-ni-apoyo-fama-shiloh-hija-angelina-jolie-brad-pitt-reclama-que-se-respete-su-privacidad-2077922.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-17",
-  "es_plan": false
  },
  "694260acca": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/17/miguel-bernardeau-recibira-un-premio-revista-variety-por-su-papel-bola-negra-2077890.html",
@@ -23732,27 +22635,6 @@
   "a_cubierto": null,
   "confianza": 0.95
  },
- "77d05a93e9": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/17/antonio-carmona-61anos-desayuno-zumo-verde-tostada-pasta-tomate-aceite-aguacate-galletas-maria-beber-cafe-leche-soja-2077142.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-17",
-  "es_plan": false
- },
- "93ae46c243": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/17/psicologa-lara-ferreiro-analiza-comedor-isabel-preysler-puerta-hierro-madrid-explica-cuentan-ella-porcelana-vitrinas-mesa-navidad-2076809.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-17",
-  "es_plan": false
- },
- "ce67e6d700": {
-  "url": "https://www.elnortedecastilla.es/culturas/musica/barry-carlos-ares-sonrisa-julia-suman-conexion-20261217120618-nt.html",
-  "fuente": "El Norte de Castilla (Culturas)",
-  "src": "prensa-nortecastilla-culturas",
-  "publicado": "2026-12-17",
-  "es_plan": false
- },
  "6517d4c19f": {
   "url": "https://www.diariosur.es/culturas/malaga-toros-malagueta-acogera-espectaculos-taurinos-2027-20261217114458-nt.html",
   "fuente": "Diario Sur (Culturas)",
@@ -23780,20 +22662,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.95
- },
- "c69da0324c": {
-  "url": "https://www.ideal.es/culturas/jaen/repelo-doble-faena-ganan-premio-internacional-relatos-20261217124910-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-12-17",
-  "es_plan": false
- },
- "060a6e3b49": {
-  "url": "https://www.ideal.es/culturas/alvaro-tato-reflexiona-sobre-adolescencia-dificultad-presente-20261217115016-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-12-17",
-  "es_plan": false
  },
  "93537485c9": {
   "url": "https://www.ideal.es/culturas/almeria/comienza-programa-cultural-navideno-cajamar-salon-actos-20261217114014-nt.html",
@@ -23823,27 +22691,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.95
- },
- "4e319dc87a": {
-  "url": "https://www.elcorreo.com/culturas/erramun-martikorena-despedira-junio-navarra-arena-20261217113025-nt.html",
-  "fuente": "El Correo (Culturas)",
-  "src": "prensa-elcorreo-culturas",
-  "publicado": "2026-12-17",
-  "es_plan": false
- },
- "4ced2edfd2": {
-  "url": "https://www.diariovasco.com/culturas/jazzaldia/herbie-hancock-branford-marsalis-ibrahim-maalouf-vuelven-20261217112453-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-12-17",
-  "es_plan": false
- },
- "4a316ac370": {
-  "url": "https://www.diariovasco.com/culturas/musica/dificil-aprender-tocar-solo-cuerpo-20261217001443-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-12-17",
-  "es_plan": false
  },
  "e34890b249": {
   "url": "https://www.diariovasco.com/culturas/musica/jazz-baila-cuerda-floja-20261217075259-nt.html",
@@ -25229,13 +24076,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "396c45aaae": {
-  "url": "https://www.europapress.es/cultura/cine-00128/noticia-peliculas-participadas-atresmedia-cine-bola-negra-torrente-presidente-recaudan-mas-80-millones-20261217180340.html",
-  "fuente": "Europa Press (Cultura)",
-  "src": "prensa-europapress-cultura",
-  "publicado": "2026-12-17",
-  "es_plan": false
- },
  "47465d0e53": {
   "url": "https://www.20minutos.es/musica/robbie-williams-queens-of-the-stone-age-morat-becky-g-siloe-encabezan-cartel-son-do-camino-2027_7074982_0.html",
   "fuente": "20minutos (Cultura)",
@@ -25264,13 +24104,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.9
- },
- "3c10bdfba3": {
-  "url": "https://www.20minutos.es/musica/dellafuente-vende-una-hora-las-entradas-cinco-conciertos-movistar-arena_7074972_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-12-17",
-  "es_plan": false
  },
  "9829a4404e": {
   "url": "https://www.20minutos.es/cultura/rae-entrega-sus-xxiii-premios-una-edicion-critica-historia-mexicana-guion-pelicula-volvereis_7074990_0.html",
@@ -25356,13 +24189,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.9
- },
- "11dc4fd15f": {
-  "url": "https://www.20minutos.es/cultura/comision-para-conmemoracion-centenario-generacion-27-celebrara-649-actividades_7074876_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-12-17",
-  "es_plan": false
  },
  "e8ea3aa185": {
   "url": "https://www.20minutos.es/musica/marc-anthony-lleva-espana-su-gira-mundial-the-last-dance_7074848_0.html",
