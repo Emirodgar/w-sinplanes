@@ -1,11 +1,11 @@
 {
-  "generated": "2027-01-02T11:30:16.596Z",
+  "generated": "2027-01-02T12:42:16.161Z",
   "today": "2027-01-02",
-  "events": 16140,
+  "events": 16153,
   "review": 14,
   "ai": {
-    "calls": 0,
-    "seconds": 33,
+    "calls": 13,
+    "seconds": 189,
     "tripped": false
   },
   "sources": [
@@ -108,7 +108,7 @@
     {
       "id": "prensa-elcorreo-culturas",
       "status": "ok",
-      "count": 11,
+      "count": 12,
       "candidatos": true
     },
     {
@@ -144,7 +144,7 @@
     {
       "id": "prensa-larioja-culturas",
       "status": "ok",
-      "count": 8,
+      "count": 9,
       "candidatos": true
     },
     {
