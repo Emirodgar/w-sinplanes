@@ -2406,34 +2406,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "095f1de48a": {
-  "url": "https://www.diariovasco.com/culturas/libros/lucia-solla-maximo-huerta-manuel-vilas-literaktum-20261103122310-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-11-03",
-  "es_plan": true,
-  "titulo": "Festival literario Literaktum con Lucía Solla y Manuel Vilas",
-  "resumen": "El festival literario Literaktum arranca el próximo lunes y se prolongará hasta el 22 de noviembre, con la participación de Lucía Solla, Máximo Huerta y Manuel Vilas, entre otros.",
-  "en": {
-   "titulo": "Literaktum literary festival with Lucía Solla and Manuel Vilas",
-   "resumen": "The Literaktum literary festival starts next Monday and will run until November 22nd, featuring Lucía Solla, Máximo Huerta, and Manuel Vilas, among others."
-  },
-  "inicio": "2026-11-09",
-  "fin": "2026-11-22",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": "Gipuzkoa",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "libros",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
  "c05591141b": {
   "url": "https://www.larioja.com/culturas/ccr-acogera-sabados-noviembre-ciclo-documentales-danza-20261103125722-nt.html",
   "fuente": "La Rioja (Culturas)",
@@ -3888,34 +3860,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "3547dd9284": {
-  "url": "https://www.lavanguardia.com/cultura/20261111/11681520/l-alternativa-lleva-compromiso-social-programacion-sirve-antidoto-fascismo.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-11",
-  "es_plan": true,
-  "titulo": "Festival L'Alternativa de Cine Independiente en Barcelona",
-  "resumen": "El Festival L'Alternativa de Cine Independiente de Barcelona celebra su 33ª edición del 12 al 22 de noviembre. Exhibirá 220 películas de 34 países y ofrecerá actividades como karaokes de doblaje.",
-  "en": {
-   "titulo": "L'Alternativa Independent Film Festival in Barcelona",
-   "resumen": "The L'Alternativa Independent Film Festival in Barcelona celebrates its 33rd edition from November 12 to 22. It will screen 220 films from 34 countries and offer activities like dubbing karaoke."
-  },
-  "inicio": "2026-11-12",
-  "fin": "2026-11-22",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
  "377d85182c": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/11/victor-manuel-79anos-hecho-santiago-abascal-tras-accidente-ferroviario-urda-gente-mala-toxica-2066567.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -4309,35 +4253,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "00f7e344fd": {
-  "url": "https://www.ideal.es/culturas/albaicin-abre-monumentos-visitas-talleres-celebrar-dia-20261112132758-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-12",
-  "es_plan": true,
-  "titulo": "El Albaicín celebra el Día del Patrimonio Mundial con visitas y talleres",
-  "resumen": "El Albaicín abrirá sus monumentos para celebrar el Día del Patrimonio Mundial con jornadas de puertas abiertas en la Casa del Chapiz y el Carmen del Aljibe del Rey los días 16, 21 y 22 de noviembre, además de talleres.",
-  "en": {
-   "titulo": "Albaicín celebrates World Heritage Day with visits and workshops",
-   "resumen": "Albaicín will open its monuments to celebrate World Heritage Day with open house days at Casa del Chapiz and Carmen del Aljibe del Rey on November 16, 21, and 22, in addition to workshops."
-  },
-  "inicio": "2026-11-16",
-  "fin": "2026-11-22",
-  "hora": null,
-  "lugar": "Casa del Chapiz, Carmen del Aljibe del Rey",
-  "municipio": "Granada",
-  "provincia": "Granada",
-  "ambito": "local",
-  "gratis": true,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "museos",
-   "actividades"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
- },
  "ffa34b4ee1": {
   "url": "https://www.ideal.es/culturas/almeria/asociacion-cultural-interestelab-organiza-taller-fotogramas-laboratorio-20261112113750-nt.html",
   "fuente": "Ideal (Culturas)",
@@ -4422,35 +4337,6 @@
   "a_cubierto": true,
   "confianza": 0.5
  },
- "b424692e34": {
-  "url": "https://www.eldiariomontanes.es/culturas/cine/cinco-documentales-premiados-ineditos-cantabria-integran-nuevas-20261112073724-nt.html",
-  "fuente": "El Diario Montañés (Culturas)",
-  "src": "prensa-diariomontanes-culturas",
-  "publicado": "2026-11-12",
-  "es_plan": true,
-  "titulo": "Miradas Globales: cinco documentales premiados e inéditos en Cantabria",
-  "resumen": "La Llave Azul presenta 'Miradas Globales' del 17 al 22 de noviembre, una selección de cinco documentales premiados y no estrenados en Cantabria. Incluye coloquios y actividades educativas.",
-  "en": {
-   "titulo": "Global Views: five award-winning and unreleased documentaries in Cantabria",
-   "resumen": "La Llave Azul presents 'Global Views' from November 17th to 22nd, a selection of five award-winning documentaries not yet released in Cantabria. Includes talks and educational activities."
-  },
-  "inicio": "2026-11-17",
-  "fin": "2026-11-22",
-  "hora": null,
-  "lugar": "La Llave Azul",
-  "municipio": null,
-  "provincia": "Cantabria",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla",
-   "actividades"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
  "eb0301a374": {
   "url": "https://www.20minutos.es/artes/preocupacion-por-lenta-venta-entradas-roscon-espectaculo-hijo-samantha-vallejo-nagera_7060649_0.html",
   "fuente": "20minutos (Cultura)",
@@ -4506,34 +4392,6 @@
    "libros"
   ],
   "a_cubierto": true,
-  "confianza": 0.9
- },
- "bd1ab2dbdd": {
-  "url": "https://www.lavanguardia.com/qf/20261113/11682639/festival-l-alternativa-reivindicara-independencia-creativa-proyecciones-toda-ciudad.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-13",
-  "es_plan": true,
-  "titulo": "Festival L'Alternativa de Cinema Independent de Barcelona",
-  "resumen": "El Festival L'Alternativa celebra su 33ª edición hasta el 22 de noviembre en Barcelona, reivindicando la independencia creativa con proyecciones y actividades de cineastas locales e internacionales.",
-  "en": {
-   "titulo": "L'Alternativa Independent Film Festival of Barcelona",
-   "resumen": "The L'Alternativa Festival celebrates its 33rd edition until November 22nd in Barcelona, championing creative independence with screenings and activities by local and international filmmakers."
-  },
-  "inicio": "2026-11-13",
-  "fin": "2026-11-22",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": null,
   "confianza": 0.9
  },
  "e36f851427": {
@@ -5267,35 +5125,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "3f11a512a7": {
-  "url": "https://www.ara.cat/cultura/historia/museu-d-historia-catalunya-exposa-copia-mes-antiga-llibre-dels-feyts-jaume_25_5913212.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-11-17",
-  "es_plan": true,
-  "titulo": "Exposición del 'Llibre dels feyts' de Jaume I",
-  "resumen": "El Museu d’Història de Catalunya expone la copia más antigua conservada en catalán del 'Llibre dels feyts' de Jaume I, del 17 al 22 de noviembre.",
-  "en": {
-   "titulo": "Exhibition of Jaume I's 'Llibre dels feyts'",
-   "resumen": "The Museu d’Història de Catalunya exhibits the oldest preserved copy in Catalan of Jaume I's 'Llibre dels feyts' from November 17th to 22nd."
-  },
-  "inicio": "2026-11-17",
-  "fin": "2026-11-22",
-  "hora": null,
-  "lugar": "Museu d’Història de Catalunya",
-  "municipio": null,
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "libros",
-   "museos"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
  "eaff858b7d": {
   "url": "https://www.ara.cat/cultura/oye-sherman-presenta-historia-certa-mentida-l-espai-texas-festival-classics_25_5912951.html",
   "fuente": "Ara (Cultura)",
@@ -5352,33 +5181,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "38b09bba60": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/17/lola-herrera-91anos-mujer-entender-otra-votar-santiago-abascal-2069273.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-17",
-  "es_plan": true,
-  "titulo": "Lola Herrera representa 'Camino a la Meca' en Alcorcón y Barbastro",
-  "resumen": "La actriz Lola Herrera, a sus 91 años, continúa de gira por España con la obra de teatro 'Camino a la Meca'. La gira pasará por Alcorcón y Barbastro.",
-  "en": {
-   "titulo": "Lola Herrera performs 'Camino a la Meca' in Alcorcón and Barbastro",
-   "resumen": "Actress Lola Herrera, at 91 years old, continues her tour across Spain with the play 'Camino a la Meca'. The tour will visit Alcorcón and Barbastro."
-  },
-  "inicio": "2026-11-22",
-  "fin": "2026-11-22",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.7
- },
  "39ab13bb68": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/17/enfado-enrique-bunbury-pleno-concierto-gente-respetar-2069262.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -5406,34 +5208,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.7
- },
- "eeb34bb563": {
-  "url": "https://www.elnortedecastilla.es/culturas/teatro/venecia-sonada-teatro-acrobatico-20261117065702-nt.html",
-  "fuente": "El Norte de Castilla (Culturas)",
-  "src": "prensa-nortecastilla-culturas",
-  "publicado": "2026-11-17",
-  "es_plan": true,
-  "titulo": "Titizé: Teatro acrobático en Valladolid",
-  "resumen": "Daniele Finzi Pasca presenta 'Titizé', un espectáculo de teatro acrobático inspirado en Venecia. Habrá siete funciones del 18 al 22 de noviembre.",
-  "en": {
-   "titulo": "Titizé: Acrobatic theater in Valladolid",
-   "resumen": "Daniele Finzi Pasca presents 'Titizé', an acrobatic theater show inspired by Venice. There will be seven performances from November 18th to 22nd."
-  },
-  "inicio": "2026-11-18",
-  "fin": "2026-11-22",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Valladolid",
-  "provincia": "Valladolid",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "actividades"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
  },
  "18ac6a59db": {
   "url": "https://www.ideal.es/culturas/almeria/domingos-acida-comedia-sobre-conflictos-familiares-llega-20261117144145-nt.html",
@@ -5545,34 +5319,6 @@
    "cultura"
   ],
   "a_cubierto": true,
-  "confianza": 0.85
- },
- "f210ca8f11": {
-  "url": "https://www.diariovasco.com/culturas/musica/bulego-390-kilometros-siete-conciertos-gratuitos-doce-20261116163849-nt.html",
-  "fuente": "El Diario Vasco (Culturas)",
-  "src": "prensa-diariovasco-culturas",
-  "publicado": "2026-11-17",
-  "es_plan": true,
-  "titulo": "Gira gratuita de Bulego por el País Vasco",
-  "resumen": "La banda Bulego realizará siete conciertos gratuitos en 12 horas este sábado, recorriendo el País Vasco desde Maule hasta Pamplona, antes del lanzamiento de su nuevo disco.",
-  "en": {
-   "titulo": "Bulego's free tour through the Basque Country",
-   "resumen": "The band Bulego will perform seven free concerts in 12 hours this Saturday, traveling across the Basque Country from Maule to Pamplona, before releasing their new album."
-  },
-  "inicio": "2026-11-22",
-  "fin": "2026-11-22",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": "País Vasco",
-  "ambito": "nacional",
-  "gratis": true,
-  "precio": "Gratuito",
-  "temas": [
-   "musica",
-   "fiestas"
-  ],
-  "a_cubierto": null,
   "confianza": 0.85
  },
  "04dd6b3e18": {
@@ -5884,33 +5630,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "805795f839": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/18/carlos-hipolito-teatro-goza-una-salud-excelente-vivira-eternamente-2069481.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-18",
-  "es_plan": true,
-  "titulo": "Carlos Hipólito en 'Largo viaje hacia la noche' en Zaragoza",
-  "resumen": "El actor Carlos Hipólito regresa al Teatro Principal de Zaragoza para representar la obra 'Largo viaje hacia la noche' del 19 al 22 de noviembre.",
-  "en": {
-   "titulo": "Carlos Hipólito in 'Long Day's Journey into Night' in Zaragoza",
-   "resumen": "Actor Carlos Hipólito returns to the Teatro Principal in Zaragoza to perform the play 'Long Day's Journey into Night' from November 19th to 22nd."
-  },
-  "inicio": "2026-11-19",
-  "fin": "2026-11-22",
-  "hora": "20:00",
-  "lugar": "Teatro Principal",
-  "municipio": "Zaragoza",
-  "provincia": "Zaragoza",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.9
- },
  "dc37529d49": {
   "url": "https://www.ideal.es/culturas/almeria/huercal-almeria-acogera-monologo-hago-quiero-abordar-20261118141227-nt.html",
   "fuente": "Ideal (Culturas)",
@@ -5938,35 +5657,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "ee2190c433": {
-  "url": "https://www.elcorreo.com/culturas/mejores-planes-culturales-fin-semana-bizkaia-20261117130605-nt.html",
-  "fuente": "El Correo (Culturas)",
-  "src": "prensa-elcorreo-culturas",
-  "publicado": "2026-11-18",
-  "es_plan": true,
-  "titulo": "Planes culturales en Bizkaia este fin de semana",
-  "resumen": "Los especialistas de EL CORREO recomiendan planes culturales en Bizkaia para este fin de semana, incluyendo ópera, teatro, danza y artes plásticas.",
-  "en": {
-   "titulo": "Cultural plans in Bizkaia this weekend",
-   "resumen": "EL CORREO specialists recommend cultural events in Bizkaia for this weekend, including opera, theater, dance, and visual arts."
-  },
-  "inicio": "2026-11-18",
-  "fin": "2026-11-22",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": "Bizkaia",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "musica",
-   "museos"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.7
  },
  "0861c8fd6e": {
   "url": "https://www.diariovasco.com/culturas/musica/xabier-anduaga-lucia-lacarra-izaro-estrellas-kursaal-20261118131926-nt.html",
@@ -6445,35 +6135,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "90cce63f67": {
-  "url": "https://www.laverdad.es/culturas/escritora-maria-duenas-presenta-sabado-cartagena-nuevo-20261119111705-nt.html",
-  "fuente": "La Verdad (Culturas)",
-  "src": "prensa-laverdad-culturas",
-  "publicado": "2026-11-19",
-  "es_plan": true,
-  "titulo": "María Dueñas presenta este sábado en Cartagena el nuevo álbum ilustrado de Elda Moreno y Ricard López",
-  "resumen": "La escritora María Dueñas presentará el sábado en Cartagena el libro juvenil ilustrado 'Lazos', que fomenta la empatía y la cooperación.",
-  "en": {
-   "titulo": "María Dueñas presents Elda Moreno and Ricard López's new illustrated album this Saturday in Cartagena",
-   "resumen": "Author María Dueñas will present the illustrated youth book 'Lazos' this Saturday in Cartagena, which promotes empathy and cooperation."
-  },
-  "inicio": "2026-11-22",
-  "fin": "2026-11-22",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Cartagena",
-  "provincia": "Región de Murcia",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "libros",
-   "cultura",
-   "ninos"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.5
- },
  "dd4abd7130": {
   "url": "https://www.laverdad.es/culturas/dysphoria-realidad-personas-trans-20261119001207-nt.html",
   "fuente": "La Verdad (Culturas)",
@@ -6501,34 +6162,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.5
- },
- "e65658cf15": {
-  "url": "https://www.larioja.com/culturas/agenda-cultural-rioja-noviembre-20261118145316-nt.html",
-  "fuente": "La Rioja (Culturas)",
-  "src": "prensa-larioja-culturas",
-  "publicado": "2026-11-19",
-  "es_plan": true,
-  "titulo": "Agenda cultural de La Rioja: 'Hija de la Luna', Ópera Madame Butterfly y Shakespeare",
-  "resumen": "La Rioja ofrece 'Hija de la Luna', la Ópera Madame Butterfly, Oslo Ovnies en la sala Rever y una comedia de Shakespeare en el teatro Bretón.",
-  "en": {
-   "titulo": "La Rioja's cultural agenda: 'Hija de la Luna', Opera Madame Butterfly, and Shakespeare",
-   "resumen": "La Rioja features 'Hija de la Luna', the Opera Madame Butterfly, Oslo Ovnies at Sala Rever, and a Shakespeare comedy at Teatro Bretón."
-  },
-  "inicio": "2026-11-19",
-  "fin": "2026-11-22",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": "La Rioja",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "musica"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.85
  },
  "2b47361a70": {
   "url": "https://www.larioja.com/culturas/foro-espiritualidad-reflexionara-sobre-aceptacion-enero-riojaforum-20261119144736-nt.html",
@@ -6670,64 +6303,6 @@
   "a_cubierto": null,
   "confianza": 0.85
  },
- "05e02de40f": {
-  "url": "https://www.lavanguardia.com/qf/20261120/11686630/luz-ilumina-legado-gaudi.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-20",
-  "es_plan": true,
-  "titulo": "Mataró celebra el Año Gaudí con 'A la luz de Gaudí'",
-  "resumen": "Mataró transforma cinco edificios patrimoniales con instalaciones de luz y tecnología para conmemorar el centenario de Gaudí.",
-  "en": {
-   "titulo": "Mataró celebrates Gaudí Year with 'A la luz de Gaudí'",
-   "resumen": "Mataró transforms five heritage buildings with light and technology installations to commemorate Gaudí's centenary."
-  },
-  "inicio": "2026-11-20",
-  "fin": "2026-11-22",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Mataró",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "museos",
-   "actividades"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "fcee92e8c1": {
-  "url": "https://www.lavanguardia.com/local/maresme/20261120/11686503/mataro-transforma-cinco-edificios-emblematicos-llum-gaudi.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-20",
-  "es_plan": true,
-  "titulo": "Mataró presenta 'A la luz de Gaudí' del 20 al 22 de noviembre",
-  "resumen": "Cinco edificios emblemáticos de Mataró se transforman con arte, luz y tecnología en el evento 'A la luz de Gaudí' con motivo del Año Gaudí.",
-  "en": {
-   "titulo": "Mataró presents 'A la luz de Gaudí' from November 20 to 22",
-   "resumen": "Five emblematic buildings in Mataró are transformed with art, light, and technology in the 'A la luz de Gaudí' event for Gaudí Year."
-  },
-  "inicio": "2026-11-20",
-  "fin": "2026-11-22",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Mataró",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "museos",
-   "actividades"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
  "324dac0aa9": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/20/alejandro-sanz-anuncia-concierto-zaragoza-para-2027-donde-cuando-comprar-las-entradas-2070278.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -6755,33 +6330,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "41f869277d": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/20/critica-teatro-una-noche-imposible-imaginar-2070318.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-20",
-  "es_plan": true,
-  "titulo": "Crítica de teatro: 'Largo viaje hacia la noche' en el Teatro Principal",
-  "resumen": "Se estrena la obra 'Largo viaje hacia la noche' con Carlos Hipólito en el Teatro Principal, explorando las complejas relaciones de la familia Tyrone.",
-  "en": {
-   "titulo": "Theater review: 'Largo viaje hacia la noche' at Teatro Principal",
-   "resumen": "The play 'Largo viaje hacia la noche' starring Carlos Hipólito premieres at Teatro Principal, exploring the complex relationships of the Tyrone family."
-  },
-  "inicio": "2026-11-20",
-  "fin": "2026-11-22",
-  "hora": null,
-  "lugar": "Teatro Principal",
-  "municipio": null,
-  "provincia": null,
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.5
  },
  "35454b8e8f": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/20/maluma-arrasa-madrid-vende-mas-30-000-entradas-menos-dos-horas-agota-dos-conciertos-2070277.html",
@@ -6977,35 +6525,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "b3647c272d": {
-  "url": "https://www.elcorreo.com/culturas/musica/bec-vivira-maraton-horas-musica-electronica-hallucinarium-20261120141135-nt.html",
-  "fuente": "El Correo (Culturas)",
-  "src": "prensa-elcorreo-culturas",
-  "publicado": "2026-11-20",
-  "es_plan": true,
-  "titulo": "Maratón de 10 horas de música electrónica 'Hallucinarium' en Barakaldo",
-  "resumen": "Este sábado 21 de noviembre, elrow transforma el BEC de Barakaldo en una experiencia inmersiva de música electrónica con seis DJs, desde las 20:00 hasta las 06:00.",
-  "en": {
-   "titulo": "10-hour electronic music marathon 'Hallucinarium' in Barakaldo",
-   "resumen": "This Saturday, November 21, elrow transforms the BEC in Barakaldo into an immersive electronic music experience with six DJs, running from 8 PM to 6 AM."
-  },
-  "inicio": "2026-11-21",
-  "fin": "2026-11-22",
-  "hora": "20:00",
-  "lugar": "BEC (Bilbao Exhibition Centre)",
-  "municipio": "Barakaldo",
-  "provincia": "Bizkaia",
-  "ambito": "local",
-  "gratis": false,
-  "precio": null,
-  "temas": [
-   "musica",
-   "fiestas",
-   "cultura"
-  ],
-  "a_cubierto": true,
-  "confianza": 0.95
- },
  "f470596d63": {
   "url": "https://elpais.com/cultura/2026-11-21/cervantes-y-el-quijote-reviven-en-madrid-en-un-mundo-de-realidad-virtual-interactiva.html",
   "fuente": "El País (Cultura)",
@@ -7175,35 +6694,6 @@
   "a_cubierto": null,
   "confianza": 0.95
  },
- "be62f8ee92": {
-  "url": "https://elpais.com/cultura/2026-11-22/un-documental-para-visitar-los-otros-mundos-de-cristina-fernandez-cubas-una-escritora-permanentemente-en-la-cuerda-floja.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-11-22",
-  "es_plan": true,
-  "titulo": "Documental sobre Cristina Fernández Cubas en el festival Rizoma",
-  "resumen": "El festival Rizoma proyecta este domingo un documental sobre la escritora Cristina Fernández Cubas, ganadora del Premio Cervantes, explorando su mundo interior y referentes.",
-  "en": {
-   "titulo": "Documentary about Cristina Fernández Cubas at Rizoma festival",
-   "resumen": "The Rizoma festival is screening a documentary this Sunday about writer Cristina Fernández Cubas, winner of the Cervantes Prize, exploring her inner world and influences."
-  },
-  "inicio": "2026-11-22",
-  "fin": "2026-11-22",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "libros",
-   "museos"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
  "a3dd87d176": {
   "url": "https://www.lavanguardia.com/cultura/20261122/11689429/homenaje-serrat-barnasants-50-anos-res-es-mesqui.html",
   "fuente": "La Vanguardia (Cultura)",
@@ -7231,34 +6721,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.85
- },
- "ca5c3a4f49": {
-  "url": "https://www.lavanguardia.com/cultura/20261122/11689894/candy-crush-joana-moll-santa-monica-cookies-arte-anthropic.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-11-22",
-  "es_plan": true,
-  "titulo": "Exposición 'Boom Crash Candy Crush' en Arts Santa Mònica",
-  "resumen": "El Arts Santa Mònica presenta la exposición 'Boom Crash Candy Crush', comisariada por Joana Moll y Enric Puig Punyet, que explora las amenazas ocultas tras las apariencias a través del arte.",
-  "en": {
-   "titulo": "'Boom Crash Candy Crush' Exhibition at Arts Santa Mònica",
-   "resumen": "Arts Santa Mònica presents the exhibition 'Boom Crash Candy Crush', curated by Joana Moll and Enric Puig Punyet, exploring hidden threats behind appearances through art."
-  },
-  "inicio": "2026-11-22",
-  "fin": "2026-11-22",
-  "hora": null,
-  "lugar": "Arts Santa Mònica",
-  "municipio": "Barcelona",
-  "provincia": "Barcelona",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "museos"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.9
  },
  "4c48ee32b8": {
   "url": "https://www.ara.cat/cultura/dansa-teatre-experimental-enmig-soroll-campanya-electoral_1_5919184.html",
@@ -7372,63 +6834,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "e40da52614": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/22/gta-vi-arrasa-su-estreno-con-3-790-millones-dolares-sus-primeras-24-horas-2070754.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-22",
-  "es_plan": true,
-  "titulo": "Estreno de 'GTA VI'",
-  "resumen": "El videojuego 'GTA VI' ha batido récords en su estreno, acumulando 3.790 millones de dólares en sus primeras 24 horas y 32,5 millones de reservas.",
-  "en": {
-   "titulo": "'GTA VI' Premiere",
-   "resumen": "The video game 'GTA VI' has broken records on its premiere, accumulating $3.79 billion in its first 24 hours and 32.5 million reservations."
-  },
-  "inicio": "2026-11-22",
-  "fin": "2026-11-22",
-  "hora": null,
-  "lugar": null,
-  "municipio": null,
-  "provincia": null,
-  "ambito": "nacional",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "pantalla",
-   "cultura"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
- "ca78eae9aa": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/11/22/nuevo-ambicioso-espectaculo-une-jota-aragonesa-elegante-figura-goya-2070529.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-11-22",
-  "es_plan": true,
-  "titulo": "Espectáculo 'Goya y la jota eterna' en Madrid",
-  "resumen": "Un nuevo espectáculo de jota aragonesa, 'Goya y la jota eterna', une el folclore con la figura de Goya y se representará en el Teatro Principal y el Ateneo de Madrid.",
-  "en": {
-   "titulo": "'Goya y la jota eterna' Show in Madrid",
-   "resumen": "A new Aragonese jota show, 'Goya y la jota eterna', combines folklore with the figure of Goya and will be performed at the Teatro Principal and Ateneo de Madrid."
-  },
-  "inicio": "2026-11-22",
-  "fin": "2026-11-22",
-  "hora": null,
-  "lugar": "Teatro Principal y Ateneo",
-  "municipio": "Madrid",
-  "provincia": "Madrid",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "musica",
-   "fiestas"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.85
- },
  "9618fe620b": {
   "url": "https://www.ideal.es/culturas/jaen/comedia-tomas-afan-alcanza-exito-jaen-relato-20261122142017-nt.html",
   "fuente": "Ideal (Culturas)",
@@ -7454,91 +6859,6 @@
    "cultura"
   ],
   "a_cubierto": null,
-  "confianza": 0.85
- },
- "19888b40ef": {
-  "url": "https://www.ideal.es/culturas/jaen/tiempo-olivos-realidad-mundo-rural-llega-upm-20261122134855-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-11-22",
-  "es_plan": true,
-  "titulo": "'Tiempo entre olivos' se proyecta en la UPM",
-  "resumen": "El documental 'Tiempo entre olivos', ganador del Festival de Cine Europeo de Sevilla, se proyectará en la Sala Asuán de la UPM. La obra aborda la realidad del mundo rural.",
-  "en": {
-   "titulo": "'Tiempo entre olivos' is screened at UPM",
-   "resumen": "The documentary 'Tiempo entre olivos', winner of the Seville European Film Festival, will be screened at the Sala Asuán of UPM. The work addresses the reality of the rural world."
-  },
-  "inicio": "2026-11-22",
-  "fin": "2026-11-22",
-  "hora": "20:00",
-  "lugar": "Sala Asuán",
-  "municipio": null,
-  "provincia": null,
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "cultura",
-   "pantalla"
-  ],
-  "a_cubierto": null,
-  "confianza": 0.5
- },
- "b34821b4c4": {
-  "url": "https://www.elprogreso.es/noticia-patrocinio/andaina-sumase-hoxe-aos-diversoss-actos-promovidos-burela-polo-25n/202611221156182015162.html",
-  "fuente": "El Progreso (Lugo)",
-  "src": "prensa-elprogreso",
-  "publicado": "2026-11-22",
-  "es_plan": true,
-  "titulo": "Andaina por el 25N en Burela",
-  "resumen": "El Concello de Burela organiza una andaina como parte de los actos conmemorativos del Día de la Eliminación de la Violencia contra la Mujer.",
-  "en": {
-   "titulo": "Walk for 25N in Burela",
-   "resumen": "The Burela City Council is organizing a walk as part of the commemorative events for the Day for the Elimination of Violence against Women."
-  },
-  "inicio": "2026-11-22",
-  "fin": "2026-11-22",
-  "hora": null,
-  "lugar": null,
-  "municipio": "Burela",
-  "provincia": "Lugo",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "actividades",
-   "cultura"
-  ],
-  "a_cubierto": false,
-  "confianza": 0.85
- },
- "c54bb73951": {
-  "url": "https://www.elprogreso.es/sarria/ruta-4x4-comarca-sarria-alza-como-mayor-galicia-540-vehiculos/202611220500002015748.html",
-  "fuente": "El Progreso (Lugo)",
-  "src": "prensa-elprogreso",
-  "publicado": "2026-11-22",
-  "es_plan": true,
-  "titulo": "Ruta 4x4 en la comarca de Sarria",
-  "resumen": "La ruta 4x4 de la comarca de Sarria, la mayor de Galicia, continúa este domingo con pruebas de habilidad en O Morelle. Participan vehículos de varias comunidades.",
-  "en": {
-   "titulo": "4x4 route in the Sarria region",
-   "resumen": "The 4x4 route in the Sarria region, the largest in Galicia, continues this Sunday with skill tests in O Morelle. Vehicles from various communities are participating."
-  },
-  "inicio": "2026-11-22",
-  "fin": "2026-11-22",
-  "hora": null,
-  "lugar": "O Morelle",
-  "municipio": null,
-  "provincia": "Lugo",
-  "ambito": "local",
-  "gratis": null,
-  "precio": null,
-  "temas": [
-   "deporte",
-   "rutas",
-   "actividades"
-  ],
-  "a_cubierto": false,
   "confianza": 0.85
  },
  "82811af51b": {
@@ -23311,48 +22631,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "41e9b9f2fd": {
-  "url": "https://www.20minutos.es/libros/si-no-sabe-que-es-acotar-esta-fuera-mundo-los-jovenes-saga-literaria-fantasia-amor-que-se-vende-por-millones_7073306_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-12-18",
-  "es_plan": false
- },
- "8b405f83a9": {
-  "url": "https://elpais.com/cultura/cine/2026-12-18/steven-spielberg-de-la-a-a-la-z-ochenta-anos-del-mago-del-cine.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-18",
-  "es_plan": false
- },
- "ffd212254a": {
-  "url": "https://elpais.com/cultura/cine/2026-12-18/le-debemos-tantos-momentos-gozosos-senor-spielberg.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-18",
-  "es_plan": false
- },
- "fdf3fbb85d": {
-  "url": "https://elpais.com/cultura/2026-12-18/eduardo-mendoza-gana-con-la-intriga-del-funeral-inconveniente-el-premio-francisco-umbral-2026.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-18",
-  "es_plan": false
- },
- "604239320d": {
-  "url": "https://elpais.com/cultura/cine/2026-12-18/vengadores-doomsday-el-multiverso-destruyo-la-frescura-superheroica.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-18",
-  "es_plan": false
- },
- "24ba31c2a0": {
-  "url": "https://elpais.com/cultura/cine/2026-12-18/dune-parte-3-farragoso-cierre-de-la-historia-del-mesias-que-se-torcio-en-el-fascismo.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-18",
-  "es_plan": false
- },
  "09bd0be695": {
   "url": "https://elpais.com/espana/catalunya/2026-12-18/maria-rovira-celebra-los-40-anos-de-su-compania-con-un-espectaculo-sobre-la-musa-de-la-danza.html",
   "fuente": "El País (Cultura)",
@@ -23380,62 +22658,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.85
- },
- "ea6a9b002d": {
-  "url": "https://elpais.com/cultura/cine/2026-12-18/talento-para-matar-sin-noticias-de-tom-ripley.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-18",
-  "es_plan": false
- },
- "5ebfd47203": {
-  "url": "https://elpais.com/cultura/cine/2026-12-18/ray-gunn-un-trepidante-homenaje-retrofuturista-y-animado-al-policiaco-clasico.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-18",
-  "es_plan": false
- },
- "6123bdf6c3": {
-  "url": "https://elpais.com/cultura/el-toro-por-los-cuernos/2026-12-18/euforia-en-el-toreo-al-suelo-que-siguen-los-nuestros.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-18",
-  "es_plan": false
- },
- "3c0ec63c1d": {
-  "url": "https://www.lavanguardia.com/cultura/culturas/20261218/11708925/santos-inocentes.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-18",
-  "es_plan": false
- },
- "b9971896d7": {
-  "url": "https://www.lavanguardia.com/cultura/culturas/20261218/11708920/queridos-reyes-magos.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-18",
-  "es_plan": false
- },
- "28826866f9": {
-  "url": "https://www.lavanguardia.com/cultura/culturas/20261218/11708901/gran-ano-eva-baltasar.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-18",
-  "es_plan": false
- },
- "520e7ce0cf": {
-  "url": "https://www.lavanguardia.com/cultura/culturas/20261218/11704898/flores-cocinas-juegos-clasicos-ponen-canto.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-18",
-  "es_plan": false
- },
- "3da17b8291": {
-  "url": "https://www.lavanguardia.com/cultura/20261218/11711836/nits-occident-rick-astley-roxette-carminho-joan-dausa-miguel-poveda-artistas-destacados-jardines-palau-pedralbes.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-18",
-  "es_plan": false
  },
  "8ed526ba7a": {
   "url": "https://www.lavanguardia.com/qf/planes/20261218/11711293/amaia-romero-debuta-palau-sant-jordi-rompiendo-maldicion-ganador-ot.html",
@@ -23492,20 +22714,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "0f13809f33": {
-  "url": "https://www.lavanguardia.com/cultura/20261218/11711110/barcelona-nunca-entendio-liceu-tampoco-entiende-madrid-real.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-18",
-  "es_plan": false
- },
- "16c672998e": {
-  "url": "https://www.lavanguardia.com/cultura/20261218/11710974/dune-3-villeneuve-entrevista-chalamet-zendaya.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-18",
-  "es_plan": false
  },
  "6c24a620cd": {
   "url": "https://www.lavanguardia.com/cultura/20261218/11710925/dune-parte-3-clausura-discreta-otros-estrenos-semana.html",
@@ -23591,69 +22799,6 @@
   "a_cubierto": true,
   "confianza": 0.9
  },
- "d112967299": {
-  "url": "https://www.lavanguardia.com/cultura/cine/20261218/11709394/talento-matar-adentra-mente-patricia-highsmith.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-18",
-  "es_plan": false
- },
- "0dbf5bb84c": {
-  "url": "https://www.ara.cat/cultura/art/david-armengol-guanya-concurs-direccio-capella_25_5947325.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-12-18",
-  "es_plan": false
- },
- "a78d8a3266": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/18/joven-pueblo-zaragoza-santa-engracia-protagonista-famoso-concurso-television-nacional-alla-tu-2078214.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-18",
-  "es_plan": false
- },
- "1d28358c1d": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/18/frase-josefina-aldecoa-educacion-ninos-padres-obsesionados-libertad-hijos-reprimir-forma-comportarse-2072927.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-18",
-  "es_plan": false
- },
- "fd3e24e152": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/18/seju-monzon-hermano-gran-wyoming-tiene-pisos-pequenos-no-compra-edificios-tiene-alquileres-euros-pregunten-inquilinos-2078210.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-18",
-  "es_plan": false
- },
- "4421704f4c": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/18/angela-molina-71anos-desayuno-fruta-cafe-leche-pan-biologico-todas-semillas-posibles-aceite-oliva-anado-dos-huevos-fritos-2076436.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-18",
-  "es_plan": false
- },
- "d4ca09b571": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/18/justin-timberlake-revela-que-sufrio-abusos-sexuales-cuando-era-un-nino-tres-anos-2078186.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-18",
-  "es_plan": false
- },
- "5f1f46ace4": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/18/morante-puebla-47anos-sufro-enfermedad-muy-dificil-curar-sometido-tratamientos-agresivos-fuertes-2075999.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-18",
-  "es_plan": false
- },
- "761271c369": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/18/monica-naranjo-52anos-siempre-buen-saque-desayuno-fruta-temporada-te-pan-avena-aceite-queso-blanco-2066000.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-18",
-  "es_plan": false
- },
  "bb41e5ca97": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/18/leticia-sabater-concierto-gratis-calatayud-zaragoza-recibir-navidad-2078045.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -23682,27 +22827,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "6bd69d0dfe": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/18/eva-amaral-54anos-panadera-escucho-nuestras-canciones-confundio-oreja-van-gogh-2077991.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-18",
-  "es_plan": false
- },
- "c1a18faed8": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/18/alana-portero-48anos-lugar-huesca-san-juan-pena-visite-mucho-carino-paso-verano-vivi-mucha-pena-2077745.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-18",
-  "es_plan": false
- },
- "1204cb2959": {
-  "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/18/angelina-jolie-orgullosa-debut-teatral-hija-shiloh-angeles-2077699.html",
-  "fuente": "Heraldo de Aragón (Ocio y cultura)",
-  "src": "prensa-heraldo-ocio",
-  "publicado": "2026-12-18",
-  "es_plan": false
- },
  "cb4d4bc118": {
   "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/18/melendi-47anos-espana-dinero-impuestos-costuras-invasion-ceuta-accidentes-tren-2076800.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -23730,27 +22854,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.9
- },
- "2e5369bcf3": {
-  "url": "https://www.elnortedecastilla.es/culturas/tv/rtve-afronta-navidad-clasicos-renovados-inevitable-aire-20261218000359-ntrc.html",
-  "fuente": "El Norte de Castilla (Culturas)",
-  "src": "prensa-nortecastilla-culturas",
-  "publicado": "2026-12-18",
-  "es_plan": false
- },
- "f2f7be79be": {
-  "url": "https://www.ideal.es/culturas/jaen/estrellas-nochebuena-propone-recorrido-musical-barroco-europeo-20261218121024-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-12-18",
-  "es_plan": false
- },
- "29cedf5bde": {
-  "url": "https://www.ideal.es/culturas/maquine-regresa-navidad-isabel-catolica-aclamado-montaje-20261218104245-nt.html",
-  "fuente": "Ideal (Culturas)",
-  "src": "prensa-ideal-culturas",
-  "publicado": "2026-12-18",
-  "es_plan": false
  },
  "d5a53ce49b": {
   "url": "https://www.elcorreo.com/culturas/musica/bbk-legends-repesca-tom-morello-reduce-dia-20261217174234-nt.html",
@@ -23977,13 +23080,6 @@
   "a_cubierto": null,
   "confianza": 0.5
  },
- "bab2e47bf4": {
-  "url": "https://www.eldiariomontanes.es/culturas/sobrado-pintor-incansable-linea-20261218075044-nt.html",
-  "fuente": "El Diario Montañés (Culturas)",
-  "src": "prensa-diariomontanes-culturas",
-  "publicado": "2026-12-18",
-  "es_plan": false
- },
  "2690c90f59": {
   "url": "https://www.eldiariomontanes.es/culturas/colegio-arquitectos-revisa-transformacion-ciudades-espanolas-ultimos-20261218071605-nt.html",
   "fuente": "El Diario Montañés (Culturas)",
@@ -24039,13 +23135,6 @@
   ],
   "a_cubierto": null,
   "confianza": 0.9
- },
- "aef7eaba45": {
-  "url": "https://www.larioja.com/culturas/autoriaes-muestra-altura-grandes-eventos-europeos-20261218082914-nt.html",
-  "fuente": "La Rioja (Culturas)",
-  "src": "prensa-larioja-culturas",
-  "publicado": "2026-12-18",
-  "es_plan": false
  },
  "a3b9366014": {
   "url": "https://www.europapress.es/cultura/cine-00128/noticia-premios-forque-inauguran-manana-temporada-premios-cine-espanol-bola-negra-favorita-20261217180508.html",
@@ -24853,27 +23942,6 @@
   "a_cubierto": null,
   "confianza": 0.9
  },
- "046d30a079": {
-  "url": "https://www.20minutos.es/musica/gotye-demanda-doechii-por-usar-somebody-that-i-used-to-know-una-sus-canciones-le-reclama-10-millones-dolares_7075328_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-12-18",
-  "es_plan": false
- },
- "396cf27cec": {
-  "url": "https://www.20minutos.es/musica/teatros-luchana-estrena-titanic-una-comedia-inmersiva-para-ahogarse-risa-sin-escenario-ni-butacas_7075279_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-12-18",
-  "es_plan": false
- },
- "9ac555a4b9": {
-  "url": "https://www.20minutos.es/cultura/planes-para-fin-semana-un-volcan-teatro-real-infierno-sartre-canal-prerrafaelismo-femenino-gaming-ifema_7075233_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-12-18",
-  "es_plan": false
- },
  "8aca623b19": {
   "url": "https://www.20minutos.es/musica/comandante-twin-despedira-ano-con-un-concierto-especial-riviera-madrid_7075281_0.html",
   "fuente": "20minutos (Cultura)",
@@ -24901,34 +23969,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "186e864ece": {
-  "url": "https://www.20minutos.es/artes/guggenheim-presenta-una-maqueta-una-obra-cristina-iglesias-para-personas-ciegas_7075252_0.html",
-  "fuente": "20minutos (Cultura)",
-  "src": "prensa-20minutos-cultura",
-  "publicado": "2026-12-18",
-  "es_plan": false
- },
- "62d19ee025": {
-  "url": "https://elpais.com/cultura/2026-12-18/dimite-la-directora-de-la-entidad-que-cancelo-una-obra-sobre-lorca-en-valladolid-y-cerro-un-espacio-de-arte-moderno-en-segovia.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-18",
-  "es_plan": false
- },
- "746107dbce": {
-  "url": "https://elpais.com/cultura/cine/2026-12-18/muere-genevieve-bujold-actriz-nominada-al-oscar-por-ana-de-los-mil-dias-a-los-84-anos.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-18",
-  "es_plan": false
- },
- "9dae96e72c": {
-  "url": "https://elpais.com/cultura/cine/2026-12-18/bayona-dirigira-la-adaptacion-de-ataque-a-los-titanes-el-fenomeno-japones-que-mezcla-monstruos-y-reflexiones-sobre-la-guerra.html",
-  "fuente": "El País (Cultura)",
-  "src": "prensa-elpais-cultura",
-  "publicado": "2026-12-18",
-  "es_plan": false
  },
  "781690424e": {
   "url": "https://elpais.com/suscripciones/elpaismas/2026-12-18/paco-cerda-en-el-club-de-lectura-de-el-pais.html",
@@ -24958,20 +23998,6 @@
   "a_cubierto": null,
   "confianza": 0.75
  },
- "ac34babade": {
-  "url": "https://www.lavanguardia.com/cultura/20261218/11712608/herencia-salvador-oreja.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-18",
-  "es_plan": false
- },
- "ca266f512f": {
-  "url": "https://www.lavanguardia.com/cultura/musica/20261218/11711332/amaral-cierra-circulos-sant-jordi-entregado-dolce-vita.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-18",
-  "es_plan": false
- },
  "f65dd09991": {
   "url": "https://www.lavanguardia.com/cultura/20261218/11712277/cccb-2027-hara-remake-cine-portabella-reflexionara-sobre-dormir-arma-resistencia.html",
   "fuente": "La Vanguardia (Cultura)",
@@ -25000,13 +24026,6 @@
   "a_cubierto": true,
   "confianza": 0.8
  },
- "1a9febf175": {
-  "url": "https://www.lavanguardia.com/cultura/20261218/11712226/tatuajes-alma-mayte-martin.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-18",
-  "es_plan": false
- },
  "4f2047bb87": {
   "url": "https://www.lavanguardia.com/cultura/20261218/11712070/pedro-almodovar-claire-denis-protagonistas-nueva-temporada-filmoteca.html",
   "fuente": "La Vanguardia (Cultura)",
@@ -25033,13 +24052,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.85
- },
- "4b73ac41d8": {
-  "url": "https://www.lavanguardia.com/cultura/20261218/11712109/anfiteatro-romano-limoges-reaparece-apenas-50-centimetros-debajo-parque.html",
-  "fuente": "La Vanguardia (Cultura)",
-  "src": "prensa-lavanguardia-cultura",
-  "publicado": "2026-12-18",
-  "es_plan": false
  },
  "ec4faa7748": {
   "url": "https://www.ara.cat/cultura/activisme-total-pere-portabella-protagonista-cccb-2027_1_5947622.html",
@@ -25531,13 +24543,6 @@
   "a_cubierto": true,
   "confianza": 0.85
  },
- "09133e6acb": {
-  "url": "https://llegim.ara.cat/actualitat/bola-rosalia-disfressa-parquing-subterrani-no-veieu-noticies_1_5947526.html",
-  "fuente": "Ara (Cultura)",
-  "src": "prensa-ara-cultura",
-  "publicado": "2026-12-18",
-  "es_plan": false
- },
  "d2f4e14b10": {
   "url": "https://www.heraldo.es/ocio-y-cultura/fotos-tarde-se-mueve-emite-desde-plaza-seo-2078390-1.html",
   "fuente": "Heraldo de Aragón (Ocio y cultura)",
@@ -25622,13 +24627,6 @@
   ],
   "a_cubierto": true,
   "confianza": 0.9
- },
- "a53fb65487": {
-  "url": "https://www.elnortedecastilla.es/salamanca/policia-nacional-busca-menor-edad-desaparecido-capital-20261218162445-nt.html",
-  "fuente": "El Norte de Castilla (Salamanca)",
-  "src": "prensa-nortecastilla-salamanca",
-  "publicado": "2026-12-18",
-  "es_plan": false
  },
  "1753cc3d5b": {
   "url": "https://www.diariosur.es/culturas/ia-deja-trabajo-reinventas-boli-arte-20261218224214-nt.html",
